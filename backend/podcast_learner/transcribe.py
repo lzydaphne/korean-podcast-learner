@@ -1,4 +1,4 @@
-"""Local Japanese speech-to-text with Whisper on Apple Silicon (MLX)."""
+"""Local Korean speech-to-text with Whisper on Apple Silicon (MLX)."""
 
 from podcast_learner import errors
 
@@ -13,14 +13,14 @@ def transcribe(audio_path, model):
         import mlx_whisper
     except ImportError as exc:
         raise errors.PipelineError(
-            "這部影片沒有日文字幕，而且尚未安裝本機語音辨識模型。"
+            "這部影片沒有韓文字幕，而且尚未安裝本機語音辨識模型。"
             "請執行 make pyinstall PYEXTRAS=dev,whisper 後再試一次。"
         ) from exc
 
     result = mlx_whisper.transcribe(
         str(audio_path),
         path_or_hf_repo=model,
-        language="ja",
+        language="ko",
         verbose=None,
         # Feeding earlier output back in can lock Whisper into repeating one
         # line for the rest of a long recording.

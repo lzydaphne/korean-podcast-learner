@@ -16,7 +16,7 @@
 
   --font-sans: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
     system-ui, sans-serif;
-  --font-ja: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", "Meiryo",
+  --font-ko: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
     sans-serif;
 }
 
@@ -31,13 +31,7 @@ body {
     env(safe-area-inset-bottom) env(safe-area-inset-left);
 }
 
-/* Japanese text must use Japanese glyph shapes, not the Chinese ones. */
-:lang(ja) {
-  font-family: var(--font-ja);
-}
-
-rt {
-  font-size: 0.55em;
-  font-weight: 400;
-  user-select: none;
+/* Hangul looks best in a Korean font, not the Hangul of a Chinese one. */
+:lang(ko) {
+  font-family: var(--font-ko);
 }

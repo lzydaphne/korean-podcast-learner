@@ -5,7 +5,7 @@ open. Update it as features land.
 
 ## Goal
 
-Help a Traditional Chinese speaker learn Japanese from Japanese podcasts on
+Help a Traditional Chinese speaker learn Korean from Korean podcasts on
 YouTube: watch an episode with Chinese subtitles, look up words and grammar
 in context, and study the vocabulary and grammar of the episode.
 
@@ -16,7 +16,7 @@ Browser (React SPA)  --/api-->  Python backend (FastAPI)  -->  data/ (JSON)
      frontend/                      backend/podcast_learner/
                                        |-- yt-dlp        (subtitles, audio)
                                        |-- mlx-whisper   (speech-to-text)
-                                       |-- SudachiPy     (tokens, furigana)
+                                       |-- kiwipiepy     (Korean tokens)
                                        `-- claude -p     (translate, explain)
 ```
 
@@ -57,7 +57,7 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      The watch page offers it when the YouTube player reports an error.
    - `GET /api/videos/{id}/file` serves the file with HTTP Range support.
 2. **Transcript.**
-   - The video has uploaded Japanese subtitles: download that track.
+   - The video has uploaded Korean subtitles: download that track.
    - Otherwise: download the audio and transcribe it locally with
      mlx-whisper (`whisper-large-v3-turbo` by default). The audio file is
      deleted afterwards.
@@ -70,9 +70,12 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
    error. Spoken style is kept. A correction that halves or doubles the
    length of a line is a rewrite, so it is ignored. The timing and the
    number of lines never change. Uploaded subtitles are not proofread.
-4. **Tokens.** SudachiPy splits every line. Each token gets furigana when it
-   has kanji. Content words (nouns, verbs, adjectives, adverbs, and so on)
-   get a link to a vocabulary entry: the dictionary form is the entry id.
+4. **Tokens.** Kiwi (kiwipiepy) splits every line into morphemes. A token
+   is a word between spaces (어절), with the punctuation around it split
+   off; a word that holds two content words (한국어공부를) is split in two.
+   Content words (nouns, verbs, adjectives, adverbs, and so on) get a link
+   to a vocabulary entry: the dictionary form is the entry id. A noun or a
+   root followed by 하/되 is one verb or adjective (공부하다, 깨끗하다).
 5. **Analysis.** The transcript is cut into chunks of about 1200 characters.
    Each chunk is one `claude -p` call with a JSON Schema
    (`--json-schema`), and several calls run in parallel. A call returns:
@@ -101,11 +104,12 @@ data/videos/<video id>/
   work/           transcript.json, proofread/ and chunks/ (cached Claude results)
 ```
 
-- Segment: `id`, `start`, `end`, `ja`, `zh`, `tokens`, `grammar` (ids).
-- Token: `s` (surface), `f` (furigana pairs, optional), `v` (vocabulary id,
-  optional).
-- Vocabulary entry: `word`, `reading`, `pos`, `level` (JLPT), `meaning`,
-  `usage`, `example`, `count`, `segments`.
+- Segment: `id`, `start`, `end`, `ko`, `zh`, `tokens`, `grammar` (ids).
+- Token: `s` (surface), `v` (vocabulary id, optional).
+- Vocabulary entry: `word`, `reading` (pronunciation in Hangul, such as
+  [조타] for 좋다), `hanja` (the Chinese characters of a Sino-Korean word, or
+  empty), `pos`, `level` (TOPIK 1級 to 6級), `meaning`, `usage`, `example`,
+  `count`, `segments`.
 - Grammar entry: `pattern`, `level`, `meaning`, `explanation`, `usage`,
   `examples`, `occurrences` (segment and the matching text).
 
@@ -124,9 +128,9 @@ data/videos/<video id>/
 
 - Podcast sources other than YouTube: RSS feeds or uploaded audio files.
 - Existing Traditional Chinese subtitles are ignored. The translation always
-  comes from Claude so that it lines up with the Japanese segments.
+  comes from Claude so that it lines up with the Korean segments.
 - Review: marking words as known, spaced repetition, and export to the
-  `japanese-learner` flashcard datasets.
+  flashcard datasets.
 - Storage: JSON files are enough for one user. Move to SQLite if the app
   needs queries across videos.
 - Deployment: how the backend and the built frontend are hosted together.

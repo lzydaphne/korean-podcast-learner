@@ -4,7 +4,7 @@ const STAGES: Record<string, string> = {
   queued: '排隊中',
   metadata: '取得影片資訊',
   video: '下載影片到本機',
-  subtitles: '下載日文字幕',
+  subtitles: '下載韓文字幕',
   audio: '下載音訊',
   transcribe: '本機語音辨識中（Whisper）',
   proofread: '校對語音辨識的逐字稿',

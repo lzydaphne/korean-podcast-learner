@@ -3,7 +3,6 @@ import { useNavigate, useOutletContext } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
-import { useStoredFlag } from '../hooks/useStoredFlag'
 import { countByLevel, filterGrammar, filterVocabulary } from '../lib/study'
 import type { VocabSort } from '../lib/study'
 import { LEVELS } from '../types/video'
@@ -30,7 +29,6 @@ export default function StudyPage() {
   const [sort, setSort] = useState<VocabSort>('order')
   const [limit, setLimit] = useState(PAGE_SIZE)
   const [lookup, setLookup] = useState<string | null>(null)
-  const [showFurigana, setShowFurigana] = useStoredFlag('furigana', true)
 
   const vocabulary = useMemo(
     () => filterVocabulary(video.vocabulary, { levels, query }, sort),
@@ -99,7 +97,7 @@ export default function StudyPage() {
               setQuery(event.target.value)
               setLimit(PAGE_SIZE)
             }}
-            placeholder="搜尋日文、讀音或中文"
+            placeholder="搜尋韓文、發音、漢字或中文"
             aria-label="搜尋"
             className={`w-full rounded-full border border-line bg-card px-4 py-1.5 outline-none focus:border-accent sm:w-56 ${FIELD_TEXT}`}
           />
@@ -185,11 +183,6 @@ export default function StudyPage() {
         >
           <div className="rounded-xl border border-line bg-card p-2">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 px-2 py-1">
-              <Toggle
-                label="假名"
-                checked={showFurigana}
-                onChange={setShowFurigana}
-              />
               <span className="text-xs text-muted">
                 點單字看解說，點時間從那一句開始看影片。
               </span>
@@ -197,7 +190,6 @@ export default function StudyPage() {
             <TranscriptList
               segments={video.segments}
               activeIndex={-1}
-              showFurigana={showFurigana}
               selectedWord={lookup}
               onSeek={watchFrom}
               onWord={setLookup}

@@ -5,8 +5,8 @@ import type { Page } from '@playwright/test'
 const META = {
   id: 'abcdefghijk',
   url: 'https://www.youtube.com/watch?v=abcdefghijk',
-  title: 'テストのポッドキャスト',
-  channel: 'テスト放送',
+  title: '테스트 팟캐스트',
+  channel: '테스트 방송',
   duration: 65,
   thumbnail: '',
   created_at: 1,
@@ -25,13 +25,15 @@ const VIDEO = {
       id: 0,
       start: 0,
       end: 3,
-      ja: '猫を見てしまいました。',
+      ko: '고양이를 봐 버렸어요.',
       zh: '不小心看到貓了。',
       tokens: [
-        { s: '猫', f: [['猫', 'ねこ']], v: '猫' },
-        { s: 'を' },
-        { s: '見', f: [['見', 'み']], v: '見る' },
-        { s: 'てしまいました。' },
+        { s: '고양이를', v: '고양이' },
+        { s: ' ' },
+        { s: '봐', v: '보다' },
+        { s: ' ' },
+        { s: '버렸어요' },
+        { s: '.' },
       ],
       grammar: ['g1'],
     },
@@ -39,34 +41,41 @@ const VIDEO = {
       id: 1,
       start: 3,
       end: 6,
-      ja: '猫が好きです。',
+      ko: '고양이를 좋아해요.',
       zh: '我喜歡貓。',
-      tokens: [{ s: '猫', f: [['猫', 'ねこ']], v: '猫' }, { s: 'が好きです。' }],
+      tokens: [
+        { s: '고양이를', v: '고양이' },
+        { s: ' ' },
+        { s: '좋아해요' },
+        { s: '.' },
+      ],
       grammar: [],
     },
   ],
   vocabulary: [
     {
-      id: '猫',
-      word: '猫',
-      reading: 'ねこ',
+      id: '고양이',
+      word: '고양이',
+      reading: '[고양이]',
+      hanja: '',
       pos: '名詞',
-      level: 'N5',
+      level: '1級',
       meaning: '貓',
       usage: '指家貓，也可以泛指貓科動物。',
-      example: { ja: '猫を飼っています。', zh: '我有養貓。' },
+      example: { ko: '고양이를 키워요.', zh: '我有養貓。' },
       count: 2,
       segments: [0, 1],
     },
     {
-      id: '見る',
-      word: '見る',
-      reading: 'みる',
-      pos: '一段動詞',
-      level: 'N4',
+      id: '보다',
+      word: '보다',
+      reading: '[보다]',
+      hanja: '',
+      pos: '動詞',
+      level: '2級',
       meaning: '看',
       usage: '用眼睛看的最基本說法。',
-      example: { ja: '映画を見る。', zh: '看電影。' },
+      example: { ko: '영화를 봐요.', zh: '看電影。' },
       count: 1,
       segments: [0],
     },
@@ -74,13 +83,13 @@ const VIDEO = {
   grammar: [
     {
       id: 'g1',
-      pattern: '〜てしまう',
-      level: 'N4',
+      pattern: '-아/어 버리다',
+      level: '2級',
       meaning: '不小心做了某事',
       explanation: '表示動作完成，常帶有遺憾或後悔的語感。',
-      usage: '動詞て形＋しまう',
-      examples: [{ ja: '財布を忘れてしまった。', zh: '我忘了帶錢包。' }],
-      occurrences: [{ segment: 0, text: 'てしまいました' }],
+      usage: '動詞語幹＋아/어 버리다',
+      examples: [{ ko: '지갑을 잊어버렸어요.', zh: '我忘了帶錢包。' }],
+      occurrences: [{ segment: 0, text: '봐 버렸어요' }],
     },
   ],
 }
@@ -100,7 +109,7 @@ test.beforeEach(async ({ page }) => {
 
 test('the library opens a video in study mode', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByText('テストのポッドキャスト')).toBeVisible()
+  await expect(page.getByText('테스트 팟캐스트')).toBeVisible()
 
   await page.getByRole('link', { name: '先學習' }).click()
 
@@ -112,26 +121,26 @@ test('the library opens a video in study mode', async ({ page }) => {
 test('study mode filters vocabulary and lists grammar', async ({ page }) => {
   await page.goto('/v/abcdefghijk/study')
 
-  await page.getByRole('switch', { name: /N4/ }).click()
+  await page.getByRole('switch', { name: /2級/ }).click()
   await expect(page.getByText('用眼睛看的最基本說法。')).toBeVisible()
   await expect(page.getByText('指家貓，也可以泛指貓科動物。')).toBeHidden()
 
   await page.getByRole('button', { name: /^文法/ }).click()
-  await expect(page.getByText('動詞て形＋しまう')).toBeVisible()
-  await expect(page.locator('mark')).toHaveText('てしまいました')
+  await expect(page.getByText('動詞語幹＋아/어 버리다')).toBeVisible()
+  await expect(page.locator('mark')).toHaveText('봐 버렸어요')
 })
 
 test('watch mode explains a word picked from a sentence', async ({ page }) => {
   await page.goto('/v/abcdefghijk/watch')
 
-  await page.locator('aside [data-word="見る"]').first().click()
+  await page.locator('aside [data-word="보다"]').first().click()
 
   const detail = page.getByTestId('detail')
-  await expect(detail.getByText('みる')).toBeVisible()
-  await expect(detail.getByText('映画を見る。')).toBeVisible()
+  await expect(detail.getByText('[보다]')).toBeVisible()
+  await expect(detail.getByText('영화를 봐요.')).toBeVisible()
 
-  await page.getByRole('button', { name: /〜てしまう/ }).click()
-  await expect(detail.getByText('動詞て形＋しまう')).toBeVisible()
+  await page.getByRole('button', { name: /-아\/어 버리다/ }).click()
+  await expect(detail.getByText('動詞語幹＋아/어 버리다')).toBeVisible()
 })
 
 test('words and example sentences can be read aloud', async ({ page }) => {
@@ -152,10 +161,11 @@ test('words and example sentences can be read aloud', async ({ page }) => {
   await page.getByRole('button', { name: /^文法/ }).click()
   await page.getByRole('button', { name: '朗讀例句' }).click()
 
-  expect(await page.evaluate('window.spoken')).toEqual([
-    { text: 'みる', lang: 'ja-JP' },
-    { text: '映画を見る。', lang: 'ja-JP' },
-    { text: '財布を忘れてしまった。', lang: 'ja-JP' },
+  // Speaking waits for the voices to load, which can take a second.
+  await expect.poll(() => page.evaluate('window.spoken')).toEqual([
+    { text: '보다', lang: 'ko-KR' },
+    { text: '영화를 봐요.', lang: 'ko-KR' },
+    { text: '지갑을 잊어버렸어요.', lang: 'ko-KR' },
   ])
 })
 
@@ -379,9 +389,9 @@ test.describe('on a phone', () => {
     const segments = [
       {
         ...VIDEO.segments[0],
-        ja: `${address}まで`,
+        ko: `${address}까지`,
         zh: address,
-        tokens: [{ s: address }, { s: 'まで' }, VIDEO.segments[0].tokens[0]],
+        tokens: [{ s: address }, { s: '까지' }, VIDEO.segments[0].tokens[0]],
       },
       VIDEO.segments[1],
     ]
@@ -419,7 +429,7 @@ test.describe('on a phone', () => {
     const sheet = page.locator('aside')
     await expect(sheet).toBeHidden()
 
-    await page.locator('[data-word="猫"]').first().click()
+    await page.locator('[data-word="고양이"]').first().click()
     await expect(sheet.getByText('指家貓，也可以泛指貓科動物。')).toBeVisible()
     await expect(sheet).toBeInViewport()
 
@@ -428,7 +438,7 @@ test.describe('on a phone', () => {
     await page.setViewportSize({ width: 390, height: 300 })
     await body.evaluate((element) => element.scrollTo(0, 500))
     expect(await body.evaluate((element) => element.scrollTop)).toBeGreaterThan(0)
-    await page.locator('[data-word="見る"]').first().click()
+    await page.locator('[data-word="보다"]').first().click()
     await expect(sheet.getByText('用眼睛看的最基本說法。')).toBeVisible()
     expect(
       await sheet.locator('div').first().evaluate((element) => element.scrollTop),
@@ -441,7 +451,7 @@ test.describe('on a phone', () => {
   test('the video stays in view while the page scrolls', async ({ page }) => {
     await page.goto('/v/abcdefghijk/watch')
 
-    await page.locator('aside [data-word="見る"]').first().click()
+    await page.locator('aside [data-word="보다"]').first().click()
     await page.getByTestId('detail').scrollIntoViewIfNeeded()
     await page.mouse.wheel(0, 400)
 

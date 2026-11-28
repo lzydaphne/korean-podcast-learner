@@ -1,21 +1,22 @@
-# Japanese Podcast Learner (日語 Podcast 學習)
+# Korean Podcast Learner (韓語 Podcast 學習)
 
-A web app for learning Japanese from podcasts, built for Traditional Chinese
+A web app for learning Korean from podcasts, built for Traditional Chinese
 speakers. It has a Python backend and a React frontend. The UI and every
 explanation are in Taiwanese Traditional Chinese.
 
 ## What It Does
 
-Paste the link of a Japanese YouTube video. The backend then:
+Paste the link of a Korean YouTube video. The backend then:
 
-1. Gets the Japanese transcript. It uses the uploaded Japanese subtitles when
+1. Gets the Korean transcript. It uses the uploaded Korean subtitles when
    the video has them. Otherwise it downloads the audio and transcribes it on
    your Mac with Whisper (MLX). Claude then corrects the clear recognition
    errors of the Whisper transcript.
 2. Translates every line to Traditional Chinese with Claude Code
    (`claude -p`).
-3. Lists the vocabulary (reading, meaning, usage, example) and the grammar
-   patterns (explanation, how to connect, examples), also with Claude Code.
+3. Lists the vocabulary (pronunciation, the hanja of Sino-Korean words,
+   meaning, usage, example, TOPIK level) and the grammar patterns
+   (explanation, how to connect, examples), also with Claude Code.
 
 Some videos cannot be played on other sites, because the owner turned
 embedding off. The app tells you so when you paste the link, before it does
@@ -28,11 +29,11 @@ only videos that you are allowed to keep a copy of.
 You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by
-  JLPT level, search, and read the transcript. Each entry links to the
+  TOPIK level, search, and read the transcript. Each entry links to the
   sentences in the video that use it.
   A speaker button reads a word or an example sentence aloud with the
-  Japanese voice of your system (Web Speech API).
-- **邊看邊學 (learn while watching):** the video plays with Japanese and
+  Korean voice of your system (Web Speech API).
+- **邊看邊學 (learn while watching):** the video plays with Korean and
   Chinese subtitles drawn over it. Click a word or a grammar tag in the
   subtitle and the video pauses and shows the explanation.
 
@@ -42,7 +43,7 @@ See `plan.md` for the design.
 
 - **Backend:** Python 3.12+, FastAPI, uvicorn, pytest, flake8
 - **Transcript:** yt-dlp (subtitles and audio), mlx-whisper (speech-to-text)
-- **Japanese analysis:** SudachiPy (tokens and furigana), Claude Code
+- **Korean analysis:** kiwipiepy (morphemes and dictionary forms), Claude Code
   (translation, vocabulary, grammar)
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, React Router v7
 - **Frontend tests:** Vitest (unit), Playwright (end-to-end)
@@ -56,9 +57,9 @@ See `plan.md` for the design.
 - GNU Make
 - [Claude Code](https://claude.com/claude-code), logged in, with `claude` on
   your `PATH`
-- `ffmpeg` (`brew install ffmpeg`), for videos without Japanese subtitles
+- `ffmpeg` (`brew install ffmpeg`), for videos without Korean subtitles
   and for downloading a video
-- For videos without Japanese subtitles: a Mac with Apple Silicon
+- For videos without Korean subtitles: a Mac with Apple Silicon
 
 ### Installation
 
@@ -74,7 +75,7 @@ install only one half. The Makefile uses the Python in `.venv/` when that
 directory exists (`python3 -m venv .venv`). Otherwise it uses `python3`, so
 activate the environment you want first.
 
-To transcribe videos that have no Japanese subtitles, also install the local
+To transcribe videos that have no Korean subtitles, also install the local
 Whisper model runner:
 
 ```bash

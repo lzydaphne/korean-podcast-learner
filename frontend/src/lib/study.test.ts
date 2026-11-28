@@ -4,6 +4,7 @@ import type { GrammarEntry, Level, VocabEntry } from '../types/video'
 function vocab(
   word: string,
   reading: string,
+  hanja: string,
   meaning: string,
   level: Level,
   count: number,
@@ -12,20 +13,21 @@ function vocab(
     id: word,
     word,
     reading,
+    hanja,
     meaning,
     level,
     count,
     pos: '名詞',
     usage: '',
-    example: { ja: '', zh: '' },
+    example: { ko: '', zh: '' },
     segments: [],
   }
 }
 
 const words = [
-  vocab('食べる', 'たべる', '吃', 'N5', 2),
-  vocab('曖昧', 'あいまい', '模糊、含糊', 'N2', 1),
-  vocab('友達', 'ともだち', '朋友', 'N5', 5),
+  vocab('먹다', '[먹따]', '', '吃', '1級', 2),
+  vocab('애매하다', '[애매하다]', '曖昧', '模糊、含糊', '5級', 1),
+  vocab('친구', '[친구]', '親舊', '朋友', '1級', 5),
 ]
 
 const all = { levels: new Set<Level>(), query: '' }
@@ -36,46 +38,54 @@ describe('filterVocabulary', () => {
   })
 
   it('keeps only the selected levels', () => {
-    const shown = filterVocabulary(words, { ...all, levels: new Set(['N2']) })
-    expect(shown.map((entry) => entry.word)).toEqual(['曖昧'])
+    const shown = filterVocabulary(words, { ...all, levels: new Set(['5級']) })
+    expect(shown.map((entry) => entry.word)).toEqual(['애매하다'])
   })
 
-  it('searches the word, the reading, and the Chinese meaning', () => {
+  it('searches the word, the reading, the hanja, and the Chinese meaning', () => {
     const search = (query: string) =>
       filterVocabulary(words, { ...all, query }).map((entry) => entry.word)
-    expect(search('友')).toEqual(['友達'])
-    expect(search('たべ')).toEqual(['食べる'])
-    expect(search('含糊')).toEqual(['曖昧'])
+    expect(search('친')).toEqual(['친구'])
+    expect(search('親舊')).toEqual(['친구'])
+    expect(search('먹따')).toEqual(['먹다'])
+    expect(search('含糊')).toEqual(['애매하다'])
   })
 
   it('sorts by frequency or by difficulty without touching the input', () => {
     const byCount = filterVocabulary(words, all, 'count')
     expect(byCount.map((entry) => entry.word)).toEqual([
-      '友達',
-      '食べる',
-      '曖昧',
+      '친구',
+      '먹다',
+      '애매하다',
     ])
-    expect(filterVocabulary(words, all, 'level')[0].word).toBe('曖昧')
-    expect(words[0].word).toBe('食べる')
+    expect(filterVocabulary(words, all, 'level')[0].word).toBe('애매하다')
+    expect(words[0].word).toBe('먹다')
   })
 })
 
 describe('filterGrammar', () => {
   const grammar = [
-    { pattern: '〜てしまう', meaning: '不小心做了', level: 'N4' },
-    { pattern: '〜わけではない', meaning: '並不是', level: 'N3' },
+    { pattern: '-아/어 버리다', meaning: '不小心做了', level: '2級' },
+    { pattern: '-(으)ㄴ/는 것은 아니다', meaning: '並不是', level: '4級' },
   ] as GrammarEntry[]
 
   it('filters by level and by pattern text', () => {
     expect(
-      filterGrammar(grammar, { ...all, levels: new Set(['N3']) }),
+      filterGrammar(grammar, { ...all, levels: new Set(['4級']) }),
     ).toHaveLength(1)
-    expect(filterGrammar(grammar, { ...all, query: 'しまう' })).toHaveLength(1)
+    expect(filterGrammar(grammar, { ...all, query: '버리다' })).toHaveLength(1)
   })
 })
 
 describe('countByLevel', () => {
   it('counts every level, including the empty ones', () => {
-    expect(countByLevel(words)).toEqual({ N5: 2, N4: 0, N3: 0, N2: 1, N1: 0 })
+    expect(countByLevel(words)).toEqual({
+      '1級': 2,
+      '2級': 0,
+      '3級': 0,
+      '4級': 0,
+      '5級': 1,
+      '6級': 0,
+    })
   })
 })

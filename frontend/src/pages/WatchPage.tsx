@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, PointerEvent } from 'react'
 import { useOutletContext, useSearchParams } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
-import JaText from '../components/JaText'
+import KoText from '../components/KoText'
 import SubtitleOverlay from '../components/SubtitleOverlay'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
@@ -79,9 +79,8 @@ export default function WatchPage() {
   const [selection, setSelection] = useState<Selection | null>(null)
   const [panelTab, setPanelTab] = useState<PanelTab>('sentence')
   const [fullscreen, setFullscreen] = useState(false)
-  const [showJa, setShowJa] = useStoredFlag('subtitle-ja', true)
+  const [showKo, setShowKo] = useStoredFlag('subtitle-ko', true)
   const [showZh, setShowZh] = useStoredFlag('subtitle-zh', true)
-  const [showFurigana, setShowFurigana] = useStoredFlag('furigana', true)
   const [atTop, setAtTop] = useStoredFlag('subtitle-top', false)
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
@@ -306,9 +305,8 @@ export default function WatchPage() {
             <SubtitleOverlay
               segment={current}
               grammar={currentGrammar}
-              showJa={showJa}
+              showKo={showKo}
               showZh={showZh}
-              showFurigana={showFurigana}
               atTop={atTop}
               selection={selection}
               onSelect={select}
@@ -322,12 +320,7 @@ export default function WatchPage() {
         </div>
 
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Toggle label="日文字幕" checked={showJa} onChange={setShowJa} />
-          <Toggle
-            label="假名"
-            checked={showFurigana}
-            onChange={setShowFurigana}
-          />
+          <Toggle label="韓文字幕" checked={showKo} onChange={setShowKo} />
           <Toggle label="中文字幕" checked={showZh} onChange={setShowZh} />
           <Toggle label="字幕置頂" checked={atTop} onChange={setAtTop} />
           <span className="mx-1 hidden h-5 w-px bg-line sm:block" />
@@ -382,7 +375,7 @@ export default function WatchPage() {
           </span>
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&
-            ' 這部影片的日文字幕由本機語音辨識產生，可能有錯字。'}
+            ' 這部影片的韓文字幕由本機語音辨識產生，可能有錯字。'}
         </p>
       </div>
 
@@ -436,10 +429,9 @@ export default function WatchPage() {
 
           {panelTab === 'sentence' && current && (
             <div className="p-4">
-              <p className="text-xl leading-[2.1]">
-                <JaText
+              <p className="text-xl leading-relaxed">
+                <KoText
                   tokens={current.tokens}
-                  showFurigana={showFurigana}
                   selectedWord={selectedVocab?.id}
                   onWord={selectWord}
                 />
@@ -459,10 +451,10 @@ export default function WatchPage() {
                           className="flex w-full items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
                           onClick={() => selectWord(entry.id)}
                         >
-                          <span lang="ja" className="font-semibold">
+                          <span lang="ko" className="font-semibold">
                             {entry.word}
                           </span>
-                          <span lang="ja" className="text-xs text-accent">
+                          <span lang="ko" className="text-xs text-accent">
                             {entry.reading}
                           </span>
                           <span className="truncate text-sm text-muted">
@@ -491,7 +483,7 @@ export default function WatchPage() {
                           }
                         >
                           <span
-                            lang="ja"
+                            lang="ko"
                             className="shrink-0 font-semibold text-indigo"
                           >
                             {entry.pattern}
@@ -513,7 +505,6 @@ export default function WatchPage() {
               segments={segments}
               activeIndex={currentIndex}
               follow={playing}
-              showFurigana={showFurigana}
               selectedWord={selectedVocab?.id}
               onSeek={seekTo}
               onWord={selectWord}

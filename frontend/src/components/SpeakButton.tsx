@@ -1,13 +1,13 @@
-import { canSpeak, speakJapanese } from '../lib/speech'
+import { canSpeak, speakKorean } from '../lib/speech'
 
 interface Props {
-  /** The Japanese text to read aloud. */
+  /** The Korean text to read aloud. */
   text: string
   /** What is read, for the accessible name: 「朗讀單字」. */
   label: string
 }
 
-/** Read Japanese text aloud with the voice of the system. */
+/** Read Korean text aloud with the voice of the system. */
 export default function SpeakButton({ text, label }: Props) {
   if (!canSpeak()) {
     return null
@@ -20,7 +20,7 @@ export default function SpeakButton({ text, label }: Props) {
       className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-muted transition-colors hover:bg-accent-soft hover:text-accent"
       onClick={(event) => {
         event.stopPropagation()
-        void speakJapanese(text)
+        void speakKorean(text)
       }}
     >
       <svg viewBox="0 0 20 20" className="h-4 w-4" fill="currentColor">

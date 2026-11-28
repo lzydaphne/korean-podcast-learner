@@ -42,8 +42,8 @@ def wait_for_download(client, video_id=fakes.VIDEO_ID):
     pytest.fail("the video was not downloaded in time")
 
 
-def test_video_with_japanese_subtitles_uses_them(tmp_path):
-    source = fakes.FakeSource(subtitle_lang="ja")
+def test_video_with_korean_subtitles_uses_them(tmp_path):
+    source = fakes.FakeSource(subtitle_lang="ko")
     client = make_client(tmp_path, source=source)
 
     response = client.post("/api/videos", json={"url": URL})
@@ -54,8 +54,8 @@ def test_video_with_japanese_subtitles_uses_them(tmp_path):
     assert video["status"] == "ready"
     assert video["transcript_source"] == "youtube"
     assert source.audio_downloads == 0
-    # The [音楽] cue is not speech, so it is not a subtitle.
-    assert [s["ja"] for s in video["segments"]] == ["猫を見てしまいました。"]
+    # The [음악] cue is not speech, so it is not a subtitle.
+    assert [s["ko"] for s in video["segments"]] == ["고양이를 봐 버렸어요."]
     assert video["segments"][0]["zh"] == "譯文0"
     assert video["counts"]["vocabulary"] == len(video["vocabulary"]) > 0
 
@@ -69,34 +69,34 @@ def test_video_without_subtitles_is_transcribed_locally(tmp_path):
 
     assert video["transcript_source"] == "whisper"
     assert source.audio_downloads == 1
-    assert [s["ja"] for s in video["segments"]] == ["犬が好きです。"]
+    assert [s["ko"] for s in video["segments"]] == ["개를 좋아해요."]
     assert not (tmp_path / "videos" / fakes.VIDEO_ID / "work"
                 / "audio.webm").exists()
 
 
 def test_whisper_transcript_is_proofread_before_analysis(tmp_path):
     source = fakes.FakeSource(subtitle_lang=None)
-    runner = fakes.FakeRunner(corrections={0: "猫が好きです。"})
+    runner = fakes.FakeRunner(corrections={0: "고양이를 좋아해요."})
     client = make_client(tmp_path, source=source, runner=runner)
 
     client.post("/api/videos", json={"url": URL})
     video = wait_until_done(client)
 
-    assert [s["ja"] for s in video["segments"]] == ["猫が好きです。"]
+    assert [s["ko"] for s in video["segments"]] == ["고양이를 좋아해요."]
     # The vocabulary comes from the corrected line, not from what Whisper
     # heard.
     words = [entry["word"] for entry in video["vocabulary"]]
-    assert "猫" in words and "犬" not in words
+    assert "고양이" in words and "개" not in words
 
 
 def test_uploaded_subtitles_are_not_proofread(tmp_path):
-    runner = fakes.FakeRunner(corrections={0: "犬を見てしまいました。"})
+    runner = fakes.FakeRunner(corrections={0: "개를 봐 버렸어요."})
     client = make_client(tmp_path, runner=runner)
 
     client.post("/api/videos", json={"url": URL})
     video = wait_until_done(client)
 
-    assert [s["ja"] for s in video["segments"]] == ["猫を見てしまいました。"]
+    assert [s["ko"] for s in video["segments"]] == ["고양이를 봐 버렸어요."]
     assert runner.calls == 1
 
 

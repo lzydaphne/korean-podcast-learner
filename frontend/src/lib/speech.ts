@@ -5,25 +5,27 @@ interface Voice {
 }
 
 // The Web Speech API does not tell the gender of a voice, so the female
-// Japanese voices of macOS, iOS, Windows, and Chrome are listed by name,
+// Korean voices of macOS, iOS, Windows, and Chrome are listed by name,
 // the most natural ones first.
 const FEMALE_VOICES = [
-  'Kyoko',
-  'O-ren',
-  'Nanami',
-  'Haruka',
-  'Ayumi',
-  'Sayaka',
-  'Google 日本語',
+  'Yuna',
+  'Sora',
+  'SunHi',
+  'JiMin',
+  'SeoHyeon',
+  'YuJin',
+  'Heami',
+  'Google 한국의',
   'Flo',
   'Sandy',
   'Shelley',
 ]
 const MALE_VOICES = [
-  'Otoya',
-  'Hattori',
-  'Keita',
-  'Ichiro',
+  'Minsu',
+  'InJoon',
+  'Hyunsu',
+  'BongJin',
+  'GookMin',
   'Eddy',
   'Reed',
   'Rocko',
@@ -34,21 +36,21 @@ const named = (voice: Voice, names: string[]) =>
   names.findIndex((name) => voice.name.includes(name))
 
 /**
- * Pick the voice for Japanese text, or undefined when the system has
+ * Pick the voice for Korean text, or undefined when the system has
  * none. A known female voice comes first, then a voice that is not known
  * to be male. A known male voice is the last resort.
  */
-export function pickJapaneseVoice<T extends Voice>(voices: T[]) {
-  const japanese = voices.filter((voice) =>
-    voice.lang.toLowerCase().replace('_', '-').startsWith('ja'),
+export function pickKoreanVoice<T extends Voice>(voices: T[]) {
+  const korean = voices.filter((voice) =>
+    voice.lang.toLowerCase().replace('_', '-').startsWith('ko'),
   )
-  const female = japanese
+  const female = korean
     .filter((voice) => named(voice, FEMALE_VOICES) >= 0)
     .sort((a, b) => named(a, FEMALE_VOICES) - named(b, FEMALE_VOICES))
   return (
     female[0] ??
-    japanese.find((voice) => named(voice, MALE_VOICES) < 0) ??
-    japanese[0]
+    korean.find((voice) => named(voice, MALE_VOICES) < 0) ??
+    korean[0]
   )
 }
 
@@ -81,21 +83,21 @@ function loadVoices(): Promise<SpeechSynthesisVoice[]> {
 }
 
 // Start loading the voices with the page. Without a voice chosen, the
-// browser reads with its default Japanese voice, which can be a male one.
+// browser reads with its default Korean voice, which can be a male one.
 if (canSpeak()) {
   void loadVoices()
 }
 
-/** Read Japanese text aloud with the text-to-speech of the system. */
-export async function speakJapanese(text: string) {
+/** Read Korean text aloud with the text-to-speech of the system. */
+export async function speakKorean(text: string) {
   if (!canSpeak() || !text.trim()) {
     return
   }
   const synth = window.speechSynthesis
   const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'ja-JP'
+  utterance.lang = 'ko-KR'
   utterance.rate = 0.9
-  const voice = pickJapaneseVoice(await loadVoices())
+  const voice = pickKoreanVoice(await loadVoices())
   if (voice) {
     utterance.voice = voice
   }

@@ -16,22 +16,22 @@ def segments_of(*texts):
 
 
 def test_proofread_replaces_only_the_corrected_lines(tmp_path):
-    segments = segments_of("今日は雨が振っています。", "傘を持ちました。")
-    runner = fakes.FakeRunner(corrections={0: "今日は雨が降っています。"})
+    segments = segments_of("오늘은 비가 오고 있어여.", "우산을 챙겼어요.")
+    runner = fakes.FakeRunner(corrections={0: "오늘은 비가 오고 있어요."})
 
     result = proofread.proofread("題", segments, runner, tmp_path)
 
     assert result == [
-        {"start": 0.0, "end": 1.0, "text": "今日は雨が降っています。"},
-        {"start": 1.0, "end": 2.0, "text": "傘を持ちました。"}]
-    assert segments[0]["text"] == "今日は雨が振っています。"
+        {"start": 0.0, "end": 1.0, "text": "오늘은 비가 오고 있어요."},
+        {"start": 1.0, "end": 2.0, "text": "우산을 챙겼어요."}]
+    assert segments[0]["text"] == "오늘은 비가 오고 있어여."
 
 
 def test_proofread_ignores_a_rewrite(tmp_path):
-    segments = segments_of("今日は雨が振っています。", "傘を持ちました。")
+    segments = segments_of("오늘은 비가 오고 있어여.", "우산을 챙겼어요.")
     runner = fakes.FakeRunner(corrections={
-        0: "雨。",
-        1: "傘を持ちました。そして家を出て、駅まで歩いて行きました。"})
+        0: "비.",
+        1: "우산을 챙겼어요. 그리고 집을 나와서 역까지 걸어갔어요."})
 
     result = proofread.proofread("題", segments, runner, tmp_path)
 
@@ -39,8 +39,8 @@ def test_proofread_ignores_a_rewrite(tmp_path):
 
 
 def test_proofread_ignores_a_different_sentence_of_similar_length(tmp_path):
-    segments = segments_of("今日は雨が振っています。")
-    runner = fakes.FakeRunner(corrections={0: "明日の朝に出かけましょう。"})
+    segments = segments_of("오늘은 비가 오고 있어여.")
+    runner = fakes.FakeRunner(corrections={0: "내일 아침에 같이 나갑시다."})
 
     result = proofread.proofread("題", segments, runner, tmp_path)
 
@@ -48,19 +48,19 @@ def test_proofread_ignores_a_different_sentence_of_similar_length(tmp_path):
 
 
 def test_proofread_accepts_a_short_line_that_is_one_misheard_name(tmp_path):
-    segments = segments_of("ミサイ！")
-    runner = fakes.FakeRunner(corrections={0: "みさえ！"})
+    segments = segments_of("민쥬!")
+    runner = fakes.FakeRunner(corrections={0: "민주!"})
 
     result = proofread.proofread("題", segments, runner, tmp_path)
 
-    assert result[0]["text"] == "みさえ！"
+    assert result[0]["text"] == "민주!"
 
 
 def test_proofread_asks_again_after_a_malformed_answer(tmp_path):
-    segments = segments_of("猫を見る。", "犬を見る。")
+    segments = segments_of("고양이를 본다.", "개를 본다.")
     answers = [
-        {"corrections": [{"id": True, "ja": "鳥を見る。"}]},
-        {"corrections": [{"id": 1, "ja": None}]},
+        {"corrections": [{"id": True, "ko": "새를 본다."}]},
+        {"corrections": [{"id": 1, "ko": None}]},
         {"corrections": []}]
 
     def runner(prompt, system, schema):
@@ -73,7 +73,7 @@ def test_proofread_asks_again_after_a_malformed_answer(tmp_path):
 
 
 def test_proofread_does_not_trust_a_malformed_cached_answer(tmp_path):
-    segments = segments_of("猫を見る。")
+    segments = segments_of("고양이를 본다.")
     proofread.proofread("題", segments, fakes.FakeRunner(), tmp_path)
     for path in tmp_path.iterdir():
         path.write_text('{"corrections": [{"id": 0}]}')
@@ -87,12 +87,12 @@ def test_proofread_does_not_trust_a_malformed_cached_answer(tmp_path):
 
 def test_proofread_ignores_a_line_outside_the_chunk(tmp_path, monkeypatch):
     monkeypatch.setattr(analysis, "MAX_CHUNK_SEGMENTS", 1)
-    segments = segments_of("猫を見る。", "犬を見る。")
+    segments = segments_of("고양이를 본다.", "개를 본다.")
 
     def runner(prompt, system, schema):
         chunk = json.loads(prompt)
         if chunk["segments"][0]["id"] == 0:
-            return {"corrections": [{"id": 1, "ja": "魚を見る。"}]}
+            return {"corrections": [{"id": 1, "ko": "물고기를 본다."}]}
         return {"corrections": []}
 
     result = proofread.proofread("題", segments, runner, tmp_path)
@@ -101,7 +101,7 @@ def test_proofread_ignores_a_line_outside_the_chunk(tmp_path, monkeypatch):
 
 
 def test_proofread_reuses_finished_chunks(tmp_path):
-    segments = segments_of("猫を見る。")
+    segments = segments_of("고양이를 본다.")
     first = fakes.FakeRunner()
     second = fakes.FakeRunner()
 
@@ -117,6 +117,6 @@ def test_proofread_reports_a_failing_runner(tmp_path):
         raise RuntimeError("boom")
 
     with pytest.raises(errors.PipelineError, match="校對失敗：boom"):
-        proofread.proofread("題", segments_of("猫を見る。"), runner, tmp_path)
+        proofread.proofread("題", segments_of("고양이를 본다."), runner, tmp_path)
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

@@ -14,10 +14,10 @@ function ExampleLine({ example }: { example: Example }) {
   return (
     <div className="border-l-2 border-line pl-3">
       <p className="flex items-start gap-1">
-        <span lang="ja" className="min-w-0">
-          {example.ja}
+        <span lang="ko" className="min-w-0">
+          {example.ko}
         </span>
-        <SpeakButton text={example.ja} label="朗讀例句" />
+        <SpeakButton text={example.ko} label="朗讀例句" />
       </p>
       <p className="text-sm text-muted">{example.zh}</p>
     </div>
@@ -40,7 +40,7 @@ interface OccurrenceProps {
 }
 
 function Occurrence({ segment, mark = '', onSeek }: OccurrenceProps) {
-  const parts = splitAround(segment.ja, mark)
+  const parts = splitAround(segment.ko, mark)
   return (
     <button
       type="button"
@@ -52,7 +52,7 @@ function Occurrence({ segment, mark = '', onSeek }: OccurrenceProps) {
         ▶ {formatTime(segment.start)}
       </span>
       <span className="min-w-0">
-        <span lang="ja" className="block">
+        <span lang="ko" className="block">
           {parts.before}
           {parts.match && (
             <mark className="rounded-sm bg-indigo-soft text-indigo">
@@ -107,15 +107,19 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
   return (
     <div>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <span lang="ja" className="text-2xl font-bold">
+        <span lang="ko" className="text-2xl font-bold">
           {entry.word}
         </span>
-        <span lang="ja" className="text-accent">
+        <span lang="ko" className="text-accent">
           {entry.reading}
         </span>
-        {/* The reading, not the kanji: a voice can misread a lone kanji. */}
+        {entry.hanja && (
+          <span lang="zh-Hant" className="text-muted" title="漢字詞">
+            {entry.hanja}
+          </span>
+        )}
         <span className="self-center">
-          <SpeakButton text={entry.reading} label="朗讀單字" />
+          <SpeakButton text={entry.word} label="朗讀單字" />
         </span>
         <span className="text-xs text-muted">{entry.pos}</span>
         <LevelBadge level={entry.level} />
@@ -146,7 +150,7 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
   return (
     <div>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <span lang="ja" className="text-xl font-bold text-indigo">
+        <span lang="ko" className="text-xl font-bold text-indigo">
           {entry.pattern}
         </span>
         <LevelBadge level={entry.level} />
@@ -154,7 +158,7 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
       <p className="mt-2 font-medium">{entry.meaning}</p>
 
       <Label>接續</Label>
-      <p lang="ja" className="text-sm">
+      <p lang="ko" className="text-sm">
         {entry.usage}
       </p>
 

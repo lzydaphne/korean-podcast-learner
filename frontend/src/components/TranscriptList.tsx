@@ -1,7 +1,7 @@
 import { memo, useEffect, useRef } from 'react'
 import { formatTime } from '../lib/subtitles'
 import type { Segment } from '../types/video'
-import JaText from './JaText'
+import KoText from './KoText'
 
 interface Props {
   segments: Segment[]
@@ -9,7 +9,6 @@ interface Props {
   activeIndex: number
   /** Keep the highlighted sentence in view. */
   follow?: boolean
-  showFurigana: boolean
   selectedWord?: string | null
   onSeek: (segment: Segment) => void
   onWord: (id: string) => void
@@ -21,7 +20,6 @@ function TranscriptList({
   segments,
   activeIndex,
   follow = false,
-  showFurigana,
   selectedWord,
   onSeek,
   onWord,
@@ -57,10 +55,9 @@ function TranscriptList({
             {formatTime(segment.start)}
           </button>
           <div className="min-w-0">
-            <p className={showFurigana ? 'leading-[2]' : ''}>
-              <JaText
+            <p>
+              <KoText
                 tokens={segment.tokens}
-                showFurigana={showFurigana}
                 selectedWord={selectedWord}
                 wordClass="hover:bg-card"
                 onWord={onWord}

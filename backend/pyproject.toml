@@ -5,12 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "podcast-learner"
 version = "0.0.0"
-description = "Backend for the Japanese podcast learner web app"
+description = "Backend for the Korean podcast learner web app"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
-    "sudachidict-core>=20250129",
-    "sudachipy>=0.7",
+    "kiwipiepy>=0.20",
     "uvicorn[standard]>=0.32",
     "yt-dlp>=2025.1.15",
 ]
@@ -22,7 +21,7 @@ dev = [
     "pytest>=8",
 ]
 # Local speech-to-text on Apple Silicon. Needed only for videos that have no
-# Japanese subtitles.
+# Korean subtitles.
 whisper = [
     "mlx-whisper>=0.4",
 ]

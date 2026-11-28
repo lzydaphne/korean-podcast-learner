@@ -6,16 +6,16 @@ This file provides guidance to AI coding agents working in this repository
 
 ## Project Overview
 
-A web app for learning Japanese from podcasts, for Traditional Chinese
+A web app for learning Korean from podcasts, for Traditional Chinese
 speakers. It has two halves:
 
 - `backend/` -- Python (FastAPI + uvicorn) service. It owns the work that
   cannot run in a browser, for example fetching podcast feeds and audio,
-  transcription, and Japanese text analysis.
+  transcription, and Korean text analysis.
 - `frontend/` -- React 19 + TypeScript + Vite + Tailwind CSS v4 single-page
   app. The UI is in Traditional Chinese.
 
-The user submits a YouTube link. The backend gets the Japanese transcript
+The user submits a YouTube link. The backend gets the Korean transcript
 (uploaded subtitles, or local Whisper when there are none), then runs Claude
 Code (`claude -p`) to translate it and to explain its vocabulary and grammar.
 The frontend has a study mode (lists) and a watch mode (subtitles drawn over
@@ -82,7 +82,7 @@ frontend/
   `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper)
   -> `analysis.py` (chunks, one `claude.py` call per chunk) -> `store.py`
   (JSON files under `data/`).
-- `japanese.py` (SudachiPy) decides which words get a vocabulary entry. The
+- `korean.py` (kiwipiepy) decides which words get a vocabulary entry. The
   dictionary form of a token is the id of its entry, which is how a word in
   a subtitle links to its explanation.
 - The pipeline takes its YouTube source, transcriber, and Claude runner as
@@ -136,7 +136,7 @@ frontend/
 - **Python**: PEP-8, 79-char hard limit, flake8, modeline at EOF, import
   modules rather than names.
 - **TypeScript**: ESLint + strict `tsc`; follow the surrounding code.
-- **All source**: UTF-8, Unix LF, no trailing whitespace. Japanese text is
+- **All source**: UTF-8, Unix LF, no trailing whitespace. Korean text is
   fine in strings, data, and docs; identifiers and comments are English.
 - **Comments**: Default to none. Add one only for what the code cannot say.
 

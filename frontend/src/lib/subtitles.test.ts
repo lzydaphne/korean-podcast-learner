@@ -47,19 +47,19 @@ describe('formatTime', () => {
 
 describe('splitAround', () => {
   it('isolates the matching part', () => {
-    expect(splitAround('食べてしまいました', 'てしまい')).toEqual({
-      before: '食べ',
-      match: 'てしまい',
-      after: 'ました',
+    expect(splitAround('먹어 버렸어요', '버렸')).toEqual({
+      before: '먹어 ',
+      match: '버렸',
+      after: '어요',
     })
   })
 
   it('keeps the sentence whole when there is nothing to mark', () => {
-    expect(splitAround('食べました', '')).toEqual({
-      before: '食べました',
+    expect(splitAround('먹었어요', '')).toEqual({
+      before: '먹었어요',
       match: '',
       after: '',
     })
-    expect(splitAround('食べました', '飲む').match).toBe('')
+    expect(splitAround('먹었어요', '마시다').match).toBe('')
   })
 })

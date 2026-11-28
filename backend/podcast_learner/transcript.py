@@ -5,10 +5,10 @@ A segment is a dict with ``start`` and ``end`` in seconds and ``text``.
 
 import re
 
-# Cues that only describe sound, for example [音楽] or （拍手）.
+# Cues that only describe sound, for example [음악] or (박수).
 _NOISE_RE = re.compile(r"[\[\(（［【][^\]\)）］】]*[\]\)）］】]|[♪♫]+")
 # Whisper labels music and applause with a bare word instead of speech.
-_SOUND_LABELS = frozenset(["音楽", "拍手", "笑", "笑い"])
+_SOUND_LABELS = frozenset(["음악", "박수", "웃음", "웃음소리"])
 
 
 def parse_json3(data):

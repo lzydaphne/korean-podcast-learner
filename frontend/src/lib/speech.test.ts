@@ -1,45 +1,45 @@
-import { pickJapaneseVoice } from './speech'
+import { pickKoreanVoice } from './speech'
 
-const voice = (name: string, lang = 'ja-JP') => ({
+const voice = (name: string, lang = 'ko-KR') => ({
   name,
   lang,
   localService: true,
 })
 const pick = (...voices: ReturnType<typeof voice>[]) =>
-  pickJapaneseVoice(voices)?.name
+  pickKoreanVoice(voices)?.name
 
-describe('pickJapaneseVoice', () => {
+describe('pickKoreanVoice', () => {
   it('picks a female voice over a male one, whatever the order', () => {
-    expect(pick(voice('Otoya'), voice('Kyoko'))).toBe('Kyoko')
-    expect(pick(voice('Kyoko'), voice('Otoya'))).toBe('Kyoko')
+    expect(pick(voice('Minsu'), voice('Yuna'))).toBe('Yuna')
+    expect(pick(voice('Yuna'), voice('Minsu'))).toBe('Yuna')
     expect(
-      pick(voice('Microsoft Keita Online'), voice('Microsoft Nanami Online')),
-    ).toBe('Microsoft Nanami Online')
+      pick(voice('Microsoft InJoon Online'), voice('Microsoft SunHi Online')),
+    ).toBe('Microsoft SunHi Online')
   })
 
   it('prefers the most natural female voice of macOS', () => {
     const picked = pick(
-      voice('Eddy (日本語（日本）)'),
-      voice('Flo (日本語（日本）)'),
-      voice('Grandma (日本語（日本）)'),
-      voice('Kyoko'),
-      voice('Sandy (日本語（日本）)'),
+      voice('Eddy (한국어(대한민국))'),
+      voice('Flo (한국어(대한민국))'),
+      voice('Grandma (한국어(대한민국))'),
+      voice('Yuna'),
+      voice('Sandy (한국어(대한민국))'),
     )
-    expect(picked).toBe('Kyoko')
+    expect(picked).toBe('Yuna')
   })
 
   it('never picks a voice of another language', () => {
-    expect(pick(voice('Samantha', 'en-US'), voice('Otoya'))).toBe('Otoya')
+    expect(pick(voice('Samantha', 'en-US'), voice('Minsu'))).toBe('Minsu')
     expect(pick(voice('Mei-Jia', 'zh-TW'))).toBeUndefined()
     expect(pick()).toBeUndefined()
   })
 
   it('prefers an unknown voice to a known male one', () => {
-    expect(pick(voice('Otoya'), voice('New Voice'))).toBe('New Voice')
+    expect(pick(voice('Minsu'), voice('New Voice'))).toBe('New Voice')
   })
 
   it('accepts the language tag forms that browsers report', () => {
-    expect(pick(voice('Kyoko', 'ja_JP'))).toBe('Kyoko')
-    expect(pick(voice('Kyoko', 'ja'))).toBe('Kyoko')
+    expect(pick(voice('Yuna', 'ko_KR'))).toBe('Yuna')
+    expect(pick(voice('Yuna', 'ko'))).toBe('Yuna')
   })
 })

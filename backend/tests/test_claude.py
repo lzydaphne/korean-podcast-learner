@@ -25,7 +25,7 @@ def test_run_json_returns_the_structured_output(tmp_path):
     settings = make_settings(
         tmp_path, reply(is_error=False, structured_output={"zh": "早安"}))
 
-    assert claude.run_json("おはよう", "system", {}, settings) == {
+    assert claude.run_json("안녕", "system", {}, settings) == {
         "zh": "早安"}
 
 

@@ -91,7 +91,7 @@ def create_app(pipeline=None):
                 status_code=409, detail="影片還在處理中，無法刪除。")
         store.delete(video_id)
 
-    app = FastAPI(title="Japanese Podcast Learner")
+    app = FastAPI(title="Korean Podcast Learner")
     app.include_router(router)
     return app
 

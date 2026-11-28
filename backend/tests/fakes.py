@@ -15,7 +15,7 @@ class FakeSource:
     parse_video_id = staticmethod(youtube.parse_video_id)
     watch_url = staticmethod(youtube.watch_url)
 
-    def __init__(self, subtitle_lang="ja", fail=False, embeddable=True):
+    def __init__(self, subtitle_lang="ko", fail=False, embeddable=True):
         self.subtitle_lang = subtitle_lang
         self.fail = fail
         self.embeddable = embeddable
@@ -29,8 +29,8 @@ class FakeSource:
         if self.fail:
             raise errors.PipelineError("無法取得影片資訊：測試")
         return {
-            "title": "テスト",
-            "channel": "チャンネル",
+            "title": "테스트",
+            "channel": "채널",
             "duration": 10,
             "thumbnail": "",
             "subtitle_lang": self.subtitle_lang,
@@ -40,9 +40,9 @@ class FakeSource:
     def download_subtitles(self, video_id, lang, dest_dir):
         return {"events": [
             {"tStartMs": 0, "dDurationMs": 2000,
-             "segs": [{"utf8": "猫を見てしまいました。"}]},
+             "segs": [{"utf8": "고양이를 봐 버렸어요."}]},
             {"tStartMs": 2000, "dDurationMs": 2000,
-             "segs": [{"utf8": "[音楽]"}]},
+             "segs": [{"utf8": "[음악]"}]},
         ]}
 
     def download_audio(self, video_id, dest_dir):
@@ -63,7 +63,7 @@ class FakeSource:
 
 
 def fake_transcriber(audio_path, model):
-    return [{"start": 0.0, "end": 2.0, "text": " 犬が好きです。"}]
+    return [{"start": 0.0, "end": 2.0, "text": " 개를 좋아해요."}]
 
 
 class FakeRunner:
@@ -81,7 +81,7 @@ class FakeRunner:
         chunk = json.loads(prompt)
         if "corrections" in schema["properties"]:
             return {"corrections": [
-                {"id": index, "ja": text}
+                {"id": index, "ko": text}
                 for index, text in self.corrections.items()]}
         return {
             "translations": [
@@ -94,17 +94,18 @@ class FakeRunner:
 
 def vocab_entry(word):
     return {
-        "word": word, "reading": "よみ", "pos": "名詞", "level": "N5",
+        "word": word, "reading": "[읽기]", "hanja": "", "pos": "名詞",
+        "level": "1級",
         "meaning": f"{word}的意思", "usage": "用法",
-        "example_ja": "例文。", "example_zh": "例句。",
+        "example_ko": "예문.", "example_zh": "例句。",
     }
 
 
 def grammar_entry(pattern, occurrences):
     return {
-        "pattern": pattern, "level": "N4", "meaning": "意思",
+        "pattern": pattern, "level": "2級", "meaning": "意思",
         "explanation": "說明", "usage": "接續",
-        "examples": [{"ja": "例文。", "zh": "例句。"}],
+        "examples": [{"ko": "예문.", "zh": "例句。"}],
         "occurrences": [
             {"id": index, "text": text} for index, text in occurrences],
     }

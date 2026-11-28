@@ -1,12 +1,11 @@
 import type { GrammarEntry, Segment, Selection } from '../types/video'
-import JaText from './JaText'
+import KoText from './KoText'
 
 interface Props {
   segment: Segment
   grammar: GrammarEntry[]
-  showJa: boolean
+  showKo: boolean
   showZh: boolean
-  showFurigana: boolean
   /** Draw at the top, for videos with burned-in subtitles at the bottom. */
   atTop: boolean
   selection: Selection | null
@@ -17,14 +16,13 @@ interface Props {
 export default function SubtitleOverlay({
   segment,
   grammar,
-  showJa,
+  showKo,
   showZh,
-  showFurigana,
   atTop,
   selection,
   onSelect,
 }: Props) {
-  if (!showJa && !showZh) {
+  if (!showKo && !showZh) {
     return null
   }
   return (
@@ -37,15 +35,10 @@ export default function SubtitleOverlay({
         data-testid="subtitle"
         className="pointer-events-auto max-w-[98%] rounded-lg bg-black/75 px-2 py-1 text-center @md:max-w-[94%] @md:px-4 @md:py-2 text-white shadow-lg"
       >
-        {showJa && (
-          <p
-            className={`text-[clamp(0.9rem,2.6cqw,2.2rem)] font-medium ${
-              showFurigana ? 'leading-[2]' : 'leading-normal'
-            }`}
-          >
-            <JaText
+        {showKo && (
+          <p className="text-[clamp(0.9rem,2.6cqw,2.2rem)] leading-normal font-medium">
+            <KoText
               tokens={segment.tokens}
-              showFurigana={showFurigana}
               selectedWord={selection?.kind === 'vocab' ? selection.id : null}
               wordClass="hover:bg-white/25"
               selectedClass="bg-amber-300/30 text-amber-200"
@@ -58,13 +51,13 @@ export default function SubtitleOverlay({
             {segment.zh}
           </p>
         )}
-        {showJa && grammar.length > 0 && (
+        {showKo && grammar.length > 0 && (
           <div className="mt-1 flex flex-wrap justify-center gap-1.5">
             {grammar.map((entry) => (
               <button
                 key={entry.id}
                 type="button"
-                lang="ja"
+                lang="ko"
                 title={entry.meaning}
                 className={`rounded-full border px-2 py-0.5 text-[clamp(0.7rem,1.3cqw,1rem)] transition-colors ${
                   selection?.kind === 'grammar' && selection.id === entry.id

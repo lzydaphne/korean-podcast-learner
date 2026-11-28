@@ -46,12 +46,12 @@ function VideoCard({
       <div className="flex min-w-0 flex-1 flex-col">
         <Link
           to={`/v/${video.id}`}
-          lang="ja"
+          lang="ko"
           className="line-clamp-2 font-semibold hover:text-accent"
         >
           {title}
         </Link>
-        <p lang="ja" className="truncate text-sm text-muted">
+        <p lang="ko" className="truncate text-sm text-muted">
           {video.channel}
         </p>
 
@@ -184,9 +184,9 @@ export default function HomePage() {
     <main className="mx-auto max-w-3xl px-4 py-6 sm:py-10">
       <header>
         <p className="text-sm tracking-[0.3em] text-accent">にほんご</p>
-        <h1 className="mt-1 text-3xl font-bold">日語 Podcast 學習</h1>
+        <h1 className="mt-1 text-3xl font-bold">韓語 Podcast 學習</h1>
         <p className="mt-2 text-muted">
-          貼上日語 YouTube
+          貼上韓語 YouTube
           影片的連結，自動產生繁體中文字幕，並整理出單字和文法。
         </p>
       </header>

@@ -1,14 +1,10 @@
-export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'] as const
+/** TOPIK levels, the easiest first. */
+export const LEVELS = ['1級', '2級', '3級', '4級', '5級', '6級'] as const
 export type Level = (typeof LEVELS)[number]
-
-/** A run of text and the reading shown above it, if any. */
-export type FuriganaPart = [text: string, ruby: string | null]
 
 export interface Token {
   /** Surface form, as written in the sentence. */
   s: string
-  /** Furigana, present when the token has kanji. */
-  f?: FuriganaPart[]
   /** Id of the vocabulary entry, present for explained words. */
   v?: string
 }
@@ -17,7 +13,7 @@ export interface Segment {
   id: number
   start: number
   end: number
-  ja: string
+  ko: string
   zh: string
   tokens: Token[]
   /** Ids of the grammar entries that appear in this sentence. */
@@ -25,14 +21,17 @@ export interface Segment {
 }
 
 export interface Example {
-  ja: string
+  ko: string
   zh: string
 }
 
 export interface VocabEntry {
   id: string
   word: string
+  /** Pronunciation in Hangul, for example [조타] for 좋다. */
   reading: string
+  /** The Chinese characters of a Sino-Korean word, or ''. */
+  hanja: string
   pos: string
   level: Level
   meaning: string

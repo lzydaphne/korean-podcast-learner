@@ -32,7 +32,7 @@ distinct thoughts with one blank line.
 
 - UTF-8, Unix LF line endings, no trailing whitespace, 4-space indent in
   Python (2-space in TypeScript, as the existing frontend code does).
-- Japanese text is allowed in string literals, test data, and documentation.
+- Korean text is allowed in string literals, test data, and documentation.
   Identifiers and code comments are in English.
 - Python lines are at most 79 characters.
 - End every Python file with the modeline:

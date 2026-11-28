@@ -58,7 +58,7 @@ def watch_url(video_id):
 def fetch_info(video_id):
     """Return the metadata of a video.
 
-    ``subtitle_lang`` is the key of the uploaded Japanese subtitle track,
+    ``subtitle_lang`` is the key of the uploaded Korean subtitle track,
     or None. Auto-generated captions do not count: they have no punctuation
     or sentence boundaries, so local transcription gives a better result.
 
@@ -74,8 +74,8 @@ def fetch_info(video_id):
 
     languages = sorted(info.get("subtitles") or {})
     subtitle_lang = next(
-        (lang for lang in languages if lang == "ja"),
-        next((lang for lang in languages if lang.startswith("ja")), None))
+        (lang for lang in languages if lang == "ko"),
+        next((lang for lang in languages if lang.startswith("ko")), None))
     return {
         "title": info.get("title") or video_id,
         "channel": info.get("channel") or info.get("uploader") or "",

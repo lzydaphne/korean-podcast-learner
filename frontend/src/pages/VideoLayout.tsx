@@ -30,7 +30,7 @@ function Progress({ video }: { video: Video }) {
         />
       </div>
       <p className="mt-4 text-sm text-muted">
-        沒有日文字幕的影片需要先在本機做語音辨識，會花比較久的時間。
+        沒有韓文字幕的影片需要先在本機做語音辨識，會花比較久的時間。
         可以先離開這個頁面，處理會在背景繼續。
       </p>
     </div>
@@ -97,7 +97,7 @@ export default function VideoLayout() {
         </Link>
         {/* On a phone the title takes its own row under the navigation. */}
         <h1
-          lang="ja"
+          lang="ko"
           className="order-last min-w-0 basis-full truncate font-semibold sm:order-none sm:flex-1 sm:basis-0"
         >
           {video?.title}

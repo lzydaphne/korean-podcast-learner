@@ -243,7 +243,7 @@ class Pipeline:
 
         segments = transcript.clean(raw)
         if not segments:
-            raise errors.PipelineError("這部影片沒有可辨識的日語內容。")
+            raise errors.PipelineError("這部影片沒有可辨識的韓語內容。")
         store_module.write_json(
             saved_path, {"segments": segments, "source": source})
         return segments, source

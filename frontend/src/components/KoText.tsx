@@ -2,7 +2,6 @@ import type { Token } from '../types/video'
 
 interface Props {
   tokens: Token[]
-  showFurigana: boolean
   /** Called with the vocabulary id when an explained word is clicked. */
   onWord?: (id: string) => void
   selectedWord?: string | null
@@ -11,41 +10,20 @@ interface Props {
   selectedClass?: string
 }
 
-function TokenText({ token, ruby }: { token: Token; ruby: boolean }) {
-  if (!ruby || !token.f) {
-    return token.s
-  }
-  return token.f.map(([text, reading], index) =>
-    reading ? (
-      <ruby key={index}>
-        {text}
-        <rt>{reading}</rt>
-      </ruby>
-    ) : (
-      text
-    ),
-  )
-}
-
-/** A Japanese sentence with optional furigana and clickable words. */
-export default function JaText({
+/** A Korean sentence with clickable words. */
+export default function KoText({
   tokens,
-  showFurigana,
   onWord,
   selectedWord,
   wordClass = 'hover:bg-accent-soft',
   selectedClass = 'bg-accent-soft text-accent',
 }: Props) {
   return (
-    <span lang="ja">
+    <span lang="ko">
       {tokens.map((token, index) => {
         const id = token.v
         if (!id || !onWord) {
-          return (
-            <span key={index}>
-              <TokenText token={token} ruby={showFurigana} />
-            </span>
-          )
+          return <span key={index}>{token.s}</span>
         }
         return (
           <span
@@ -67,7 +45,7 @@ export default function JaText({
               }
             }}
           >
-            <TokenText token={token} ruby={showFurigana} />
+            {token.s}
           </span>
         )
       })}

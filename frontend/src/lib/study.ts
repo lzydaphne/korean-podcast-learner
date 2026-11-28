@@ -23,7 +23,12 @@ export function filterVocabulary(
   sort: VocabSort = 'order',
 ): VocabEntry[] {
   const shown = entries.filter((entry) =>
-    matches(filter, entry.level, [entry.word, entry.reading, entry.meaning]),
+    matches(filter, entry.level, [
+      entry.word,
+      entry.reading,
+      entry.hanja,
+      entry.meaning,
+    ]),
   )
   if (sort === 'count') {
     return shown.sort((a, b) => b.count - a.count)

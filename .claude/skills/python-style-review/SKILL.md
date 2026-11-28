@@ -41,7 +41,7 @@ flake8) are handled by `.claude/hooks/check-source.sh` (PostToolUse) and
 - Backend code lives in `backend/podcast_learner/`; tests live in
   `backend/tests/` and are named `test_*.py`.
 - HTTP routes are mounted under `/api` so the Vite dev proxy reaches them.
-- Japanese text in string literals and test data is fine; identifiers
+- Korean text in string literals and test data is fine; identifiers
   and comments stay in English.
 
 **Line economy**
