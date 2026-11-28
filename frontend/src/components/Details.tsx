@@ -5,14 +5,26 @@ import type {
   Segment,
   VocabEntry,
 } from '../types/video'
-import { grammarCard, vocabCard } from '../lib/haru'
+import {
+  exampleCard,
+  grammarCard,
+  sentenceCard,
+  vocabCard,
+} from '../lib/haru'
 import HaruButton from './HaruButton'
 import LevelBadge from './LevelBadge'
 import SpeakButton from './SpeakButton'
 
 const MAX_OCCURRENCES = 5
 
-function ExampleLine({ example }: { example: Example }) {
+function ExampleLine({
+  example,
+  about,
+}: {
+  example: Example
+  /** The word or pattern that the example shows. */
+  about: string
+}) {
   return (
     <div className="border-l-2 border-line pl-3">
       <p className="flex items-start gap-1">
@@ -20,6 +32,10 @@ function ExampleLine({ example }: { example: Example }) {
           {example.ko}
         </span>
         <SpeakButton text={example.ko} label="朗讀例句" />
+        <HaruButton
+          label="收藏例句到 Haru"
+          card={(url) => exampleCard(example, about, url)}
+        />
       </p>
       <p className="text-sm text-muted">{example.zh}</p>
     </div>
@@ -44,28 +60,36 @@ interface OccurrenceProps {
 function Occurrence({ segment, mark = '', onSeek }: OccurrenceProps) {
   const parts = splitAround(segment.ko, mark)
   return (
-    <button
-      type="button"
-      className="flex w-full gap-2 rounded px-1 py-1 text-left hover:bg-paper"
-      title="從這一句開始播放"
-      onClick={() => onSeek(segment)}
-    >
-      <span className="mt-0.5 shrink-0 font-mono text-xs text-accent">
-        ▶ {formatTime(segment.start)}
-      </span>
-      <span className="min-w-0">
-        <span lang="ko" className="block">
-          {parts.before}
-          {parts.match && (
-            <mark className="rounded-sm bg-indigo-soft text-indigo">
-              {parts.match}
-            </mark>
-          )}
-          {parts.after}
+    <div className="flex items-start gap-1">
+      <button
+        type="button"
+        className="flex min-w-0 flex-1 gap-2 rounded px-1 py-1 text-left hover:bg-paper"
+        title="從這一句開始播放"
+        onClick={() => onSeek(segment)}
+      >
+        <span className="mt-0.5 shrink-0 font-mono text-xs text-accent">
+          ▶ {formatTime(segment.start)}
         </span>
-        <span className="block text-sm text-muted">{segment.zh}</span>
+        <span className="min-w-0">
+          <span lang="ko" className="block">
+            {parts.before}
+            {parts.match && (
+              <mark className="rounded-sm bg-indigo-soft text-indigo">
+                {parts.match}
+              </mark>
+            )}
+            {parts.after}
+          </span>
+          <span className="block text-sm text-muted">{segment.zh}</span>
+        </span>
+      </button>
+      <span className="mt-1">
+        <HaruButton
+          label="收藏句子到 Haru"
+          card={(url) => sentenceCard(segment, url)}
+        />
       </span>
-    </button>
+    </div>
   )
 }
 
@@ -138,7 +162,7 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
       <p className="text-sm leading-relaxed">{entry.usage}</p>
 
       <Label>例句</Label>
-      <ExampleLine example={entry.example} />
+      <ExampleLine example={entry.example} about={entry.word} />
 
       <OccurrenceList
         items={entry.segments.map((id) => ({ segment: segments[id] }))}
@@ -182,7 +206,11 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
       <Label>例句</Label>
       <div className="space-y-2">
         {entry.examples.map((example, index) => (
-          <ExampleLine key={index} example={example} />
+          <ExampleLine
+            key={index}
+            example={example}
+            about={entry.pattern}
+          />
         ))}
       </div>
 

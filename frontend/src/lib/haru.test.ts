@@ -1,4 +1,10 @@
-import { grammarCard, sentenceCard, sourceAt, vocabCard } from './haru'
+import {
+  exampleCard,
+  grammarCard,
+  sentenceCard,
+  sourceAt,
+  vocabCard,
+} from './haru'
 
 const URL = 'https://www.youtube.com/watch?v=abcdefghijk'
 
@@ -36,6 +42,14 @@ describe('cards', () => {
     expect(card.notes).toBe(
       '[조타] · 形容詞 · 1級\n用法：常用\n例句：날씨가 좋다\n天氣很好',
     )
+  })
+
+  it('notes which word or pattern an example sentence shows', () => {
+    const card = exampleCard({ ko: '날씨가 좋다', zh: '天氣很好' }, '좋다', URL)
+    expect(card).toEqual({
+      korean: '날씨가 좋다', chinese: '天氣很好', notes: '例句：좋다',
+      kind: 'sentence', source: URL,
+    })
   })
 
   it('saves a grammar pattern as a grammar card', () => {

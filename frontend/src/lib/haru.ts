@@ -1,4 +1,9 @@
-import type { GrammarEntry, Segment, VocabEntry } from '../types/video'
+import type {
+  Example,
+  GrammarEntry,
+  Segment,
+  VocabEntry,
+} from '../types/video'
 
 /** A card for Haru, the user's flashcard extension. */
 export interface HaruCard {
@@ -42,6 +47,21 @@ export function sentenceCard(segment: Segment, url: string): HaruCard {
     notes: '',
     kind: 'sentence',
     source: sourceAt(url, segment.start),
+  }
+}
+
+/** An example sentence of a word or grammar entry. */
+export function exampleCard(
+  example: Example,
+  about: string,
+  url: string,
+): HaruCard {
+  return {
+    korean: example.ko,
+    chinese: example.zh,
+    notes: `例句：${about}`,
+    kind: 'sentence',
+    source: url,
   }
 }
 

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties, PointerEvent } from 'react'
 import { useOutletContext, useSearchParams } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
+import HaruButton from '../components/HaruButton'
 import KoText from '../components/KoText'
 import SubtitleOverlay from '../components/SubtitleOverlay'
 import Toggle from '../components/Toggle'
@@ -16,6 +17,7 @@ import {
   loadVideoWidth,
   saveVideoWidth,
 } from '../lib/layout'
+import { grammarCard, sentenceCard, vocabCard } from '../lib/haru'
 import { loopAction } from '../lib/loop'
 import { loadPosition, savePosition } from '../lib/position'
 import { segmentIndexAt } from '../lib/subtitles'
@@ -488,13 +490,21 @@ export default function WatchPage() {
 
           {panelTab === 'sentence' && current && (
             <div className="p-4">
-              <p className="text-xl leading-relaxed">
-                <KoText
-                  tokens={current.tokens}
-                  selectedWord={selectedVocab?.id}
-                  onWord={selectWord}
-                />
-              </p>
+              <div className="flex items-start gap-2">
+                <p className="min-w-0 flex-1 text-xl leading-relaxed">
+                  <KoText
+                    tokens={current.tokens}
+                    selectedWord={selectedVocab?.id}
+                    onWord={selectWord}
+                  />
+                </p>
+                <span className="mt-1.5">
+                  <HaruButton
+                    label="收藏句子到 Haru"
+                    card={(url) => sentenceCard(current, url)}
+                  />
+                </span>
+              </div>
               <p className="mt-1 text-muted">{current.zh}</p>
 
               {currentWords.length > 0 && (
@@ -504,10 +514,10 @@ export default function WatchPage() {
                   </h3>
                   <ul>
                     {currentWords.map((entry) => (
-                      <li key={entry.id}>
+                      <li key={entry.id} className="flex items-center gap-1">
                         <button
                           type="button"
-                          className="flex w-full items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
+                          className="flex min-w-0 flex-1 items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
                           onClick={() => selectWord(entry.id)}
                         >
                           <span lang="ko" className="font-semibold">
@@ -520,6 +530,10 @@ export default function WatchPage() {
                             {entry.meaning}
                           </span>
                         </button>
+                        <HaruButton
+                          label="收藏單字到 Haru"
+                          card={(url) => vocabCard(entry, url)}
+                        />
                       </li>
                     ))}
                   </ul>
@@ -533,10 +547,10 @@ export default function WatchPage() {
                   </h3>
                   <ul>
                     {currentGrammar.map((entry) => (
-                      <li key={entry.id}>
+                      <li key={entry.id} className="flex items-center gap-1">
                         <button
                           type="button"
-                          className="flex w-full items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
+                          className="flex min-w-0 flex-1 items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
                           onClick={() =>
                             select({ kind: 'grammar', id: entry.id })
                           }
@@ -551,6 +565,10 @@ export default function WatchPage() {
                             {entry.meaning}
                           </span>
                         </button>
+                        <HaruButton
+                          label="收藏文法到 Haru"
+                          card={(url) => grammarCard(entry, url)}
+                        />
                       </li>
                     ))}
                   </ul>
