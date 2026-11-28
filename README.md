@@ -131,7 +131,7 @@ The backend reads these environment variables:
 | --- | --- | --- |
 | `PODCAST_LEARNER_DATA` | `data/` | Where videos are stored |
 | `PODCAST_LEARNER_CLAUDE_BIN` | `claude` | Claude Code executable |
-| `PODCAST_LEARNER_CLAUDE_MODEL` | `opus` | Model for `claude -p` |
+| `PODCAST_LEARNER_CLAUDE_MODEL` | `sonnet` | Model for `claude -p` |
 | `PODCAST_LEARNER_CLAUDE_EFFORT` | `medium` | Reasoning effort for `claude -p` |
 | `PODCAST_LEARNER_CLAUDE_WORKERS` | `4` | Parallel `claude -p` calls |
 | `PODCAST_LEARNER_CLAUDE_TIMEOUT` | `900` | Seconds for one call |

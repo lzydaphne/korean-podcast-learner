@@ -42,11 +42,11 @@ def test_run_json_sends_the_prompt_on_stdin_in_print_mode(tmp_path):
     assert output["args"].startswith("-p --model haiku --effort low")
 
 
-def test_default_is_opus_at_medium_effort(tmp_path):
+def test_default_is_sonnet_at_medium_effort(tmp_path):
     settings = config.Settings(data_dir=tmp_path)
 
     assert (settings.claude_model, settings.claude_effort) == (
-        "opus", "medium")
+        "sonnet", "medium")
 
 
 def test_run_json_hides_the_api_key_unless_asked_to_keep_it(

@@ -11,7 +11,7 @@ REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 class Settings:
     data_dir: pathlib.Path
     claude_bin: str = "claude"
-    claude_model: str = "opus"
+    claude_model: str = "sonnet"
     claude_effort: str = "medium"
     claude_timeout: int = 900
     claude_workers: int = 4
@@ -28,7 +28,7 @@ def load():
         data_dir=pathlib.Path(
             env.get("PODCAST_LEARNER_DATA", REPO_ROOT / "data")),
         claude_bin=env.get("PODCAST_LEARNER_CLAUDE_BIN", "claude"),
-        claude_model=env.get("PODCAST_LEARNER_CLAUDE_MODEL", "opus"),
+        claude_model=env.get("PODCAST_LEARNER_CLAUDE_MODEL", "sonnet"),
         claude_effort=env.get("PODCAST_LEARNER_CLAUDE_EFFORT", "medium"),
         claude_timeout=int(env.get("PODCAST_LEARNER_CLAUDE_TIMEOUT", "900")),
         claude_workers=int(env.get("PODCAST_LEARNER_CLAUDE_WORKERS", "4")),
