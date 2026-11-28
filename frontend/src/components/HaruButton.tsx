@@ -1,11 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
-import { haruAvailable, saveToHaru, type HaruCard } from '../lib/haru'
+import {
+  haruAvailable,
+  saveToHaru,
+  type CardVideo,
+  type HaruCard,
+} from '../lib/haru'
 import type { ReadyVideo } from '../types/video'
 
 interface Props {
-  /** Build the card from the link of the video. */
-  card: (url: string) => HaruCard
+  /** Build the card; the video gives its link and explanations. */
+  card: (video: CardVideo) => HaruCard
   /** What is saved, for the accessible name: 「收藏句子到 Haru」. */
   label: string
 }
@@ -13,7 +18,7 @@ interface Props {
 type State = 'idle' | 'saving' | 'saved' | 'error'
 
 const MISSING =
-  '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.7 以上），再重新整理這一頁。'
+  '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.8 以上），再重新整理這一頁。'
 const NOTE_MS = 5000
 
 /** Save to Haru, the flashcard extension. */
@@ -41,8 +46,9 @@ export default function HaruButton({ card, label }: Props) {
         report('error', MISSING)
         return
       }
-      const url = video?.url || location.href
-      const result = await saveToHaru([card(url)])
+      const result = await saveToHaru([
+        card(video ?? { url: location.href, vocabulary: [], grammar: [] }),
+      ])
       report(
         'saved',
         result.syncWarning ||

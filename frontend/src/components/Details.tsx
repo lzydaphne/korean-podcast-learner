@@ -34,7 +34,7 @@ function ExampleLine({
         <SpeakButton text={example.ko} label="朗讀例句" />
         <HaruButton
           label="收藏例句到 Haru"
-          card={(url) => exampleCard(example, about, url)}
+          card={(video) => exampleCard(example, about, video.url)}
         />
       </p>
       <p className="text-sm text-muted">{example.zh}</p>
@@ -86,7 +86,7 @@ function Occurrence({ segment, mark = '', onSeek }: OccurrenceProps) {
       <span className="mt-1">
         <HaruButton
           label="收藏句子到 Haru"
-          card={(url) => sentenceCard(segment, url)}
+          card={(video) => sentenceCard(segment, video)}
         />
       </span>
     </div>
@@ -152,7 +152,7 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
         <span className="self-center">
           <HaruButton
             label="收藏單字到 Haru"
-            card={(url) => vocabCard(entry, url)}
+            card={(video) => vocabCard(entry, video.url)}
           />
         </span>
       </div>
@@ -162,7 +162,10 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
       <p className="text-sm leading-relaxed">{entry.usage}</p>
 
       <Label>例句</Label>
-      <ExampleLine example={entry.example} about={entry.word} />
+      <ExampleLine
+        example={entry.example}
+        about={`${entry.word}（${entry.meaning}）`}
+      />
 
       <OccurrenceList
         items={entry.segments.map((id) => ({ segment: segments[id] }))}
@@ -189,7 +192,7 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
         <span className="self-center">
           <HaruButton
             label="收藏文法到 Haru"
-            card={(url) => grammarCard(entry, url)}
+            card={(video) => grammarCard(entry, video.url)}
           />
         </span>
       </div>
@@ -209,7 +212,7 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
           <ExampleLine
             key={index}
             example={example}
-            about={entry.pattern}
+            about={`${entry.pattern}（${entry.meaning}）`}
           />
         ))}
       </div>

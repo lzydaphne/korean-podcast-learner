@@ -501,7 +501,7 @@ export default function WatchPage() {
                 <span className="mt-1.5">
                   <HaruButton
                     label="收藏句子到 Haru"
-                    card={(url) => sentenceCard(current, url)}
+                    card={(video) => sentenceCard(current, video)}
                   />
                 </span>
               </div>
@@ -532,7 +532,7 @@ export default function WatchPage() {
                         </button>
                         <HaruButton
                           label="收藏單字到 Haru"
-                          card={(url) => vocabCard(entry, url)}
+                          card={(video) => vocabCard(entry, video.url)}
                         />
                       </li>
                     ))}
@@ -567,7 +567,7 @@ export default function WatchPage() {
                         </button>
                         <HaruButton
                           label="收藏文法到 Haru"
-                          card={(url) => grammarCard(entry, url)}
+                          card={(video) => grammarCard(entry, video.url)}
                         />
                       </li>
                     ))}

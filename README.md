@@ -40,10 +40,13 @@ You can then learn in two ways:
   press it again. The previous and next buttons, a click in the
   transcript, or a jump in the player move the loop to that sentence.
 
-If the Haru Chrome extension (1.18.7 or later) is on, a **＋ Haru** button
+If the Haru Chrome extension (1.18.8 or later) is on, a **＋ Haru** button
 appears next to every sentence of the video, word, grammar pattern, and
-example sentence. It saves that item as a Haru flashcard: the Korean, the Chinese, the notes, and a link
-to the moment in the video. The extension talks to the page through
+example sentence. It saves that item as a Haru flashcard with the
+explanation that the app already has: a word with its reading, usage, and
+example; a grammar pattern with how it connects and what it means; a
+sentence with the explanations of its words and patterns, and a link to its
+moment in the video. The card is tagged 單字, 句子, or 文法. The extension talks to the page through
 `window.postMessage` and accepts a save only from a click. Without the
 extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
 
