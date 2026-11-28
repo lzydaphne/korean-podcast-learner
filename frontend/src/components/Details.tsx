@@ -5,6 +5,8 @@ import type {
   Segment,
   VocabEntry,
 } from '../types/video'
+import { grammarCard, vocabCard } from '../lib/haru'
+import HaruButton from './HaruButton'
 import LevelBadge from './LevelBadge'
 import SpeakButton from './SpeakButton'
 
@@ -123,6 +125,12 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
         </span>
         <span className="text-xs text-muted">{entry.pos}</span>
         <LevelBadge level={entry.level} />
+        <span className="self-center">
+          <HaruButton
+            label="收藏單字到 Haru"
+            card={(url) => vocabCard(entry, url)}
+          />
+        </span>
       </div>
       <p className="mt-2 font-medium">{entry.meaning}</p>
 
@@ -154,6 +162,12 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
           {entry.pattern}
         </span>
         <LevelBadge level={entry.level} />
+        <span className="self-center">
+          <HaruButton
+            label="收藏文法到 Haru"
+            card={(url) => grammarCard(entry, url)}
+          />
+        </span>
       </div>
       <p className="mt-2 font-medium">{entry.meaning}</p>
 

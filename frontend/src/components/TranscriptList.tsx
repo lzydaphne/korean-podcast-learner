@@ -1,6 +1,8 @@
 import { memo, useEffect, useRef } from 'react'
 import { formatTime } from '../lib/subtitles'
 import type { Segment } from '../types/video'
+import { sentenceCard } from '../lib/haru'
+import HaruButton from './HaruButton'
 import KoText from './KoText'
 
 interface Props {
@@ -54,7 +56,7 @@ function TranscriptList({
           >
             {formatTime(segment.start)}
           </button>
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p>
               <KoText
                 tokens={segment.tokens}
@@ -64,6 +66,12 @@ function TranscriptList({
               />
             </p>
             <p className="text-sm text-muted">{segment.zh}</p>
+          </div>
+          <div className="mt-0.5 self-start">
+            <HaruButton
+              label="收藏句子到 Haru"
+              card={(url) => sentenceCard(segment, url)}
+            />
           </div>
         </li>
       ))}

@@ -37,6 +37,13 @@ You can then learn in two ways:
   Chinese subtitles drawn over it. Click a word or a grammar tag in the
   subtitle and the video pauses and shows the explanation.
 
+If the Haru Chrome extension (1.18.5 or later) is on, a **＋ Haru** button
+appears next to every transcript line, word, and grammar pattern. It saves
+that item as a Haru flashcard: the Korean, the Chinese, the notes, and a link
+to the moment in the video. The extension talks to the page through
+`window.postMessage` and accepts a save only from a click. Without the
+extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
+
 See `plan.md` for the design.
 
 ## Tech Stack
