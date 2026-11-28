@@ -1,3 +1,4 @@
+import threading
 import time
 
 from fastapi.testclient import TestClient
@@ -13,12 +14,12 @@ import fakes
 URL = f"https://www.youtube.com/watch?v={fakes.VIDEO_ID}"
 
 
-def make_client(tmp_path, source=None, runner=None):
+def make_client(tmp_path, source=None, runner=None, publisher=None):
     pipeline = pipeline_module.Pipeline(
         store_module.Store(tmp_path), config.Settings(data_dir=tmp_path),
         source=source or fakes.FakeSource(),
         transcriber=fakes.fake_transcriber,
-        runner=runner or fakes.FakeRunner())
+        runner=runner or fakes.FakeRunner(), publisher=publisher)
     return TestClient(app_module.create_app(pipeline))
 
 
@@ -335,6 +336,36 @@ def test_list_and_delete(tmp_path):
     assert deleted.status_code == 204
     assert client.get("/api/videos").json() == []
     assert client.get(f"/api/videos/{fakes.VIDEO_ID}").status_code == 404
+
+
+def test_finished_and_deleted_videos_are_published(tmp_path):
+    published = []
+    done = threading.Event()
+
+    def publisher(folder, message):
+        published.append((folder, message))
+        done.set()
+
+    client = make_client(tmp_path, publisher=publisher)
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+    assert done.wait(5)
+    done.clear()
+    client.delete(f"/api/videos/{fakes.VIDEO_ID}")
+    assert done.wait(5)
+
+    folder = tmp_path / "videos" / fakes.VIDEO_ID
+    assert published == [
+        (folder, f"Add the analysis of {video['title']}"),
+        (folder, f"Remove the analysis of {video['title']}"),
+    ]
+
+
+def test_settings_turn_publishing_on_by_default(monkeypatch):
+    monkeypatch.delenv("PODCAST_LEARNER_AUTO_PUSH", raising=False)
+    assert config.load().auto_push
+    monkeypatch.setenv("PODCAST_LEARNER_AUTO_PUSH", "0")
+    assert not config.load().auto_push
 
 
 def test_unknown_video_is_not_found(tmp_path):

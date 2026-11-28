@@ -89,7 +89,7 @@ def create_app(pipeline=None):
         if pipeline.is_active(video_id):
             raise HTTPException(
                 status_code=409, detail="影片還在處理中，無法刪除。")
-        store.delete(video_id)
+        pipeline.delete(video_id)
 
     app = FastAPI(title="Korean Podcast Learner")
     app.include_router(router)

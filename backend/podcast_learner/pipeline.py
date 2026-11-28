@@ -11,6 +11,7 @@ from podcast_learner import analysis
 from podcast_learner import claude
 from podcast_learner import errors
 from podcast_learner import proofread
+from podcast_learner import publish as publish_module
 from podcast_learner import store as store_module
 from podcast_learner import transcribe
 from podcast_learner import transcript
@@ -27,10 +28,14 @@ class Pipeline:
         segments.
     :param runner: ``runner(prompt, system, schema)`` for the proofreading
         and the analysis. The default runs ``claude -p``.
+    :param publisher: ``publisher(folder, message)`` for the data of a
+        finished or deleted video. The default commits and pushes with git
+        when ``settings.auto_push`` is on.
     """
 
     def __init__(self, store, settings, source=youtube,
-                 transcriber=transcribe.transcribe, runner=None):
+                 transcriber=transcribe.transcribe, runner=None,
+                 publisher=None):
         self.store = store
         self._settings = settings
         self._source = source
@@ -43,6 +48,12 @@ class Pipeline:
             max_workers=1)
         self._active = set()
         self._lock = threading.Lock()
+        if publisher is None and settings.auto_push:
+            publisher = publish_module.publish
+        self._publisher = publisher
+        # git must not run twice at once, nor hold up an analysis.
+        self._publishing = concurrent.futures.ThreadPoolExecutor(
+            max_workers=1)
 
     def recover(self):
         """Fail the videos that a previous process left unfinished."""
@@ -55,6 +66,19 @@ class Pipeline:
                 self.store.update_meta(
                     meta["id"], video_download="failed",
                     video_error="伺服器在下載途中重新啟動，請再試一次。")
+
+    def publish(self, video_id, message):
+        """Hand the folder of a video to the publisher, if there is one."""
+        if self._publisher is None:
+            return None
+        return self._publishing.submit(
+            self._publisher, self.store.video_dir(video_id), message)
+
+    def delete(self, video_id):
+        """Delete a video and publish its removal."""
+        title = (self.store.get_meta(video_id) or {}).get("title", video_id)
+        self.store.delete(video_id)
+        return self.publish(video_id, f"Remove the analysis of {title}")
 
     def is_active(self, video_id):
         with self._lock:
@@ -214,6 +238,7 @@ class Pipeline:
         update(
             status="ready", stage="done", progress=1,
             counts={key: len(value) for key, value in content.items()})
+        self.publish(video_id, f"Add the analysis of {title}")
 
     def _transcript(self, video_id, subtitle_lang, work_dir, update):
         # Transcription is the slow step, so a retry reuses its result.

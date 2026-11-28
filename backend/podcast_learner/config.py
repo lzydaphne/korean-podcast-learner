@@ -19,6 +19,8 @@ class Settings:
     # makes the subprocess use the Claude Code subscription instead.
     claude_keep_api_key: bool = False
     whisper_model: str = "mlx-community/whisper-large-v3-turbo"
+    # Commit and push the data of each finished or deleted video.
+    auto_push: bool = False
 
 
 def load():
@@ -37,6 +39,7 @@ def load():
         whisper_model=env.get(
             "PODCAST_LEARNER_WHISPER_MODEL",
             "mlx-community/whisper-large-v3-turbo"),
+        auto_push=env.get("PODCAST_LEARNER_AUTO_PUSH", "1") == "1",
     )
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

@@ -40,7 +40,7 @@ You can then learn in two ways:
   press it again. The previous and next buttons, a click in the
   transcript, or a jump in the player move the loop to that sentence.
 
-If the Haru Chrome extension (1.18.6 or later) is on, a **＋ Haru** button
+If the Haru Chrome extension (1.18.7 or later) is on, a **＋ Haru** button
 appears next to every sentence of the video, word, grammar pattern, and
 example sentence. It saves that item as a Haru flashcard: the Korean, the Chinese, the notes, and a link
 to the moment in the video. The extension talks to the page through
@@ -132,9 +132,13 @@ BACKEND_URL=http://127.0.0.1:9000 make dev
 Open the frontend, paste a YouTube link, and wait for the analysis. A video
 with subtitles takes a few minutes. Results are stored under `data/`, so each
 video is analyzed only once. The analyses in `data/videos/` are committed,
-so they travel with the repository. The repository is public and an
-analysis contains the subtitles of the video, so analyze only videos whose
-creators agreed. Downloaded audio and video are never committed.
+so they travel with the repository. When a video is ready, the backend
+commits its folder and pushes the current branch; deleting a video pushes
+its removal. Only that folder is committed, so your other changes are left
+alone. A failed push is logged and goes up with the next one. The
+repository is public and an analysis contains the subtitles of the video,
+so analyze only videos whose creators agreed. Downloaded audio and video
+are never committed.
 
 ### Configuration
 
@@ -150,6 +154,7 @@ The backend reads these environment variables:
 | `PODCAST_LEARNER_CLAUDE_TIMEOUT` | `900` | Seconds for one call |
 | `PODCAST_LEARNER_CLAUDE_KEEP_API_KEY` | unset | Set to `1` to pass `ANTHROPIC_API_KEY` to Claude Code |
 | `PODCAST_LEARNER_WHISPER_MODEL` | `mlx-community/whisper-large-v3-turbo` | MLX Whisper model |
+| `PODCAST_LEARNER_AUTO_PUSH` | `1` | Set to `0` to stop committing and pushing videos |
 
 By default the backend removes `ANTHROPIC_API_KEY` from the environment of
 `claude -p`, so Claude Code uses its own login (your subscription) and not

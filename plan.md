@@ -112,6 +112,11 @@ data/videos/<video id>/
   `count`, `segments`.
 - Grammar entry: `pattern`, `level`, `meaning`, `explanation`, `usage`,
   `examples`, `occurrences` (segment and the matching text).
+- `data/videos/` is in git, except downloaded audio and video. `publish.py`
+  commits the folder of a finished or deleted video (`git commit --only`,
+  so the rest of the working tree is untouched) and pushes the current
+  branch, on its own thread. `PODCAST_LEARNER_AUTO_PUSH=0` turns it off;
+  tests pass a fake publisher.
 
 ## Frontend
 
