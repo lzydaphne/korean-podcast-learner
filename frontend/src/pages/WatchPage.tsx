@@ -16,6 +16,7 @@ import {
   loadVideoWidth,
   saveVideoWidth,
 } from '../lib/layout'
+import { loopAction } from '../lib/loop'
 import { loadPosition, savePosition } from '../lib/position'
 import { segmentIndexAt } from '../lib/subtitles'
 import type {
@@ -87,15 +88,42 @@ export default function WatchPage() {
   const [videoWidth, setVideoWidth] = useState(loadVideoWidth)
   const stageRef = useRef<HTMLDivElement>(null)
   const layoutRef = useRef<HTMLDivElement>(null)
+  // Index of the sentence that repeats, or null. The ref is for handleTime,
+  // which the players keep between renders.
+  const [loopIndex, setLoopIndex] = useState<number | null>(null)
+  const loopRef = useRef<number | null>(null)
+  const seekRef = useRef<(seconds: number) => void>(() => {})
+
+  const setLoop = useCallback((index: number | null) => {
+    loopRef.current = index
+    setLoopIndex(index)
+  }, [])
 
   const handleTime = useCallback(
     (time: number) => {
-      const index = segmentIndexAt(segments, time)
+      const looped = loopRef.current
+      let index = segmentIndexAt(segments, time)
+      if (looped !== null) {
+        const action = loopAction(
+          segments[looped],
+          time,
+          segments[looped + 1]?.start,
+        )
+        if (action === 'restart') {
+          seekRef.current(segments[looped].start)
+          return
+        }
+        if (action === 'leave') {
+          setLoop(index >= 0 ? index : null)
+        } else {
+          index = looped
+        }
+      }
       setCurrentIndex(index)
       setSpeaking(index >= 0 && time < segments[index].end)
       savePosition(video.id, time)
     },
-    [segments, video.id],
+    [segments, video.id, setLoop],
   )
   const playerRef = useRef<HTMLDivElement>(null)
   const download = useVideoDownload(video)
@@ -116,6 +144,10 @@ export default function WatchPage() {
   const { playing, error, seek, pause, toggle } = download.local
     ? localPlayer
     : youtubePlayer
+
+  useEffect(() => {
+    seekRef.current = seek
+  }, [seek])
 
   const current: Segment | undefined = segments[Math.max(currentIndex, 0)]
   const currentGrammar = useMemo(
@@ -144,18 +176,30 @@ export default function WatchPage() {
     [select],
   )
   const seekTo = useCallback(
-    (segment: Segment) => seek(segment.start),
-    [seek],
+    (segment: Segment) => {
+      if (loopRef.current !== null) {
+        setLoop(segments.indexOf(segment))
+      }
+      seek(segment.start)
+    },
+    [segments, seek, setLoop],
   )
   const step = useCallback(
     (offset: number) => {
-      const target = segments[currentIndex + offset] ?? segments[0]
-      if (target) {
-        seek(target.start)
+      const index = segments[currentIndex + offset] ? currentIndex + offset : 0
+      if (!segments[index]) {
+        return
       }
+      if (loopRef.current !== null) {
+        setLoop(index)
+      }
+      seek(segments[index].start)
     },
-    [segments, currentIndex, seek],
+    [segments, currentIndex, seek, setLoop],
   )
+  const toggleLoop = useCallback(() => {
+    setLoop(loopRef.current === null ? Math.max(currentIndex, 0) : null)
+  }, [currentIndex, setLoop])
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -176,6 +220,8 @@ export default function WatchPage() {
         step(1)
       } else if (key === 's' || key === 'r') {
         step(0)
+      } else if (key === 'l') {
+        toggleLoop()
       } else if (key === 'escape') {
         setSelection(null)
         return
@@ -186,7 +232,7 @@ export default function WatchPage() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [toggle, step])
+  }, [toggle, step, toggleLoop])
 
   useEffect(() => {
     const onChange = () =>
@@ -350,6 +396,19 @@ export default function WatchPage() {
           </button>
           <button
             type="button"
+            aria-pressed={loopIndex !== null}
+            className={
+              loopIndex !== null
+                ? `${CONTROL_CLASS} border-accent bg-accent-soft text-accent`
+                : CONTROL_CLASS
+            }
+            title="一直重複這一句，再按一次停止。快捷鍵：L"
+            onClick={toggleLoop}
+          >
+            🔁 循環這句
+          </button>
+          <button
+            type="button"
             className={CONTROL_CLASS}
             title="快捷鍵：D 或 →"
             onClick={() => step(1)}
@@ -371,7 +430,7 @@ export default function WatchPage() {
           <span className="hidden lg:inline">
             拖曳影片右邊的直條可以調整影片大小。快捷鍵：空白鍵
             播放／暫停，A 上一句，S 重聽這句，D 下一句（← R →
-            也可以），Esc 關閉解說。
+            也可以），L 循環這句，Esc 關閉解說。
           </span>
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&

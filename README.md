@@ -36,6 +36,9 @@ You can then learn in two ways:
 - **邊看邊學 (learn while watching):** the video plays with Korean and
   Chinese subtitles drawn over it. Click a word or a grammar tag in the
   subtitle and the video pauses and shows the explanation.
+  **🔁 循環這句** (or the L key) repeats the current sentence until you
+  press it again. The previous and next buttons, a click in the
+  transcript, or a jump in the player move the loop to that sentence.
 
 If the Haru Chrome extension (1.18.5 or later) is on, a **＋ Haru** button
 appears next to every transcript line, word, and grammar pattern. It saves
