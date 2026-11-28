@@ -628,7 +628,7 @@ export default function WatchPage() {
                         </button>
                         <HaruButton
                           label="收藏文法到 Haru"
-                          card={(video) => grammarCard(entry, video.url)}
+                          card={(video) => grammarCard(entry, video)}
                         />
                       </li>
                     ))}
