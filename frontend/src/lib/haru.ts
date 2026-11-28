@@ -14,11 +14,23 @@ export interface HaruCard {
   korean: string
   chinese: string
   notes: string
-  kind: 'sentence' | 'grammar'
-  /** Haru shows it on the card; it tells words from sentences. */
-  tag: '單字' | '句子' | '文法'
+  /** Haru's 收藏類型: 句子, 文法, or 單字. */
+  kind: 'sentence' | 'grammar' | 'vocabulary'
+  /** The fields of a 單字 card. */
+  vocabulary?: HaruVocabulary
   /** Where the card came from: the video, at the sentence. */
   source: string
+}
+
+/** Haru's word fields. The cloze hides `answer` in `exampleKorean`. */
+export interface HaruVocabulary {
+  original: string
+  partOfSpeech: string
+  collocation: string
+  exampleKorean: string
+  exampleChinese: string
+  cloze: string
+  answer: string
 }
 
 export interface HaruResult {
@@ -82,7 +94,6 @@ export function sentenceCard(segment: Segment, video: CardVideo): HaruCard {
     chinese: segment.zh,
     notes: notes.filter(Boolean).join('\n\n'),
     kind: 'sentence',
-    tag: '句子',
     source: sourceAt(video.url, segment.start),
   }
 }
@@ -98,26 +109,29 @@ export function exampleCard(
     chinese: example.zh,
     notes: `例句：${about}`,
     kind: 'sentence',
-    tag: '句子',
     source: url,
   }
 }
 
+/** A 單字 card, with the word fields that Haru quizzes on. */
 export function vocabCard(entry: VocabEntry, url: string): HaruCard {
-  const head = [entry.reading, entry.hanja, entry.pos, entry.level]
-    .filter(Boolean)
-    .join(' · ')
-  const notes = [
-    head,
-    entry.usage && `用法：${entry.usage}`,
-    entry.example.ko && `例句：${entry.example.ko}\n${entry.example.zh}`,
-  ]
+  const { ko, zh } = entry.example
+  // The cloze needs the word as written; a conjugated form has none.
+  const present = !!entry.word && ko.includes(entry.word)
   return {
     korean: entry.word,
     chinese: entry.meaning,
-    notes: notes.filter(Boolean).join('\n'),
-    kind: 'sentence',
-    tag: '單字',
+    notes: [entry.reading, entry.hanja, entry.level].filter(Boolean).join(' · '),
+    kind: 'vocabulary',
+    vocabulary: {
+      original: entry.word,
+      partOfSpeech: entry.pos,
+      collocation: entry.usage,
+      exampleKorean: ko,
+      exampleChinese: zh,
+      cloze: present ? ko.replace(entry.word, '___') : '',
+      answer: present ? entry.word : '',
+    },
     source: url,
   }
 }
@@ -135,7 +149,6 @@ export function grammarCard(entry: GrammarEntry, url: string): HaruCard {
     chinese: entry.meaning,
     notes: notes.filter(Boolean).join('\n'),
     kind: 'grammar',
-    tag: '文法',
     source: url,
   }
 }

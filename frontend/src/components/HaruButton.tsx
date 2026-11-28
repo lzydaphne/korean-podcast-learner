@@ -18,7 +18,7 @@ interface Props {
 type State = 'idle' | 'saving' | 'saved' | 'error'
 
 const MISSING =
-  '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.8 以上），再重新整理這一頁。'
+  '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.9 以上），再重新整理這一頁。'
 const NOTE_MS = 5000
 
 /** Save to Haru, the flashcard extension. */
