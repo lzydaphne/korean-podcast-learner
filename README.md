@@ -131,10 +131,10 @@ BACKEND_URL=http://127.0.0.1:9000 make dev
 
 Open the frontend, paste a YouTube link, and wait for the analysis. A video
 with subtitles takes a few minutes. Results are stored under `data/`, so each
-video is analyzed only once. The repository is public and the analysis
-contains the subtitles of someone else's video, so `data/` is not committed
-by default. `.gitignore` lists the videos whose creators agreed; add a video
-there only with permission. Downloaded audio and video are never committed.
+video is analyzed only once. The analyses in `data/videos/` are committed,
+so they travel with the repository. The repository is public and an
+analysis contains the subtitles of the video, so analyze only videos whose
+creators agreed. Downloaded audio and video are never committed.
 
 ### Configuration
 
