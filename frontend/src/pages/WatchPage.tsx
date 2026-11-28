@@ -85,6 +85,7 @@ export default function WatchPage() {
   const [showKo, setShowKo] = useStoredFlag('subtitle-ko', true)
   const [showZh, setShowZh] = useStoredFlag('subtitle-zh', true)
   const [atTop, setAtTop] = useStoredFlag('subtitle-top', false)
+  const [pauseEach, setPauseEach] = useStoredFlag('pause-each', false)
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
   const [videoWidth, setVideoWidth] = useState(loadVideoWidth)
@@ -95,6 +96,13 @@ export default function WatchPage() {
   const [loopIndex, setLoopIndex] = useState<number | null>(null)
   const loopRef = useRef<number | null>(null)
   const seekRef = useRef<(seconds: number) => void>(() => {})
+  const pauseRef = useRef<() => void>(() => {})
+  const pauseEachRef = useRef(pauseEach)
+  // The sentence of the last report, and the one that already paused.
+  const playingRef = useRef(-1)
+  const pausedRef = useRef(-1)
+  // Keep the sentence that paused on screen until playback resumes.
+  const holdRef = useRef(false)
 
   const setLoop = useCallback((index: number | null) => {
     loopRef.current = index
@@ -121,6 +129,35 @@ export default function WatchPage() {
           index = looped
         }
       }
+
+      const paused = pausedRef.current
+      if (paused >= 0 && time < segments[paused].end - 0.5) {
+        // Back inside the sentence: it may pause again at its end.
+        pausedRef.current = -1
+      }
+      const playing = playingRef.current
+      if (
+        pauseEachRef.current &&
+        looped === null &&
+        playing >= 0 &&
+        playing !== pausedRef.current &&
+        loopAction(segments[playing], time, segments[playing + 1]?.start) ===
+          'restart'
+      ) {
+        pausedRef.current = playing
+        holdRef.current = true
+        pauseRef.current()
+      }
+      if (
+        holdRef.current &&
+        playing === pausedRef.current &&
+        loopAction(segments[playing], time, segments[playing + 1]?.start) !==
+          'leave'
+      ) {
+        index = playing
+      }
+      playingRef.current = index
+
       setCurrentIndex(index)
       setSpeaking(index >= 0 && time < segments[index].end)
       savePosition(video.id, time)
@@ -149,7 +186,16 @@ export default function WatchPage() {
 
   useEffect(() => {
     seekRef.current = seek
-  }, [seek])
+    pauseRef.current = pause
+  }, [seek, pause])
+  useEffect(() => {
+    pauseEachRef.current = pauseEach
+  }, [pauseEach])
+  useEffect(() => {
+    if (playing) {
+      holdRef.current = false
+    }
+  }, [playing])
 
   const current: Segment | undefined = segments[Math.max(currentIndex, 0)]
   const currentGrammar = useMemo(
@@ -224,6 +270,8 @@ export default function WatchPage() {
         step(0)
       } else if (key === 'l') {
         toggleLoop()
+      } else if (key === 'p') {
+        setPauseEach(!pauseEach)
       } else if (key === 'escape') {
         setSelection(null)
         return
@@ -234,7 +282,7 @@ export default function WatchPage() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [toggle, step, toggleLoop])
+  }, [toggle, step, toggleLoop, pauseEach, setPauseEach])
 
   useEffect(() => {
     const onChange = () =>
@@ -411,6 +459,19 @@ export default function WatchPage() {
           </button>
           <button
             type="button"
+            aria-pressed={pauseEach}
+            className={
+              pauseEach
+                ? `${CONTROL_CLASS} border-accent bg-accent-soft text-accent`
+                : CONTROL_CLASS
+            }
+            title="每播完一句就暫停，按播放聽下一句。快捷鍵：P"
+            onClick={() => setPauseEach(!pauseEach)}
+          >
+            ⏯ 每句暫停
+          </button>
+          <button
+            type="button"
             className={CONTROL_CLASS}
             title="快捷鍵：D 或 →"
             onClick={() => step(1)}
@@ -432,7 +493,7 @@ export default function WatchPage() {
           <span className="hidden lg:inline">
             拖曳影片右邊的直條可以調整影片大小。快捷鍵：空白鍵
             播放／暫停，A 上一句，S 重聽這句，D 下一句（← R →
-            也可以），L 循環這句，Esc 關閉解說。
+            也可以），L 循環這句，P 每句暫停，Esc 關閉解說。
           </span>
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&
