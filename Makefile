@@ -106,7 +106,7 @@ flake8:
 .PHONY: checktws
 checktws:
 	@git -C $(ROOT) grep --untracked -nIE '[[:blank:]]+$$' -- \
-		':!frontend/package-lock.json'; \
+		':!frontend/package-lock.json' ':!data/'; \
 	rc=$$?; \
 	if [ $$rc -eq 0 ]; then \
 		echo "Error: trailing whitespace found."; exit 1; \

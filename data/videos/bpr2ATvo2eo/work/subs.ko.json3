@@ -1,0 +1,1135 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2210,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4130,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "저는 지금 집에 있어요"
+    } ]
+  }, {
+    "tStartMs": 7230,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "오늘은 약속이 있어서"
+    } ]
+  }, {
+    "tStartMs": 9790,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "밖에 나갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 12260,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "근데 지금 준비를 하나도 안 했어요"
+    } ]
+  }, {
+    "tStartMs": 16590,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "오늘은 여러분하고 같이 준비하면서"
+    } ]
+  }, {
+    "tStartMs": 20560,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "한국어의 유용한 표현을 배워 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 25410,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "저는 오늘 아침에 일어나자마자"
+    } ]
+  }, {
+    "tStartMs": 28570,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "바로 샤워를 했어요"
+    } ]
+  }, {
+    "tStartMs": 31720,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "지금 머리가 벌써 다 말랐어요 하지만"
+    } ]
+  }, {
+    "tStartMs": 36290,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "저는 지금 후드티하고"
+    } ]
+  }, {
+    "tStartMs": 39400,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "편한 추리닝, 추리닝을 입고 있어요"
+    } ]
+  }, {
+    "tStartMs": 43610,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그래서 옷을 먼저 갈아입어야 될 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 47910,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "저는 방금 옷장에서"
+    } ]
+  }, {
+    "tStartMs": 50450,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "옷을 몇 개 골라 봤어요"
+    } ]
+  }, {
+    "tStartMs": 53590,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "여러분이 한번 봐주세요"
+    } ]
+  }, {
+    "tStartMs": 56080,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "먼저 첫 번째 코디는"
+    } ]
+  }, {
+    "tStartMs": 58490,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "이 청록색 티셔츠예요"
+    } ]
+  }, {
+    "tStartMs": 61610,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "이 티셔츠는 조금 얇아서"
+    } ]
+  }, {
+    "tStartMs": 65420,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "오늘 입기에 추울 것 같지만"
+    } ]
+  }, {
+    "tStartMs": 69100,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "위에 코트를 입으면 괜찮을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 72680,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "이 티셔츠는 제가 정말 좋아하는 색이에요"
+    } ]
+  }, {
+    "tStartMs": 77000,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "그리고 저는 이렇게 타이트하게"
+    } ]
+  }, {
+    "tStartMs": 80280,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "몸에 붙는 티셔츠를 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 83970,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "소매도 길어서 팔이 길어 보여요"
+    } ]
+  }, {
+    "tStartMs": 88610,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "이 티셔츠를 입으면"
+    } ]
+  }, {
+    "tStartMs": 90740,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "바지는 이 슬랙스를 같이 코디할 거예요"
+    } ]
+  }, {
+    "tStartMs": 95230,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "티셔츠를 바지 안에 이렇게 넣어서 코디할 거예요"
+    } ]
+  }, {
+    "tStartMs": 101410,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "이 바지는 갈색 슬랙스인데"
+    } ]
+  }, {
+    "tStartMs": 104780,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "색이 예쁘죠?"
+    } ]
+  }, {
+    "tStartMs": 106670,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "그리고 재질도 부드러워요"
+    } ]
+  }, {
+    "tStartMs": 111030,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "통이 커서 편해요"
+    } ]
+  }, {
+    "tStartMs": 113480,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "저는 이렇게 통이 크고"
+    } ]
+  }, {
+    "tStartMs": 117150,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "허리가 넉넉한 바지를 선호해요"
+    } ]
+  }, {
+    "tStartMs": 121100,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "여러분은 어때요?"
+    } ]
+  }, {
+    "tStartMs": 122990,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "두 번째 코디는 이 니트에요"
+    } ]
+  }, {
+    "tStartMs": 126830,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "이 니트는 제가 제일 좋아하는 옷 중에 하나인데,"
+    } ]
+  }, {
+    "tStartMs": 131720,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "요즘 정말 자주 입어요"
+    } ]
+  }, {
+    "tStartMs": 135140,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "진한 분홍색인데 너무 귀엽죠?"
+    } ]
+  }, {
+    "tStartMs": 139170,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "옷이 두꺼워서 겨울에 입으면 따뜻해요"
+    } ]
+  }, {
+    "tStartMs": 144030,
+    "dDurationMs": 6340,
+    "segs": [ {
+      "utf8": "하지만 요즘은 날씨가 갑자기 너무 추워져서"
+    } ]
+  }, {
+    "tStartMs": 150370,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "재킷을 안 입으면 안 돼요"
+    } ]
+  }, {
+    "tStartMs": 153840,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "이 옷은 조금 크롭이에요"
+    } ]
+  }, {
+    "tStartMs": 156650,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "길이가 짧아서"
+    } ]
+  }, {
+    "tStartMs": 159800,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "허리 아래까지 와요"
+    } ]
+  }, {
+    "tStartMs": 162150,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "재질도 정말 부드러워서"
+    } ]
+  }, {
+    "tStartMs": 165060,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "입었을 때 편해요"
+    } ]
+  }, {
+    "tStartMs": 167940,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "이 니트를 입으면"
+    } ]
+  }, {
+    "tStartMs": 169700,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "바지는 뭘 입을까요?"
+    } ]
+  }, {
+    "tStartMs": 171970,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "오늘 상의로 이 니트를 입으면"
+    } ]
+  }, {
+    "tStartMs": 175840,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "하의는 청바지를 코디하고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 179750,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "저는 제 밝은색 청바지를 입고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 184770,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "근데 그 청바지를 어제 입어서 빨았어요"
+    } ]
+  }, {
+    "tStartMs": 189690,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "아직 다 안 말랐어요"
+    } ]
+  }, {
+    "tStartMs": 192600,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "요즘 겨울이라서 빨래가 마르는 데"
+    } ]
+  }, {
+    "tStartMs": 196580,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "시간이 오래 걸려요"
+    } ]
+  }, {
+    "tStartMs": 198780,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "여러분은 집에 건조기 있어요?"
+    } ]
+  }, {
+    "tStartMs": 202200,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "건조기가 있으면 훨씬 편한 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 206720,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "하지만 여기에는 건조기가 없어서"
+    } ]
+  }, {
+    "tStartMs": 210600,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "저는 빨래를 널어서 말려요"
+    } ]
+  }, {
+    "tStartMs": 214140,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "저는 이 회색 청바지를 골랐어요"
+    } ]
+  }, {
+    "tStartMs": 218830,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "제가 원했던 밝은색 청바지는 아니지만"
+    } ]
+  }, {
+    "tStartMs": 224010,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "나쁘지 않아요"
+    } ]
+  }, {
+    "tStartMs": 225870,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "이 청바지도 이 니트하고"
+    } ]
+  }, {
+    "tStartMs": 228410,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "같이 입으면 잘 어울릴 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 233040,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "그리고 이 바지도 통이 큰 편이고"
+    } ]
+  }, {
+    "tStartMs": 238280,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "허리도 넉넉해요"
+    } ]
+  }, {
+    "tStartMs": 240360,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "저는 항상 바지를 살 때"
+    } ]
+  }, {
+    "tStartMs": 243730,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "사이즈가 더 큰 바지를 사요"
+    } ]
+  }, {
+    "tStartMs": 247420,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "예를 들어서 제가 M 사이즈를 입으면"
+    } ]
+  }, {
+    "tStartMs": 251740,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "라지 사이즈를 사요"
+    } ]
+  }, {
+    "tStartMs": 253440,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "저는 허리가 조이면"
+    } ]
+  }, {
+    "tStartMs": 255800,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "불편해서 못 입어요"
+    } ]
+  }, {
+    "tStartMs": 258290,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그래서 항상 헐렁한 바지를 사요"
+    } ]
+  }, {
+    "tStartMs": 261780,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "여러분은 어때요?"
+    } ]
+  }, {
+    "tStartMs": 263960,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "옷을 고를 때"
+    } ]
+  }, {
+    "tStartMs": 265810,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "넉넉한 사이즈를 사는 편이에요?"
+    } ]
+  }, {
+    "tStartMs": 268790,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "아니면 타이트한 옷을 더 좋아해요?"
+    } ]
+  }, {
+    "tStartMs": 272760,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "여러분도 저처럼 이렇게"
+    } ]
+  }, {
+    "tStartMs": 275660,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "오늘의 코디를 묘사해 보세요"
+    } ]
+  }, {
+    "tStartMs": 279160,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "한국어로 묘사하면"
+    } ]
+  }, {
+    "tStartMs": 281500,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "공부에 도움이 많이 될 거에요"
+    } ]
+  }, {
+    "tStartMs": 284130,
+    "dDurationMs": 5690,
+    "segs": [ {
+      "utf8": "저는 결국 두 번째 코디를 입기로 결정했어요"
+    } ]
+  }, {
+    "tStartMs": 289820,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "여러분도 같은 생각이에요?"
+    } ]
+  }, {
+    "tStartMs": 292060,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "이 코디가 더 잘 어울릴까요?"
+    } ]
+  }, {
+    "tStartMs": 295610,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "사실 오늘 너무 추워서"
+    } ]
+  }, {
+    "tStartMs": 297930,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "더 두꺼운 옷을 입고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 300880,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "옷을 갈아입고 왔어요"
+    } ]
+  }, {
+    "tStartMs": 303720,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "아까 고른 두 번째 코디를 입었어요"
+    } ]
+  }, {
+    "tStartMs": 307880,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "아까 여러분한테 제가 말한 것처럼"
+    } ]
+  }, {
+    "tStartMs": 312110,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "이 바지는 허리가 조금 커요"
+    } ]
+  }, {
+    "tStartMs": 315500,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "그래서 벨트를 했어요"
+    } ]
+  }, {
+    "tStartMs": 318630,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "저는 검은색 벨트하고"
+    } ]
+  }, {
+    "tStartMs": 321190,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "갈색 벨트가 있는데"
+    } ]
+  }, {
+    "tStartMs": 323910,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "오늘은 갈색 벨트를 하고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 327960,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "이제 화장을 할 차례예요"
+    } ]
+  }, {
+    "tStartMs": 331040,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "사실 저는 화장하는 걸"
+    } ]
+  }, {
+    "tStartMs": 333550,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "별로 안 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 335870,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "얼굴이 답답하고"
+    } ]
+  }, {
+    "tStartMs": 338330,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "중간에 자주 수정해야 돼서"
+    } ]
+  }, {
+    "tStartMs": 341440,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "조금 귀찮아요 하지만"
+    } ]
+  }, {
+    "tStartMs": 343660,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "오늘은 약속이 있으니까"
+    } ]
+  }, {
+    "tStartMs": 346040,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "화장을 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 347470,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "먼저 저는 지금 얼굴이 조금 건조해서"
+    } ]
+  }, {
+    "tStartMs": 351670,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "로션을 바를 거예요"
+    } ]
+  }, {
+    "tStartMs": 355160,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "로션을 조금 짜서,"
+    } ]
+  }, {
+    "tStartMs": 359340,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "이렇게 짜서"
+    } ]
+  }, {
+    "tStartMs": 362700,
+    "dDurationMs": 6140,
+    "segs": [ {
+      "utf8": "얼굴에 발라요"
+    } ]
+  }, {
+    "tStartMs": 368840,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "보통 사람들은 한국 여자들은"
+    } ]
+  }, {
+    "tStartMs": 372220,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "스킨케어에 대해서 잘 안다고 생각하는데"
+    } ]
+  }, {
+    "tStartMs": 376740,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "저는 잘 몰라요"
+    } ]
+  }, {
+    "tStartMs": 378760,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "그래서 이렇게 로션만 발라요"
+    } ]
+  }, {
+    "tStartMs": 382340,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "저는 로션을 발랐으니까"
+    } ]
+  }, {
+    "tStartMs": 385970,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "이제 선크림을 바를 거예요"
+    } ]
+  }, {
+    "tStartMs": 388580,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "선크림도 조금 짜서 손등에 묻혀요"
+    } ]
+  }, {
+    "tStartMs": 394470,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "그리고 이렇게 손가락으로 찍어서"
+    } ]
+  }, {
+    "tStartMs": 398560,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "얼굴에 발라요"
+    } ]
+  }, {
+    "tStartMs": 402440,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "사실 선크림을 바르는 것도 귀찮아서"
+    } ]
+  }, {
+    "tStartMs": 406520,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "자주 까먹어요"
+    } ]
+  }, {
+    "tStartMs": 408460,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "근데 얼마 전에 어떤 기사를 봤는데"
+    } ]
+  }, {
+    "tStartMs": 413070,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "그 기사에서 선크림을 바르는 게"
+    } ]
+  }, {
+    "tStartMs": 416480,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "정말 중요하다고 했어요"
+    } ]
+  }, {
+    "tStartMs": 419690,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "선크림을 안 바르면"
+    } ]
+  }, {
+    "tStartMs": 422690,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "주름이 쉽게 생긴다고 했어요"
+    } ]
+  }, {
+    "tStartMs": 426320,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "그래서 저는 요즘 밖에 나갈 때마다"
+    } ]
+  }, {
+    "tStartMs": 430530,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "선크림을 바르려고 노력해요"
+    } ]
+  }, {
+    "tStartMs": 433480,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "선크림을 다 발랐으니까"
+    } ]
+  }, {
+    "tStartMs": 436360,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "이제 쿠션을 얼굴에 바를 거예요"
+    } ]
+  }, {
+    "tStartMs": 440360,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "퍼프에 이렇게 쿠션을 조금 묻혀서"
+    } ]
+  }, {
+    "tStartMs": 445500,
+    "dDurationMs": 5950,
+    "segs": [ {
+      "utf8": "얼굴에 이렇게 두드려서 발라요"
+    } ]
+  }, {
+    "tStartMs": 451450,
+    "dDurationMs": 8010,
+    "segs": [ {
+      "utf8": "이마에도 바르고, 볼에도, 코에도,"
+    } ]
+  }, {
+    "tStartMs": 459460,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "턱에도 꼼꼼하게 이렇게 발라요"
+    } ]
+  }, {
+    "tStartMs": 467410,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "이렇게 속눈썹이 위로 충분히 올라갔어요"
+    } ]
+  }, {
+    "tStartMs": 472550,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "저는 마스카라를 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 475620,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "화장을 하는 건 정말 귀찮아요"
+    } ]
+  }, {
+    "tStartMs": 480800,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "저는 지금 영상을 찍고 있어서"
+    } ]
+  }, {
+    "tStartMs": 484760,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "화장하는 게 더 오래 걸리지만"
+    } ]
+  }, {
+    "tStartMs": 488420,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "사실 평소에는 10분 정도 걸려요"
+    } ]
+  }, {
+    "tStartMs": 493000,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "요즘은 여자도 남자도 다"
+    } ]
+  }, {
+    "tStartMs": 496650,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "자기관리를 정말 열심히 하는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 501530,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "저는 스킨케어는 별로 열심히 하지 않지만"
+    } ]
+  }, {
+    "tStartMs": 506930,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "다른 분야에서 자기관리를 열심히 하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 512120,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "예를 들어서 운동을 하거나"
+    } ]
+  }, {
+    "tStartMs": 516120,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "음.. 잠을 충분히 자려고 노력하거나"
+    } ]
+  }, {
+    "tStartMs": 521110,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "음... 건강한 음식을 먹어요"
+    } ]
+  }, {
+    "tStartMs": 524730,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "여러분은 어떻게 자기관리를 해요?"
+    } ]
+  }, {
+    "tStartMs": 528620,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "저는 화장을 다 했어요"
+    } ]
+  }, {
+    "tStartMs": 531700,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "눈썹도 그리고 볼터치도 조금 했어요"
+    } ]
+  }, {
+    "tStartMs": 537610,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "이제 마지막으로 제일 중요한 거"
+    } ]
+  }, {
+    "tStartMs": 541690,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "립스틱을 바를 거에요"
+    } ]
+  }, {
+    "tStartMs": 544090,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "사실 립스틱이 아니라"
+    } ]
+  }, {
+    "tStartMs": 546590,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "틴트, 틴트예요"
+    } ]
+  }, {
+    "tStartMs": 549220,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "이렇게 입술에 발라요"
+    } ]
+  }, {
+    "tStartMs": 554140,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "립스틱을 바르니까"
+    } ]
+  }, {
+    "tStartMs": 556030,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "얼굴이 더 화사해졌어요"
+    } ]
+  }, {
+    "tStartMs": 559030,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "저는 항상 립스틱을 고를 때"
+    } ]
+  }, {
+    "tStartMs": 562810,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "빨간색이나 주황색보다 보라색을 고르는 편이에요"
+    } ]
+  }, {
+    "tStartMs": 570170,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "여러분은 어때요?"
+    } ]
+  }, {
+    "tStartMs": 572030,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "이제 화장을 다 끝냈으니까"
+    } ]
+  }, {
+    "tStartMs": 575520,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "머리를 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 578060,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "근데 고민이에요"
+    } ]
+  }, {
+    "tStartMs": 580320,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "머리를 풀까요?"
+    } ]
+  }, {
+    "tStartMs": 583010,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "아니면 묶을까요?"
+    } ]
+  }, {
+    "tStartMs": 586660,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "여기 이렇게 머리끈이 있어서"
+    } ]
+  }, {
+    "tStartMs": 590180,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "머리를 묶을 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 594240,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "아니면 그냥... 이렇게"
+    } ]
+  }, {
+    "tStartMs": 598460,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "반묶음을 할까요?"
+    } ]
+  }, {
+    "tStartMs": 601150,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "저는 머리를 풀고 싶기도 하고"
+    } ]
+  }, {
+    "tStartMs": 604880,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "묶고 싶기도 해서"
+    } ]
+  }, {
+    "tStartMs": 607020,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "결국 반묶음을 했어요"
+    } ]
+  }, {
+    "tStartMs": 610500,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "머리에 양쪽에 핀을 꽂았어요"
+    } ]
+  }, {
+    "tStartMs": 615700,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "왼쪽에 하나 오른쪽에 하나"
+    } ]
+  }, {
+    "tStartMs": 619350,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "이렇게 양쪽에 핀을 꽂았어요"
+    } ]
+  }, {
+    "tStartMs": 622910,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "아 그리고 한국어에는 이렇게 표준어하고"
+    } ]
+  }, {
+    "tStartMs": 627770,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "조금 다르게 발음되는 경우가 꽤 있는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 633230,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "예를 들어서 '핀을 꽂았어요'가 표준어면"
+    } ]
+  }, {
+    "tStartMs": 638330,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "\"삔을 꽂았어요.\" 이렇게 말하는 사람들도 꽤 있어요"
+    } ]
+  }, {
+    "tStartMs": 643530,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "준비를 다 끝냈어요"
+    } ]
+  }, {
+    "tStartMs": 646240,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "그래서 겉옷을 입고"
+    } ]
+  }, {
+    "tStartMs": 648690,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "가방을 챙겨서 바로 나갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 653000,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "오늘 저하고 같이 준비하면서,"
+    } ]
+  }, {
+    "tStartMs": 656460,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "어떤 새로운 표현을 배웠어요?"
+    } ]
+  }, {
+    "tStartMs": 660660,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "여러분도 준비할 때"
+    } ]
+  }, {
+    "tStartMs": 662860,
+    "dDurationMs": 6210,
+    "segs": [ {
+      "utf8": "저처럼 여러분이 하는 행동을 한국어로 말해보세요"
+    } ]
+  }, {
+    "tStartMs": 669070,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "그러면 공부에 도움이 많이 될 거예요"
+    } ]
+  }, {
+    "tStartMs": 673670,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "우리는 다음 영상에서 또 만나요 안녕!"
+    } ]
+  } ]
+}

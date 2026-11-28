@@ -54,5 +54,14 @@ htmlcov/
 .venv/
 venv/
 
-# Local runtime data (downloaded audio, transcripts, databases)
-/data/
+# Local runtime data. The repository is public, so only videos whose
+# creators agreed are listed here. Downloaded audio and video always stay
+# on this computer.
+/data/*
+!/data/videos/
+/data/videos/*
+!/data/videos/bpr2ATvo2eo/
+/data/**/audio.*
+/data/**/video.*
+/data/**/*.part
+/data/**/*.ytdl
