@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useParams } from 'react-router-dom'
-import { getVideo, submitVideo } from '../lib/api'
+import { getVideo, pullVideo, submitVideo } from '../lib/api'
 import { hasProgress, isActive, stageLabel } from '../lib/stages'
 import type { ReadyVideo, Video } from '../types/video'
 
 const POLL_MS = 2000
+const NOTE_MS = 5000
 
 function isReady(video: Video): video is ReadyVideo {
   return (
@@ -12,6 +13,60 @@ function isReady(video: Video): video is ReadyVideo {
     !!video.segments &&
     !!video.vocabulary &&
     !!video.grammar
+  )
+}
+
+/** Take the analysis of this video from GitHub, made on another computer. */
+function PullButton({ id, onUpdated }: { id: string; onUpdated: () => void }) {
+  const [busy, setBusy] = useState(false)
+  const [note, setNote] = useState<{ text: string; failed: boolean }>()
+  const timer = useRef(0)
+
+  useEffect(() => () => clearTimeout(timer.current), [])
+
+  async function pull() {
+    setBusy(true)
+    let next
+    try {
+      const { updated } = await pullVideo(id)
+      if (updated) {
+        onUpdated()
+      }
+      next = {
+        text: updated ? '已更新為 GitHub 上的版本' : '已經是最新版本',
+        failed: false,
+      }
+    } catch (reason) {
+      next = { text: (reason as Error).message, failed: true }
+    }
+    setBusy(false)
+    setNote(next)
+    clearTimeout(timer.current)
+    timer.current = window.setTimeout(() => setNote(undefined), NOTE_MS)
+  }
+
+  return (
+    <span className="relative inline-flex shrink-0">
+      <button
+        type="button"
+        disabled={busy}
+        title="從 GitHub 取得這部影片最新的分析"
+        className="rounded-full border border-line px-3 py-1.5 text-sm text-muted transition-colors hover:border-accent hover:text-accent disabled:opacity-60"
+        onClick={() => void pull()}
+      >
+        {busy ? '更新中…' : '⟳ 從 GitHub 更新'}
+      </button>
+      {note && (
+        <span
+          role="status"
+          className={`absolute top-full right-0 z-20 mt-1 w-max max-w-64 rounded-lg px-2 py-1 text-xs shadow-lg ${
+            note.failed ? 'bg-red-600 text-white' : 'bg-ink text-paper'
+          }`}
+        >
+          {note.text}
+        </span>
+      )}
+    </span>
   )
 }
 
@@ -102,6 +157,12 @@ export default function VideoLayout() {
         >
           {video?.title}
         </h1>
+        {video && isReady(video) && (
+          <PullButton
+            id={video.id}
+            onUpdated={() => setAttempt((count) => count + 1)}
+          />
+        )}
         {video && isReady(video) && (
           <nav className="ml-auto flex gap-1 rounded-full border border-line bg-card p-1 sm:ml-0">
             <NavLink to="study" className={TAB_CLASS}>

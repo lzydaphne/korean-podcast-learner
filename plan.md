@@ -117,6 +117,11 @@ data/videos/<video id>/
   so the rest of the working tree is untouched) and pushes the current
   branch, on its own thread. `PODCAST_LEARNER_AUTO_PUSH=0` turns it off;
   tests pass a fake publisher.
+- `POST /api/videos/{id}/pull` (the 從 GitHub 更新 button) runs `git fetch`
+  and `git restore --source=@{upstream}` on the folder of that one video.
+  The branch does not move, so a later `git pull` still goes through. It
+  refuses when the folder has a local commit that is not pushed, and runs
+  on the publishing thread so that git never runs twice at once.
 
 ## Frontend
 

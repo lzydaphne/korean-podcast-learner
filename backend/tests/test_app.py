@@ -6,6 +6,7 @@ import pytest
 
 from podcast_learner import app as app_module
 from podcast_learner import config
+from podcast_learner import errors
 from podcast_learner import pipeline as pipeline_module
 from podcast_learner import store as store_module
 
@@ -14,12 +15,14 @@ import fakes
 URL = f"https://www.youtube.com/watch?v={fakes.VIDEO_ID}"
 
 
-def make_client(tmp_path, source=None, runner=None, publisher=None):
+def make_client(tmp_path, source=None, runner=None, publisher=None,
+                puller=None):
     pipeline = pipeline_module.Pipeline(
         store_module.Store(tmp_path), config.Settings(data_dir=tmp_path),
         source=source or fakes.FakeSource(),
         transcriber=fakes.fake_transcriber,
-        runner=runner or fakes.FakeRunner(), publisher=publisher)
+        runner=runner or fakes.FakeRunner(), publisher=publisher,
+        puller=puller or (lambda folder: False))
     return TestClient(app_module.create_app(pipeline))
 
 
@@ -359,6 +362,38 @@ def test_finished_and_deleted_videos_are_published(tmp_path):
         (folder, f"Add the analysis of {video['title']}"),
         (folder, f"Remove the analysis of {video['title']}"),
     ]
+
+
+def test_pull_updates_a_video_from_github(tmp_path):
+    pulled = []
+
+    def puller(folder):
+        pulled.append(folder)
+        return True
+
+    client = make_client(tmp_path, puller=puller)
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+
+    response = client.post(f"/api/videos/{fakes.VIDEO_ID}/pull")
+
+    assert response.json() == {"updated": True}
+    assert pulled == [tmp_path / "videos" / fakes.VIDEO_ID]
+    assert client.post("/api/videos/zzzzzzzzzzz/pull").status_code == 404
+
+
+def test_pull_reports_why_it_failed(tmp_path):
+    def puller(folder):
+        raise errors.PipelineError("無法連線到 GitHub，請確認網路後再試。")
+
+    client = make_client(tmp_path, puller=puller)
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+
+    response = client.post(f"/api/videos/{fakes.VIDEO_ID}/pull")
+
+    assert response.status_code == 400
+    assert response.json()["detail"] == "無法連線到 GitHub，請確認網路後再試。"
 
 
 def test_settings_turn_publishing_on_by_default(monkeypatch):

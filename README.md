@@ -146,6 +146,12 @@ repository is public and an analysis contains the subtitles of the video,
 so analyze only videos whose creators agreed. Downloaded audio and video
 are never committed.
 
+An analysis made on another computer reaches this one with the
+**⟳ 從 GitHub 更新** button at the top of a video. It fetches the branch and
+replaces only the folder of that video with its version on GitHub; your
+code and the other videos are left alone. It refuses to overwrite an
+analysis of this computer that is not pushed yet.
+
 ### Configuration
 
 The backend reads these environment variables:

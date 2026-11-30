@@ -2,6 +2,7 @@ import subprocess
 
 import pytest
 
+from podcast_learner import errors
 from podcast_learner import publish
 
 
@@ -97,5 +98,60 @@ def test_folder_outside_git_is_skipped(tmp_path):
     folder.mkdir(parents=True)
 
     assert not publish.publish(folder, "Add")
+
+
+@pytest.fixture
+def other(repo, tmp_path):
+    """A second clone that has pushed a newer analysis of ``abc``."""
+    work, remote = repo
+    publish.publish(video(work), "Add")
+    clone = tmp_path / "other"
+    git(tmp_path, "clone", "--quiet", str(remote), str(clone))
+    folder = clone / "data" / "videos" / "abc"
+    (folder / "content.json").write_text('{"new": true}\n')
+    (folder / "extra.json").write_text("{}\n")
+    (clone / "app.py").write_text("print('other code')\n")
+    git(clone, "add", "--all")
+    git(clone, "commit", "--quiet", "-m", "Newer")
+    git(clone, "push", "--quiet")
+    return work
+
+
+def test_pull_takes_only_the_video_from_the_remote(other):
+    folder = other / "data" / "videos" / "abc"
+    (folder / "video.mp4").write_text("ignored by git\n")
+    (other / ".gitignore").write_text("*.mp4\n")
+
+    assert publish.pull(folder)
+
+    assert (folder / "content.json").read_text() == '{"new": true}\n'
+    assert (folder / "extra.json").is_file()
+    assert (folder / "video.mp4").is_file()
+    assert (other / "app.py").read_text() == "print('hi')\n"
+    # Pulling again finds nothing, and a normal pull still goes through.
+    assert not publish.pull(folder)
+    git(other, "pull", "--quiet", "--ff-only")
+    assert (other / "app.py").read_text() == "print('other code')\n"
+
+
+def test_pull_keeps_an_analysis_that_is_not_pushed(other):
+    folder = other / "data" / "videos" / "abc"
+    git(other, "remote", "set-url", "origin", str(other.parent / "missing"))
+    (folder / "content.json").write_text('{"local": true}\n')
+    publish.publish(folder, "Local")
+    git(other, "remote", "set-url", "origin",
+        str(other.parent / "remote.git"))
+
+    with pytest.raises(errors.PipelineError, match="還沒推上"):
+        publish.pull(folder)
+    assert (folder / "content.json").read_text() == '{"local": true}\n'
+
+
+def test_pull_of_a_video_missing_on_the_remote(repo):
+    work, remote = repo
+    folder = video(work)
+
+    with pytest.raises(errors.PipelineError, match="GitHub 上沒有"):
+        publish.pull(folder)
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

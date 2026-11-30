@@ -75,6 +75,15 @@ def create_app(pipeline=None):
         except errors.PipelineError as exc:
             return _refusal(exc)
 
+    @router.post("/videos/{video_id}/pull")
+    def pull_video(video_id: str):
+        require_meta(video_id)
+        try:
+            updated = pipeline.pull(video_id)
+        except errors.PipelineError as exc:
+            return _refusal(exc)
+        return {"updated": updated}
+
     @router.get("/videos/{video_id}/file")
     def video_file(video_id: str):
         require_meta(video_id)

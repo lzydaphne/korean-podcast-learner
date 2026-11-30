@@ -63,6 +63,13 @@ export function downloadVideo(id: string): Promise<VideoMeta> {
   })
 }
 
+/** Replace the analysis with its version on GitHub. */
+export function pullVideo(id: string): Promise<{ updated: boolean }> {
+  return request(`/api/videos/${encodeURIComponent(id)}/pull`, {
+    method: 'POST',
+  })
+}
+
 export function videoFileUrl(id: string): string {
   return `/api/videos/${encodeURIComponent(id)}/file`
 }

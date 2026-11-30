@@ -31,11 +31,13 @@ class Pipeline:
     :param publisher: ``publisher(folder, message)`` for the data of a
         finished or deleted video. The default commits and pushes with git
         when ``settings.auto_push`` is on.
+    :param puller: ``puller(folder)`` that replaces the data of a video
+        with its version on GitHub and returns whether it changed.
     """
 
     def __init__(self, store, settings, source=youtube,
                  transcriber=transcribe.transcribe, runner=None,
-                 publisher=None):
+                 publisher=None, puller=publish_module.pull):
         self.store = store
         self._settings = settings
         self._source = source
@@ -51,6 +53,7 @@ class Pipeline:
         if publisher is None and settings.auto_push:
             publisher = publish_module.publish
         self._publisher = publisher
+        self._puller = puller
         # git must not run twice at once, nor hold up an analysis.
         self._publishing = concurrent.futures.ThreadPoolExecutor(
             max_workers=1)
@@ -73,6 +76,29 @@ class Pipeline:
             return None
         return self._publishing.submit(
             self._publisher, self.store.video_dir(video_id), message)
+
+    def pull(self, video_id):
+        """Take the analysis of a video from GitHub.
+
+        :returns: Whether it changed.
+        """
+        with self._lock:
+            if video_id in self._active:
+                raise errors.PipelineError("影片還在處理中，請等處理完再更新。")
+            self._active.add(video_id)
+        try:
+            # git must not run while a publish runs.
+            changed = self._publishing.submit(
+                self._puller, self.store.video_dir(video_id)).result()
+            # The downloaded video is this computer's; git does not keep it.
+            local = self.store.video_path(video_id).is_file()
+            meta = self.store.get_meta(video_id)
+            if meta is not None and meta.get("local_video") != local:
+                self.store.update_meta(video_id, local_video=local)
+            return changed
+        finally:
+            with self._lock:
+                self._active.discard(video_id)
 
     def delete(self, video_id):
         """Delete a video and publish its removal."""
