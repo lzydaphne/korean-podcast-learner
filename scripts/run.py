@@ -47,25 +47,36 @@ def stop(process):
         process.kill()
 
 
+def start_servers(python, app, backend_host, backend_port, host, npm):
+    """Start the backend and the frontend dev servers."""
+    backend = ROOT / "backend"
+    env = {**os.environ, "PYTHONPATH": str(backend)}
+    return [
+        start([python, "-m", "uvicorn", app, "--reload",
+               "--host", backend_host, "--port", backend_port],
+              cwd=backend, env=env),
+        start([npm, "run", "dev", "--", "--host", host,
+               "--strictPort"],
+              cwd=ROOT / "frontend"),
+    ]
+
+
+def wait(servers):
+    """Return when one of the servers exits."""
+    while all(server.poll() is None for server in servers):
+        time.sleep(1)
+
+
 def main(argv):
     python, app, backend_host, backend_port, host = argv
     # npm is npm.cmd on Windows, which only a full path starts.
     npm = shutil.which("npm")
     if npm is None:
         sys.exit("Error: npm not found. Install Node.js first.")
-    backend = ROOT / "backend"
-    env = {**os.environ, "PYTHONPATH": str(backend)}
-
-    servers = [
-        start([python, "-m", "uvicorn", app, "--reload",
-               "--host", backend_host, "--port", backend_port],
-              cwd=backend, env=env),
-        start([npm, "run", "dev", "--", "--host", host],
-              cwd=ROOT / "frontend"),
-    ]
+    servers = start_servers(
+        python, app, backend_host, backend_port, host, npm)
     try:
-        while all(server.poll() is None for server in servers):
-            time.sleep(1)
+        wait(servers)
     except KeyboardInterrupt:
         pass
     finally:

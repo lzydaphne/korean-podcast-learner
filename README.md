@@ -123,6 +123,27 @@ make pyinstall PYEXTRAS=dev,whisper
 
 The first transcription downloads the model (about 1.6 GB).
 
+### One-Click Start
+
+After the prerequisites are installed and the repository is cloned,
+double-click **`start.bat`** (Windows) or **`start.command`** (macOS) in the
+repository folder. It:
+
+1. pulls the latest version from GitHub (a failure is reported, and the app
+   starts anyway),
+2. creates `.venv/` the first time,
+3. installs the Python packages (with local Whisper) and the npm packages
+   when `backend/pyproject.toml` or `frontend/package-lock.json` changed,
+4. opens the browser at once when the app is already running, or stops what
+   a previous run left on ports 8000 and 5173,
+5. starts both servers and opens `http://localhost:5173/` when they are
+   ready.
+
+Close the window or press Ctrl-C to stop the app. For a shortcut, right-click
+`start.bat` and choose 傳送到 > 桌面 (建立捷徑) on Windows, or drag
+`start.command` to the Dock on macOS. The logic lives in `scripts/start.py`;
+set `PYEXTRAS=dev` to skip installing Whisper.
+
 ### Development
 
 Start both servers with one command (Ctrl-C stops both):
