@@ -1,0 +1,931 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2270,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4030,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "저는 지금 집에 있어요"
+    } ]
+  }, {
+    "tStartMs": 7070,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "부엌에 있어요"
+    } ]
+  }, {
+    "tStartMs": 9530,
+    "dDurationMs": 6070,
+    "segs": [ {
+      "utf8": "오늘은 여러분하고 저하고 같이 요리를 하면서"
+    } ]
+  }, {
+    "tStartMs": 15600,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "한국어의 유용한 표현을 배워 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 20240,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "지금 배가 너무 고파요"
+    } ]
+  }, {
+    "tStartMs": 23730,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "오늘 아침에 10시쯤에 아침을 먹고"
+    } ]
+  }, {
+    "tStartMs": 29090,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "하루 종일 아무것도 못 먹었어요"
+    } ]
+  }, {
+    "tStartMs": 33710,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "오늘 너무 바빠서"
+    } ]
+  }, {
+    "tStartMs": 35820,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "점심을 먹을 시간도 없었어요"
+    } ]
+  }, {
+    "tStartMs": 39860,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "지금 벌써 저녁 6시예요"
+    } ]
+  }, {
+    "tStartMs": 43500,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "그래서 빨리 요리를 해서"
+    } ]
+  }, {
+    "tStartMs": 46130,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "밥을 먹고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 48470,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "지금 재료는 다 준비했어요"
+    } ]
+  }, {
+    "tStartMs": 51910,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "오늘은 뭘 만들까 고민하다가 파스타하고"
+    } ]
+  }, {
+    "tStartMs": 57700,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "샐러드를 만들기로 결정했어요"
+    } ]
+  }, {
+    "tStartMs": 61340,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "저는 제가 요리를 잘한다고 생각하지만"
+    } ]
+  }, {
+    "tStartMs": 66440,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "사실 복잡한 요리는 자주 안 해요"
+    } ]
+  }, {
+    "tStartMs": 71050,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "간단하고 쉬운 요리만 해요"
+    } ]
+  }, {
+    "tStartMs": 74700,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "그래서 오늘도 아주 간단한 파스타하고"
+    } ]
+  }, {
+    "tStartMs": 79260,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "샐러드를 만들 거예요"
+    } ]
+  }, {
+    "tStartMs": 82990,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "재료를 이미 다 준비했으니까"
+    } ]
+  }, {
+    "tStartMs": 86890,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "바로 요리를 시작해 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 89450,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "먼저 샐러드를 만들 건데"
+    } ]
+  }, {
+    "tStartMs": 92270,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "야채를 볼에 담았어요"
+    } ]
+  }, {
+    "tStartMs": 95280,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "사실 야채는 이미 준비된 야채를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 101640,
+    "dDurationMs": 5770,
+    "segs": [ {
+      "utf8": "그냥 야채를 사서 썰어서 씻어도 되지만"
+    } ]
+  }, {
+    "tStartMs": 107410,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "요즘은 이렇게 미리 준비된 재료를 팔아서"
+    } ]
+  }, {
+    "tStartMs": 112540,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "더 편해요"
+    } ]
+  }, {
+    "tStartMs": 114050,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "저는 그래서 미리 준비된 재료를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 118270,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "그냥 야채만 먹으면"
+    } ]
+  }, {
+    "tStartMs": 120420,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "조금 심심하니까"
+    } ]
+  }, {
+    "tStartMs": 123930,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "다른 재료들을 추가해 볼게요"
+    } ]
+  }, {
+    "tStartMs": 126880,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "먼저 아보카도를 반으로 잘라요 이렇게"
+    } ]
+  }, {
+    "tStartMs": 137300,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "이렇게 아보카도 안에 씨가 있는데"
+    } ]
+  }, {
+    "tStartMs": 140720,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "씨를 빼요"
+    } ]
+  }, {
+    "tStartMs": 142190,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "아보카도가 잘 익었어요"
+    } ]
+  }, {
+    "tStartMs": 145290,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "조금 많이 익은 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 148510,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "근데 하나를 다 먹기에는 양이 많아서"
+    } ]
+  }, {
+    "tStartMs": 152720,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "저는 반만 쓸 거예요"
+    } ]
+  }, {
+    "tStartMs": 155880,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "반은 냉장고에 보관했다가"
+    } ]
+  }, {
+    "tStartMs": 159200,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "나중에 먹을 거예요"
+    } ]
+  }, {
+    "tStartMs": 161970,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "근데 아보카도는 오래 보관할 수 없어서"
+    } ]
+  }, {
+    "tStartMs": 166700,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "빨리 먹어야 돼요"
+    } ]
+  }, {
+    "tStartMs": 168710,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "저는 이 아보카도의 껍질을 깔 거예요"
+    } ]
+  }, {
+    "tStartMs": 173810,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "칼로 아보카도의 껍질을 까서 자를 거예요"
+    } ]
+  }, {
+    "tStartMs": 179920,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "이렇게 작게 잘라요"
+    } ]
+  }, {
+    "tStartMs": 185330,
+    "dDurationMs": 5630,
+    "segs": [ {
+      "utf8": "그리고 이 아보카도를 샐러드 볼에 넣어요"
+    } ]
+  }, {
+    "tStartMs": 190960,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "이제 모짜렐라 치즈를 자를 거예요"
+    } ]
+  }, {
+    "tStartMs": 194510,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "아까 아보카도를 자른 것처럼"
+    } ]
+  }, {
+    "tStartMs": 197550,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "똑같이 잘라요"
+    } ]
+  }, {
+    "tStartMs": 199640,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "이렇게 아까 아보카도를 자른 것보다"
+    } ]
+  }, {
+    "tStartMs": 204490,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "조금 큰 조각으로 잘라 볼게요"
+    } ]
+  }, {
+    "tStartMs": 208500,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "왜냐면 저는 이렇게 큰 조각으로 잘랐을 때"
+    } ]
+  }, {
+    "tStartMs": 213810,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "모짜렐라를 씹는 식감이 좋아요"
+    } ]
+  }, {
+    "tStartMs": 218800,
+    "dDurationMs": 6270,
+    "segs": [ {
+      "utf8": "그래서 이렇게 크게 잘라요"
+    } ]
+  }, {
+    "tStartMs": 225070,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "아 근데 여러분"
+    } ]
+  }, {
+    "tStartMs": 226190,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "제가 이 병아리 콩을 산 걸 깜빡하고"
+    } ]
+  }, {
+    "tStartMs": 231100,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "한 번도 안 썼어요"
+    } ]
+  }, {
+    "tStartMs": 233750,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "저는 오늘 이 병아리 콩을 샐러드에 넣어서"
+    } ]
+  }, {
+    "tStartMs": 238140,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "같이 먹을 거에요"
+    } ]
+  }, {
+    "tStartMs": 240780,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "단백질이 많아서 더 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 245100,
+    "dDurationMs": 6570,
+    "segs": [ {
+      "utf8": "이 통조림을... 따요"
+    } ]
+  }, {
+    "tStartMs": 251670,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "제가 손톱이 길지 않아서"
+    } ]
+  }, {
+    "tStartMs": 254680,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "따기 쉽지 않은데"
+    } ]
+  }, {
+    "tStartMs": 257700,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "이렇게 통조림을 조심해서 따야 돼요"
+    } ]
+  }, {
+    "tStartMs": 262570,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "아니면 손을 다칠 수도 있어요"
+    } ]
+  }, {
+    "tStartMs": 267060,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "짜잔~ 샐러드가 벌써 완성됐어요"
+    } ]
+  }, {
+    "tStartMs": 271560,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "야채하고 모짜렐라 치즈하고"
+    } ]
+  }, {
+    "tStartMs": 275560,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "아보카도 하고"
+    } ]
+  }, {
+    "tStartMs": 277130,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "병아리 콩이 들어가서"
+    } ]
+  }, {
+    "tStartMs": 279510,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "영양소도 많고"
+    } ]
+  }, {
+    "tStartMs": 281880,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "맛도 있는 샐러드 예요"
+    } ]
+  }, {
+    "tStartMs": 284150,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "소스는 간장 소스를 뿌려서 먹으려고 해요"
+    } ]
+  }, {
+    "tStartMs": 288700,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "제가 며칠 전에 만들어 둔 소스가 있어서"
+    } ]
+  }, {
+    "tStartMs": 293690,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "소스는 오늘 안 만들어도 될 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 297850,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "지금 영상을 찍으면서 요리를 하느라고"
+    } ]
+  }, {
+    "tStartMs": 302160,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "뭐부터 해야 될지 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 305680,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "조금 정신이 없는데"
+    } ]
+  }, {
+    "tStartMs": 308410,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "샐러드를 다 만들었으니까"
+    } ]
+  }, {
+    "tStartMs": 311420,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "이제 파스타를 만들게요"
+    } ]
+  }, {
+    "tStartMs": 314810,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "음.. 먼저 면을 삶아야겠어요"
+    } ]
+  }, {
+    "tStartMs": 320330,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "어.. 저는 커피포트가 있어서"
+    } ]
+  }, {
+    "tStartMs": 325030,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "물을 더 빨리 끓일 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 328540,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "그래서 커피포트에 물을 받아서"
+    } ]
+  }, {
+    "tStartMs": 332150,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "물을 끓일게요"
+    } ]
+  }, {
+    "tStartMs": 334540,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "지금 커피포트에 있는 물이 끓고 있어요"
+    } ]
+  }, {
+    "tStartMs": 339030,
+    "dDurationMs": 10720,
+    "segs": [ {
+      "utf8": "저는 가스레인지에 불을 켜고"
+    } ]
+  }, {
+    "tStartMs": 349750,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "이 냄비에 물을 부어요"
+    } ]
+  }, {
+    "tStartMs": 353720,
+    "dDurationMs": 9120,
+    "segs": [ {
+      "utf8": "물을 냄비에 이렇게 부어요"
+    } ]
+  }, {
+    "tStartMs": 362840,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "충분히 부어요"
+    } ]
+  }, {
+    "tStartMs": 364730,
+    "dDurationMs": 6930,
+    "segs": [ {
+      "utf8": "여기에 면을 삶을 거예요"
+    } ]
+  }, {
+    "tStartMs": 371660,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "이 정도면 충분할 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 374550,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "그리고 소금을 조금 뿌려요"
+    } ]
+  }, {
+    "tStartMs": 380150,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "근데 여러분은 면을 삶을 때"
+    } ]
+  }, {
+    "tStartMs": 383400,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "왜 소금을 넣는지 알아요?"
+    } ]
+  }, {
+    "tStartMs": 386280,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "사실 저는 몰라요"
+    } ]
+  }, {
+    "tStartMs": 388740,
+    "dDurationMs": 6070,
+    "segs": [ {
+      "utf8": "그냥 면을 삶을 때 소금을 넣어야 된다고만 들었어요"
+    } ]
+  }, {
+    "tStartMs": 394810,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "근데 왜 넣어야 되는지는"
+    } ]
+  }, {
+    "tStartMs": 397590,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "잘 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 399350,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "혹시 여러분이 알면"
+    } ]
+  }, {
+    "tStartMs": 401210,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "저한테 알려주세요"
+    } ]
+  }, {
+    "tStartMs": 403320,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "지금 파스타 면을 삶고 있어요"
+    } ]
+  }, {
+    "tStartMs": 406970,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "면을 삶는 동안"
+    } ]
+  }, {
+    "tStartMs": 408790,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "저는 이 소고기 패티를 구울 거에요"
+    } ]
+  }, {
+    "tStartMs": 413360,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "이걸 구워서 파스타에 넣어서"
+    } ]
+  }, {
+    "tStartMs": 416950,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "같이 먹으면 더 맛있을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 421160,
+    "dDurationMs": 9400,
+    "segs": [ {
+      "utf8": "먼저, 프라이팬에 식용유를 뿌려요"
+    } ]
+  }, {
+    "tStartMs": 430560,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "영상을 찍으면서"
+    } ]
+  }, {
+    "tStartMs": 432290,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "요리하는 게 쉽지 않아요"
+    } ]
+  }, {
+    "tStartMs": 435390,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "가스레인지에 식용유가 다 튀었어요"
+    } ]
+  }, {
+    "tStartMs": 440800,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "지금 소고기 패티를 굽고 있어요"
+    } ]
+  }, {
+    "tStartMs": 444510,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "이제 한번 뒤집을 거예요"
+    } ]
+  }, {
+    "tStartMs": 448090,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "이렇게 뒤집어요"
+    } ]
+  }, {
+    "tStartMs": 451620,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "반대쪽 면이 잘 익었어요"
+    } ]
+  }, {
+    "tStartMs": 456990,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "면을 몇 분 삶았는지 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 461270,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "저는 시간을 안 재고"
+    } ]
+  }, {
+    "tStartMs": 463840,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "눈대중으로 그냥 보고 있어요"
+    } ]
+  }, {
+    "tStartMs": 468950,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "근데 면이 잘 익은 것 같죠?"
+    } ]
+  }, {
+    "tStartMs": 473720,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "이제 면이 다 삶아져서"
+    } ]
+  }, {
+    "tStartMs": 476100,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "물을 버렸어요"
+    } ]
+  }, {
+    "tStartMs": 478400,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "그리고 소스를 만들어야 되는데,"
+    } ]
+  }, {
+    "tStartMs": 481640,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "저는 그냥 슈퍼마켓에서"
+    } ]
+  }, {
+    "tStartMs": 484240,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "이미 만들어진 소스를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 488030,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "이렇게 조금 매콤한 토마토 소스를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 493090,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "저는 보통 요리할 때는"
+    } ]
+  }, {
+    "tStartMs": 495620,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "저울을 안 쓰고"
+    } ]
+  }, {
+    "tStartMs": 497670,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "눈대중으로 넣어요"
+    } ]
+  }, {
+    "tStartMs": 499620,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "그냥 눈대중으로 대충 넣어요"
+    } ]
+  }, {
+    "tStartMs": 503620,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "파스타가 완성됐어요"
+    } ]
+  }, {
+    "tStartMs": 506120,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "나쁘지 않죠?"
+    } ]
+  }, {
+    "tStartMs": 507660,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "아주 훌륭하지는 않지만"
+    } ]
+  }, {
+    "tStartMs": 511670,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "맛있어 보여요"
+    } ]
+  }, {
+    "tStartMs": 513250,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "이제 완성된 파스타에"
+    } ]
+  }, {
+    "tStartMs": 515770,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "후추를 조금 뿌리면"
+    } ]
+  }, {
+    "tStartMs": 517740,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "진짜 끝이에요"
+    } ]
+  }, {
+    "tStartMs": 519240,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "이렇게 후추를 뿌려요"
+    } ]
+  }, {
+    "tStartMs": 524940,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "많이 뿌려요"
+    } ]
+  }, {
+    "tStartMs": 526150,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "드디어 요리를 완성했어요"
+    } ]
+  }, {
+    "tStartMs": 528930,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "저는 샐러드가 양이 많아서 접시에 덜었어요"
+    } ]
+  }, {
+    "tStartMs": 534820,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그리고 간장 소스를 뿌려서 섞었어요"
+    } ]
+  }, {
+    "tStartMs": 539120,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "설거지가 너무 많아요"
+    } ]
+  }, {
+    "tStartMs": 541700,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "저는 요리하는 건 좋아하지만"
+    } ]
+  }, {
+    "tStartMs": 545480,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "설거지를 정말 싫어해요"
+    } ]
+  }, {
+    "tStartMs": 548460,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "하지만 지금은 너무 배고파서"
+    } ]
+  }, {
+    "tStartMs": 552140,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "밥부터 먹고"
+    } ]
+  }, {
+    "tStartMs": 554000,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "설거지는 나중에 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 557520,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "여러분도 오늘 요리를 했어요?"
+    } ]
+  }, {
+    "tStartMs": 561100,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "요리할 때 한국어로 말하면서 요리해 보세요"
+    } ]
+  }, {
+    "tStartMs": 565980,
+    "dDurationMs": 5540,
+    "segs": [ {
+      "utf8": "여러분이 어떤 행동을 하는지 묘사해 보세요"
+    } ]
+  }, {
+    "tStartMs": 571520,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "그러면 공부에 도움이 많이 될 거예요"
+    } ]
+  }, {
+    "tStartMs": 576030,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "우리 다음 영상에서 또 만나요 안녕!"
+    } ]
+  } ]
+}
