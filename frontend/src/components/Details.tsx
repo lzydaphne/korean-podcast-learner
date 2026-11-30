@@ -192,7 +192,7 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
         <span className="self-center">
           <HaruButton
             label="收藏文法到 Haru"
-            card={(video) => grammarCard(entry, video)}
+            card={(video) => grammarCard(entry, video.url)}
           />
         </span>
       </div>

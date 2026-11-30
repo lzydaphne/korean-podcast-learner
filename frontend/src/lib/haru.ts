@@ -7,10 +7,7 @@ import type {
 } from '../types/video'
 
 /** What a card needs from its video: the link and the explanations. */
-export type CardVideo = Pick<
-  ReadyVideo,
-  'url' | 'segments' | 'vocabulary' | 'grammar'
->
+export type CardVideo = Pick<ReadyVideo, 'url' | 'vocabulary' | 'grammar'>
 
 /** A card for Haru, the user's flashcard extension. */
 export interface HaruCard {
@@ -19,8 +16,6 @@ export interface HaruCard {
   notes: string
   /** Haru's 收藏類型: 句子, 文法, or 單字. */
   kind: 'sentence' | 'grammar' | 'vocabulary'
-  /** Example sentences, each with its own play button in Haru. */
-  examples?: HaruExample[]
   /** The fields of a 單字 card. */
   vocabulary?: HaruVocabulary
   /** Where the card came from: the video, at the sentence. */
@@ -37,16 +32,6 @@ export interface HaruVocabulary {
   cloze: string
   answer: string
 }
-
-export interface HaruExample {
-  korean: string
-  chinese: string
-  /** The moment of the video that says it. */
-  source?: string
-}
-
-/** Haru keeps at most this many examples on a card. */
-export const MAX_EXAMPLES = 10
 
 export interface HaruResult {
   added: number
@@ -151,36 +136,20 @@ export function vocabCard(entry: VocabEntry, url: string): HaruCard {
   }
 }
 
-/**
- * A 文法 card. Its examples are the sentences of the video that use the
- * pattern, in order and linked to their moment, then the written examples.
- */
-export function grammarCard(entry: GrammarEntry, video: CardVideo): HaruCard {
-  const heard = entry.occurrences
-    .map(({ segment }) => video.segments.find((s) => s.id === segment))
-    .filter((segment): segment is Segment => !!segment)
-    .map((segment) => ({
-      korean: segment.ko,
-      chinese: segment.zh,
-      source: sourceAt(video.url, segment.start),
-    }))
-  const written = entry.examples.map((e) => ({ korean: e.ko, chinese: e.zh }))
-  const seen = new Set<string>()
-  const examples = [...heard, ...written]
-    .filter((e) => !seen.has(e.korean) && !!seen.add(e.korean))
-    .slice(0, MAX_EXAMPLES)
+export function grammarCard(entry: GrammarEntry, url: string): HaruCard {
+  const examples = entry.examples.map((e) => `${e.ko}\n${e.zh}`)
   const notes = [
     entry.level,
     entry.usage && `接續：${entry.usage}`,
     entry.explanation && `說明：${entry.explanation}`,
+    examples.length > 0 && `例句：\n${examples.join('\n')}`,
   ]
   return {
     korean: entry.pattern,
     chinese: entry.meaning,
     notes: notes.filter(Boolean).join('\n'),
     kind: 'grammar',
-    examples,
-    source: video.url,
+    source: url,
   }
 }
 

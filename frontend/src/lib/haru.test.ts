@@ -1,7 +1,6 @@
 import {
   exampleCard,
   grammarCard,
-  MAX_EXAMPLES,
   sentenceCard,
   sourceAt,
   vocabCard,
@@ -31,9 +30,7 @@ const PATTERN = {
   examples: [{ ko: '피곤해서 잤어요', zh: '因為累就睡了' }],
 }
 const UNUSED = { ...WORD, id: '날씨', word: '날씨', meaning: '天氣' }
-const VIDEO = {
-  url: URL, segments: [], vocabulary: [UNUSED, WORD], grammar: [PATTERN],
-}
+const VIDEO = { url: URL, vocabulary: [UNUSED, WORD], grammar: [PATTERN] }
 
 describe('cards', () => {
   it('saves a sentence with its translation and moment', () => {
@@ -92,38 +89,14 @@ describe('cards', () => {
     })
   })
 
-  it('saves a grammar pattern with the video sentences to play', () => {
-    const said = {
-      id: 7, start: 95.4, end: 98, ko: '바빠서 못 갔어요', zh: '因為忙沒能去',
-      tokens: [], grammar: ['g'],
-    }
-    const card = grammarCard(
-      {
-        ...PATTERN,
-        occurrences: [{ segment: 7, text: '바빠서' }, { segment: 99, text: '' }],
-        examples: [
-          { ko: '피곤해서 잤어요', zh: '因為累就睡了' },
-          { ko: '바빠서 못 갔어요', zh: '因為忙沒能去' },
-        ],
-      },
-      { ...VIDEO, segments: [said] },
-    )
+  it('saves a grammar pattern as a grammar card', () => {
+    const card = grammarCard({
+      id: 'g', pattern: '-아/어서', level: '2級', meaning: '因為',
+      explanation: '表示原因', usage: '動詞', occurrences: [],
+      examples: [{ ko: '피곤해서 잤어요', zh: '因為累就睡了' }],
+    }, URL)
     expect(card.kind).toBe('grammar')
     expect(card.notes).toContain('說明：表示原因')
-    expect(card.examples).toEqual([
-      { korean: '바빠서 못 갔어요', chinese: '因為忙沒能去', source: `${URL}&t=95s` },
-      { korean: '피곤해서 잤어요', chinese: '因為累就睡了' },
-    ])
-  })
-
-  it('keeps at most ten examples', () => {
-    const segments = Array.from({ length: 12 }, (_, id) => ({
-      id, start: id, end: id + 1, ko: `문장 ${id}`, zh: '', tokens: [],
-      grammar: ['g'],
-    }))
-    const occurrences = segments.map((s) => ({ segment: s.id, text: '' }))
-    const card = grammarCard({ ...PATTERN, occurrences }, { ...VIDEO, segments })
-    expect(card.examples).toHaveLength(MAX_EXAMPLES)
-    expect(card.examples?.[0].korean).toBe('문장 0')
+    expect(card.notes).toContain('피곤해서 잤어요\n因為累就睡了')
   })
 })

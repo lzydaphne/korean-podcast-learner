@@ -42,15 +42,13 @@ You can then learn in two ways:
   **⏯ 每句暫停** (or the P key) pauses at the end of every sentence; press
   play for the next one. The setting is remembered.
 
-If the Haru Chrome extension (1.21.0 or later) is on, a **＋ Haru** button
+If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button
 appears next to every sentence of the video, word, grammar pattern, and
 example sentence. It saves that item as a Haru flashcard with the
 explanation that the app already has, as the matching Haru type: a 單字
 card with the part of speech, usage, example, and a cloze of the example
 when the word appears in it unchanged; a 文法 card with how the pattern
-connects and what it means, and up to ten example sentences, first the
-sentences of the video that use it, each with a play button and a link to
-its moment; a 句子 card with the explanations of its words
+connects and what it means; a 句子 card with the explanations of its words
 and patterns, and a link to its moment in the video. The extension talks to the page through
 `window.postMessage` and accepts a save only from a click. Without the
 extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
