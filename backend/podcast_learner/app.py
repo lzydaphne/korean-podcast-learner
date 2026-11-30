@@ -58,6 +58,13 @@ def create_app(pipeline=None):
         except errors.PipelineError as exc:
             return _refusal(exc)
 
+    @router.post("/sync")
+    def sync_videos():
+        try:
+            return pipeline.sync()
+        except errors.PipelineError as exc:
+            return _refusal(exc)
+
     @router.get("/videos/{video_id}")
     def get_video(video_id: str):
         meta = require_meta(video_id)

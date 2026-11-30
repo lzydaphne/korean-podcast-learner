@@ -118,6 +118,26 @@ test('the library opens a video in study mode', async ({ page }) => {
   await expect(page.getByText('用眼睛看的最基本說法。')).toBeVisible()
 })
 
+test('the sync button exchanges videos and reports what came', async ({
+  page,
+}) => {
+  let synced = 0
+  await page.route('**/api/sync', (route) => {
+    synced += 1
+    return route.fulfill({
+      json: { pulled: 1, pushed: 0, added: 1, removed: 0 },
+    })
+  })
+  await page.goto('/')
+
+  await page.getByRole('button', { name: '⇅ 同步' }).click()
+
+  await expect(page.getByRole('status')).toHaveText(
+    '同步完成：新增 1 部影片。',
+  )
+  expect(synced).toBe(1)
+})
+
 test('study mode filters vocabulary and lists grammar', async ({ page }) => {
   await page.goto('/v/abcdefghijk/study')
 
@@ -332,11 +352,11 @@ test('a downloaded video plays from the local file', async ({ page }) => {
     await player.evaluate((v: HTMLVideoElement) => v.currentTime),
   ).toBeGreaterThanOrEqual(3)
 
-  await page.getByRole('button', { name: '暫停' }).click()
+  await page.getByRole('button', { name: '⏸ 暫停' }).click()
   await expect(page.getByRole('button', { name: '▶ 播放' })).toBeVisible()
   expect(await player.evaluate((v: HTMLVideoElement) => v.paused)).toBe(true)
   await page.getByRole('button', { name: '▶ 播放' }).click()
-  await expect(page.getByRole('button', { name: '暫停' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '⏸ 暫停' })).toBeVisible()
 })
 
 const BLOCKED_YOUTUBE_API = `

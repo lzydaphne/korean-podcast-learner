@@ -10,7 +10,8 @@ Paste the link of a Korean YouTube video. The backend then:
 
 1. Gets the Korean transcript. It uses the uploaded Korean subtitles when
    the video has them. Otherwise it downloads the audio and transcribes it on
-   your Mac with Whisper (MLX). Claude then corrects the clear recognition
+   your computer with Whisper (MLX on a Mac with Apple Silicon,
+   faster-whisper on Windows). Claude then corrects the clear recognition
    errors of the Whisper transcript.
 2. Translates every line to Traditional Chinese with Claude Code
    (`claude -p`).
@@ -20,7 +21,7 @@ Paste the link of a Korean YouTube video. The backend then:
 
 Some videos cannot be played on other sites, because the owner turned
 embedding off. The app tells you so when you paste the link, before it does
-any work, and offers a button to download the video to your Mac. It then
+any work, and offers a button to download the video to your computer. It then
 plays the local file with the same subtitles. The watch page offers the same
 button when the YouTube player reports an error. A downloaded file stays in
 `data/videos/<id>/video.mp4` until you delete the video in the app. Download
@@ -58,7 +59,8 @@ See `plan.md` for the design.
 ## Tech Stack
 
 - **Backend:** Python 3.12+, FastAPI, uvicorn, pytest, flake8
-- **Transcript:** yt-dlp (subtitles and audio), mlx-whisper (speech-to-text)
+- **Transcript:** yt-dlp (subtitles and audio), mlx-whisper on Apple
+  Silicon or faster-whisper elsewhere (speech-to-text)
 - **Korean analysis:** kiwipiepy (morphemes and dictionary forms), Claude Code
   (translation, vocabulary, grammar)
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, React Router v7
@@ -68,31 +70,51 @@ See `plan.md` for the design.
 
 ### Prerequisites
 
+The app runs on macOS and on Windows.
+
 - Python 3.12 or later
 - Node.js 22 or later, with npm
 - GNU Make
+- Git
 - [Claude Code](https://claude.com/claude-code), logged in, with `claude` on
   your `PATH`
-- `ffmpeg` (`brew install ffmpeg`), for videos without Korean subtitles
-  and for downloading a video
-- For videos without Korean subtitles: a Mac with Apple Silicon
+- `ffmpeg`, for videos without Korean subtitles and for downloading a video
+
+On a Mac:
+
+```bash
+brew install python@3.13 node ffmpeg
+```
+
+On Windows, in PowerShell (then open a new **Git Bash** window, and run
+every command below there):
+
+```powershell
+winget install Python.Python.3.13 OpenJS.NodeJS.LTS Git.Git Gyan.FFmpeg ezwinports.make
+```
+
+On Windows, Whisper runs on an NVIDIA GPU when the CUDA libraries are
+installed and on the CPU otherwise. The CPU works but is slow for a long
+episode, so prefer videos that have Korean subtitles.
 
 ### Installation
 
 ```bash
-git clone https://github.com/tigercosmos/japanese-podcast-learner.git
+git clone -b korean https://github.com/lzydaphne/japanese-podcast-learner.git
 cd japanese-podcast-learner
+python3 -m venv .venv   # On Windows: python -m venv .venv
 make install
 ```
 
 `make install` runs `pip install -e "backend[dev]"` for the backend and
 `npm install` in `frontend/`. Use `make pyinstall` or `make npminstall` to
 install only one half. The Makefile uses the Python in `.venv/` when that
-directory exists (`python3 -m venv .venv`). Otherwise it uses `python3`, so
-activate the environment you want first.
+directory exists (`.venv/bin/python`, or `.venv/Scripts/python.exe` on
+Windows). Otherwise it uses `python3` (`python` on Windows).
 
 To transcribe videos that have no Korean subtitles, also install the local
-Whisper model runner:
+Whisper model runner (mlx-whisper on Apple Silicon, faster-whisper
+elsewhere):
 
 ```bash
 make pyinstall PYEXTRAS=dev,whisper
@@ -146,11 +168,27 @@ repository is public and an analysis contains the subtitles of the video,
 so analyze only videos whose creators agreed. Downloaded audio and video
 are never committed.
 
-An analysis made on another computer reaches this one with the
-**⟳ 從 GitHub 更新** button at the top of a video. It fetches the branch and
-replaces only the folder of that video with its version on GitHub; your
-code and the other videos are left alone. It refuses to overwrite an
-analysis of this computer that is not pushed yet.
+### Using Two Computers
+
+Clone the repository on both computers, for example a Mac and a Windows
+PC, on the same branch. The **⇅ 同步** button on the home page then:
+
+1. commits the finished videos and the deleted ones of this computer (a
+   video still being analyzed stays out),
+2. pulls the videos of the other computer with a rebase, keeping any
+   uncommitted changes of yours,
+3. pushes.
+
+Press it on the computer that analyzed a video, then on the other one.
+Downloaded video files stay on the computer that downloaded them. A
+pull that brings code changes restarts the backend (it runs with
+`--reload`), so the page may report a lost connection once; reload it. If
+both computers changed the same file, the sync stops, leaves the
+repository as it was, and asks you to run `git pull` yourself.
+
+To take the version on GitHub of one video only, without touching the
+rest, use the **⟳ 從 GitHub 更新** button at the top of that video. It
+refuses to overwrite an analysis of this computer that is not pushed yet.
 
 ### Configuration
 
@@ -165,7 +203,7 @@ The backend reads these environment variables:
 | `PODCAST_LEARNER_CLAUDE_WORKERS` | `4` | Parallel `claude -p` calls |
 | `PODCAST_LEARNER_CLAUDE_TIMEOUT` | `900` | Seconds for one call |
 | `PODCAST_LEARNER_CLAUDE_KEEP_API_KEY` | unset | Set to `1` to pass `ANTHROPIC_API_KEY` to Claude Code |
-| `PODCAST_LEARNER_WHISPER_MODEL` | `mlx-community/whisper-large-v3-turbo` | MLX Whisper model |
+| `PODCAST_LEARNER_WHISPER_MODEL` | `mlx-community/whisper-large-v3-turbo` on Apple Silicon, else `large-v3-turbo` | Whisper model (MLX or faster-whisper) |
 | `PODCAST_LEARNER_AUTO_PUSH` | `1` | Set to `0` to stop committing and pushing videos |
 
 By default the backend removes `ANTHROPIC_API_KEY` from the environment of

@@ -33,7 +33,8 @@ installation.
 - `make install` -- both halves (`make pyinstall` + `make npminstall`).
 - `make pyinstall` -- `pip install -e "backend[dev]"`. Add the local Whisper
   runner with `make pyinstall PYEXTRAS=dev,whisper`.
-- The Makefile uses `.venv/bin/python` when `.venv/` exists, else `python3`.
+- The Makefile uses the Python in `.venv/` when it exists (`bin/python`, or
+  `Scripts/python.exe` on Windows), else `python3` (`python` on Windows).
 - `make npminstall` -- `npm install` in `frontend/`.
 
 **Run**
@@ -79,7 +80,8 @@ frontend/
 
 - HTTP routes are mounted under `/api` (`app.py`).
 - `pipeline.py` runs one video at a time on a background thread:
-  `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper)
+  `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper
+  on Apple Silicon, faster-whisper elsewhere)
   -> `analysis.py` (chunks, one `claude.py` call per chunk) -> `store.py`
   (JSON files under `data/`).
 - `korean.py` (kiwipiepy) decides which words get a vocabulary entry. The
@@ -88,6 +90,11 @@ frontend/
 - The pipeline takes its YouTube source, transcriber, and Claude runner as
   arguments. Tests pass fakes (`backend/tests/fakes.py`); they never call
   the network, Whisper, or Claude.
+- `publish.py` commits and pushes each finished video, and `sync` behind
+  `POST /api/sync` also pulls, so a Mac and a Windows PC share videos.
+- The app runs on macOS and Windows. Every subprocess talks UTF-8
+  explicitly: the locale of a Chinese Windows is cp950, which has no
+  Hangul.
 - Text shown to the user (errors, prompts, UI) is Traditional Chinese.
 - In development the two servers run separately (`make serve` and
   `make dev`); Vite proxies `/api` to `BACKEND_URL`

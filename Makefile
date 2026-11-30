@@ -5,9 +5,15 @@ ROOT := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
 BACKEND := $(ROOT)/backend
 FRONTEND := $(ROOT)/frontend
 
-# Use the virtual environment in .venv/ when there is one.
-PYTHON ?= $(if $(wildcard $(ROOT)/.venv/bin/python),\
-	$(ROOT)/.venv/bin/python,python3)
+# Use the virtual environment in .venv/ when there is one. Windows keeps
+# its Python in Scripts/ and has no python3 command.
+ifeq ($(OS),Windows_NT)
+SYSTEM_PYTHON := python
+else
+SYSTEM_PYTHON := python3
+endif
+PYTHON ?= $(firstword $(wildcard $(ROOT)/.venv/bin/python \
+	$(ROOT)/.venv/Scripts/python.exe) $(SYSTEM_PYTHON))
 # Extras of the backend package to install. Add "whisper" on Apple Silicon
 # for local speech-to-text: make pyinstall PYEXTRAS=dev,whisper
 PYEXTRAS ?= dev

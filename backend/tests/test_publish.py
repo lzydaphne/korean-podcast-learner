@@ -154,4 +154,115 @@ def test_pull_of_a_video_missing_on_the_remote(repo):
     with pytest.raises(errors.PipelineError, match="GitHub 上沒有"):
         publish.pull(folder)
 
+
+@pytest.fixture
+def second(repo):
+    """A second computer: another clone of the same remote."""
+    work, remote = repo
+    clone = work.parent / "second"
+    git(work.parent, "clone", "--quiet", str(remote), str(clone))
+    return clone
+
+
+def videos(work):
+    return work / "data" / "videos"
+
+
+def test_sync_brings_a_video_to_the_other_computer(repo, second):
+    work, remote = repo
+    video(work, "mac")
+
+    assert publish.sync(videos(work), ["mac"]) == {"pulled": 0, "pushed": 1}
+    assert publish.sync(videos(second), []) == {"pulled": 1, "pushed": 0}
+
+    assert (videos(second) / "mac" / "content.json").is_file()
+
+
+def test_sync_merges_the_videos_of_both_computers(repo, second):
+    work, remote = repo
+    video(work, "mac")
+    video(second, "win")
+    publish.sync(videos(work), ["mac"])
+
+    assert publish.sync(videos(second), ["win"]) == {
+        "pulled": 1, "pushed": 1}
+    publish.sync(videos(work), [])
+
+    for clone in (work, second):
+        assert sorted(p.name for p in videos(clone).iterdir()) == [
+            "mac", "win"]
+    # A rebase, not a merge: the history stays one line.
+    assert git(remote, "rev-list", "--merges", "--count", "HEAD") == "0"
+
+
+def test_sync_leaves_out_a_video_that_is_not_ready(repo):
+    work, remote = repo
+    video(work, "ready")
+    video(work, "busy")
+
+    publish.sync(videos(work), ["ready"])
+
+    assert git(remote, "ls-tree", "-r", "--name-only", "HEAD").split() == [
+        "app.py", "data/videos/ready/content.json"]
+
+
+def test_sync_pushes_a_deletion(repo, second):
+    work, remote = repo
+    folder = video(work, "mac")
+    publish.sync(videos(work), ["mac"])
+    publish.sync(videos(second), [])
+    (folder / "content.json").unlink()
+    folder.rmdir()
+
+    publish.sync(videos(work), [])
+    publish.sync(videos(second), [])
+
+    assert not (videos(second) / "mac").exists()
+
+
+def test_sync_keeps_the_uncommitted_work_of_the_user(repo, second):
+    work, remote = repo
+    video(second, "win")
+    publish.sync(videos(second), ["win"])
+    (work / "app.py").write_text("print('editing')\n")
+
+    publish.sync(videos(work), [])
+
+    assert (work / "app.py").read_text() == "print('editing')\n"
+    assert (videos(work) / "win" / "content.json").is_file()
+
+
+def test_sync_reports_a_conflict_and_leaves_the_repository_usable(
+        repo, second):
+    work, remote = repo
+    for clone, text in ((work, "mac"), (second, "win")):
+        folder = video(clone, "same")
+        (folder / "content.json").write_text(text)
+    publish.sync(videos(work), ["same"])
+
+    with pytest.raises(errors.PipelineError, match="無法自動合併"):
+        publish.sync(videos(second), ["same"])
+
+    assert git(second, "status", "--porcelain") == ""
+    assert (videos(second) / "same" / "content.json").read_text() == "win"
+
+
+def test_sync_after_pulling_one_video(other):
+    folder = other / "data" / "videos" / "abc"
+    publish.pull(folder)
+
+    assert publish.sync(other / "data" / "videos", ["abc"])["pushed"] == 0
+
+    assert (folder / "content.json").read_text() == '{"new": true}\n'
+    assert (other / "app.py").read_text() == "print('other code')\n"
+    assert git(other, "status", "--porcelain") == ""
+
+
+def test_sync_needs_an_upstream_branch(repo):
+    work, remote = repo
+    git(work, "switch", "--quiet", "--create", "local-only")
+
+    with pytest.raises(errors.PipelineError, match="沒有對應的 GitHub 分支"):
+        publish.sync(videos(work), [])
+
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

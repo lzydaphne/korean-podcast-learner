@@ -16,13 +16,15 @@ URL = f"https://www.youtube.com/watch?v={fakes.VIDEO_ID}"
 
 
 def make_client(tmp_path, source=None, runner=None, publisher=None,
-                puller=None):
+                puller=None, syncer=None):
     pipeline = pipeline_module.Pipeline(
         store_module.Store(tmp_path), config.Settings(data_dir=tmp_path),
         source=source or fakes.FakeSource(),
         transcriber=fakes.fake_transcriber,
         runner=runner or fakes.FakeRunner(), publisher=publisher,
-        puller=puller or (lambda folder: False))
+        puller=puller or (lambda folder: False),
+        syncer=syncer or (lambda videos_dir, ready: {
+            "pulled": 0, "pushed": 0}))
     return TestClient(app_module.create_app(pipeline))
 
 
@@ -438,5 +440,44 @@ def test_recover_fails_a_download_left_by_a_dead_process(tmp_path):
     assert meta["status"] == "ready"
     assert meta["video_download"] == "failed"
     assert meta["video_error"]
+
+
+def test_sync_sends_the_ready_videos_and_counts_the_new_ones(tmp_path):
+    calls = []
+
+    def syncer(videos_dir, ready):
+        calls.append((videos_dir, ready))
+        # What a pull from the other computer leaves behind.
+        other = videos_dir / "zzzzzzzzzzz"
+        other.mkdir()
+        (other / "meta.json").write_text(
+            '{"id": "zzzzzzzzzzz", "status": "ready", "local_video": true}',
+            encoding="utf-8")
+        return {"pulled": 1, "pushed": 1}
+
+    client = make_client(tmp_path, syncer=syncer)
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+
+    response = client.post("/api/sync")
+
+    assert response.json() == {
+        "pulled": 1, "pushed": 1, "added": 1, "removed": 0}
+    assert calls == [(tmp_path / "videos", [fakes.VIDEO_ID])]
+    # The other computer had the video file; this one does not.
+    pulled = client.get("/api/videos/zzzzzzzzzzz").json()
+    assert pulled["local_video"] is False
+
+
+def test_sync_failure_is_reported(tmp_path):
+    def syncer(videos_dir, ready):
+        raise errors.PipelineError("同步失敗：測試")
+
+    client = make_client(tmp_path, syncer=syncer)
+
+    response = client.post("/api/sync")
+
+    assert response.status_code == 400
+    assert response.json()["detail"] == "同步失敗：測試"
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

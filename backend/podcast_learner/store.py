@@ -15,6 +15,9 @@ class Store:
         self._root = pathlib.Path(data_dir) / "videos"
         self._lock = threading.Lock()
 
+    def videos_dir(self):
+        return self._root
+
     def video_dir(self, video_id):
         # The id becomes a path component, so it must not be free text.
         if not VIDEO_ID_RE.fullmatch(video_id):
@@ -36,14 +39,23 @@ class Store:
             return []
         metas = []
         for path in self._root.iterdir():
-            meta = _read(path / "meta.json")
+            meta = self._local(_read(path / "meta.json"))
             if meta is not None:
                 metas.append(meta)
         metas.sort(key=lambda m: m.get("created_at", 0), reverse=True)
         return metas
 
     def get_meta(self, video_id):
-        return _read(self.video_dir(video_id) / "meta.json")
+        return self._local(_read(self.video_dir(video_id) / "meta.json"))
+
+    def _local(self, meta):
+        """Describe the video file of this computer, not the one in git.
+
+        The metadata travels between computers, the video file does not.
+        """
+        if meta is not None and VIDEO_ID_RE.fullmatch(meta.get("id", "")):
+            meta["local_video"] = self.video_path(meta["id"]).is_file()
+        return meta
 
     def save_meta(self, meta):
         with self._lock:

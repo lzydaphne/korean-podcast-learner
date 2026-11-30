@@ -15,7 +15,7 @@ in context, and study the vocabulary and grammar of the episode.
 Browser (React SPA)  --/api-->  Python backend (FastAPI)  -->  data/ (JSON)
      frontend/                      backend/podcast_learner/
                                        |-- yt-dlp        (subtitles, audio)
-                                       |-- mlx-whisper   (speech-to-text)
+                                       |-- Whisper       (mlx-whisper or faster-whisper)
                                        |-- kiwipiepy     (Korean tokens)
                                        `-- claude -p     (translate, explain)
 ```
@@ -59,7 +59,8 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
 2. **Transcript.**
    - The video has uploaded Korean subtitles: download that track.
    - Otherwise: download the audio and transcribe it locally with
-     mlx-whisper (`whisper-large-v3-turbo` by default). The audio file is
+     `whisper-large-v3-turbo`: mlx-whisper on Apple Silicon, faster-whisper
+     on Windows, Linux, and Intel Macs (CUDA when it works, else the CPU). The audio file is
      deleted afterwards.
    - YouTube auto-generated captions are not used. They have no punctuation
      and no sentence boundaries, so Whisper gives better lines to study.
@@ -122,6 +123,12 @@ data/videos/<video id>/
   The branch does not move, so a later `git pull` still goes through. It
   refuses when the folder has a local commit that is not pushed, and runs
   on the publishing thread so that git never runs twice at once.
+- `POST /api/sync` (the 同步 button) runs `publish.sync` on the same
+  thread: commit the ready videos and all deletions, `git fetch`, rebase
+  onto the upstream with `--autostash`, push. A failed rebase is aborted.
+  `local_video` is computed from the file on disk when the metadata is
+  read, because the metadata travels between computers and the video file
+  does not.
 
 ## Frontend
 

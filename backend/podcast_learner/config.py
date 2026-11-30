@@ -4,6 +4,8 @@ import dataclasses
 import os
 import pathlib
 
+from podcast_learner import transcribe
+
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
@@ -18,7 +20,8 @@ class Settings:
     # The CLI prefers ANTHROPIC_API_KEY over its own login. Dropping the key
     # makes the subprocess use the Claude Code subscription instead.
     claude_keep_api_key: bool = False
-    whisper_model: str = "mlx-community/whisper-large-v3-turbo"
+    whisper_model: str = dataclasses.field(
+        default_factory=transcribe.default_model)
     # Commit and push the data of each finished or deleted video.
     auto_push: bool = False
 
@@ -37,8 +40,7 @@ def load():
         claude_keep_api_key=env.get(
             "PODCAST_LEARNER_CLAUDE_KEEP_API_KEY", "") == "1",
         whisper_model=env.get(
-            "PODCAST_LEARNER_WHISPER_MODEL",
-            "mlx-community/whisper-large-v3-turbo"),
+            "PODCAST_LEARNER_WHISPER_MODEL", transcribe.default_model()),
         auto_push=env.get("PODCAST_LEARNER_AUTO_PUSH", "1") == "1",
     )
 

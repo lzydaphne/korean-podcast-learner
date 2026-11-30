@@ -1,8 +1,9 @@
-"""Commit and push the data of one video with git, or take it from git.
+"""Commit and push the data of videos with git, or take it from git.
 
 The analyses of videos are kept in the repository, so a finished video
 reaches GitHub without a manual commit. Only the folder of that video is
-committed; the rest of the working tree is left as it is.
+committed; the rest of the working tree is left as it is. ``sync`` also
+pulls, so the videos analyzed on another computer show up here.
 """
 
 import logging
@@ -15,9 +16,10 @@ _TIMEOUT = 120
 
 
 def _git(cwd, *args):
+    # Titles are Korean, and the locale of a Chinese Windows is cp950.
     return subprocess.run(
-        ["git", *args], cwd=cwd, capture_output=True, text=True,
-        timeout=_TIMEOUT, check=False)
+        ["git", *args], cwd=cwd, capture_output=True, encoding="utf-8",
+        errors="replace", timeout=_TIMEOUT, check=False)
 
 
 def publish(folder, message):
@@ -124,5 +126,76 @@ def _pull(folder):
                "--worktree", "--", "."),
           "更新影片資料失敗。")
     return True
+
+
+def sync(videos_dir, ready_ids):
+    """Commit the finished videos, pull, and push.
+
+    The folders of ``ready_ids`` are committed with every deletion under
+    ``videos_dir``; a video still being analyzed stays out. The commits of
+    the other computer are pulled with a rebase, so the history stays a
+    line.
+
+    :raises errors.PipelineError: with a message for the UI.
+    :returns: ``{"pulled": n, "pushed": n}``, counts of commits.
+    """
+    try:
+        return _sync(videos_dir, ready_ids)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise errors.PipelineError(f"同步失敗：{exc}") from exc
+
+
+def _sync(videos_dir, ready_ids):
+    cwd = videos_dir
+    while not cwd.is_dir():
+        cwd = cwd.parent
+    if _git(cwd, "rev-parse", "--show-toplevel").returncode != 0:
+        raise errors.PipelineError("資料夾不在 git repository 裡，無法同步。")
+    if _git(cwd, "rev-parse", "--verify", "--quiet",
+            "@{upstream}").returncode != 0:
+        raise errors.PipelineError(
+            "目前的分支沒有對應的 GitHub 分支。請先執行一次 "
+            "git push --set-upstream origin <分支名稱>。")
+
+    paths = [str(videos_dir / video_id) for video_id in ready_ids]
+    if paths:
+        _check(_git(cwd, "add", "--all", "--", *paths), "git add")
+    if videos_dir.is_dir():
+        # Deletions and changes of videos that are already in git.
+        _check(_git(cwd, "add", "--update", "--", str(videos_dir)),
+               "git add")
+    staged = _git(cwd, "diff", "--cached", "--quiet", "--", str(videos_dir))
+    if staged.returncode != 0:
+        _check(_git(cwd, "commit", "--quiet", "--only", "-m", "Sync videos",
+                    "--", str(videos_dir)), "git commit")
+
+    _check(_git(cwd, "fetch", "--quiet"), "git fetch")
+    pulled = _count(cwd, "HEAD..@{upstream}")
+    if pulled:
+        rebase = _git(cwd, "rebase", "--quiet", "--autostash", "@{upstream}")
+        if rebase.returncode != 0:
+            _git(cwd, "rebase", "--abort")
+            raise errors.PipelineError(
+                "同步失敗：這台電腦和 GitHub 上改了同一個檔案，無法自動合併。"
+                f"請在終端機用 git pull 處理。\n{_tail(rebase)}")
+    pushed = _count(cwd, "@{upstream}..HEAD")
+    if pushed:
+        _check(_git(cwd, "push", "--quiet"), "git push")
+    return {"pulled": pulled, "pushed": pushed}
+
+
+def _count(cwd, revisions):
+    result = _git(cwd, "rev-list", "--count", revisions)
+    _check(result, "git rev-list")
+    return int(result.stdout.strip())
+
+
+def _check(result, what):
+    if result.returncode != 0:
+        raise errors.PipelineError(f"同步失敗（{what}）：{_tail(result)}")
+
+
+def _tail(result):
+    return (result.stderr or result.stdout).strip()[-300:]
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

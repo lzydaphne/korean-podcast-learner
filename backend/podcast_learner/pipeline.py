@@ -33,11 +33,14 @@ class Pipeline:
         when ``settings.auto_push`` is on.
     :param puller: ``puller(folder)`` that replaces the data of a video
         with its version on GitHub and returns whether it changed.
+    :param syncer: ``syncer(videos_dir, ready_ids)`` behind the sync
+        button. The default commits, pulls, and pushes with git.
     """
 
     def __init__(self, store, settings, source=youtube,
                  transcriber=transcribe.transcribe, runner=None,
-                 publisher=None, puller=publish_module.pull):
+                 publisher=None, puller=publish_module.pull,
+                 syncer=publish_module.sync):
         self.store = store
         self._settings = settings
         self._source = source
@@ -54,6 +57,7 @@ class Pipeline:
             publisher = publish_module.publish
         self._publisher = publisher
         self._puller = puller
+        self._syncer = syncer
         # git must not run twice at once, nor hold up an analysis.
         self._publishing = concurrent.futures.ThreadPoolExecutor(
             max_workers=1)
@@ -99,6 +103,25 @@ class Pipeline:
         finally:
             with self._lock:
                 self._active.discard(video_id)
+
+    def sync(self):
+        """Exchange the finished videos with the other computers.
+
+        :raises errors.PipelineError: when git fails.
+        :returns: How many videos came and went, and the commit counts.
+        """
+        metas = self.store.list_meta()
+        before = {meta["id"] for meta in metas}
+        ready = sorted(
+            meta["id"] for meta in metas if meta["status"] == "ready")
+        counts = self._publishing.submit(
+            self._syncer, self.store.videos_dir(), ready).result()
+        after = {meta["id"] for meta in self.store.list_meta()}
+        return {
+            **counts,
+            "added": len(after - before),
+            "removed": len(before - after),
+        }
 
     def delete(self, video_id):
         """Delete a video and publish its removal."""

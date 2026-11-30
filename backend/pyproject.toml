@@ -20,10 +20,11 @@ dev = [
     "httpx>=0.27",
     "pytest>=8",
 ]
-# Local speech-to-text on Apple Silicon. Needed only for videos that have no
-# Korean subtitles.
+# Local speech-to-text, needed only for videos that have no Korean
+# subtitles: MLX on Apple Silicon, faster-whisper everywhere else.
 whisper = [
-    "mlx-whisper>=0.4",
+    "mlx-whisper>=0.4; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "faster-whisper>=1.1; sys_platform != 'darwin' or platform_machine != 'arm64'",
 ]
 
 [tool.setuptools.packages.find]

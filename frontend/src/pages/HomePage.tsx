@@ -6,8 +6,10 @@ import {
   isNotEmbeddable,
   listVideos,
   submitVideo,
+  syncVideos,
 } from '../lib/api'
 import { isActive, stageLabel } from '../lib/stages'
+import { syncMessage } from '../lib/sync'
 import { formatTime } from '../lib/subtitles'
 import type { VideoMeta } from '../types/video'
 
@@ -120,6 +122,8 @@ export default function HomePage() {
   const [error, setError] = useState('')
   // The submitted video cannot be embedded, so a download is offered.
   const [blocked, setBlocked] = useState(false)
+  const [syncing, setSyncing] = useState(false)
+  const [syncNote, setSyncNote] = useState('')
 
   const refresh = useCallback(
     () =>
@@ -170,6 +174,19 @@ export default function HomePage() {
     void refresh()
   }
 
+  async function handleSync() {
+    setSyncing(true)
+    setSyncNote('')
+    try {
+      setSyncNote(syncMessage(await syncVideos()))
+      setError('')
+    } catch (reason) {
+      setError((reason as Error).message)
+    }
+    setSyncing(false)
+    void refresh()
+  }
+
   async function handleRetry(video: VideoMeta) {
     try {
       await submitVideo(video.url)
@@ -183,7 +200,7 @@ export default function HomePage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-6 sm:py-10">
       <header>
-        <p className="text-sm tracking-[0.3em] text-accent">にほんご</p>
+        <p lang="ko" className="text-sm tracking-[0.3em] text-accent">한국어</p>
         <h1 className="mt-1 text-3xl font-bold">韓語 Podcast 學習</h1>
         <p className="mt-2 text-muted">
           貼上韓語 YouTube
@@ -229,9 +246,25 @@ export default function HomePage() {
       )}
 
       <section className="mt-10">
-        <h2 className="text-sm font-semibold tracking-wider text-muted">
-          我的影片
-        </h2>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <h2 className="text-sm font-semibold tracking-wider text-muted">
+            我的影片
+          </h2>
+          <button
+            type="button"
+            disabled={syncing}
+            title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
+            className="ml-auto rounded-full border border-ink px-3 py-1 text-sm hover:border-accent hover:text-accent disabled:opacity-40"
+            onClick={() => void handleSync()}
+          >
+            {syncing ? '同步中…' : '⇅ 同步'}
+          </button>
+          {syncNote && (
+            <p role="status" className="w-full text-sm text-muted">
+              {syncNote}
+            </p>
+          )}
+        </div>
         {videos === null && !error && (
           <p className="mt-4 text-muted">載入中…</p>
         )}

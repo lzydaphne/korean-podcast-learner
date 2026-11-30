@@ -1,21 +1,53 @@
-"""Local Korean speech-to-text with Whisper on Apple Silicon (MLX)."""
+"""Local Korean speech-to-text with Whisper.
+
+A Mac with Apple Silicon runs MLX Whisper. Windows, Linux, and Intel Macs
+run faster-whisper, on an NVIDIA GPU when CUDA works and on the CPU
+otherwise.
+"""
+
+import logging
+import platform
+import sys
 
 from podcast_learner import errors
+
+_LOG = logging.getLogger(__name__)
+
+MLX_MODEL = "mlx-community/whisper-large-v3-turbo"
+FASTER_MODEL = "large-v3-turbo"
+
+
+def uses_mlx():
+    return sys.platform == "darwin" and platform.machine() == "arm64"
+
+
+def default_model():
+    return MLX_MODEL if uses_mlx() else FASTER_MODEL
 
 
 def transcribe(audio_path, model):
     """Return the transcript segments of an audio file.
 
     :param audio_path: Any file that ffmpeg can decode.
-    :param model: Hugging Face repository of an MLX Whisper model.
+    :param model: An MLX Whisper repository on Apple Silicon, else a
+        faster-whisper model name or repository.
     """
+    if uses_mlx():
+        return _transcribe_mlx(audio_path, model)
+    return _transcribe_faster(audio_path, model)
+
+
+def _missing_runner(exc):
+    return errors.PipelineError(
+        "這部影片沒有韓文字幕，而且尚未安裝本機語音辨識模型。"
+        "請執行 make pyinstall PYEXTRAS=dev,whisper 後再試一次。")
+
+
+def _transcribe_mlx(audio_path, model):
     try:
         import mlx_whisper
     except ImportError as exc:
-        raise errors.PipelineError(
-            "這部影片沒有韓文字幕，而且尚未安裝本機語音辨識模型。"
-            "請執行 make pyinstall PYEXTRAS=dev,whisper 後再試一次。"
-        ) from exc
+        raise _missing_runner(exc) from exc
 
     result = mlx_whisper.transcribe(
         str(audio_path),
@@ -29,6 +61,34 @@ def transcribe(audio_path, model):
     return [
         {"start": seg["start"], "end": seg["end"], "text": seg["text"]}
         for seg in result["segments"]
+    ]
+
+
+def _transcribe_faster(audio_path, model):
+    try:
+        import faster_whisper
+    except ImportError as exc:
+        raise _missing_runner(exc) from exc
+
+    try:
+        return _run_faster(faster_whisper, audio_path, model, "auto")
+    except (RuntimeError, OSError) as exc:
+        # "auto" picks CUDA when a GPU is present, but the CUDA libraries
+        # may be missing. That shows only once the model runs.
+        _LOG.warning("Whisper on the GPU failed, using the CPU: %s", exc)
+        return _run_faster(faster_whisper, audio_path, model, "cpu")
+
+
+def _run_faster(faster_whisper, audio_path, model, device):
+    whisper = faster_whisper.WhisperModel(
+        model, device=device,
+        compute_type="int8" if device == "cpu" else "default")
+    segments, _ = whisper.transcribe(
+        str(audio_path), language="ko", vad_filter=True,
+        condition_on_previous_text=False)
+    return [
+        {"start": seg.start, "end": seg.end, "text": seg.text}
+        for seg in segments
     ]
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

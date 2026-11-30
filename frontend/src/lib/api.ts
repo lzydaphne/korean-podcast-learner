@@ -1,4 +1,5 @@
 import type { Video, VideoMeta } from '../types/video'
+import type { SyncResult } from './sync'
 
 /** An error answer of the backend. `code` names the kind of failure. */
 export class ApiError extends Error {
@@ -72,6 +73,11 @@ export function pullVideo(id: string): Promise<{ updated: boolean }> {
 
 export function videoFileUrl(id: string): string {
   return `/api/videos/${encodeURIComponent(id)}/file`
+}
+
+/** Exchange the finished videos with GitHub: commit, pull, and push. */
+export function syncVideos(): Promise<SyncResult> {
+  return request('/api/sync', { method: 'POST' })
 }
 
 export function deleteVideo(id: string): Promise<void> {
