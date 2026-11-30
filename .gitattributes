@@ -3,6 +3,3 @@
 .claude/hooks/* text eol=lf
 .claude/statusline.sh text eol=lf
 .gitattributes text eol=lf
-# Double-click launchers: cmd.exe wants CRLF, macOS Terminal wants LF.
-*.bat text eol=crlf
-*.command text eol=lf
