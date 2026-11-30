@@ -86,8 +86,9 @@ On a Mac:
 brew install python@3.13 node ffmpeg
 ```
 
-On Windows, in PowerShell (then open a new **Git Bash** window, and run
-every command below there):
+On Windows, in PowerShell (then open a new PowerShell window, so that the
+new commands are found; the commands below work in PowerShell and in Git
+Bash):
 
 ```powershell
 winget install Python.Python.3.13 OpenJS.NodeJS.LTS Git.Git Gyan.FFmpeg ezwinports.make

@@ -20,8 +20,9 @@ PYEXTRAS ?= dev
 FLAKE8 ?= $(PYTHON) -m flake8
 NPM ?= npm
 
-# PYTHONPATH lets the in-tree package import without installation.
-RUNENV := PYTHONPATH=$(BACKEND)
+# PYTHONPATH lets the in-tree package import without installation. make
+# exports it, so the recipes need no shell syntax and also run in cmd.exe.
+export PYTHONPATH := $(BACKEND)
 
 BACKEND_APP ?= podcast_learner.app:app
 # 0.0.0.0 lets a phone on the same network open the app.
@@ -56,18 +57,25 @@ npminstall:
 # Run
 
 # Start the backend and the frontend together. Ctrl-C stops both, and so
-# does either one exiting.
+# does either one exiting. Make on Windows runs recipes with cmd.exe, which
+# has no trap or job control, so a Python script does the same work there.
 .PHONY: run
+ifeq ($(OS),Windows_NT)
+run:
+	$(PYTHON) $(ROOT)/scripts/run.py $(PYTHON) $(BACKEND_APP) \
+		$(BACKEND_HOST) $(BACKEND_PORT) $(HOST)
+else
 run:
 	@trap 'kill 0' INT TERM EXIT; \
 	$(MAKE) --no-print-directory serve & backend=$$!; \
 	$(MAKE) --no-print-directory dev & frontend=$$!; \
 	while kill -0 $$backend 2>/dev/null && kill -0 $$frontend 2>/dev/null; \
 		do sleep 1; done
+endif
 
 .PHONY: serve
 serve:
-	cd $(BACKEND) && env $(RUNENV) $(PYTHON) -m uvicorn $(BACKEND_APP) \
+	cd $(BACKEND) && $(PYTHON) -m uvicorn $(BACKEND_APP) \
 		--reload --host $(BACKEND_HOST) --port $(BACKEND_PORT)
 
 .PHONY: dev
@@ -85,7 +93,7 @@ test: pytest vitest
 
 .PHONY: pytest
 pytest:
-	cd $(BACKEND) && env $(RUNENV) $(PYTHON) -m pytest $(PYTEST_OPTS) tests/
+	cd $(BACKEND) && $(PYTHON) -m pytest $(PYTEST_OPTS) tests/
 
 .PHONY: vitest
 vitest:
@@ -107,7 +115,7 @@ flake8:
 		echo "  Install: make pyinstall"; \
 		exit 1; \
 	}
-	cd $(ROOT) && $(FLAKE8) backend
+	cd $(ROOT) && $(FLAKE8) backend scripts
 
 .PHONY: checktws
 checktws:

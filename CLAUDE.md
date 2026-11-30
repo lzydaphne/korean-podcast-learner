@@ -40,6 +40,9 @@ installation.
 **Run**
 
 - `make run` -- backend and frontend together. Ctrl-C stops both.
+  On Windows, make runs recipes with cmd.exe, so this target runs
+  `scripts/run.py` there instead of shell job control. Keep the other
+  user-facing recipes free of shell syntax for the same reason.
 - `make serve` -- backend dev server at `http://127.0.0.1:8000` with reload.
   The ASGI app is `BACKEND_APP` (default `podcast_learner.app:app`).
 - `make dev` -- frontend dev server at `http://127.0.0.1:5173/`. Vite proxies
