@@ -1,6 +1,10 @@
 import dataclasses
 import json
+import os
+import pathlib
 import stat
+import subprocess
+import sys
 
 import pytest
 
@@ -40,6 +44,33 @@ def test_run_json_sends_the_prompt_on_stdin_in_print_mode(tmp_path):
 
     assert output["prompt"] == "hello"
     assert output["args"].startswith("-p --model haiku --effort low")
+
+
+def test_run_json_passes_hangul_whatever_the_locale(tmp_path):
+    # A Chinese Windows uses cp950, which has no Hangul. An ASCII locale
+    # fails the same way and exists on every test machine.
+    script = (
+        'printf \'{"structured_output": {"prompt": "%s"}}\' "$(cat)"\n')
+    make_settings(tmp_path, script)
+    code = (
+        "import json, sys\n"
+        "from podcast_learner import claude, config\n"
+        "settings = config.Settings(data_dir=sys.argv[1],"
+        " claude_bin=sys.argv[2])\n"
+        "output = claude.run_json('\\uc548\\ub155', 's', {}, settings)\n"
+        "print(json.dumps(output))\n")
+    env = {
+        **os.environ, "LC_ALL": "POSIX", "PYTHONUTF8": "0",
+        "PYTHONCOERCECLOCALE": "0",
+        "PYTHONPATH": str(pathlib.Path(claude.__file__).parents[1]),
+    }
+
+    completed = subprocess.run(
+        [sys.executable, "-X", "utf8=0", "-c", code, str(tmp_path),
+         str(tmp_path / "claude")],
+        capture_output=True, env=env, check=True)
+
+    assert json.loads(completed.stdout) == {"prompt": "안녕"}
 
 
 def test_default_is_sonnet_at_medium_effort(tmp_path):

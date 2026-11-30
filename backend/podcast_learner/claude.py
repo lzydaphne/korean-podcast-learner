@@ -38,9 +38,12 @@ def run_json(prompt, system, schema, settings):
 
     with tempfile.TemporaryDirectory() as cwd:
         try:
+            # Not the locale encoding: cp950 on a Chinese Windows has no
+            # Hangul.
             completed = subprocess.run(
-                command, input=prompt, capture_output=True, text=True,
-                cwd=cwd, env=env, timeout=settings.claude_timeout)
+                command, input=prompt, capture_output=True,
+                encoding="utf-8", errors="replace", cwd=cwd, env=env,
+                timeout=settings.claude_timeout)
         except FileNotFoundError as exc:
             raise ClaudeError(
                 f"claude CLI not found: {settings.claude_bin}") from exc
