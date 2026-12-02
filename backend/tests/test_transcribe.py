@@ -1,3 +1,4 @@
+import os
 import sys
 import types
 
@@ -75,5 +76,51 @@ def test_missing_runner_says_how_to_install_it(monkeypatch):
 
     with pytest.raises(errors.PipelineError, match="PYEXTRAS=dev,whisper"):
         transcribe.transcribe("audio.webm", "large-v3-turbo")
+
+
+@pytest.fixture
+def windows(tmp_path, monkeypatch):
+    """Pretend to be Windows with the nvidia-* packages installed."""
+    site = tmp_path / "site-packages"
+    for name in ("cublas", "cudnn"):
+        (site / "nvidia" / name / "bin").mkdir(parents=True)
+    (site / "nvidia" / "cudnn" / "include").mkdir()
+    monkeypatch.syspath_prepend(str(site))
+    monkeypatch.delitem(sys.modules, "nvidia", raising=False)
+    monkeypatch.setattr(sys, "platform", "win32")
+    added = []
+    monkeypatch.setattr(os, "add_dll_directory", added.append, raising=False)
+    monkeypatch.setenv("PATH", "/system")
+    return site, added
+
+
+def test_cuda_libraries_go_on_the_dll_search_path(windows):
+    site, added = windows
+    folders = [
+        str(site / "nvidia" / "cublas" / "bin"),
+        str(site / "nvidia" / "cudnn" / "bin")]
+
+    assert transcribe.add_cuda_libraries() == folders
+
+    assert added == folders
+    assert os.environ["PATH"].split(os.pathsep) == [*folders, "/system"]
+    # Every transcription calls it; PATH must not grow each time.
+    transcribe.add_cuda_libraries()
+    assert os.environ["PATH"].split(os.pathsep) == [*folders, "/system"]
+
+
+def test_cuda_libraries_are_optional(windows, monkeypatch):
+    site, added = windows
+    monkeypatch.setattr(transcribe.importlib.util, "find_spec",
+                        lambda name: None)
+
+    assert transcribe.add_cuda_libraries() == []
+    assert added == []
+
+
+def test_cuda_libraries_are_left_alone_off_windows(monkeypatch):
+    monkeypatch.setattr(sys, "platform", "darwin")
+
+    assert transcribe.add_cuda_libraries() == []
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

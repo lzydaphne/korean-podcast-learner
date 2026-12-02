@@ -94,9 +94,14 @@ Bash):
 winget install Python.Python.3.13 OpenJS.NodeJS.LTS Git.Git Gyan.FFmpeg ezwinports.make
 ```
 
-On Windows, Whisper runs on an NVIDIA GPU when the CUDA libraries are
-installed and on the CPU otherwise. The CPU works but is slow for a long
-episode, so prefer videos that have Korean subtitles.
+On Windows, Whisper runs on an NVIDIA GPU when the CUDA 12 libraries are
+there and on the CPU otherwise. The CPU works but is slow for a long
+episode. With an NVIDIA card, install the libraries into `.venv/` (about
+1.3 GB, no CUDA Toolkit needed); the backend finds them by itself:
+
+```bash
+make pyinstall PYEXTRAS=dev,whisper,cuda
+```
 
 ### Installation
 

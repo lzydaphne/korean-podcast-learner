@@ -5,7 +5,10 @@ run faster-whisper, on an NVIDIA GPU when CUDA works and on the CPU
 otherwise.
 """
 
+import importlib.util
 import logging
+import os
+import pathlib
 import platform
 import sys
 
@@ -64,7 +67,36 @@ def _transcribe_mlx(audio_path, model):
     ]
 
 
+def add_cuda_libraries():
+    """Let CTranslate2 find the CUDA DLLs of the nvidia-* pip packages.
+
+    ``make pyinstall PYEXTRAS=dev,whisper,cuda`` installs cuBLAS and cuDNN
+    into ``site-packages/nvidia/<name>/bin``. Windows does not look there
+    for a DLL that is loaded by name, so the folders go on the DLL search
+    path and on PATH before CTranslate2 loads.
+
+    :returns: The folders that were added.
+    """
+    if sys.platform != "win32":
+        return []
+    spec = importlib.util.find_spec("nvidia")
+    if spec is None or not spec.submodule_search_locations:
+        return []
+    folders = sorted(
+        str(folder)
+        for root in spec.submodule_search_locations
+        for folder in pathlib.Path(root).glob("*/bin")
+        if folder.is_dir())
+    for folder in folders:
+        os.add_dll_directory(folder)
+    path = os.environ.get("PATH", "").split(os.pathsep)
+    os.environ["PATH"] = os.pathsep.join(
+        [folder for folder in folders if folder not in path] + path)
+    return folders
+
+
 def _transcribe_faster(audio_path, model):
+    add_cuda_libraries()
     try:
         import faster_whisper
     except ImportError as exc:
