@@ -198,7 +198,7 @@ The backend reads these environment variables:
 | Variable | Default | Meaning |
 | --- | --- | --- |
 | `PODCAST_LEARNER_DATA` | `data/` | Where videos are stored |
-| `PODCAST_LEARNER_CLAUDE_BIN` | `claude` | Claude Code executable |
+| `PODCAST_LEARNER_CLAUDE_BIN` | `claude` | Claude Code executable. The backend also looks in `~/.local/bin`, and runs the program behind the `claude.cmd` that npm installs on Windows |
 | `PODCAST_LEARNER_CLAUDE_MODEL` | `sonnet` | Model for `claude -p` |
 | `PODCAST_LEARNER_CLAUDE_EFFORT` | `medium` | Reasoning effort for `claude -p` |
 | `PODCAST_LEARNER_CLAUDE_WORKERS` | `4` | Parallel `claude -p` calls |

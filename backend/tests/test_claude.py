@@ -111,7 +111,69 @@ def test_run_json_raises_when_the_cli_is_missing(tmp_path):
     settings = config.Settings(
         data_dir=tmp_path, claude_bin=str(tmp_path / "missing"))
 
-    with pytest.raises(claude.ClaudeError, match="not found"):
+    with pytest.raises(claude.ClaudeError, match="找不到 Claude Code"):
         claude.run_json("p", "s", {}, settings)
+
+
+@pytest.fixture
+def path_dir(tmp_path, monkeypatch):
+    """An empty PATH directory, and a home without Claude Code."""
+    folder = tmp_path / "bin"
+    folder.mkdir()
+    monkeypatch.setenv("PATH", str(folder))
+    monkeypatch.setenv("PATHEXT", ".EXE;.CMD")
+    monkeypatch.setattr(pathlib.Path, "home", lambda: tmp_path / "home")
+    return folder
+
+
+def executable(path, text="#!/bin/sh\n"):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8")
+    path.chmod(path.stat().st_mode | stat.S_IEXEC)
+    return path
+
+
+def npm_install(folder, bin_entry):
+    shim = executable(folder / "claude.cmd", "@node cli.js %*\n")
+    package = folder.joinpath(
+        "node_modules", "@anthropic-ai", "claude-code")
+    package.mkdir(parents=True)
+    (package / "package.json").write_text(
+        json.dumps({"bin": bin_entry}), encoding="utf-8")
+    return shim, package
+
+
+def test_resolve_finds_claude_on_the_path(path_dir):
+    found = executable(path_dir / "claude")
+
+    assert claude.resolve_command("claude") == [str(found)]
+
+
+def test_resolve_finds_the_native_install_off_the_path(path_dir, tmp_path):
+    native = executable(tmp_path / "home" / ".local" / "bin" / "claude.exe")
+
+    assert claude.resolve_command("claude") == [str(native)]
+
+
+def test_resolve_runs_the_script_behind_an_npm_batch_file(path_dir):
+    shim, package = npm_install(path_dir, {"claude": "cli.js"})
+    node = executable(path_dir / "node")
+
+    assert claude.resolve_command(str(shim)) == [
+        str(node), str(package / "cli.js")]
+
+
+def test_resolve_runs_the_binary_behind_an_npm_batch_file(path_dir):
+    shim, package = npm_install(path_dir, "bin/claude.exe")
+    binary = executable(package / "bin" / "claude.exe")
+
+    assert claude.resolve_command(str(shim)) == [str(binary)]
+
+
+def test_resolve_refuses_a_batch_file_it_cannot_unwrap(path_dir):
+    shim = executable(path_dir / "claude.cmd")
+
+    with pytest.raises(claude.ClaudeError, match="PODCAST_LEARNER_CLAUDE_BIN"):
+        claude.resolve_command(str(shim))
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:
