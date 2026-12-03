@@ -1,0 +1,1183 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 2342,
+    "dDurationMs": 2823,
+    "segs": [ {
+      "utf8": "[Synk Road]"
+    } ]
+  }, {
+    "tStartMs": 5174,
+    "dDurationMs": 1093,
+    "segs": [ {
+      "utf8": "[매주 수요일 오전 11시 wavve]\n배불러"
+    } ]
+  }, {
+    "tStartMs": 6268,
+    "dDurationMs": 1889,
+    "segs": [ {
+      "utf8": "[밤바다까지 즐겼으니 이제 숙소로]\n- 배부르다\n- 인정"
+    } ]
+  }, {
+    "tStartMs": 8322,
+    "dDurationMs": 2368,
+    "segs": [ {
+      "utf8": "여기서 숙소까지 얼마나 걸려요?"
+    } ]
+  }, {
+    "tStartMs": 10691,
+    "dDurationMs": 1638,
+    "segs": [ {
+      "utf8": "우리 아직 숙소도 안 갔구나"
+    } ]
+  }, {
+    "tStartMs": 12330,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "숙소 좋아요?"
+    } ]
+  }, {
+    "tStartMs": 13672,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "나도 아까 물어봤는데 다 스포래"
+    } ]
+  }, {
+    "tStartMs": 15473,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "진짜?"
+    } ]
+  }, {
+    "tStartMs": 16254,
+    "dDurationMs": 2588,
+    "segs": [ {
+      "utf8": "[숙소 가는 길에 피어난 소소한 궁금증]\n속상해"
+    } ]
+  }, {
+    "tStartMs": 19644,
+    "dDurationMs": 4294,
+    "segs": [ {
+      "utf8": "[호기심 가득 안고 열심히 달려 도착한 곳은?]"
+    } ]
+  }, {
+    "tStartMs": 30918,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "도착"
+    } ]
+  }, {
+    "tStartMs": 31738,
+    "dDurationMs": 954,
+    "segs": [ {
+      "utf8": "뭐야 저거?"
+    } ]
+  }, {
+    "tStartMs": 32692,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "직영 판매점?"
+    } ]
+  }, {
+    "tStartMs": 34524,
+    "dDurationMs": 2051,
+    "segs": [ {
+      "utf8": "[먹선생의 먹레이더]\n저기 안에 들어가 볼래?"
+    } ]
+  }, {
+    "tStartMs": 36576,
+    "dDurationMs": 2465,
+    "segs": [ {
+      "utf8": "[숙소 구경 전 편의점 털이 먼저 가보자고!]\n- 가자\n- 편의점 털기"
+    } ]
+  }, {
+    "tStartMs": 39298,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "- 카트 하나 들자\n- 카트?"
+    } ]
+  }, {
+    "tStartMs": 41059,
+    "dDurationMs": 3222,
+    "segs": [ {
+      "utf8": "[먹선생 주도하에 시작된 편의점 텉이]\n여기다가 넣으세요 별의별 게 다 있다"
+    } ]
+  }, {
+    "tStartMs": 44667,
+    "dDurationMs": 2716,
+    "segs": [ {
+      "utf8": "[온 김에 아침 재료까지 구매]\n- 아침 해 먹어야 해\n- 지금 그거 사는 거야"
+    } ]
+  }, {
+    "tStartMs": 48185,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "[먹선생은 카트 끌자마자]"
+    } ]
+  }, {
+    "tStartMs": 49932,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "[재료 찾아 돌진]"
+    } ]
+  }, {
+    "tStartMs": 52500,
+    "dDurationMs": 3473,
+    "segs": [ {
+      "utf8": "[그녀가 향한 곳은 신선류 코너 속 달걀]\n달걀"
+    } ]
+  }, {
+    "tStartMs": 56527,
+    "dDurationMs": 3021,
+    "segs": [ {
+      "utf8": "[기본 재료 / 우선 달걀부터 get]\n달걀이 왔어요"
+    } ]
+  }, {
+    "tStartMs": 59630,
+    "dDurationMs": 2712,
+    "segs": [ {
+      "utf8": "[달걀 샀으니 스크램블 해 먹자]\n그냥 스크램블 하고 이러면 될 것 같아서"
+    } ]
+  }, {
+    "tStartMs": 62548,
+    "dDurationMs": 1747,
+    "segs": [ {
+      "utf8": "대박 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 64296,
+    "dDurationMs": 2279,
+    "segs": [ {
+      "utf8": "언니 달걀 먹을 때 후추 필요하지?"
+    } ]
+  }, {
+    "tStartMs": 66576,
+    "dDurationMs": 1326,
+    "segs": [ {
+      "utf8": "어 좋아"
+    } ]
+  }, {
+    "tStartMs": 68055,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "[이번엔 신중하게 소스 코너 체크]"
+    } ]
+  }, {
+    "tStartMs": 70706,
+    "dDurationMs": 3513,
+    "segs": [ {
+      "utf8": "아니면 그냥 허브 맛 솔트 이거 매운 것만 하나 살까?"
+    } ]
+  }, {
+    "tStartMs": 74318,
+    "dDurationMs": 2079,
+    "segs": [ {
+      "utf8": "[멤버 잘.알.]\n닝닝이 많이 뿌려 먹잖아 소금"
+    } ]
+  }, {
+    "tStartMs": 76398,
+    "dDurationMs": 2181,
+    "segs": [ {
+      "utf8": "[먹선생 음식 사전에 대충이란 없다]\n그러니까 그냥 이런 거 이거 사자 그냥"
+    } ]
+  }, {
+    "tStartMs": 78580,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "[합리적으로 허브 맛 솔트 구매 후]\n- 합리적인 소비인 것 같아\n- 케첩"
+    } ]
+  }, {
+    "tStartMs": 81700,
+    "dDurationMs": 1355,
+    "segs": [ {
+      "utf8": "[세상 신중하게 다른 재료 체크]\n양파 이런 건 필요 없나?"
+    } ]
+  }, {
+    "tStartMs": 83056,
+    "dDurationMs": 1814,
+    "segs": [ {
+      "utf8": "[에스파 아침 재료 list 허브 맛 솔트, 달걀, 케첩, 양파, 고구마]\n- 고구마\n- 아침이니까"
+    } ]
+  }, {
+    "tStartMs": 84871,
+    "dDurationMs": 755,
+    "segs": [ {
+      "utf8": "요거트"
+    } ]
+  }, {
+    "tStartMs": 86610,
+    "dDurationMs": 1353,
+    "segs": [ {
+      "utf8": "[그리고...]"
+    } ]
+  }, {
+    "tStartMs": 87964,
+    "dDurationMs": 1543,
+    "segs": [ {
+      "utf8": "우리 너무 진지한가?"
+    } ]
+  }, {
+    "tStartMs": 89508,
+    "dDurationMs": 1848,
+    "segs": [ {
+      "utf8": "[아니야 음식 앞에선 진지해야 해]\n아니야 진지할 만하지"
+    } ]
+  }, {
+    "tStartMs": 91705,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "[지체 없이 다시 집중하는 신중파]\n- 국물 같은 거 닝닝 먹지 않을까?\n- 먹을까?"
+    } ]
+  }, {
+    "tStartMs": 93926,
+    "dDurationMs": 1744,
+    "segs": [ {
+      "utf8": "또 먹으면 먹을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 95918,
+    "dDurationMs": 882,
+    "segs": [ {
+      "utf8": "더 살 게 있나?"
+    } ]
+  }, {
+    "tStartMs": 96801,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "[혹시 모르니 편의점 더 돌아보자]\n모르겠어 일단 이렇게 돌아보자"
+    } ]
+  }, {
+    "tStartMs": 100089,
+    "dDurationMs": 1973,
+    "segs": [ {
+      "utf8": "[한편, 지젤과 닝닝은]\n- 뭐 사야 하지?\n- 그러게"
+    } ]
+  }, {
+    "tStartMs": 102063,
+    "dDurationMs": 3697,
+    "segs": [ {
+      "utf8": "[든든했던 저녁에 구매 욕구 ZERO]\n- 나 지금 배불러서 아무것도 눈에 안 들어와\n- 나도"
+    } ]
+  }, {
+    "tStartMs": 105761,
+    "dDurationMs": 1529,
+    "segs": [ {
+      "utf8": "[배불러서]\n그렇지 뭔가 아무것도 안 사고 싶어"
+    } ]
+  }, {
+    "tStartMs": 107291,
+    "dDurationMs": 2846,
+    "segs": [ {
+      "utf8": "- 근데 아이스크림 아이스크림은 좀 짜릿해\n- 인정"
+    } ]
+  }, {
+    "tStartMs": 110138,
+    "dDurationMs": 2013,
+    "segs": [ {
+      "utf8": "[아이스크림은 못 참지]\n아이스크림 맛있겠다"
+    } ]
+  }, {
+    "tStartMs": 112152,
+    "dDurationMs": 1047,
+    "segs": [ {
+      "utf8": "지민 민정"
+    } ]
+  }, {
+    "tStartMs": 113200,
+    "dDurationMs": 1136,
+    "segs": [ {
+      "utf8": "아이스크림 살까?"
+    } ]
+  }, {
+    "tStartMs": 114337,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "- 오케이\n- 넹"
+    } ]
+  }, {
+    "tStartMs": 115439,
+    "dDurationMs": 4006,
+    "segs": [ {
+      "utf8": "[신중파 허락에 구매 폭주]\n- 빠삐코\n- 폴라포"
+    } ]
+  }, {
+    "tStartMs": 119446,
+    "dDurationMs": 2298,
+    "segs": [ {
+      "utf8": "[배부름이 뭐야? 우선 담아]\n- 근데 쭈쭈바 좀 맛있을 것 같아\n- 어"
+    } ]
+  }, {
+    "tStartMs": 121745,
+    "dDurationMs": 1979,
+    "segs": [ {
+      "utf8": "- 상큼\n- 어 상큼"
+    } ]
+  }, {
+    "tStartMs": 123725,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "됐나?"
+    } ]
+  }, {
+    "tStartMs": 125260,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "[이게 4인분]"
+    } ]
+  }, {
+    "tStartMs": 127441,
+    "dDurationMs": 4312,
+    "segs": [ {
+      "utf8": "[아침 말고 아이스크림 FLEX 완료]\n레츠 고"
+    } ]
+  }, {
+    "tStartMs": 131754,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "[또 살 게 남아 있나?]\n또 뭐 먹을 수 있는 거 있나?"
+    } ]
+  }, {
+    "tStartMs": 133932,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "닭가슴살 없나?"
+    } ]
+  }, {
+    "tStartMs": 135616,
+    "dDurationMs": 2117,
+    "segs": [ {
+      "utf8": "[GYM젤의 프로틴 사랑]"
+    } ]
+  }, {
+    "tStartMs": 137734,
+    "dDurationMs": 3122,
+    "segs": [ {
+      "utf8": "[프로틴이 없어 슬픈 기립근]\n닭가슴살 없네"
+    } ]
+  }, {
+    "tStartMs": 141411,
+    "dDurationMs": 1993,
+    "segs": [ {
+      "utf8": "[편의점 털이 끝! 계산하러 고!]\n- 결제 고\n- 결제 고"
+    } ]
+  }, {
+    "tStartMs": 143405,
+    "dDurationMs": 2424,
+    "segs": [ {
+      "utf8": "근데 우리 돈 그거 쓰는 건가?"
+    } ]
+  }, {
+    "tStartMs": 145830,
+    "dDurationMs": 1796,
+    "segs": [ {
+      "utf8": "- 아까 그 5만 원\n- 5만 원 있잖아 우리"
+    } ]
+  }, {
+    "tStartMs": 147627,
+    "dDurationMs": 2352,
+    "segs": [ {
+      "utf8": "[에스파 용돈 잔고]\n부자잖아 부자"
+    } ]
+  }, {
+    "tStartMs": 150424,
+    "dDurationMs": 1713,
+    "segs": [ {
+      "utf8": "[급 걱정]\n5만 원 안 넘겠죠?"
+    } ]
+  }, {
+    "tStartMs": 152548,
+    "dDurationMs": 3123,
+    "segs": [ {
+      "utf8": "[계산대에 밀려오는 물건들로 밀려오는 불안감]"
+    } ]
+  }, {
+    "tStartMs": 156904,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "근데 우리 지금 가격이 간당간당해"
+    } ]
+  }, {
+    "tStartMs": 158675,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "- 진짜?\n- 우리 가격 이제"
+    } ]
+  }, {
+    "tStartMs": 160706,
+    "dDurationMs": 1057,
+    "segs": [ {
+      "utf8": "어 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 161764,
+    "dDurationMs": 2661,
+    "segs": [ {
+      "utf8": "['봉지가 터질 정도로' 빵빵]\n잠깐만 우리 안 될 것 같은데?"
+    } ]
+  }, {
+    "tStartMs": 164426,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "얼마지 지금?"
+    } ]
+  }, {
+    "tStartMs": 165549,
+    "dDurationMs": 835,
+    "segs": [ {
+      "utf8": "오 마이 갓"
+    } ]
+  }, {
+    "tStartMs": 166385,
+    "dDurationMs": 2889,
+    "segs": [ {
+      "utf8": "[3,210원 초과 터진 봉지처럼 금액도 터짐]\n- 어 넘었어X3\n- 넘었다"
+    } ]
+  }, {
+    "tStartMs": 169664,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "[급격히 어두워진 표정]"
+    } ]
+  }, {
+    "tStartMs": 171884,
+    "dDurationMs": 1704,
+    "segs": [ {
+      "utf8": "[삐- 삐- 삐-]\n어떡해?"
+    } ]
+  }, {
+    "tStartMs": 173589,
+    "dDurationMs": 2343,
+    "segs": [ {
+      "utf8": "[걱정과 함께 편의점을 가득 채우는 바코드 소리에 / 삐- 삐-]\n모르겠어"
+    } ]
+  }, {
+    "tStartMs": 175933,
+    "dDurationMs": 3368,
+    "segs": [ {
+      "utf8": "[도와주세요 자연스레 보게 되는 제작진]\n- 그럼 어떡해요 저희 넘었어요\n- 저희 넘었어요"
+    } ]
+  }, {
+    "tStartMs": 179302,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "[첫날 밤이니]\n오늘 가불해 줄게요"
+    } ]
+  }, {
+    "tStartMs": 181563,
+    "dDurationMs": 903,
+    "segs": [ {
+      "utf8": "진짜요?"
+    } ]
+  }, {
+    "tStartMs": 182467,
+    "dDurationMs": 1006,
+    "segs": [ {
+      "utf8": "[잠깐...]\n- 내일 갚아야 하는...\n- 진짜요?"
+    } ]
+  }, {
+    "tStartMs": 183474,
+    "dDurationMs": 3184,
+    "segs": [ {
+      "utf8": "[정신 차려]\n아니 근데 우리 이거 다 먹지 않을 거잖아"
+    } ]
+  }, {
+    "tStartMs": 186659,
+    "dDurationMs": 1457,
+    "segs": [ {
+      "utf8": "맞아 여기서 합리적인 소비를 할 수 있어"
+    } ]
+  }, {
+    "tStartMs": 188117,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "[속지 말자 리얼리티 속 가불은 다를 거야]\n다시 생각해보자"
+    } ]
+  }, {
+    "tStartMs": 189659,
+    "dDurationMs": 3468,
+    "segs": [ {
+      "utf8": "- 죄송해요\n- 죄송해요 저희도 이렇게 될 줄 몰랐어요"
+    } ]
+  }, {
+    "tStartMs": 193128,
+    "dDurationMs": 4399,
+    "segs": [ {
+      "utf8": "[달걀과자, 치X스, 미역국]\n- 달걀과자 안 먹어도 돼 치토스 빼자\n- 미역국도 빼주세요"
+    } ]
+  }, {
+    "tStartMs": 197528,
+    "dDurationMs": 1027,
+    "segs": [ {
+      "utf8": "[반납]\n배 빼자 배"
+    } ]
+  }, {
+    "tStartMs": 198556,
+    "dDurationMs": 1636,
+    "segs": [ {
+      "utf8": "나나콘 먹을 거야?"
+    } ]
+  }, {
+    "tStartMs": 200193,
+    "dDurationMs": 1587,
+    "segs": [ {
+      "utf8": "나나콘은 먹을 거야..."
+    } ]
+  }, {
+    "tStartMs": 201966,
+    "dDurationMs": 1253,
+    "segs": [ {
+      "utf8": "[귀여워]\n오케이"
+    } ]
+  }, {
+    "tStartMs": 203220,
+    "dDurationMs": 3594,
+    "segs": [ {
+      "utf8": "[가득 찬 장바구니 탈탈 털어]\n- 어 야 됐어\n- 야 할 수 있어 됐어X2"
+    } ]
+  }, {
+    "tStartMs": 207432,
+    "dDurationMs": 1623,
+    "segs": [ {
+      "utf8": "[가불 없이 쇼핑 성공!]\n- 오예\n- 많이 줄었다"
+    } ]
+  }, {
+    "tStartMs": 209056,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "- 50,310원입니다\n- 이제 돈 남았어"
+    } ]
+  }, {
+    "tStartMs": 210823,
+    "dDurationMs": 1437,
+    "segs": [ {
+      "utf8": "- 네\n- 네"
+    } ]
+  }, {
+    "tStartMs": 212486,
+    "dDurationMs": 2856,
+    "segs": [ {
+      "utf8": "[젤 총무 결제 완료]\n- 성공\n- 성공했어요"
+    } ]
+  }, {
+    "tStartMs": 215343,
+    "dDurationMs": 1812,
+    "segs": [ {
+      "utf8": "우리에겐 가불이란 없어"
+    } ]
+  }, {
+    "tStartMs": 217156,
+    "dDurationMs": 1002,
+    "segs": [ {
+      "utf8": "가불은 안 돼"
+    } ]
+  }, {
+    "tStartMs": 218159,
+    "dDurationMs": 1786,
+    "segs": [ {
+      "utf8": "- 감사합니다\n- 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 219946,
+    "dDurationMs": 2095,
+    "segs": [ {
+      "utf8": "[가불의 유혹을 피해 편의점 털이 끝!]\n우리는 합리적인 소비 했어"
+    } ]
+  }, {
+    "tStartMs": 222042,
+    "dDurationMs": 2711,
+    "segs": [ {
+      "utf8": "[기분 좋게 숙소로 레츠 고]\n- 그럼 숙소 가는 거죠?\n- 숙소도 궁금해"
+    } ]
+  }, {
+    "tStartMs": 224938,
+    "dDurationMs": 1644,
+    "segs": [ {
+      "utf8": "어디죠?X2"
+    } ]
+  }, {
+    "tStartMs": 226583,
+    "dDurationMs": 2075,
+    "segs": [ {
+      "utf8": "[드디어 숙소예요]\n집이에요X2"
+    } ]
+  }, {
+    "tStartMs": 229726,
+    "dDurationMs": 2384,
+    "segs": [ {
+      "utf8": "[어디 한번 들어가 볼까?]\n예!"
+    } ]
+  }, {
+    "tStartMs": 232726,
+    "dDurationMs": 2279,
+    "segs": [ {
+      "utf8": "- 숙소입니다\n- 안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 235986,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "예!"
+    } ]
+  }, {
+    "tStartMs": 237208,
+    "dDurationMs": 1415,
+    "segs": [ {
+      "utf8": "너무 좋은데"
+    } ]
+  }, {
+    "tStartMs": 238624,
+    "dDurationMs": 1016,
+    "segs": [ {
+      "utf8": "테라스인가 봐"
+    } ]
+  }, {
+    "tStartMs": 239959,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "야 저거 바다 같아"
+    } ]
+  }, {
+    "tStartMs": 242712,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "[오늘 멤버들이 묵을 이곳은]"
+    } ]
+  }, {
+    "tStartMs": 244974,
+    "dDurationMs": 2321,
+    "segs": [ {
+      "utf8": "[망상오토캠핑리조트]"
+    } ]
+  }, {
+    "tStartMs": 247973,
+    "dDurationMs": 3411,
+    "segs": [ {
+      "utf8": "[저녁에는 세련된 조명 VIEW]"
+    } ]
+  }, {
+    "tStartMs": 251856,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "[아침에는 VIEW티풀 일출]"
+    } ]
+  }, {
+    "tStartMs": 255432,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "[낮에는 시원한 오션 VIEW]"
+    } ]
+  }, {
+    "tStartMs": 259478,
+    "dDurationMs": 2796,
+    "segs": [ {
+      "utf8": "[리얼리티 첫 숙소 알러VIEW]"
+    } ]
+  }, {
+    "tStartMs": 263014,
+    "dDurationMs": 3041,
+    "segs": [ {
+      "utf8": "[이제 숙소 내부를 둘러볼까요?]\n집 구경하자"
+    } ]
+  }, {
+    "tStartMs": 266056,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "여기 좋다"
+    } ]
+  }, {
+    "tStartMs": 270121,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "그러면 여기에 한 명"
+    } ]
+  }, {
+    "tStartMs": 273247,
+    "dDurationMs": 3452,
+    "segs": [ {
+      "utf8": "[통로를 지나면 아늑한 침대 방 하나]"
+    } ]
+  }, {
+    "tStartMs": 277767,
+    "dDurationMs": 2323,
+    "segs": [ {
+      "utf8": "[방1 1층 독방]"
+    } ]
+  }, {
+    "tStartMs": 280091,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "[쪼르르]\n- 3층도 있네\n- 3층도 있어?"
+    } ]
+  }, {
+    "tStartMs": 283028,
+    "dDurationMs": 1416,
+    "segs": [ {
+      "utf8": "그러면 하나"
+    } ]
+  }, {
+    "tStartMs": 284445,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "한 명씩이야?"
+    } ]
+  }, {
+    "tStartMs": 286049,
+    "dDurationMs": 2383,
+    "segs": [ {
+      "utf8": "한 명씩이면 나는 진짜 고마워요"
+    } ]
+  }, {
+    "tStartMs": 288433,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "그러네 한 명씩이네"
+    } ]
+  }, {
+    "tStartMs": 289975,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "[2층에도 독방이 2개나?]\n그런 것 같은데?"
+    } ]
+  }, {
+    "tStartMs": 292870,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "[점점 높아지는 독방 가능성]\n이게 하나"
+    } ]
+  }, {
+    "tStartMs": 295562,
+    "dDurationMs": 2404,
+    "segs": [ {
+      "utf8": "[계단을 따라 올라오면 또 다른 침대 방 등장]"
+    } ]
+  }, {
+    "tStartMs": 298623,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "[방2 2층 독방]\n여기에서 설렌 사람"
+    } ]
+  }, {
+    "tStartMs": 301952,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "[첫 리얼리티니까 호화롭게 1인 1방?]"
+    } ]
+  }, {
+    "tStartMs": 305671,
+    "dDurationMs": 1726,
+    "segs": [ {
+      "utf8": "[(쓰-윽)]"
+    } ]
+  }, {
+    "tStartMs": 307398,
+    "dDurationMs": 1725,
+    "segs": [ {
+      "utf8": "여긴 근데 침대가..."
+    } ]
+  }, {
+    "tStartMs": 309124,
+    "dDurationMs": 1737,
+    "segs": [ {
+      "utf8": "여기서 두 명이 자네"
+    } ]
+  }, {
+    "tStartMs": 312123,
+    "dDurationMs": 2918,
+    "segs": [ {
+      "utf8": "[독방만 있음 아쉬우니까 / 방3 2층 2인 방]"
+    } ]
+  }, {
+    "tStartMs": 315370,
+    "dDurationMs": 1952,
+    "segs": [ {
+      "utf8": "[2명 1명 1명]\n- 2명\n- 밑에 1명"
+    } ]
+  }, {
+    "tStartMs": 317323,
+    "dDurationMs": 2793,
+    "segs": [ {
+      "utf8": "[방은 3개... 에스파는 4명...]\n밑에 1명 어떻게 정해?"
+    } ]
+  }, {
+    "tStartMs": 320486,
+    "dDurationMs": 2178,
+    "segs": [ {
+      "utf8": "- 게임 밑에서 해야 하나?\n- 그렇지 밑에서 게임을"
+    } ]
+  }, {
+    "tStartMs": 322665,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "어쩐지 거실에서 모이라고"
+    } ]
+  }, {
+    "tStartMs": 325870,
+    "dDurationMs": 2417,
+    "segs": [ {
+      "utf8": "- 아이 정말\n- 그런 게 있었군"
+    } ]
+  }, {
+    "tStartMs": 328288,
+    "dDurationMs": 2801,
+    "segs": [ {
+      "utf8": "- 역시 그냥 넘어가질 않는군\n- 역시"
+    } ]
+  }, {
+    "tStartMs": 331090,
+    "dDurationMs": 2136,
+    "segs": [ {
+      "utf8": "[우선 거실로 내려가 보자고]\n뭐 해요?"
+    } ]
+  }, {
+    "tStartMs": 336144,
+    "dDurationMs": 3144,
+    "segs": [ {
+      "utf8": "[방 구경을 마치고 거실로 모인 멤버들]"
+    } ]
+  }, {
+    "tStartMs": 339289,
+    "dDurationMs": 1273,
+    "segs": [ {
+      "utf8": "저희 뭐 하는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 341856,
+    "dDurationMs": 2055,
+    "segs": [ {
+      "utf8": "[미심쩍음]"
+    } ]
+  }, {
+    "tStartMs": 344034,
+    "dDurationMs": 2361,
+    "segs": [ {
+      "utf8": "- 밖에 나가서 물어보고 올까?\n- 어?"
+    } ]
+  }, {
+    "tStartMs": 347696,
+    "dDurationMs": 947,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 349747,
+    "dDurationMs": 2178,
+    "segs": [ {
+      "utf8": "[(뭐지?)]"
+    } ]
+  }, {
+    "tStartMs": 352130,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "여긴 나가시면 안 됩니다"
+    } ]
+  }, {
+    "tStartMs": 353581,
+    "dDurationMs": 1194,
+    "segs": [ {
+      "utf8": "그래요?"
+    } ]
+  }, {
+    "tStartMs": 354776,
+    "dDurationMs": 1772,
+    "segs": [ {
+      "utf8": "왜 못 나가요?"
+    } ]
+  }, {
+    "tStartMs": 356549,
+    "dDurationMs": 1211,
+    "segs": [ {
+      "utf8": "[의아]"
+    } ]
+  }, {
+    "tStartMs": 357761,
+    "dDurationMs": 1798,
+    "segs": [ {
+      "utf8": "그냥 나가면 어떻게 돼요?"
+    } ]
+  }, {
+    "tStartMs": 360144,
+    "dDurationMs": 1696,
+    "segs": [ {
+      "utf8": "수상하구먼..."
+    } ]
+  }, {
+    "tStartMs": 361841,
+    "dDurationMs": 2351,
+    "segs": [ {
+      "utf8": "지금 우리의 눈치를 끄려고(?)"
+    } ]
+  }, {
+    "tStartMs": 364873,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "[갑자기 벌어지는 수상하고 미심쩍은(?) 상황...]\n- 여기 신호 안 터지네\n- 진짜?"
+    } ]
+  }, {
+    "tStartMs": 370890,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "숙소 잘 둘러봤어요?"
+    } ]
+  }, {
+    "tStartMs": 372923,
+    "dDurationMs": 1330,
+    "segs": [ {
+      "utf8": "- 네\n- 네 봤습니다"
+    } ]
+  }, {
+    "tStartMs": 374254,
+    "dDurationMs": 2328,
+    "segs": [ {
+      "utf8": "지금부터 방 선택권이 걸린"
+    } ]
+  }, {
+    "tStartMs": 376583,
+    "dDurationMs": 1993,
+    "segs": [ {
+      "utf8": "방 배정 게임을 진행하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 378577,
+    "dDurationMs": 2444,
+    "segs": [ {
+      "utf8": "[그래서 못 나가게 했군...]\n- 알겠습니다\n- 그렇군"
+    } ]
+  }, {
+    "tStartMs": 381022,
+    "dDurationMs": 3841,
+    "segs": [ {
+      "utf8": "이곳에는 망상 처녀의 슬픈 전설이 있다고 합니다"
+    } ]
+  }, {
+    "tStartMs": 385048,
+    "dDurationMs": 1212,
+    "segs": [ {
+      "utf8": "[망상 처녀?]"
+    } ]
+  }, {
+    "tStartMs": 386261,
+    "dDurationMs": 2553,
+    "segs": [ {
+      "utf8": "지금부터 한 명씩 놀이터에 가서"
+    } ]
+  }, {
+    "tStartMs": 388815,
+    "dDurationMs": 2541,
+    "segs": [ {
+      "utf8": "처녀의 사연을 듣고 미션을 수행하세요"
+    } ]
+  }, {
+    "tStartMs": 393021,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "[세상에]"
+    } ]
+  }, {
+    "tStartMs": 394890,
+    "dDurationMs": 3432,
+    "segs": [ {
+      "utf8": "[종으로 미션 랩타임 체크 / 요거!]\n모든 미션을 수행한 후 종을 울리면 종료"
+    } ]
+  }, {
+    "tStartMs": 398323,
+    "dDurationMs": 4458,
+    "segs": [ {
+      "utf8": "성공 랩타임이 가장 빠른 멤버부터 방 선택 우선권을 드리겠습니다"
+    } ]
+  }, {
+    "tStartMs": 402904,
+    "dDurationMs": 1259,
+    "segs": [ {
+      "utf8": "랩타임?"
+    } ]
+  }, {
+    "tStartMs": 404610,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 405862,
+    "dDurationMs": 2241,
+    "segs": [ {
+      "utf8": "[밖에 무서워]\n나가야 해요?"
+    } ]
+  }, {
+    "tStartMs": 408555,
+    "dDurationMs": 2404,
+    "segs": [ {
+      "utf8": "[근데...]\n그래서 마녀 뭐라고요?"
+    } ]
+  }, {
+    "tStartMs": 411884,
+    "dDurationMs": 2198,
+    "segs": [ {
+      "utf8": "[망상해수욕장에는]"
+    } ]
+  }, {
+    "tStartMs": 415192,
+    "dDurationMs": 3822,
+    "segs": [ {
+      "utf8": "[슬픈 사연을 가진 원혼이 떠돈다고 하는데...]"
+    } ]
+  }, {
+    "tStartMs": 419774,
+    "dDurationMs": 1829,
+    "segs": [ {
+      "utf8": "[사람들은 그녀를]"
+    } ]
+  }, {
+    "tStartMs": 421767,
+    "dDurationMs": 1788,
+    "segs": [ {
+      "utf8": "[망상 처녀라 부른다]"
+    } ]
+  }, {
+    "tStartMs": 423863,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "[망상 처녀는 왜 이승을 떠나지 못하는 걸까...]"
+    } ]
+  }, {
+    "tStartMs": 428568,
+    "dDurationMs": 2158,
+    "segs": [ {
+      "utf8": "슬픈 사연이 있어서"
+    } ]
+  }, {
+    "tStartMs": 431821,
+    "dDurationMs": 2501,
+    "segs": [ {
+      "utf8": "한국어 몰라서 못 할 것 같은데 게임"
+    } ]
+  }, {
+    "tStartMs": 434323,
+    "dDurationMs": 1663,
+    "segs": [ {
+      "utf8": "슬픈 사연?"
+    } ]
+  }, {
+    "tStartMs": 435987,
+    "dDurationMs": 1397,
+    "segs": [ {
+      "utf8": "약간 새드 스토리"
+    } ]
+  }, {
+    "tStartMs": 437385,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "[번역하면 sad story of mangsang girl]\n새드 스토리"
+    } ]
+  }, {
+    "tStartMs": 439706,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "[카리나, 윈터는 신발 걱정]\n신발이 너무 불편해서"
+    } ]
+  }, {
+    "tStartMs": 441474,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "지퍼 올리고 난리 나..."
+    } ]
+  }, {
+    "tStartMs": 443241,
+    "dDurationMs": 2362,
+    "segs": [ {
+      "utf8": "슬리퍼가 혹시 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 445604,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "[슬리퍼 하나로 같이 신을게요]\n슬리퍼 하나면 있으면 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 447433,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "- 나 신발 있으니까 내가 먼저 갈까?\n- 그래?"
+    } ]
+  }, {
+    "tStartMs": 449754,
+    "dDurationMs": 3225,
+    "segs": [ {
+      "utf8": "[cool girl 지젤이 첫 순서 자원]\n- 나 신발 기다려야 하니까\n- 이거 또르릉 하고 갔다 와야 해"
+    } ]
+  }, {
+    "tStartMs": 452980,
+    "dDurationMs": 1027,
+    "segs": [ {
+      "utf8": "그러면 그냥"
+    } ]
+  }, {
+    "tStartMs": 454008,
+    "dDurationMs": 2916,
+    "segs": [ {
+      "utf8": "[나머지는]\n- 앉은 대로\n- 순서대로 갑시다"
+    } ]
+  }, {
+    "tStartMs": 456925,
+    "dDurationMs": 1685,
+    "segs": [ {
+      "utf8": "[리얼리티 12시간째]\n쿨해졌어"
+    } ]
+  }, {
+    "tStartMs": 458611,
+    "dDurationMs": 2177,
+    "segs": [ {
+      "utf8": "[방 배정 게임 첫 번째 주자 지젤]\n- 지젤 씨부터 출발할게요\n- 네"
+    } ]
+  }, {
+    "tStartMs": 460789,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "다녀오시지요"
+    } ]
+  }, {
+    "tStartMs": 463130,
+    "dDurationMs": 863,
+    "segs": [ {
+      "utf8": "안녕"
+    } ]
+  }, {
+    "tStartMs": 463994,
+    "dDurationMs": 1581,
+    "segs": [ {
+      "utf8": "[지젤 출발]\n고"
+    } ]
+  }, {
+    "tStartMs": 465576,
+    "dDurationMs": 2383,
+    "segs": [ {
+      "utf8": "[허둥지둥]\n- 다녀와\n- 고"
+    } ]
+  }, {
+    "tStartMs": 468247,
+    "dDurationMs": 1417,
+    "segs": [ {
+      "utf8": "[망상 처녀의 슬픈 사연이 궁금하다면]"
+    } ]
+  }, {
+    "tStartMs": 469665,
+    "dDurationMs": 3143,
+    "segs": [ {
+      "utf8": "[wavve에서 확인하세요]"
+    } ]
+  }, {
+    "tStartMs": 472809,
+    "dDurationMs": 9708,
+    "segs": [ {
+      "utf8": "[매주 '수' 오전 11시 wavve / Synk Road]"
+    } ]
+  } ]
+}
