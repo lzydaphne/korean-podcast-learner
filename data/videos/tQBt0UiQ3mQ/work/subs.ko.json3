@@ -1,0 +1,997 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5560,
+    "dDurationMs": 1074,
+    "segs": [ {
+      "utf8": "노래 틀어줄까?"
+    } ]
+  }, {
+    "tStartMs": 6635,
+    "dDurationMs": 708,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 7810,
+    "dDurationMs": 2455,
+    "segs": [ {
+      "utf8": "[다음 목적지까지]\n이거 들으면서 취침"
+    } ]
+  }, {
+    "tStartMs": 11087,
+    "dDurationMs": 2889,
+    "segs": [ {
+      "utf8": "[모두가 꿀잠을 자는 사이]"
+    } ]
+  }, {
+    "tStartMs": 16493,
+    "dDurationMs": 3041,
+    "segs": [ {
+      "utf8": "[어느새 다음 장소 도착]"
+    } ]
+  }, {
+    "tStartMs": 29940,
+    "dDurationMs": 1191,
+    "segs": [ {
+      "utf8": "[비몽사몽]\n여기 어디야?"
+    } ]
+  }, {
+    "tStartMs": 31760,
+    "dDurationMs": 1113,
+    "segs": [ {
+      "utf8": "저기 봐"
+    } ]
+  }, {
+    "tStartMs": 34201,
+    "dDurationMs": 1038,
+    "segs": [ {
+      "utf8": "너무 예쁜데?"
+    } ]
+  }, {
+    "tStartMs": 35240,
+    "dDurationMs": 966,
+    "segs": [ {
+      "utf8": "바다야?"
+    } ]
+  }, {
+    "tStartMs": 37104,
+    "dDurationMs": 1192,
+    "segs": [ {
+      "utf8": "너무 예쁜데?"
+    } ]
+  }, {
+    "tStartMs": 39307,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "[추암해수욕장]"
+    } ]
+  }, {
+    "tStartMs": 42092,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "[에메랄드빛 바다 황금빛 백사장과]"
+    } ]
+  }, {
+    "tStartMs": 44873,
+    "dDurationMs": 2793,
+    "segs": [ {
+      "utf8": "[거센 파도가 깎아 놓은 아름다운 석림]"
+    } ]
+  }, {
+    "tStartMs": 49104,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "[해안 한쪽에 우뚝 솟아]"
+    } ]
+  }, {
+    "tStartMs": 50772,
+    "dDurationMs": 3898,
+    "segs": [ {
+      "utf8": "[일출 명당이 된 촛대바위까지]"
+    } ]
+  }, {
+    "tStartMs": 55429,
+    "dDurationMs": 3107,
+    "segs": [ {
+      "utf8": "[자연 가득한 이곳에선 무슨 일이?]"
+    } ]
+  }, {
+    "tStartMs": 58974,
+    "dDurationMs": 1116,
+    "segs": [ {
+      "utf8": "예쁘다 여기"
+    } ]
+  }, {
+    "tStartMs": 60091,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "너무 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 63245,
+    "dDurationMs": 2673,
+    "segs": [ {
+      "utf8": "[진심 100%]\n나다 진짜 너무 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 66825,
+    "dDurationMs": 2214,
+    "segs": [ {
+      "utf8": "[어디로 가야 하나?]"
+    } ]
+  }, {
+    "tStartMs": 69040,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "일로 와"
+    } ]
+  }, {
+    "tStartMs": 71332,
+    "dDurationMs": 1958,
+    "segs": [ {
+      "utf8": "[찰칵]"
+    } ]
+  }, {
+    "tStartMs": 73291,
+    "dDurationMs": 4433,
+    "segs": [ {
+      "utf8": "[예쁜 배경♥ / 사진 찍기 바쁜 포토스파]"
+    } ]
+  }, {
+    "tStartMs": 78256,
+    "dDurationMs": 1628,
+    "segs": [ {
+      "utf8": "[(앞서가는 민정이도 찰칵~)]"
+    } ]
+  }, {
+    "tStartMs": 80424,
+    "dDurationMs": 1687,
+    "segs": [ {
+      "utf8": "와 진짜..."
+    } ]
+  }, {
+    "tStartMs": 82112,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "바다 좋아하는 것 같아"
+    } ]
+  }, {
+    "tStartMs": 84212,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "나도 바다 너무 예뻐"
+    } ]
+  }, {
+    "tStartMs": 86180,
+    "dDurationMs": 2757,
+    "segs": [ {
+      "utf8": "그냥 바다 보는 것만으로 너무 힐링이야"
+    } ]
+  }, {
+    "tStartMs": 89972,
+    "dDurationMs": 1592,
+    "segs": [ {
+      "utf8": "[휴머다큐 에스파가 좋다 / 지젤의 원대한 꿈]\n내 꿈이 있거든"
+    } ]
+  }, {
+    "tStartMs": 92432,
+    "dDurationMs": 989,
+    "segs": [ {
+      "utf8": "나중에"
+    } ]
+  }, {
+    "tStartMs": 94757,
+    "dDurationMs": 1109,
+    "segs": [ {
+      "utf8": "말리부에서"
+    } ]
+  }, {
+    "tStartMs": 96612,
+    "dDurationMs": 1091,
+    "segs": [ {
+      "utf8": "집 살 거야"
+    } ]
+  }, {
+    "tStartMs": 97704,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "거기서 말 두 마리 키울 거야"
+    } ]
+  }, {
+    "tStartMs": 100630,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "[바다를 사랑하는 지젤의 꿈~☆]"
+    } ]
+  }, {
+    "tStartMs": 102909,
+    "dDurationMs": 1817,
+    "segs": [ {
+      "utf8": "부산에도 집 살 거야"
+    } ]
+  }, {
+    "tStartMs": 104727,
+    "dDurationMs": 1204,
+    "segs": [ {
+      "utf8": "바다 옆에"
+    } ]
+  }, {
+    "tStartMs": 106588,
+    "dDurationMs": 1844,
+    "segs": [ {
+      "utf8": "[힐끗]\n난 꼭 바다 옆에서 살고 싶어"
+    } ]
+  }, {
+    "tStartMs": 108433,
+    "dDurationMs": 1358,
+    "segs": [ {
+      "utf8": "[바다...?]"
+    } ]
+  }, {
+    "tStartMs": 111360,
+    "dDurationMs": 3686,
+    "segs": [ {
+      "utf8": "[휴먼다큐 에스파가 좋다 / 닝닝의 감성 충전]\n이게 그 감성이잖아"
+    } ]
+  }, {
+    "tStartMs": 115661,
+    "dDurationMs": 2296,
+    "segs": [ {
+      "utf8": "제주도, 강원도"
+    } ]
+  }, {
+    "tStartMs": 117958,
+    "dDurationMs": 1606,
+    "segs": [ {
+      "utf8": "인스타 감성이잖아"
+    } ]
+  }, {
+    "tStartMs": 120935,
+    "dDurationMs": 1956,
+    "segs": [ {
+      "utf8": "[이곳은 마치 SNS 핫플 감성~]\n약간 실제로 보니까"
+    } ]
+  }, {
+    "tStartMs": 123858,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "신기하다"
+    } ]
+  }, {
+    "tStartMs": 125686,
+    "dDurationMs": 1439,
+    "segs": [ {
+      "utf8": "예쁘다 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 127944,
+    "dDurationMs": 2618,
+    "segs": [ {
+      "utf8": "와 진짜 예쁘다!"
+    } ]
+  }, {
+    "tStartMs": 130562,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "우리나라도 참 볼 게 많은데"
+    } ]
+  }, {
+    "tStartMs": 134758,
+    "dDurationMs": 2723,
+    "segs": [ {
+      "utf8": "바다 냄새 너무 오랜만"
+    } ]
+  }, {
+    "tStartMs": 137482,
+    "dDurationMs": 1328,
+    "segs": [ {
+      "utf8": "냄새!"
+    } ]
+  }, {
+    "tStartMs": 138811,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "너무 오랜만"
+    } ]
+  }, {
+    "tStartMs": 140011,
+    "dDurationMs": 2835,
+    "segs": [ {
+      "utf8": "[석양빛이 더해져 더 예쁜 촛대바위 가는 길]"
+    } ]
+  }, {
+    "tStartMs": 142847,
+    "dDurationMs": 3025,
+    "segs": [ {
+      "utf8": "너무 너무 너무 너무 너무 너무 너무 너무 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 146303,
+    "dDurationMs": 2037,
+    "segs": [ {
+      "utf8": "여기 흐려요 먹구름!"
+    } ]
+  }, {
+    "tStartMs": 149111,
+    "dDurationMs": 823,
+    "segs": [ {
+      "utf8": "[(먹구름...?)]"
+    } ]
+  }, {
+    "tStartMs": 149935,
+    "dDurationMs": 2293,
+    "segs": [ {
+      "utf8": "[회심의 라임]\n와 오늘 진짜 먹구"
+    } ]
+  }, {
+    "tStartMs": 152229,
+    "dDurationMs": 1708,
+    "segs": [ {
+      "utf8": "운동하고 먹구"
+    } ]
+  }, {
+    "tStartMs": 153938,
+    "dDurationMs": 3425,
+    "segs": [ {
+      "utf8": "- 건강한 건지 아닌 건지 잘 모르겠어\n- 건강한 돼지"
+    } ]
+  }, {
+    "tStartMs": 161974,
+    "dDurationMs": 2557,
+    "segs": [ {
+      "utf8": "- 너무 예뻐\n- 뭐야 너무 예쁜데?"
+    } ]
+  }, {
+    "tStartMs": 164532,
+    "dDurationMs": 2808,
+    "segs": [ {
+      "utf8": "[(유독 화려)]\n- 저거 왜 혼자 빛 받아? 홀리 몰리\n- 그러니까"
+    } ]
+  }, {
+    "tStartMs": 168722,
+    "dDurationMs": 1842,
+    "segs": [ {
+      "utf8": "너무 홀리 몰리 해요"
+    } ]
+  }, {
+    "tStartMs": 171951,
+    "dDurationMs": 2895,
+    "segs": [ {
+      "utf8": "[말이 됨?]\n- 아니 햇빛이 저렇게 난다고?\n- 왜 이렇게 예뻐?"
+    } ]
+  }, {
+    "tStartMs": 175819,
+    "dDurationMs": 2384,
+    "segs": [ {
+      "utf8": "세상에 예쁜 곳 너무 많아요"
+    } ]
+  }, {
+    "tStartMs": 179544,
+    "dDurationMs": 2897,
+    "segs": [ {
+      "utf8": "[석양과 자연이 어우러진 멋진 경관]\n- 미쳤다\n- 예쁘다 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 182442,
+    "dDurationMs": 1326,
+    "segs": [ {
+      "utf8": "촛대바위!"
+    } ]
+  }, {
+    "tStartMs": 185539,
+    "dDurationMs": 1563,
+    "segs": [ {
+      "utf8": "촛대바위래요"
+    } ]
+  }, {
+    "tStartMs": 188039,
+    "dDurationMs": 1174,
+    "segs": [ {
+      "utf8": "[(촛대바위)]\n촛대바위"
+    } ]
+  }, {
+    "tStartMs": 190416,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "[일출 명소로도 유명한 '추암 촛대바위']\n예쁘다"
+    } ]
+  }, {
+    "tStartMs": 194529,
+    "dDurationMs": 1582,
+    "segs": [ {
+      "utf8": "진짜 너무 예쁜데?"
+    } ]
+  }, {
+    "tStartMs": 197561,
+    "dDurationMs": 3171,
+    "segs": [ {
+      "utf8": "[계속되는 감탄사]\n- 왜 이렇게 예뻐?\n- 그러니까 왜 이렇게 예뻐?"
+    } ]
+  }, {
+    "tStartMs": 201413,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "그림 같아"
+    } ]
+  }, {
+    "tStartMs": 202382,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "진짜 그림 같아"
+    } ]
+  }, {
+    "tStartMs": 205137,
+    "dDurationMs": 1426,
+    "segs": [ {
+      "utf8": "짜잔"
+    } ]
+  }, {
+    "tStartMs": 206564,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "여러분 예쁘죠?"
+    } ]
+  }, {
+    "tStartMs": 209699,
+    "dDurationMs": 2209,
+    "segs": [ {
+      "utf8": "부산 바다와는 또 다른 느낌"
+    } ]
+  }, {
+    "tStartMs": 213402,
+    "dDurationMs": 1247,
+    "segs": [ {
+      "utf8": "사진 찍어줄까?"
+    } ]
+  }, {
+    "tStartMs": 214650,
+    "dDurationMs": 704,
+    "segs": [ {
+      "utf8": "응!"
+    } ]
+  }, {
+    "tStartMs": 216164,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "[예쁜 경치에는 포토스파 TIME]\n- 예쁘게 찍어줘\n- 오케이"
+    } ]
+  }, {
+    "tStartMs": 218710,
+    "dDurationMs": 2049,
+    "segs": [ {
+      "utf8": "[열심 / 찰칵]"
+    } ]
+  }, {
+    "tStartMs": 221931,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "[배경을 살려서 한 번 더]"
+    } ]
+  }, {
+    "tStartMs": 226356,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "너도 찍어줄게"
+    } ]
+  }, {
+    "tStartMs": 228064,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "[(사진 확인 중)]"
+    } ]
+  }, {
+    "tStartMs": 229454,
+    "dDurationMs": 2564,
+    "segs": [ {
+      "utf8": "와 너 사진 진짜 못 찍는다!"
+    } ]
+  }, {
+    "tStartMs": 232019,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "[입틀막]\n와 레전드!"
+    } ]
+  }, {
+    "tStartMs": 235651,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "[(기울어진 세상) / (배경이 젤 화려)]"
+    } ]
+  }, {
+    "tStartMs": 239079,
+    "dDurationMs": 1374,
+    "segs": [ {
+      "utf8": "이럴 수 없어"
+    } ]
+  }, {
+    "tStartMs": 241517,
+    "dDurationMs": 2504,
+    "segs": [ {
+      "utf8": "[쿨한 인정 ㅋㅋ]\n아니 나는 인물 잘 못 찍는 것 같아"
+    } ]
+  }, {
+    "tStartMs": 244022,
+    "dDurationMs": 1665,
+    "segs": [ {
+      "utf8": "[한 수 알려주마]\n- 너 일단 찍어줄게\n- 그런 것 같아"
+    } ]
+  }, {
+    "tStartMs": 247296,
+    "dDurationMs": 3126,
+    "segs": [ {
+      "utf8": "[찰칵]"
+    } ]
+  }, {
+    "tStartMs": 250423,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "[비법 전수하는 연사 김애리 선생]"
+    } ]
+  }, {
+    "tStartMs": 253257,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "[100장 중 1장만 건지자♥]"
+    } ]
+  }, {
+    "tStartMs": 257088,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "[한편 옆에서 연사가 한창일 때 / 소곤소곤]\n파도 소리가 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 258791,
+    "dDurationMs": 978,
+    "segs": [ {
+      "utf8": "그러니까"
+    } ]
+  }, {
+    "tStartMs": 260869,
+    "dDurationMs": 1508,
+    "segs": [ {
+      "utf8": "[연사보다 영상♥ / 조용히 풍경을 담고 있는 둘]\n너무 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 264632,
+    "dDurationMs": 5327,
+    "segs": [ {
+      "utf8": "[카리나표 ASMR]"
+    } ]
+  }, {
+    "tStartMs": 269960,
+    "dDurationMs": 3144,
+    "segs": [ {
+      "utf8": "[이번엔 셀캠 모드]"
+    } ]
+  }, {
+    "tStartMs": 273850,
+    "dDurationMs": 3042,
+    "segs": [ {
+      "utf8": "[홀리 몰리 바위와 함께★]"
+    } ]
+  }, {
+    "tStartMs": 279061,
+    "dDurationMs": 1002,
+    "segs": [ {
+      "utf8": "[(브이)]"
+    } ]
+  }, {
+    "tStartMs": 280064,
+    "dDurationMs": 2162,
+    "segs": [ {
+      "utf8": "[저기 봐봐]"
+    } ]
+  }, {
+    "tStartMs": 286481,
+    "dDurationMs": 2988,
+    "segs": [ {
+      "utf8": "[쌍이 시스터즈의 쌍둥이 컷~]"
+    } ]
+  }, {
+    "tStartMs": 289470,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "[마무리는 단체 사진]"
+    } ]
+  }, {
+    "tStartMs": 291854,
+    "dDurationMs": 2121,
+    "segs": [ {
+      "utf8": "[바다 너무 좋아요♥]"
+    } ]
+  }, {
+    "tStartMs": 294526,
+    "dDurationMs": 1085,
+    "segs": [ {
+      "utf8": "갈까요?"
+    } ]
+  }, {
+    "tStartMs": 296311,
+    "dDurationMs": 1796,
+    "segs": [ {
+      "utf8": "- 예쁘다\n- 예뻐"
+    } ]
+  }, {
+    "tStartMs": 298108,
+    "dDurationMs": 2296,
+    "segs": [ {
+      "utf8": "아 자연 너무 좋다"
+    } ]
+  }, {
+    "tStartMs": 301687,
+    "dDurationMs": 1542,
+    "segs": [ {
+      "utf8": "아 행복하다"
+    } ]
+  }, {
+    "tStartMs": 303774,
+    "dDurationMs": 2971,
+    "segs": [ {
+      "utf8": "와 햇빛이 진짜 예쁘다"
+    } ]
+  }, {
+    "tStartMs": 306746,
+    "dDurationMs": 1019,
+    "segs": [ {
+      "utf8": "와 횟집!"
+    } ]
+  }, {
+    "tStartMs": 310265,
+    "dDurationMs": 1647,
+    "segs": [ {
+      "utf8": "여기 오니까 행복하다"
+    } ]
+  }, {
+    "tStartMs": 312835,
+    "dDurationMs": 1416,
+    "segs": [ {
+      "utf8": "야 해변이다"
+    } ]
+  }, {
+    "tStartMs": 315985,
+    "dDurationMs": 4963,
+    "segs": [ {
+      "utf8": "[행복을 부르는 추암해수욕장의 전경]\n- 여기 행복해요 여기 행복한 데예요\n- 나 진짜 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 321250,
+    "dDurationMs": 1441,
+    "segs": [ {
+      "utf8": "야 여기 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 322692,
+    "dDurationMs": 1497,
+    "segs": [ {
+      "utf8": "- 야 여기 너무 좋아\n- 행복해요"
+    } ]
+  }, {
+    "tStartMs": 324190,
+    "dDurationMs": 2357,
+    "segs": [ {
+      "utf8": "- 행복해요\n- 너무 내 스타일이야"
+    } ]
+  }, {
+    "tStartMs": 328718,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "[이리 와 지민♥]\n내가 너 찍어줄게"
+    } ]
+  }, {
+    "tStartMs": 330861,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "찍어줄까요?"
+    } ]
+  }, {
+    "tStartMs": 331785,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 332605,
+    "dDurationMs": 1648,
+    "segs": [ {
+      "utf8": "[괜춘?]\n나 사진 못 찍는데"
+    } ]
+  }, {
+    "tStartMs": 334859,
+    "dDurationMs": 3249,
+    "segs": [ {
+      "utf8": "[다시 찾아온 포토스파 TIME]"
+    } ]
+  }, {
+    "tStartMs": 338989,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "[사이좋게 둘둘 짝지어서 찍기]"
+    } ]
+  }, {
+    "tStartMs": 343088,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "[(지구에서 연사)]\n[(젤루 잘 찍음★)]"
+    } ]
+  }, {
+    "tStartMs": 346984,
+    "dDurationMs": 1317,
+    "segs": [ {
+      "utf8": "[(신중한 type)]\n이게 더 예뻐"
+    } ]
+  }, {
+    "tStartMs": 351526,
+    "dDurationMs": 3417,
+    "segs": [ {
+      "utf8": "[포토스파 time 종료]"
+    } ]
+  }, {
+    "tStartMs": 355246,
+    "dDurationMs": 1286,
+    "segs": [ {
+      "utf8": "어? 저건 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 356972,
+    "dDurationMs": 2234,
+    "segs": [ {
+      "utf8": "[다리 끝에 놓인 패널 하나]"
+    } ]
+  }, {
+    "tStartMs": 360451,
+    "dDurationMs": 2604,
+    "segs": [ {
+      "utf8": "[해변으로 이동하여 박스를 하나씩 골라주세요 (선착순)]"
+    } ]
+  }, {
+    "tStartMs": 363056,
+    "dDurationMs": 1895,
+    "segs": [ {
+      "utf8": "[놀고 내려왔더니 갑자기 주어진 깜짝 미션(?)]"
+    } ]
+  }, {
+    "tStartMs": 364952,
+    "dDurationMs": 1816,
+    "segs": [ {
+      "utf8": "[(먼저 호다닥)]"
+    } ]
+  }, {
+    "tStartMs": 366769,
+    "dDurationMs": 2319,
+    "segs": [ {
+      "utf8": "이걸 왜 이제 알려줘요"
+    } ]
+  }, {
+    "tStartMs": 369089,
+    "dDurationMs": 2916,
+    "segs": [ {
+      "utf8": "[해변에 준비된 의문의 상자 4개]"
+    } ]
+  }, {
+    "tStartMs": 373008,
+    "dDurationMs": 2692,
+    "segs": [ {
+      "utf8": "[과연 이 상자의 정체는?]"
+    } ]
+  }, {
+    "tStartMs": 377013,
+    "dDurationMs": 1347,
+    "segs": [ {
+      "utf8": "[(휴대전화 낙하)]"
+    } ]
+  }, {
+    "tStartMs": 379876,
+    "dDurationMs": 2449,
+    "segs": [ {
+      "utf8": "- 이럴 수 없어\n- 망했다"
+    } ]
+  }, {
+    "tStartMs": 382326,
+    "dDurationMs": 1385,
+    "segs": [ {
+      "utf8": "[시작부터 망한 기운...^^]\n망했다"
+    } ]
+  }, {
+    "tStartMs": 385539,
+    "dDurationMs": 2124,
+    "segs": [ {
+      "utf8": "해변이 어디고 박스가 어디 있어요?"
+    } ]
+  }, {
+    "tStartMs": 388896,
+    "dDurationMs": 3007,
+    "segs": [ {
+      "utf8": "[모르겠지만 일단 달려!!!]"
+    } ]
+  }, {
+    "tStartMs": 392464,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "[(목적지)]\n[우다다다]"
+    } ]
+  }, {
+    "tStartMs": 394296,
+    "dDurationMs": 657,
+    "segs": [ {
+      "utf8": "힘들어요"
+    } ]
+  }, {
+    "tStartMs": 394954,
+    "dDurationMs": 1146,
+    "segs": [ {
+      "utf8": "야 왜 뛰어!"
+    } ]
+  }, {
+    "tStartMs": 396101,
+    "dDurationMs": 1484,
+    "segs": [ {
+      "utf8": "선착순이래!"
+    } ]
+  }, {
+    "tStartMs": 397586,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "뭐라고?"
+    } ]
+  }, {
+    "tStartMs": 398408,
+    "dDurationMs": 1607,
+    "segs": [ {
+      "utf8": "[빨리 가면 좋대~~}\n선착순이래"
+    } ]
+  }, {
+    "tStartMs": 400591,
+    "dDurationMs": 2141,
+    "segs": [ {
+      "utf8": "[빠름빠름 / 앞서가는 언니즈]\n선착순이래"
+    } ]
+  }, {
+    "tStartMs": 402733,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "[근데 동생들은 어디에...?]"
+    } ]
+  }, {
+    "tStartMs": 405004,
+    "dDurationMs": 1807,
+    "segs": [ {
+      "utf8": "안 돼 뛰지 마!"
+    } ]
+  }, {
+    "tStartMs": 406812,
+    "dDurationMs": 1308,
+    "segs": [ {
+      "utf8": "근데 뭐라고 했더라?"
+    } ]
+  }, {
+    "tStartMs": 408121,
+    "dDurationMs": 1871,
+    "segs": [ {
+      "utf8": "[선착순으로 박스 고르기입니다]\n박스 하나 골라주세요"
+    } ]
+  }, {
+    "tStartMs": 409993,
+    "dDurationMs": 1123,
+    "segs": [ {
+      "utf8": "그냥 가자"
+    } ]
+  }, {
+    "tStartMs": 411660,
+    "dDurationMs": 3282,
+    "segs": [ {
+      "utf8": "[포기 빠른 동생즈]\n저는 오늘 더 이상 뛸 수 없어요"
+    } ]
+  }, {
+    "tStartMs": 414943,
+    "dDurationMs": 3534,
+    "segs": [ {
+      "utf8": "아까 집라인에서 기력을 다 썼어"
+    } ]
+  }, {
+    "tStartMs": 419336,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "이럴 수 없어요"
+    } ]
+  }, {
+    "tStartMs": 422991,
+    "dDurationMs": 2429,
+    "segs": [ {
+      "utf8": "[동생들의 낙오로 손쉽게 1, 2등]"
+    } ]
+  }, {
+    "tStartMs": 425421,
+    "dDurationMs": 2074,
+    "segs": [ {
+      "utf8": "나 발에 흙 들어갔어"
+    } ]
+  }, {
+    "tStartMs": 428306,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "[카리나, 지젤 박스 선택 완료]\n- 힘들어\n- 아이고 힘들다"
+    } ]
+  }, {
+    "tStartMs": 431977,
+    "dDurationMs": 1481,
+    "segs": [ {
+      "utf8": "열고 싶어 궁금해"
+    } ]
+  }, {
+    "tStartMs": 433459,
+    "dDurationMs": 2005,
+    "segs": [ {
+      "utf8": "[너무 궁금한 상자 안의 정체]\n궁금해 미치겠어"
+    } ]
+  }, {
+    "tStartMs": 436194,
+    "dDurationMs": 2699,
+    "segs": [ {
+      "utf8": "[뒤이어 동생즈 도착]"
+    } ]
+  }, {
+    "tStartMs": 439508,
+    "dDurationMs": 2737,
+    "segs": [ {
+      "utf8": "봐 어차피 선착순으로 와도 모르네"
+    } ]
+  }, {
+    "tStartMs": 442947,
+    "dDurationMs": 2189,
+    "segs": [ {
+      "utf8": "[전원 박스 선택 완료!]"
+    } ]
+  }, {
+    "tStartMs": 445137,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 446618,
+    "dDurationMs": 1303,
+    "segs": [ {
+      "utf8": "(각자 선택한 상자들) 열어볼까요?"
+    } ]
+  }, {
+    "tStartMs": 447922,
+    "dDurationMs": 1791,
+    "segs": [ {
+      "utf8": "하나 둘 셋"
+    } ]
+  }, {
+    "tStartMs": 451754,
+    "dDurationMs": 3017,
+    "segs": [ {
+      "utf8": "[이게 뭐야?]"
+    } ]
+  }, {
+    "tStartMs": 455408,
+    "dDurationMs": 1075,
+    "segs": [ {
+      "utf8": "이게 뭐야"
+    } ]
+  }, {
+    "tStartMs": 456484,
+    "dDurationMs": 2662,
+    "segs": [ {
+      "utf8": "[멤버들이 놀란 상자 안의 정체는?]"
+    } ]
+  }, {
+    "tStartMs": 459147,
+    "dDurationMs": 1849,
+    "segs": [ {
+      "utf8": "[wavve에서 공개됩니다!}"
+    } ]
+  } ]
+}
