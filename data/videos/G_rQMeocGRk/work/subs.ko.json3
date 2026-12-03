@@ -1,0 +1,1255 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 2397,
+    "dDurationMs": 2692,
+    "segs": [ {
+      "utf8": "[이 프로그램에는 간접광고 및 가상광고가 포함되어 있습니다]"
+    } ]
+  }, {
+    "tStartMs": 5090,
+    "dDurationMs": 2009,
+    "segs": [ {
+      "utf8": "[매주 수요일 오전 11시 wavve / 비장]\n가나요?"
+    } ]
+  }, {
+    "tStartMs": 7491,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "[씩씩]\n- 합니다!\n- 갔다 와"
+    } ]
+  }, {
+    "tStartMs": 9131,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "갔다 온나"
+    } ]
+  }, {
+    "tStartMs": 10424,
+    "dDurationMs": 2329,
+    "segs": [ {
+      "utf8": "[세 번째 주자 윈터 출발]"
+    } ]
+  }, {
+    "tStartMs": 12754,
+    "dDurationMs": 854,
+    "segs": [ {
+      "utf8": "[호다닥!]"
+    } ]
+  }, {
+    "tStartMs": 13609,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "[미션의 정체는 모른 채 호기롭게 출발!]"
+    } ]
+  }, {
+    "tStartMs": 16852,
+    "dDurationMs": 2432,
+    "segs": [ {
+      "utf8": "[승부욕 활활 / 급하다 급해]"
+    } ]
+  }, {
+    "tStartMs": 19684,
+    "dDurationMs": 3562,
+    "segs": [ {
+      "utf8": "[냅다 질주]\n어디로 가요?"
+    } ]
+  }, {
+    "tStartMs": 23801,
+    "dDurationMs": 1849,
+    "segs": [ {
+      "utf8": "[내가 1등 할 거야!!]\n어디로 가죠?"
+    } ]
+  }, {
+    "tStartMs": 25982,
+    "dDurationMs": 2115,
+    "segs": [ {
+      "utf8": "[일단 붉은 빛을 향해 달려가 보는데]\n어디로 가요?"
+    } ]
+  }, {
+    "tStartMs": 28882,
+    "dDurationMs": 2072,
+    "segs": [ {
+      "utf8": "[생각보다]\n지압 슬리퍼가 너무 아프네?"
+    } ]
+  }, {
+    "tStartMs": 31455,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "[멈칫]"
+    } ]
+  }, {
+    "tStartMs": 33591,
+    "dDurationMs": 3217,
+    "segs": [ {
+      "utf8": "[붉은 조명의 범상치 않은 분위기의 놀이터]"
+    } ]
+  }, {
+    "tStartMs": 37069,
+    "dDurationMs": 1693,
+    "segs": [ {
+      "utf8": "[(뭐지...?)]"
+    } ]
+  }, {
+    "tStartMs": 39056,
+    "dDurationMs": 1609,
+    "segs": [ {
+      "utf8": "어! 저건가?"
+    } ]
+  }, {
+    "tStartMs": 41173,
+    "dDurationMs": 2622,
+    "segs": [ {
+      "utf8": "[미션의 시작 첫 번째 족자]"
+    } ]
+  }, {
+    "tStartMs": 43796,
+    "dDurationMs": 1654,
+    "segs": [ {
+      "utf8": "발자국을 따라 이동"
+    } ]
+  }, {
+    "tStartMs": 45451,
+    "dDurationMs": 1823,
+    "segs": [ {
+      "utf8": "발자국이 어디 있는데?"
+    } ]
+  }, {
+    "tStartMs": 47690,
+    "dDurationMs": 1597,
+    "segs": [ {
+      "utf8": "[땅에 찍힌 발자국 발견]\n여기 있다"
+    } ]
+  }, {
+    "tStartMs": 49739,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "[윈터도 발자국을 따라 두 번째 족자로 이동]"
+    } ]
+  }, {
+    "tStartMs": 52405,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "[바빠 바빠]\n발자국을 따라 이동"
+    } ]
+  }, {
+    "tStartMs": 55701,
+    "dDurationMs": 1024,
+    "segs": [ {
+      "utf8": "[(오잉?)]"
+    } ]
+  }, {
+    "tStartMs": 57218,
+    "dDurationMs": 1857,
+    "segs": [ {
+      "utf8": "[저주를 경고하는 두 번째 족자]"
+    } ]
+  }, {
+    "tStartMs": 59497,
+    "dDurationMs": 1785,
+    "segs": [ {
+      "utf8": "[집중하여 족자의 내용을 읽는 윈터]"
+    } ]
+  }, {
+    "tStartMs": 61283,
+    "dDurationMs": 1718,
+    "segs": [ {
+      "utf8": "[저주를 피하고 싶다면 뒤돌아보지 마시오]"
+    } ]
+  }, {
+    "tStartMs": 63002,
+    "dDurationMs": 1407,
+    "segs": [ {
+      "utf8": "[(저주...?)]"
+    } ]
+  }, {
+    "tStartMs": 64861,
+    "dDurationMs": 2482,
+    "segs": [ {
+      "utf8": "[시키는 대로 뒤돌지 않고 앞만 보고 직진]"
+    } ]
+  }, {
+    "tStartMs": 67805,
+    "dDurationMs": 2272,
+    "segs": [ {
+      "utf8": "[이어지는 세 번째 족자]"
+    } ]
+  }, {
+    "tStartMs": 70594,
+    "dDurationMs": 2096,
+    "segs": [ {
+      "utf8": "[똑민정 / 빠르게 핵심만 캐치]"
+    } ]
+  }, {
+    "tStartMs": 72691,
+    "dDurationMs": 2284,
+    "segs": [ {
+      "utf8": "[항아리 속 선물을 찾아가시오 / (이건가?)]"
+    } ]
+  }, {
+    "tStartMs": 75428,
+    "dDurationMs": 2189,
+    "segs": [ {
+      "utf8": "[어느새 항아리 앞까지 성큼]"
+    } ]
+  }, {
+    "tStartMs": 78270,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "[망설임 없이 과감히 손을 넣어보는데]"
+    } ]
+  }, {
+    "tStartMs": 80934,
+    "dDurationMs": 1126,
+    "segs": [ {
+      "utf8": "[뒷걸음질]"
+    } ]
+  }, {
+    "tStartMs": 82868,
+    "dDurationMs": 1986,
+    "segs": [ {
+      "utf8": "[괜히 큰 소리 / 뒤늦게 찾아오는 민망함]"
+    } ]
+  }, {
+    "tStartMs": 84855,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "아 뭐야...!"
+    } ]
+  }, {
+    "tStartMs": 86788,
+    "dDurationMs": 1857,
+    "segs": [ {
+      "utf8": "이걸 어떻게 찾아가요?"
+    } ]
+  }, {
+    "tStartMs": 88646,
+    "dDurationMs": 2799,
+    "segs": [ {
+      "utf8": "[비명 후 급격하게 늘어난 말수]\n이게 선물이 맞나?"
+    } ]
+  }, {
+    "tStartMs": 91672,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "[뒤적 뒤적]"
+    } ]
+  }, {
+    "tStartMs": 94458,
+    "dDurationMs": 1615,
+    "segs": [ {
+      "utf8": "이거 들고 가는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 96875,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "똥인데?"
+    } ]
+  }, {
+    "tStartMs": 98681,
+    "dDurationMs": 1121,
+    "segs": [ {
+      "utf8": "똥을?"
+    } ]
+  }, {
+    "tStartMs": 99803,
+    "dDurationMs": 2143,
+    "segs": [ {
+      "utf8": "[설마 망상 처녀가 똥을 줬을까...]\n똥을 가져가는 거야?"
+    } ]
+  }, {
+    "tStartMs": 102211,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "[똥은 두고... 촛불을 가져가...]"
+    } ]
+  }, {
+    "tStartMs": 105453,
+    "dDurationMs": 2798,
+    "segs": [ {
+      "utf8": "[황금 똥 들고 신나게 다음 족자로]"
+    } ]
+  }, {
+    "tStartMs": 108748,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "[계단 위의 네 번째 족자]"
+    } ]
+  }, {
+    "tStartMs": 110281,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "[(꾸엑!)]"
+    } ]
+  }, {
+    "tStartMs": 111633,
+    "dDurationMs": 3708,
+    "segs": [ {
+      "utf8": "[방심한 순간을 노린 꼬꼬의 공격]"
+    } ]
+  }, {
+    "tStartMs": 117990,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "[윈터의 숙소까지 전해진 외마디 비명]\n지금 거기서 나온 거예요? 오디오 타고 나온 거예요?"
+    } ]
+  }, {
+    "tStartMs": 120860,
+    "dDurationMs": 1556,
+    "segs": [ {
+      "utf8": "[겨울이 괜찮닝]\n괜찮아요?"
+    } ]
+  }, {
+    "tStartMs": 122825,
+    "dDurationMs": 1745,
+    "segs": [ {
+      "utf8": "[글쎄]"
+    } ]
+  }, {
+    "tStartMs": 124571,
+    "dDurationMs": 1008,
+    "segs": [ {
+      "utf8": "근데 어딘지 알겠어"
+    } ]
+  }, {
+    "tStartMs": 125580,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 126448,
+    "dDurationMs": 2828,
+    "segs": [ {
+      "utf8": "나 그런 거 한... 5번 있었어"
+    } ]
+  }, {
+    "tStartMs": 129649,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "[이 미션... 도대체 뭐닝]"
+    } ]
+  }, {
+    "tStartMs": 132868,
+    "dDurationMs": 2461,
+    "segs": [ {
+      "utf8": "[도대체 닭이 왜 여기서 나와]"
+    } ]
+  }, {
+    "tStartMs": 135330,
+    "dDurationMs": 3887,
+    "segs": [ {
+      "utf8": "['넥스트 레벨'을 부르며 그물을 건너시오 / (그 와중에 미션 수행)]"
+    } ]
+  }, {
+    "tStartMs": 139930,
+    "dDurationMs": 2625,
+    "segs": [ {
+      "utf8": "[(밟지 말라꼬옭!) (미안하다꼬옭...)]"
+    } ]
+  }, {
+    "tStartMs": 143304,
+    "dDurationMs": 2627,
+    "segs": [ {
+      "utf8": "[어느새 중반부 / 그물로 진입]"
+    } ]
+  }, {
+    "tStartMs": 149469,
+    "dDurationMs": 1437,
+    "segs": [ {
+      "utf8": "지압 슬리퍼..."
+    } ]
+  }, {
+    "tStartMs": 151329,
+    "dDurationMs": 1913,
+    "segs": [ {
+      "utf8": "[예상치 못한 복병]"
+    } ]
+  }, {
+    "tStartMs": 154063,
+    "dDurationMs": 1689,
+    "segs": [ {
+      "utf8": "[불길]\n아! 뭐야..."
+    } ]
+  }, {
+    "tStartMs": 155931,
+    "dDurationMs": 3365,
+    "segs": [ {
+      "utf8": "[보기만 해도 소름 돋는 거미 떼 징검다리]"
+    } ]
+  }, {
+    "tStartMs": 159864,
+    "dDurationMs": 2265,
+    "segs": [ {
+      "utf8": "[거미 싫엉 / 조심스러워지는 발걸음]"
+    } ]
+  }, {
+    "tStartMs": 162130,
+    "dDurationMs": 3126,
+    "segs": [ {
+      "utf8": "[(까꿍) / 놀이터를 점령한 거미 떼와]"
+    } ]
+  }, {
+    "tStartMs": 165652,
+    "dDurationMs": 2786,
+    "segs": [ {
+      "utf8": "[지압 슬리퍼로 인한 쉽지 않은 발걸음]\n아 진짜..."
+    } ]
+  }, {
+    "tStartMs": 168841,
+    "dDurationMs": 3692,
+    "segs": [ {
+      "utf8": "[그렇게 한 걸음... 한 걸음... 망상 처녀를 향해가는 윈터]\n이게 뭐야... 이게..."
+    } ]
+  }, {
+    "tStartMs": 172806,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "[조금 전 숙소에서 대기 중이던 윈터]"
+    } ]
+  }, {
+    "tStartMs": 174291,
+    "dDurationMs": 1126,
+    "segs": [ {
+      "utf8": "귀신 없지?"
+    } ]
+  }, {
+    "tStartMs": 175668,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "[오로지 귀신의 존재만 궁금]\n이 귀신은 서있는 거 아니죠?"
+    } ]
+  }, {
+    "tStartMs": 177438,
+    "dDurationMs": 1196,
+    "segs": [ {
+      "utf8": "[N차 확인]\n귀신 없지...?"
+    } ]
+  }, {
+    "tStartMs": 178635,
+    "dDurationMs": 1076,
+    "segs": [ {
+      "utf8": "[머뭇]"
+    } ]
+  }, {
+    "tStartMs": 179712,
+    "dDurationMs": 907,
+    "segs": [ {
+      "utf8": "없어..."
+    } ]
+  }, {
+    "tStartMs": 180620,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "[안심]\n다행이다"
+    } ]
+  }, {
+    "tStartMs": 181669,
+    "dDurationMs": 2724,
+    "segs": [ {
+      "utf8": "[진실은 모른 채 끝나버린 귀신 호구조사]\n아까 무섭다고 해서 진짜 처녀귀신인 줄 알았어"
+    } ]
+  }, {
+    "tStartMs": 185466,
+    "dDurationMs": 1772,
+    "segs": [ {
+      "utf8": "[가보면 알아...]\n그냥 가봐"
+    } ]
+  }, {
+    "tStartMs": 188047,
+    "dDurationMs": 3444,
+    "segs": [ {
+      "utf8": "[망상 처녀를 마주친 윈터의 반응은 어떨지...?]\n진짜 이게 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 191988,
+    "dDurationMs": 3729,
+    "segs": [ {
+      "utf8": "[그 시각 꽃단장하며 윈터를 기다리고 있는 그녀...]\n이게 뭐야"
+    } ]
+  }, {
+    "tStartMs": 196242,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "[웰컴 투 망상 처녀 다섯 번째 족자]\n망상 처녀의 한을 터트려 주시오"
+    } ]
+  }, {
+    "tStartMs": 199571,
+    "dDurationMs": 2305,
+    "segs": [ {
+      "utf8": "[한을]\n어떻게 터트리지?"
+    } ]
+  }, {
+    "tStartMs": 203478,
+    "dDurationMs": 1063,
+    "segs": [ {
+      "utf8": "미끄럼틀?"
+    } ]
+  }, {
+    "tStartMs": 204542,
+    "dDurationMs": 2109,
+    "segs": [ {
+      "utf8": "[의심 없이 미끄럼틀로 직행]\n여기?"
+    } ]
+  }, {
+    "tStartMs": 206879,
+    "dDurationMs": 2018,
+    "segs": [ {
+      "utf8": "[드디어 메인 스테이지 입장]\n아무도 없지...?"
+    } ]
+  }, {
+    "tStartMs": 209105,
+    "dDurationMs": 2737,
+    "segs": [ {
+      "utf8": "[윈터를 맞이하게 위해 서서히 움직이는 망상 처녀]"
+    } ]
+  }, {
+    "tStartMs": 212119,
+    "dDurationMs": 778,
+    "segs": [ {
+      "utf8": "없지...?"
+    } ]
+  }, {
+    "tStartMs": 212898,
+    "dDurationMs": 2253,
+    "segs": [ {
+      "utf8": "[그녀를 만나기 3초 전]\n아무도 없지...?"
+    } ]
+  }, {
+    "tStartMs": 215473,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "[스-윽]"
+    } ]
+  }, {
+    "tStartMs": 217054,
+    "dDurationMs": 1759,
+    "segs": [ {
+      "utf8": "[경계]\n뭐가 있나?"
+    } ]
+  }, {
+    "tStartMs": 218814,
+    "dDurationMs": 2964,
+    "segs": [ {
+      "utf8": "[잘 내려가다가 뒤로 빽!]\n뭐가 있나?"
+    } ]
+  }, {
+    "tStartMs": 222312,
+    "dDurationMs": 3385,
+    "segs": [ {
+      "utf8": "[질질질... / 제대로 체면 구긴 망상 처녀]\n뭐 있으면 어떡해 위에 뭐 매달려 있는 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 226107,
+    "dDurationMs": 3261,
+    "segs": [ {
+      "utf8": "[미끄럼틀 두고 숨 막히는 밀당]\n없지?"
+    } ]
+  }, {
+    "tStartMs": 229681,
+    "dDurationMs": 1907,
+    "segs": [ {
+      "utf8": "[안심하고 미끄럼틀을 내려오는데...]\n아무도 없지?"
+    } ]
+  }, {
+    "tStartMs": 231589,
+    "dDurationMs": 888,
+    "segs": [ {
+      "utf8": "아무도 없지?"
+    } ]
+  }, {
+    "tStartMs": 232478,
+    "dDurationMs": 756,
+    "segs": [ {
+      "utf8": "[호다다닥!]"
+    } ]
+  }, {
+    "tStartMs": 233981,
+    "dDurationMs": 866,
+    "segs": [ {
+      "utf8": "뭐야 이거!"
+    } ]
+  }, {
+    "tStartMs": 235740,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "[윈터 안녕...?]\n뭐야 이거!"
+    } ]
+  }, {
+    "tStartMs": 237542,
+    "dDurationMs": 905,
+    "segs": [ {
+      "utf8": "[(설마...)]"
+    } ]
+  }, {
+    "tStartMs": 238448,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "[힐끔]"
+    } ]
+  }, {
+    "tStartMs": 240233,
+    "dDurationMs": 5221,
+    "segs": [ {
+      "utf8": "그러지 마요... 아까 전에 귀신 없다고 했잖아요..."
+    } ]
+  }, {
+    "tStartMs": 245981,
+    "dDurationMs": 1854,
+    "segs": [ {
+      "utf8": "[놀이터에 퍼지는 구슬픈 울음소리]"
+    } ]
+  }, {
+    "tStartMs": 248176,
+    "dDurationMs": 1773,
+    "segs": [ {
+      "utf8": "[우...울어...?]"
+    } ]
+  }, {
+    "tStartMs": 250210,
+    "dDurationMs": 2505,
+    "segs": [ {
+      "utf8": "[놀라서 훅 터져 버린 눈물샘]"
+    } ]
+  }, {
+    "tStartMs": 253141,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "[(저기...)]\n왜 귀신 없다고 했어..."
+    } ]
+  }, {
+    "tStartMs": 257451,
+    "dDurationMs": 1685,
+    "segs": [ {
+      "utf8": "[머쓱]"
+    } ]
+  }, {
+    "tStartMs": 259781,
+    "dDurationMs": 2542,
+    "segs": [ {
+      "utf8": "귀신 없다고 했는데..."
+    } ]
+  }, {
+    "tStartMs": 262324,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "[미웡]"
+    } ]
+  }, {
+    "tStartMs": 264234,
+    "dDurationMs": 3385,
+    "segs": [ {
+      "utf8": "[안절부절]"
+    } ]
+  }, {
+    "tStartMs": 267949,
+    "dDurationMs": 2101,
+    "segs": [ {
+      "utf8": "귀신이 당황했어"
+    } ]
+  }, {
+    "tStartMs": 270503,
+    "dDurationMs": 2314,
+    "segs": [ {
+      "utf8": "[겨울이 눈물 댐 개방]"
+    } ]
+  }, {
+    "tStartMs": 272818,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "[이제]\n어떡해요...?"
+    } ]
+  }, {
+    "tStartMs": 274480,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "[간신히 마음먹고 망상 처녀에게로]\n안아줘요...?"
+    } ]
+  }, {
+    "tStartMs": 277251,
+    "dDurationMs": 1074,
+    "segs": [ {
+      "utf8": "안아줘요...?"
+    } ]
+  }, {
+    "tStartMs": 278326,
+    "dDurationMs": 841,
+    "segs": [ {
+      "utf8": "[(끄덕)]"
+    } ]
+  }, {
+    "tStartMs": 279408,
+    "dDurationMs": 1636,
+    "segs": [ {
+      "utf8": "[(이것만 하면 돼...)]\n이거 못해요"
+    } ]
+  }, {
+    "tStartMs": 281045,
+    "dDurationMs": 2245,
+    "segs": [ {
+      "utf8": "저 풍선도 무서워요"
+    } ]
+  }, {
+    "tStartMs": 283684,
+    "dDurationMs": 1496,
+    "segs": [ {
+      "utf8": "[오늘 밤 안에는 어려울 듯...]"
+    } ]
+  }, {
+    "tStartMs": 285181,
+    "dDurationMs": 1373,
+    "segs": [ {
+      "utf8": "[속상]\n어떡해 터트려요..."
+    } ]
+  }, {
+    "tStartMs": 286555,
+    "dDurationMs": 1436,
+    "segs": [ {
+      "utf8": "[흠...]"
+    } ]
+  }, {
+    "tStartMs": 287992,
+    "dDurationMs": 1652,
+    "segs": [ {
+      "utf8": "[(이케 해봐...)]"
+    } ]
+  }, {
+    "tStartMs": 290410,
+    "dDurationMs": 1622,
+    "segs": [ {
+      "utf8": "무서워"
+    } ]
+  }, {
+    "tStartMs": 293177,
+    "dDurationMs": 3469,
+    "segs": [ {
+      "utf8": "[무서워하는 윈터를 위해 직접 한을 터트린 그녀...]"
+    } ]
+  }, {
+    "tStartMs": 297441,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "[망상에서 생긴 일...]"
+    } ]
+  }, {
+    "tStartMs": 300075,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "[망상 처녀 덕에 한 터트리기 성공!]\n어떡해요..."
+    } ]
+  }, {
+    "tStartMs": 302011,
+    "dDurationMs": 2305,
+    "segs": [ {
+      "utf8": "[(잠깐...)]"
+    } ]
+  }, {
+    "tStartMs": 304781,
+    "dDurationMs": 2585,
+    "segs": [ {
+      "utf8": "[무서워도 말은 잘 들음]"
+    } ]
+  }, {
+    "tStartMs": 307367,
+    "dDurationMs": 2628,
+    "segs": [ {
+      "utf8": "바구니 뒤집고... 막대기 두고 가"
+    } ]
+  }, {
+    "tStartMs": 310312,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 310853,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "[(볼륨 업)]\n바구니 뒤집고 막대기 두고 가"
+    } ]
+  }, {
+    "tStartMs": 312275,
+    "dDurationMs": 1694,
+    "segs": [ {
+      "utf8": "[망상 처녀... 윈터에겐 자상 처녀]\n막대기 두고 가..."
+    } ]
+  }, {
+    "tStartMs": 313970,
+    "dDurationMs": 3906,
+    "segs": [ {
+      "utf8": "바구니 뒤집고... 막대기 두고 가..."
+    } ]
+  }, {
+    "tStartMs": 318205,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "[어게인 서러움...]"
+    } ]
+  }, {
+    "tStartMs": 320412,
+    "dDurationMs": 3182,
+    "segs": [ {
+      "utf8": "[눈물 댐 재개방]"
+    } ]
+  }, {
+    "tStartMs": 324041,
+    "dDurationMs": 3513,
+    "segs": [ {
+      "utf8": "[눈물과 함께 도착한 마지막 족자 / 망상 처녀의 선물을 찾아가시오]"
+    } ]
+  }, {
+    "tStartMs": 327555,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "어떻게 뒤집어..."
+    } ]
+  }, {
+    "tStartMs": 328597,
+    "dDurationMs": 1796,
+    "segs": [ {
+      "utf8": "[바구니 속 망상 처녀의 선물 찾기 시작]"
+    } ]
+  }, {
+    "tStartMs": 330394,
+    "dDurationMs": 2573,
+    "segs": [ {
+      "utf8": "[윈터의 울컥 지수 / 설마 또...?]"
+    } ]
+  }, {
+    "tStartMs": 332968,
+    "dDurationMs": 2924,
+    "segs": [ {
+      "utf8": "이거 어떻게 뒤집어요..."
+    } ]
+  }, {
+    "tStartMs": 336529,
+    "dDurationMs": 3063,
+    "segs": [ {
+      "utf8": "[뿌엥...]"
+    } ]
+  }, {
+    "tStartMs": 339957,
+    "dDurationMs": 2381,
+    "segs": [ {
+      "utf8": "[(잘 찾아봐...)]"
+    } ]
+  }, {
+    "tStartMs": 345361,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "이거 어떻게 뒤집어요?"
+    } ]
+  }, {
+    "tStartMs": 348692,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "[갑작스러운 빵 터짐]"
+    } ]
+  }, {
+    "tStartMs": 353159,
+    "dDurationMs": 3129,
+    "segs": [ {
+      "utf8": "[바구니보다 먼저 뒤집힌 겨울이 기분]"
+    } ]
+  }, {
+    "tStartMs": 356581,
+    "dDurationMs": 2346,
+    "segs": [ {
+      "utf8": "[(대미지 0) / 믿을 수 x]\n이렇게 하는 거 맞아요?"
+    } ]
+  }, {
+    "tStartMs": 358928,
+    "dDurationMs": 1657,
+    "segs": [ {
+      "utf8": "어떻게 했지?"
+    } ]
+  }, {
+    "tStartMs": 361078,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "[좀처럼 쉽게 뒤집어지지 않는 바구니]"
+    } ]
+  }, {
+    "tStartMs": 364555,
+    "dDurationMs": 1267,
+    "segs": [ {
+      "utf8": "[답답 / 냅다 손으로 뒤집기]"
+    } ]
+  }, {
+    "tStartMs": 366114,
+    "dDurationMs": 2093,
+    "segs": [ {
+      "utf8": "[준비하시고 쏘세요!]"
+    } ]
+  }, {
+    "tStartMs": 368208,
+    "dDurationMs": 805,
+    "segs": [ {
+      "utf8": "[(툭)]"
+    } ]
+  }, {
+    "tStartMs": 369930,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "[어렵게 뒤집은 바구니에는 어떤 물건이?]"
+    } ]
+  }, {
+    "tStartMs": 371981,
+    "dDurationMs": 1556,
+    "segs": [ {
+      "utf8": "[그녀의 선물! 감자 인형]"
+    } ]
+  }, {
+    "tStartMs": 373870,
+    "dDurationMs": 1763,
+    "segs": [ {
+      "utf8": "[운 좋게 단번에 선물 획득!]"
+    } ]
+  }, {
+    "tStartMs": 375634,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "[한 번에 나온 선물은]"
+    } ]
+  }, {
+    "tStartMs": 377204,
+    "dDurationMs": 3964,
+    "segs": [ {
+      "utf8": "[윈터를 향한 그녀의 마음이었던 걸까...? / (울려서 미안해)]"
+    } ]
+  }, {
+    "tStartMs": 382318,
+    "dDurationMs": 2037,
+    "segs": [ {
+      "utf8": "[급 자아성찰]\n나 너무 재미없었던 거 같은데?"
+    } ]
+  }, {
+    "tStartMs": 384660,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "네가? 너의 리액션이?"
+    } ]
+  }, {
+    "tStartMs": 385891,
+    "dDurationMs": 577,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 386469,
+    "dDurationMs": 1876,
+    "segs": [ {
+      "utf8": "방금 돌이켜 보니까..."
+    } ]
+  }, {
+    "tStartMs": 388346,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "괜찮아x2"
+    } ]
+  }, {
+    "tStartMs": 389561,
+    "dDurationMs": 2061,
+    "segs": [ {
+      "utf8": "네가 시원시원 했을 거야 보면서"
+    } ]
+  }, {
+    "tStartMs": 391623,
+    "dDurationMs": 1513,
+    "segs": [ {
+      "utf8": "[감동]\n뭔지 알지? 보면서"
+    } ]
+  }, {
+    "tStartMs": 393137,
+    "dDurationMs": 745,
+    "segs": [ {
+      "utf8": "아 이거지!"
+    } ]
+  }, {
+    "tStartMs": 393883,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "[시켜줘... 유지민 명예 자존감 지킴이...]\n그 안 답답한"
+    } ]
+  }, {
+    "tStartMs": 397240,
+    "dDurationMs": 2042,
+    "segs": [ {
+      "utf8": "놀라게 하는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 399591,
+    "dDurationMs": 993,
+    "segs": [ {
+      "utf8": "아니야"
+    } ]
+  }, {
+    "tStartMs": 401254,
+    "dDurationMs": 1329,
+    "segs": [ {
+      "utf8": "(저기 갔을 때) 워! 이렇게 하면..."
+    } ]
+  }, {
+    "tStartMs": 402584,
+    "dDurationMs": 1588,
+    "segs": [ {
+      "utf8": "[어쩔 귀신]"
+    } ]
+  }, {
+    "tStartMs": 404173,
+    "dDurationMs": 946,
+    "segs": [ {
+      "utf8": "너도 해 와!"
+    } ]
+  }, {
+    "tStartMs": 405120,
+    "dDurationMs": 2516,
+    "segs": [ {
+      "utf8": "[닝닝이는 정말 태연할 수 있을까...?]\n와!"
+    } ]
+  }, {
+    "tStartMs": 408005,
+    "dDurationMs": 2332,
+    "segs": [ {
+      "utf8": "[선물 획득! / 이제 돌아가기만 하면 되는데]"
+    } ]
+  }, {
+    "tStartMs": 412343,
+    "dDurationMs": 1252,
+    "segs": [ {
+      "utf8": "[윈터의 울컥 지수]"
+    } ]
+  }, {
+    "tStartMs": 413596,
+    "dDurationMs": 3182,
+    "segs": [ {
+      "utf8": "[설마 또 또르륵...?]"
+    } ]
+  }, {
+    "tStartMs": 417211,
+    "dDurationMs": 2982,
+    "segs": [ {
+      "utf8": "[어게인 앤드 어게인... / 그칠 새 없이 흐르는 그녀의 눈물...]"
+    } ]
+  }, {
+    "tStartMs": 420624,
+    "dDurationMs": 2506,
+    "segs": [ {
+      "utf8": "[아차차!]\n막대기 놔두고 가라고 했는데..."
+    } ]
+  }, {
+    "tStartMs": 423131,
+    "dDurationMs": 1172,
+    "segs": [ {
+      "utf8": "죄송해요..."
+    } ]
+  }, {
+    "tStartMs": 424304,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "[괜찮아요...  by. 망상 처녀 귀신]"
+    } ]
+  }, {
+    "tStartMs": 427709,
+    "dDurationMs": 2837,
+    "segs": [ {
+      "utf8": "[언니 미워]\n언니가 없다고 했잖아"
+    } ]
+  }, {
+    "tStartMs": 430860,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "[눈물 범벅]"
+    } ]
+  }, {
+    "tStartMs": 432295,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "[윈터 미션 종료]"
+    } ]
+  }, {
+    "tStartMs": 434164,
+    "dDurationMs": 1716,
+    "segs": [ {
+      "utf8": "이거 선물이야!"
+    } ]
+  }, {
+    "tStartMs": 435881,
+    "dDurationMs": 2373,
+    "segs": [ {
+      "utf8": "똥을 왜 가지고 왔어?"
+    } ]
+  }, {
+    "tStartMs": 438604,
+    "dDurationMs": 1384,
+    "segs": [ {
+      "utf8": "[민정이 너무 서러웠똥]"
+    } ]
+  }, {
+    "tStartMs": 439989,
+    "dDurationMs": 716,
+    "segs": [ {
+      "utf8": "[힐끔]"
+    } ]
+  }, {
+    "tStartMs": 440706,
+    "dDurationMs": 1805,
+    "segs": [ {
+      "utf8": "[신기]\n어! 진짜 울었다!"
+    } ]
+  }, {
+    "tStartMs": 442788,
+    "dDurationMs": 1474,
+    "segs": [ {
+      "utf8": "아니 이럴 수가 있어?"
+    } ]
+  }, {
+    "tStartMs": 444639,
+    "dDurationMs": 3621,
+    "segs": [ {
+      "utf8": "[응 이럴 수도 있음]\n진짜 울었네"
+    } ]
+  }, {
+    "tStartMs": 449166,
+    "dDurationMs": 3153,
+    "segs": [ {
+      "utf8": "[우는 와중에 얌전히 받아먹기]"
+    } ]
+  }, {
+    "tStartMs": 452789,
+    "dDurationMs": 2993,
+    "segs": [ {
+      "utf8": "[이한치한 / 오싹할 땐 아이스크림이지 / (냠냠)]\n내가 이래서 아이스크림을 먹는 거야"
+    } ]
+  }, {
+    "tStartMs": 455783,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "[눈치챔]\n그거구나! 약간 놀라게 하는 거"
+    } ]
+  }, {
+    "tStartMs": 458044,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "아니 약간... 슬픈 사연이 있어..."
+    } ]
+  }, {
+    "tStartMs": 461005,
+    "dDurationMs": 2288,
+    "segs": [ {
+      "utf8": "[슬픈 사연이 있다고...?]\n감동적이야"
+    } ]
+  }, {
+    "tStartMs": 463670,
+    "dDurationMs": 1908,
+    "segs": [ {
+      "utf8": "[그게 뭔 소리닝?]"
+    } ]
+  }, {
+    "tStartMs": 465579,
+    "dDurationMs": 2293,
+    "segs": [ {
+      "utf8": "[사실 감동의 눈물임]\n얘 감동 받아서 우는 거야"
+    } ]
+  }, {
+    "tStartMs": 468301,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "[대체 뭔 사연이길래...]"
+    } ]
+  }, {
+    "tStartMs": 470641,
+    "dDurationMs": 2189,
+    "segs": [ {
+      "utf8": "[진정]\n이제 괜찮네..."
+    } ]
+  }, {
+    "tStartMs": 473407,
+    "dDurationMs": 2297,
+    "segs": [ {
+      "utf8": "[찝찝]\n진짜?"
+    } ]
+  }, {
+    "tStartMs": 477869,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "[괜찮은 줄 알았는데...]\n미안해"
+    } ]
+  }, {
+    "tStartMs": 481928,
+    "dDurationMs": 2726,
+    "segs": [ {
+      "utf8": "[울먹]\n- 나 이런 거 처음 해봐\n- 어떡해"
+    } ]
+  }, {
+    "tStartMs": 484895,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "[귀여움]"
+    } ]
+  }, {
+    "tStartMs": 487262,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "[혹시]\n너 굴렀어...?"
+    } ]
+  }, {
+    "tStartMs": 489262,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "[지독한 후유증 / 또 하염없이 눈물이 나...]"
+    } ]
+  }, {
+    "tStartMs": 493658,
+    "dDurationMs": 1947,
+    "segs": [ {
+      "utf8": "닝닝이... 빨리 가..."
+    } ]
+  }, {
+    "tStartMs": 496007,
+    "dDurationMs": 1206,
+    "segs": [ {
+      "utf8": "[강추]"
+    } ]
+  }, {
+    "tStartMs": 497562,
+    "dDurationMs": 1646,
+    "segs": [ {
+      "utf8": "[눈물 샤워 보고 심란]"
+    } ]
+  }, {
+    "tStartMs": 499432,
+    "dDurationMs": 2005,
+    "segs": [ {
+      "utf8": "에어X 끼고 가도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 501681,
+    "dDurationMs": 2005,
+    "segs": [ {
+      "utf8": "[리얼리티 역사상 유례 없는 파격 제안]\n에어X 없잖아"
+    } ]
+  }, {
+    "tStartMs": 504079,
+    "dDurationMs": 2205,
+    "segs": [ {
+      "utf8": "[슬픈(?) 사연에 대한 닝닝의 반응은 어떨지?]\n오케이 오케이"
+    } ]
+  }, {
+    "tStartMs": 506285,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "[wavve에서 만나요]\n- 네 번째 마지막 닝닝 씨\n- 네"
+    } ]
+  } ]
+}
