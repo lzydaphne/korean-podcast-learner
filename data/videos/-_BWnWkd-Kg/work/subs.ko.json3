@@ -1,0 +1,9475 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 6896,
+    "dDurationMs": 2142,
+    "segs": [ {
+      "utf8": "[윈터 / 닝닝]"
+    } ]
+  }, {
+    "tStartMs": 9039,
+    "dDurationMs": 2563,
+    "segs": [ {
+      "utf8": "[지젤 / 카리나]"
+    } ]
+  }, {
+    "tStartMs": 21794,
+    "dDurationMs": 1342,
+    "segs": [ {
+      "utf8": "일단 둘 셋"
+    } ]
+  }, {
+    "tStartMs": 23137,
+    "dDurationMs": 2793,
+    "segs": [ {
+      "utf8": "비 마이 아이 안녕하세요 에스파입니다"
+    } ]
+  }, {
+    "tStartMs": 27705,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "개인 인사부터 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 29646,
+    "dDurationMs": 2047,
+    "segs": [ {
+      "utf8": "안녕하세요 카리나입니다"
+    } ]
+  }, {
+    "tStartMs": 33228,
+    "dDurationMs": 2373,
+    "segs": [ {
+      "utf8": "안녕하세요 에스파 지젤입니다"
+    } ]
+  }, {
+    "tStartMs": 37225,
+    "dDurationMs": 2263,
+    "segs": [ {
+      "utf8": "안녕하세요 윈터입니다"
+    } ]
+  }, {
+    "tStartMs": 40624,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "안녕하세요 닝닝입니다"
+    } ]
+  }, {
+    "tStartMs": 45659,
+    "dDurationMs": 2101,
+    "segs": [ {
+      "utf8": "여러분 정말 많이 기다리셨죠?"
+    } ]
+  }, {
+    "tStartMs": 47761,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "저희 에스파의 첫 리얼리티 프로그램"
+    } ]
+  }, {
+    "tStartMs": 49732,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "에스파의 싱크로드가 드디어 웨이브에서 공개되었습니다"
+    } ]
+  }, {
+    "tStartMs": 55176,
+    "dDurationMs": 2968,
+    "segs": [ {
+      "utf8": "에스파의 역사적인 첫 리얼리티인 만큼"
+    } ]
+  }, {
+    "tStartMs": 58145,
+    "dDurationMs": 3445,
+    "segs": [ {
+      "utf8": "오늘 이렇게 스페셜 라이브로 여러분을 찾아왔는데요"
+    } ]
+  }, {
+    "tStartMs": 62242,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "지금 이 방송 어떻게 볼 수 있죠?"
+    } ]
+  }, {
+    "tStartMs": 65077,
+    "dDurationMs": 3872,
+    "segs": [ {
+      "utf8": "국내 시청자분들은 웨이브 유튜브 채널을 통해서"
+    } ]
+  }, {
+    "tStartMs": 68950,
+    "dDurationMs": 4546,
+    "segs": [ {
+      "utf8": "또 해외 시청자분들은 SM CNC 스튜디오 유튜브 채널을 통해서"
+    } ]
+  }, {
+    "tStartMs": 73497,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "오늘 스페셜 라이브 함께하실 수 있으니까요"
+    } ]
+  }, {
+    "tStartMs": 76628,
+    "dDurationMs": 2944,
+    "segs": [ {
+      "utf8": "지금 빨리 주변에 많이 많이 소문을 내주세요"
+    } ]
+  }, {
+    "tStartMs": 80566,
+    "dDurationMs": 4078,
+    "segs": [ {
+      "utf8": "그리고 저희 에스파의 싱크로드에 대해 궁금한 점들"
+    } ]
+  }, {
+    "tStartMs": 84645,
+    "dDurationMs": 3479,
+    "segs": [ {
+      "utf8": "실시간 댓글로 남겨주시면 저희가 답해드릴 테니"
+    } ]
+  }, {
+    "tStartMs": 88125,
+    "dDurationMs": 2459,
+    "segs": [ {
+      "utf8": "댓글도 많이 많이 남겨주세요"
+    } ]
+  }, {
+    "tStartMs": 91720,
+    "dDurationMs": 1651,
+    "segs": [ {
+      "utf8": "많이 남겨주세요"
+    } ]
+  }, {
+    "tStartMs": 93925,
+    "dDurationMs": 3264,
+    "segs": [ {
+      "utf8": "에스파의 싱크로드가 저희의 첫 리얼리티이기도 하고"
+    } ]
+  }, {
+    "tStartMs": 97190,
+    "dDurationMs": 4398,
+    "segs": [ {
+      "utf8": "저희 네 명이 함께 처음 간 첫 여행이잖아요 다들 어땠어요?"
+    } ]
+  }, {
+    "tStartMs": 102854,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "정말 많은 일이 있었죠"
+    } ]
+  }, {
+    "tStartMs": 105133,
+    "dDurationMs": 2497,
+    "segs": [ {
+      "utf8": "아주 다이나믹하고 버라이어티했죠"
+    } ]
+  }, {
+    "tStartMs": 108129,
+    "dDurationMs": 2158,
+    "segs": [ {
+      "utf8": "3일이었나요 저희가?"
+    } ]
+  }, {
+    "tStartMs": 110288,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "- 3일 동안 정말 많은 감정이 오갔던\n- 많은 일이 있었죠"
+    } ]
+  }, {
+    "tStartMs": 115179,
+    "dDurationMs": 2294,
+    "segs": [ {
+      "utf8": "맛있는 것도 많이 먹었고"
+    } ]
+  }, {
+    "tStartMs": 117474,
+    "dDurationMs": 5098,
+    "segs": [ {
+      "utf8": "그리고 저희가 리얼리티지만 너무 리얼을 많이 보여드려서"
+    } ]
+  }, {
+    "tStartMs": 122573,
+    "dDurationMs": 4079,
+    "segs": [ {
+      "utf8": "맞아요 너무 리얼했나 싶기도 하고 지금 생각하면"
+    } ]
+  }, {
+    "tStartMs": 127436,
+    "dDurationMs": 2153,
+    "segs": [ {
+      "utf8": "재밌게 즐겨주시면 좋겠습니다"
+    } ]
+  }, {
+    "tStartMs": 130853,
+    "dDurationMs": 1871,
+    "segs": [ {
+      "utf8": "바다도 너무 예뻤어요"
+    } ]
+  }, {
+    "tStartMs": 132725,
+    "dDurationMs": 1655,
+    "segs": [ {
+      "utf8": "뷰가 너무 예뻤어요"
+    } ]
+  }, {
+    "tStartMs": 134381,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "또 날씨가 막 그렇게 춥지 않아가지고"
+    } ]
+  }, {
+    "tStartMs": 137432,
+    "dDurationMs": 3314,
+    "segs": [ {
+      "utf8": "그런 것들을 좀 즐길 수 있었던 것 같아요 경치들을"
+    } ]
+  }, {
+    "tStartMs": 140747,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "그리고 저희가 또 아이키 미션이 있었잖아요"
+    } ]
+  }, {
+    "tStartMs": 143758,
+    "dDurationMs": 2085,
+    "segs": [ {
+      "utf8": "그걸 해결해 나가면서"
+    } ]
+  }, {
+    "tStartMs": 145844,
+    "dDurationMs": 5303,
+    "segs": [ {
+      "utf8": "뭔가 좀 시간을 알차게 보내는 느낌"
+    } ]
+  }, {
+    "tStartMs": 151931,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 154209,
+    "dDurationMs": 5016,
+    "segs": [ {
+      "utf8": "그리고 정말 감사하게도 저희 에스파의 싱크로드 티저랑 선공개 영상"
+    } ]
+  }, {
+    "tStartMs": 159226,
+    "dDurationMs": 5111,
+    "segs": [ {
+      "utf8": "지난주 공개된 첫 방송까지 반응이 대단했는데요"
+    } ]
+  }, {
+    "tStartMs": 165241,
+    "dDurationMs": 3214,
+    "segs": [ {
+      "utf8": "멤버들 지금까지 나온 것들 다 챙겨봤나요?"
+    } ]
+  }, {
+    "tStartMs": 168456,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "- 그럼요 당연히 봤죠\n- 네 그럼요"
+    } ]
+  }, {
+    "tStartMs": 170735,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "정말 재밌었어요"
+    } ]
+  }, {
+    "tStartMs": 172971,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "지금까지 공개된 내용이"
+    } ]
+  }, {
+    "tStartMs": 175152,
+    "dDurationMs": 3971,
+    "segs": [ {
+      "utf8": "차 안에서 휴게소 간식 들고 게임 한 거랑"
+    } ]
+  }, {
+    "tStartMs": 179124,
+    "dDurationMs": 3194,
+    "segs": [ {
+      "utf8": "또 강원도 도착해서 처음으로 먹은 점심"
+    } ]
+  }, {
+    "tStartMs": 182319,
+    "dDurationMs": 6455,
+    "segs": [ {
+      "utf8": "그리고 또 무릉별유천지에서 스카이 글라이더 탄 거"
+    } ]
+  }, {
+    "tStartMs": 188775,
+    "dDurationMs": 4359,
+    "segs": [ {
+      "utf8": "그리고 사투리 퀴즈도 맞히고 그랬던 것도 있고"
+    } ]
+  }, {
+    "tStartMs": 193135,
+    "dDurationMs": 8333,
+    "segs": [ {
+      "utf8": "또 선공개 영상으로 추암해수욕장, 촛대바위까지 구경하는 게 공개됐었거든요"
+    } ]
+  }, {
+    "tStartMs": 201469,
+    "dDurationMs": 4896,
+    "segs": [ {
+      "utf8": "멤버들은 지금까지 공개된 것 중 뭐가 가장 기억에 남나요?"
+    } ]
+  }, {
+    "tStartMs": 207828,
+    "dDurationMs": 2799,
+    "segs": [ {
+      "utf8": "지금까지 공개된 것 중에서요?"
+    } ]
+  }, {
+    "tStartMs": 211337,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "스포해도 될까요?"
+    } ]
+  }, {
+    "tStartMs": 214479,
+    "dDurationMs": 1416,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 217147,
+    "dDurationMs": 1129,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 220318,
+    "dDurationMs": 1231,
+    "segs": [ {
+      "utf8": "아직 안 왔어"
+    } ]
+  }, {
+    "tStartMs": 221550,
+    "dDurationMs": 3983,
+    "segs": [ {
+      "utf8": "저는 첫 끼가 되게 인상 깊었어요"
+    } ]
+  }, {
+    "tStartMs": 225534,
+    "dDurationMs": 5662,
+    "segs": [ {
+      "utf8": "왜냐하면 계속 차를 타다가 밥 먹으니까 행복했어요 사실"
+    } ]
+  }, {
+    "tStartMs": 231197,
+    "dDurationMs": 3215,
+    "segs": [ {
+      "utf8": "- 대나무통밥 맞나?\n- 맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 234413,
+    "dDurationMs": 1081,
+    "segs": [ {
+      "utf8": "진짜 맛있었어"
+    } ]
+  }, {
+    "tStartMs": 235495,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "동동주"
+    } ]
+  }, {
+    "tStartMs": 237818,
+    "dDurationMs": 1392,
+    "segs": [ {
+      "utf8": "첫 동동주"
+    } ]
+  }, {
+    "tStartMs": 239211,
+    "dDurationMs": 1448,
+    "segs": [ {
+      "utf8": "- 맛있었어\n- 첫 동동주"
+    } ]
+  }, {
+    "tStartMs": 240660,
+    "dDurationMs": 2797,
+    "segs": [ {
+      "utf8": "저는 스카이 글라이더였나?"
+    } ]
+  }, {
+    "tStartMs": 243458,
+    "dDurationMs": 3445,
+    "segs": [ {
+      "utf8": "그게 되게 무서웠는데"
+    } ]
+  }, {
+    "tStartMs": 246904,
+    "dDurationMs": 2395,
+    "segs": [ {
+      "utf8": "그때 우리가 사투리 퀴즈를 했잖아요"
+    } ]
+  }, {
+    "tStartMs": 249300,
+    "dDurationMs": 3441,
+    "segs": [ {
+      "utf8": "그래서 그 옥시기도 잡솨봐요?"
+    } ]
+  }, {
+    "tStartMs": 252742,
+    "dDurationMs": 5023,
+    "segs": [ {
+      "utf8": "그거를 진짜 그냥 생각이 가는 대로 맞혀잖아요"
+    } ]
+  }, {
+    "tStartMs": 257766,
+    "dDurationMs": 5042,
+    "segs": [ {
+      "utf8": "그런데 그게 맞았다니 신기하면서 재밌었어요"
+    } ]
+  }, {
+    "tStartMs": 262809,
+    "dDurationMs": 1855,
+    "segs": [ {
+      "utf8": "휴게소에서 옥수수 샀잖아"
+    } ]
+  }, {
+    "tStartMs": 264665,
+    "dDurationMs": 2106,
+    "segs": [ {
+      "utf8": "맞아 옥수수 좋아하지"
+    } ]
+  }, {
+    "tStartMs": 268437,
+    "dDurationMs": 2556,
+    "segs": [ {
+      "utf8": "저는 아직 안 나왔지만"
+    } ]
+  }, {
+    "tStartMs": 270994,
+    "dDurationMs": 4767,
+    "segs": [ {
+      "utf8": "저희가 선착순으로 뛰어가지고 박스를 열어봤잖아요"
+    } ]
+  }, {
+    "tStartMs": 275762,
+    "dDurationMs": 3673,
+    "segs": [ {
+      "utf8": "그때 허망함을 잊을 수 없어요"
+    } ]
+  }, {
+    "tStartMs": 279436,
+    "dDurationMs": 2038,
+    "segs": [ {
+      "utf8": "저 진짜 열심히 뛰었거든요"
+    } ]
+  }, {
+    "tStartMs": 281475,
+    "dDurationMs": 2524,
+    "segs": [ {
+      "utf8": "그래서 그게 좀 기억에 남는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 285016,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "저는 휴게소 일단"
+    } ]
+  }, {
+    "tStartMs": 288115,
+    "dDurationMs": 2359,
+    "segs": [ {
+      "utf8": "지금까지 나온 것 중에서는"
+    } ]
+  }, {
+    "tStartMs": 290475,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "휴게소가 일단 너무 배가 고팠고"
+    } ]
+  }, {
+    "tStartMs": 292986,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "그 상태에서 맛있는 것들을 먹으니까"
+    } ]
+  }, {
+    "tStartMs": 297127,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "제일 기억에 남고 그랬던 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 304681,
+    "dDurationMs": 2497,
+    "segs": [ {
+      "utf8": "회도 진짜 맛있었어요"
+    } ]
+  }, {
+    "tStartMs": 307179,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "- 맞아요 나왔나?\n- 아뇨 안 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 310230,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "아이 뭐 먹었겠죠"
+    } ]
+  }, {
+    "tStartMs": 312450,
+    "dDurationMs": 5091,
+    "segs": [ {
+      "utf8": "- 바다가 있었는데 회 먹었겠죠\n- 회 많이 시켜드시잖아요"
+    } ]
+  }, {
+    "tStartMs": 318872,
+    "dDurationMs": 4819,
+    "segs": [ {
+      "utf8": "- 맞아요 윈터 씨가 케첩을 아주 기가 막히게 뿌린다는\n- 케첩 장인이죠 제가"
+    } ]
+  }, {
+    "tStartMs": 323692,
+    "dDurationMs": 2657,
+    "segs": [ {
+      "utf8": "그래서 땡땡 핫도그에서 알바한다는 썰이 있던데"
+    } ]
+  }, {
+    "tStartMs": 326350,
+    "dDurationMs": 2061,
+    "segs": [ {
+      "utf8": "조금 했었죠 경력이 조금"
+    } ]
+  }, {
+    "tStartMs": 328412,
+    "dDurationMs": 2154,
+    "segs": [ {
+      "utf8": "손목 스냅이 말이 안 된다고"
+    } ]
+  }, {
+    "tStartMs": 330567,
+    "dDurationMs": 2411,
+    "segs": [ {
+      "utf8": "이게 또 긴장하면 흐트러지거든요"
+    } ]
+  }, {
+    "tStartMs": 332979,
+    "dDurationMs": 2288,
+    "segs": [ {
+      "utf8": "약간 신경을 덜 쓰고 뿌리는"
+    } ]
+  }, {
+    "tStartMs": 335268,
+    "dDurationMs": 1962,
+    "segs": [ {
+      "utf8": "그런 비법이 조금 있어요"
+    } ]
+  }, {
+    "tStartMs": 338101,
+    "dDurationMs": 3053,
+    "segs": [ {
+      "utf8": "그리고 바로 내일 3, 4화가 공개되잖아요"
+    } ]
+  }, {
+    "tStartMs": 341155,
+    "dDurationMs": 2729,
+    "segs": [ {
+      "utf8": "아직 못 본 분들을 위해"
+    } ]
+  }, {
+    "tStartMs": 343885,
+    "dDurationMs": 3114,
+    "segs": [ {
+      "utf8": "본방사수하는 법을 알려드릴게요"
+    } ]
+  }, {
+    "tStartMs": 347000,
+    "dDurationMs": 6684,
+    "segs": [ {
+      "utf8": "저희 에스파의 싱크로드는 매주 수요일 오전 11시 웨이브에서 만나볼 수 있는데요"
+    } ]
+  }, {
+    "tStartMs": 353685,
+    "dDurationMs": 3902,
+    "segs": [ {
+      "utf8": "저희가 뒤로 갈수록 더 재미있고 다양한 에피소드들이 있으니까"
+    } ]
+  }, {
+    "tStartMs": 357588,
+    "dDurationMs": 2749,
+    "segs": [ {
+      "utf8": "다들 놓치지 말고 꼭 챙겨보시기를 바랍니다"
+    } ]
+  }, {
+    "tStartMs": 360338,
+    "dDurationMs": 2892,
+    "segs": [ {
+      "utf8": "진짜 뒤로 갈수록 더 재밌어져요"
+    } ]
+  }, {
+    "tStartMs": 363231,
+    "dDurationMs": 2735,
+    "segs": [ {
+      "utf8": "아직 낯을 가릴 때라"
+    } ]
+  }, {
+    "tStartMs": 365967,
+    "dDurationMs": 1883,
+    "segs": [ {
+      "utf8": "저희는 한 기억이 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 367851,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "뒤로 갈수록 아주 재밌어요"
+    } ]
+  }, {
+    "tStartMs": 372352,
+    "dDurationMs": 7568,
+    "segs": [ {
+      "utf8": "이 타이밍에 마이분들의 댓글을 한번 확인해보면서 가보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 381056,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "새해 복 많이 받아"
+    } ]
+  }, {
+    "tStartMs": 383776,
+    "dDurationMs": 3285,
+    "segs": [ {
+      "utf8": "- 마이 새해 복 많이 받으세요\n- 새해 복 많이 받으세요"
+    } ]
+  }, {
+    "tStartMs": 387062,
+    "dDurationMs": 1875,
+    "segs": [ {
+      "utf8": "이제 2023년이에요"
+    } ]
+  }, {
+    "tStartMs": 388938,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "오늘 착장 미쳤어"
+    } ]
+  }, {
+    "tStartMs": 390641,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "조금 힘 좀 줘봤지"
+    } ]
+  }, {
+    "tStartMs": 392382,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "예쁘게 꾸몄지"
+    } ]
+  }, {
+    "tStartMs": 393353,
+    "dDurationMs": 1557,
+    "segs": [ {
+      "utf8": "뭔가 무대해야 할 것 같아"
+    } ]
+  }, {
+    "tStartMs": 395629,
+    "dDurationMs": 3199,
+    "segs": [ {
+      "utf8": "에스파 포 라이프"
+    } ]
+  }, {
+    "tStartMs": 400201,
+    "dDurationMs": 5867,
+    "segs": [ {
+      "utf8": "싱크로드를 위해 매주 수요일 오전에 반차를 내고 싶다"
+    } ]
+  }, {
+    "tStartMs": 406069,
+    "dDurationMs": 4264,
+    "segs": [ {
+      "utf8": "그거는 그냥 매주 수요일 오전만 아니잖아요"
+    } ]
+  }, {
+    "tStartMs": 411819,
+    "dDurationMs": 2996,
+    "segs": [ {
+      "utf8": "아니 이 사람들이 우리 핑계를 대다니"
+    } ]
+  }, {
+    "tStartMs": 415405,
+    "dDurationMs": 5105,
+    "segs": [ {
+      "utf8": "민정이가 배가 불렀구먼 한 거 너무 귀여워"
+    } ]
+  }, {
+    "tStartMs": 422023,
+    "dDurationMs": 1829,
+    "segs": [ {
+      "utf8": "- 맛있었지\n- 아직 안 나왔는데"
+    } ]
+  }, {
+    "tStartMs": 423853,
+    "dDurationMs": 2484,
+    "segs": [ {
+      "utf8": "미모 머선 일이고"
+    } ]
+  }, {
+    "tStartMs": 426338,
+    "dDurationMs": 2468,
+    "segs": [ {
+      "utf8": "- 머선 일이고 진짜 오랜만이다\n- 진짜"
+    } ]
+  }, {
+    "tStartMs": 428807,
+    "dDurationMs": 2009,
+    "segs": [ {
+      "utf8": "우리 겨울이 생일에 미역국 먹었어?"
+    } ]
+  }, {
+    "tStartMs": 430817,
+    "dDurationMs": 1331,
+    "segs": [ {
+      "utf8": "먹었습니다"
+    } ]
+  }, {
+    "tStartMs": 432840,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "엄마가 끓여줬어요"
+    } ]
+  }, {
+    "tStartMs": 434543,
+    "dDurationMs": 2161,
+    "segs": [ {
+      "utf8": "미역국도 먹고 떡국도 먹고"
+    } ]
+  }, {
+    "tStartMs": 436705,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 437896,
+    "dDurationMs": 1203,
+    "segs": [ {
+      "utf8": "케의크도 먹고"
+    } ]
+  }, {
+    "tStartMs": 439100,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 440551,
+    "dDurationMs": 3155,
+    "segs": [ {
+      "utf8": "갈비도 먹고 오삼불고기도 먹고"
+    } ]
+  }, {
+    "tStartMs": 443707,
+    "dDurationMs": 1349,
+    "segs": [ {
+      "utf8": "배가 불렀구먼"
+    } ]
+  }, {
+    "tStartMs": 446035,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "배가 실제로 불렀구먼"
+    } ]
+  }, {
+    "tStartMs": 450871,
+    "dDurationMs": 2456,
+    "segs": [ {
+      "utf8": "바다보다 에스파가 더 예뻤어"
+    } ]
+  }, {
+    "tStartMs": 454100,
+    "dDurationMs": 1227,
+    "segs": [ {
+      "utf8": "그건 아닌 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 456495,
+    "dDurationMs": 5092,
+    "segs": [ {
+      "utf8": "전교 부회장 혼내지 마요"
+    } ]
+  }, {
+    "tStartMs": 461588,
+    "dDurationMs": 2745,
+    "segs": [ {
+      "utf8": "- 수능 금지곡이란 말이야\n- 응 부르면 안 돼 금기 곡이야"
+    } ]
+  }, {
+    "tStartMs": 464334,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "에스파 다 좋은데 하나만 고쳐줘"
+    } ]
+  }, {
+    "tStartMs": 466468,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "내 심장"
+    } ]
+  }, {
+    "tStartMs": 468371,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": "고칠 수 없어요"
+    } ]
+  }, {
+    "tStartMs": 472970,
+    "dDurationMs": 3579,
+    "segs": [ {
+      "utf8": "지민이 짱구 목소리 너무 귀여웠어 그래도 아프지 마"
+    } ]
+  }, {
+    "tStartMs": 479794,
+    "dDurationMs": 1597,
+    "segs": [ {
+      "utf8": "노래 한 곡 했었어야 했는데"
+    } ]
+  }, {
+    "tStartMs": 483218,
+    "dDurationMs": 4325,
+    "segs": [ {
+      "utf8": "싱크로드 모든 게 너무 귀여워서 귀엽다는 말밖에 안 나와"
+    } ]
+  }, {
+    "tStartMs": 488658,
+    "dDurationMs": 3427,
+    "segs": [ {
+      "utf8": "지젤 프로틴 많이 찾던데 이유가 있나요?"
+    } ]
+  }, {
+    "tStartMs": 493661,
+    "dDurationMs": 2798,
+    "segs": [ {
+      "utf8": "프로틴 챙겨먹어야죠"
+    } ]
+  }, {
+    "tStartMs": 496460,
+    "dDurationMs": 2475,
+    "segs": [ {
+      "utf8": "요즘 저희가 건강 잘 챙기고 있어요"
+    } ]
+  }, {
+    "tStartMs": 498936,
+    "dDurationMs": 2525,
+    "segs": [ {
+      "utf8": "- 단백질\n- 먹어야지"
+    } ]
+  }, {
+    "tStartMs": 502146,
+    "dDurationMs": 3139,
+    "segs": [ {
+      "utf8": "사실 티저만 봐도 다들 아시겠지만 아직 공개되지 않은"
+    } ]
+  }, {
+    "tStartMs": 505286,
+    "dDurationMs": 2691,
+    "segs": [ {
+      "utf8": "흥미진진한 에피소드들이 정말 많은데요"
+    } ]
+  }, {
+    "tStartMs": 507978,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "저희가 도대체 뭘 했는지 너무너무 궁금해하고"
+    } ]
+  }, {
+    "tStartMs": 511098,
+    "dDurationMs": 4575,
+    "segs": [ {
+      "utf8": "매주 수요일 11시를 목 빠져라 기다리는 우리 마이들이 많다고 해가지고"
+    } ]
+  }, {
+    "tStartMs": 515674,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "오늘 저희가 특별히 그 궁금증에 답해 보는 시간을 한번 가져보려고 합니다"
+    } ]
+  }, {
+    "tStartMs": 520145,
+    "dDurationMs": 2843,
+    "segs": [ {
+      "utf8": "일명 에스파의 싱크로드 무엇이든"
+    } ]
+  }, {
+    "tStartMs": 522989,
+    "dDurationMs": 2184,
+    "segs": [ {
+      "utf8": "- 물어보세요\n- 물어보세요"
+    } ]
+  }, {
+    "tStartMs": 527058,
+    "dDurationMs": 3479,
+    "segs": [ {
+      "utf8": "우리 마이들이 궁금해하는 질문들 어떤 것들이 있는지"
+    } ]
+  }, {
+    "tStartMs": 530538,
+    "dDurationMs": 2418,
+    "segs": [ {
+      "utf8": "돌아가면서 하나씩 답해 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 532957,
+    "dDurationMs": 3701,
+    "segs": [ {
+      "utf8": "그리고 지금 실시간 댓글로 질문을 보내주시면"
+    } ]
+  }, {
+    "tStartMs": 536659,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "바로 읽고 답해 보도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 540486,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "그런데 또 너무 알려드리면 재미가 없으니까"
+    } ]
+  }, {
+    "tStartMs": 543897,
+    "dDurationMs": 3991,
+    "segs": [ {
+      "utf8": "적당히 얘기해보도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 549114,
+    "dDurationMs": 1588,
+    "segs": [ {
+      "utf8": "그러면 저부터 할까요?"
+    } ]
+  }, {
+    "tStartMs": 550703,
+    "dDurationMs": 817,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 554487,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "제 픽 질문은요"
+    } ]
+  }, {
+    "tStartMs": 556622,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "에스파 멤버들과 함께 떠난 첫 리얼리티였는데"
+    } ]
+  }, {
+    "tStartMs": 560493,
+    "dDurationMs": 4209,
+    "segs": [ {
+      "utf8": "리더로서 에스파의 싱크로드 속 멤버들의 활약을 다섯 자로 평가하자면?"
+    } ]
+  }, {
+    "tStartMs": 566829,
+    "dDurationMs": 822,
+    "segs": [ {
+      "utf8": "어려운데?"
+    } ]
+  }, {
+    "tStartMs": 567652,
+    "dDurationMs": 4912,
+    "segs": [ {
+      "utf8": "저희 멤버들의 활약상이 너무 다양하거든요"
+    } ]
+  }, {
+    "tStartMs": 572565,
+    "dDurationMs": 1604,
+    "segs": [ {
+      "utf8": "일단 지젤이는"
+    } ]
+  }, {
+    "tStartMs": 575060,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "고소공포증"
+    } ]
+  }, {
+    "tStartMs": 577232,
+    "dDurationMs": 690,
+    "segs": [ {
+      "utf8": "맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 577923,
+    "dDurationMs": 4133,
+    "segs": [ {
+      "utf8": "저는 글라이더에서 지젤이밖에 안 보였어요"
+    } ]
+  }, {
+    "tStartMs": 584225,
+    "dDurationMs": 3286,
+    "segs": [ {
+      "utf8": "저의 소울메이트 같은 느낌"
+    } ]
+  }, {
+    "tStartMs": 587512,
+    "dDurationMs": 1066,
+    "segs": [ {
+      "utf8": "같은 감정이었지"
+    } ]
+  }, {
+    "tStartMs": 588579,
+    "dDurationMs": 963,
+    "segs": [ {
+      "utf8": "그렇지"
+    } ]
+  }, {
+    "tStartMs": 589543,
+    "dDurationMs": 2777,
+    "segs": [ {
+      "utf8": "윈터는 아직 안 나왔겠지만"
+    } ]
+  }, {
+    "tStartMs": 596818,
+    "dDurationMs": 1343,
+    "segs": [ {
+      "utf8": "울지마 겨울"
+    } ]
+  }, {
+    "tStartMs": 599879,
+    "dDurationMs": 1853,
+    "segs": [ {
+      "utf8": "울지 마 겨울"
+    } ]
+  }, {
+    "tStartMs": 601733,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "안 울고 싶었지"
+    } ]
+  }, {
+    "tStartMs": 602902,
+    "dDurationMs": 2405,
+    "segs": [ {
+      "utf8": "그리고 닝닝이의 활약은"
+    } ]
+  }, {
+    "tStartMs": 607141,
+    "dDurationMs": 1562,
+    "segs": [ {
+      "utf8": "평생 웃어줘"
+    } ]
+  }, {
+    "tStartMs": 610190,
+    "dDurationMs": 1511,
+    "segs": [ {
+      "utf8": "- 좋았어\n- 그러고 싶다"
+    } ]
+  }, {
+    "tStartMs": 611702,
+    "dDurationMs": 1517,
+    "segs": [ {
+      "utf8": "그러고 싶다!"
+    } ]
+  }, {
+    "tStartMs": 613662,
+    "dDurationMs": 1494,
+    "segs": [ {
+      "utf8": "노력해볼게요"
+    } ]
+  }, {
+    "tStartMs": 615157,
+    "dDurationMs": 1676,
+    "segs": [ {
+      "utf8": "감동적이죠"
+    } ]
+  }, {
+    "tStartMs": 617353,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "두 번째 질문"
+    } ]
+  }, {
+    "tStartMs": 619004,
+    "dDurationMs": 1432,
+    "segs": [ {
+      "utf8": "어떤 거 할까?"
+    } ]
+  }, {
+    "tStartMs": 621471,
+    "dDurationMs": 610,
+    "segs": [ {
+      "utf8": "이거"
+    } ]
+  }, {
+    "tStartMs": 622862,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "이거?"
+    } ]
+  }, {
+    "tStartMs": 623672,
+    "dDurationMs": 2313,
+    "segs": [ {
+      "utf8": "리더가 바라봤을 때 이번 싱크로드 여정에서"
+    } ]
+  }, {
+    "tStartMs": 625986,
+    "dDurationMs": 2704,
+    "segs": [ {
+      "utf8": "멤버들 각자의 롤은 뭐였다고 생각하시나요?"
+    } ]
+  }, {
+    "tStartMs": 628691,
+    "dDurationMs": 1022,
+    "segs": [ {
+      "utf8": "일단 본인부터"
+    } ]
+  }, {
+    "tStartMs": 630068,
+    "dDurationMs": 731,
+    "segs": [ {
+      "utf8": "저요?"
+    } ]
+  }, {
+    "tStartMs": 630800,
+    "dDurationMs": 917,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 632275,
+    "dDurationMs": 841,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 634347,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "저는 목감기요"
+    } ]
+  }, {
+    "tStartMs": 636093,
+    "dDurationMs": 1715,
+    "segs": [ {
+      "utf8": "목감기를 담당했고요"
+    } ]
+  }, {
+    "tStartMs": 637809,
+    "dDurationMs": 2759,
+    "segs": [ {
+      "utf8": "- 완전 매력 있었어요 목소리\n- 목감기 알잖아요"
+    } ]
+  }, {
+    "tStartMs": 641230,
+    "dDurationMs": 2407,
+    "segs": [ {
+      "utf8": "전 목감기를 담당했고 지젤이는"
+    } ]
+  }, {
+    "tStartMs": 644519,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "머슬퀸?"
+    } ]
+  }, {
+    "tStartMs": 646801,
+    "dDurationMs": 1271,
+    "segs": [ {
+      "utf8": "머슬퀸?"
+    } ]
+  }, {
+    "tStartMs": 649289,
+    "dDurationMs": 1408,
+    "segs": [ {
+      "utf8": "포즈 한번 해주시죠"
+    } ]
+  }, {
+    "tStartMs": 652062,
+    "dDurationMs": 1814,
+    "segs": [ {
+      "utf8": "오케이 넘어가는 걸로"
+    } ]
+  }, {
+    "tStartMs": 653877,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "더 연습해서"
+    } ]
+  }, {
+    "tStartMs": 655766,
+    "dDurationMs": 1793,
+    "segs": [ {
+      "utf8": "아주 연습해서 나가야 한다고"
+    } ]
+  }, {
+    "tStartMs": 660100,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "윈터는"
+    } ]
+  }, {
+    "tStartMs": 662090,
+    "dDurationMs": 1026,
+    "segs": [ {
+      "utf8": "먹짱"
+    } ]
+  }, {
+    "tStartMs": 663708,
+    "dDurationMs": 2295,
+    "segs": [ {
+      "utf8": "이번에 좀 잘 먹었던 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 666004,
+    "dDurationMs": 2094,
+    "segs": [ {
+      "utf8": "옆에서 보는데 아주 흐뭇했어요"
+    } ]
+  }, {
+    "tStartMs": 668099,
+    "dDurationMs": 1165,
+    "segs": [ {
+      "utf8": "잘 먹었어"
+    } ]
+  }, {
+    "tStartMs": 669265,
+    "dDurationMs": 1274,
+    "segs": [ {
+      "utf8": "닝닝이는"
+    } ]
+  }, {
+    "tStartMs": 672070,
+    "dDurationMs": 2284,
+    "segs": [ {
+      "utf8": "닝닝이는 닝깅이"
+    } ]
+  }, {
+    "tStartMs": 674770,
+    "dDurationMs": 2143,
+    "segs": [ {
+      "utf8": "닝깅이가 닝닝이 별명이기도 한데"
+    } ]
+  }, {
+    "tStartMs": 677624,
+    "dDurationMs": 5289,
+    "segs": [ {
+      "utf8": "이번 싱크로드에서 정말 귀여워요 알잖아요"
+    } ]
+  }, {
+    "tStartMs": 682914,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "아니에요"
+    } ]
+  }, {
+    "tStartMs": 683849,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "귀여워요 그러면"
+    } ]
+  }, {
+    "tStartMs": 686786,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "섹시 슈퍼 스타"
+    } ]
+  }, {
+    "tStartMs": 691006,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "이걸로 할게요"
+    } ]
+  }, {
+    "tStartMs": 696077,
+    "dDurationMs": 2828,
+    "segs": [ {
+      "utf8": "스카이 글라이더 탔을 때 리나는 뭘 그렇게 잘못했나요?"
+    } ]
+  }, {
+    "tStartMs": 700763,
+    "dDurationMs": 938,
+    "segs": [ {
+      "utf8": "기억나"
+    } ]
+  }, {
+    "tStartMs": 701702,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "잘못했어요 잘못했어요 잘못했어요"
+    } ]
+  }, {
+    "tStartMs": 704063,
+    "dDurationMs": 3278,
+    "segs": [ {
+      "utf8": "막상 올라가 보니까 무섭더라고요"
+    } ]
+  }, {
+    "tStartMs": 707988,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "그냥 인생에 대한 반성과"
+    } ]
+  }, {
+    "tStartMs": 710449,
+    "dDurationMs": 3005,
+    "segs": [ {
+      "utf8": "착하게 살겠다는 생각이 많이 들면서"
+    } ]
+  }, {
+    "tStartMs": 714184,
+    "dDurationMs": 1226,
+    "segs": [ {
+      "utf8": "그랬습니다"
+    } ]
+  }, {
+    "tStartMs": 716504,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "다음 멤버"
+    } ]
+  }, {
+    "tStartMs": 722057,
+    "dDurationMs": 3847,
+    "segs": [ {
+      "utf8": "지구에서 제일로 사진 잘 찍는 지젤"
+    } ]
+  }, {
+    "tStartMs": 726913,
+    "dDurationMs": 4203,
+    "segs": [ {
+      "utf8": "이번 여행에서도 예쁜 셀카 잔뜩 보내줘서 고마워요"
+    } ]
+  }, {
+    "tStartMs": 731117,
+    "dDurationMs": 6707,
+    "segs": [ {
+      "utf8": "지젤만의 특유 MZ 플러스 핫걸 느낌 뿜뿜으로 사진 잘 찍는 방법이 궁금해요"
+    } ]
+  }, {
+    "tStartMs": 739015,
+    "dDurationMs": 5578,
+    "segs": [ {
+      "utf8": "이거는 찐 꿀팁인데"
+    } ]
+  }, {
+    "tStartMs": 744594,
+    "dDurationMs": 7475,
+    "segs": [ {
+      "utf8": "정말 본인의 장점이 잘 나오게 찍으면 돼요"
+    } ]
+  }, {
+    "tStartMs": 752070,
+    "dDurationMs": 3458,
+    "segs": [ {
+      "utf8": "예를 들어 머리카락이 길고 숱이 많아요"
+    } ]
+  }, {
+    "tStartMs": 755529,
+    "dDurationMs": 1942,
+    "segs": [ {
+      "utf8": "그러면 약간 머리 찰랑 이런 느낌?"
+    } ]
+  }, {
+    "tStartMs": 757472,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "돌면서 나 불렀어 이런 느낌?"
+    } ]
+  }, {
+    "tStartMs": 760533,
+    "dDurationMs": 3497,
+    "segs": [ {
+      "utf8": "그런데 머리가 내 장점이 아니에요"
+    } ]
+  }, {
+    "tStartMs": 764031,
+    "dDurationMs": 1684,
+    "segs": [ {
+      "utf8": "예를 들어 얼굴이 내 장점이에요"
+    } ]
+  }, {
+    "tStartMs": 765716,
+    "dDurationMs": 2398,
+    "segs": [ {
+      "utf8": "그러면 그냥 얼빡 이런 느낌"
+    } ]
+  }, {
+    "tStartMs": 768115,
+    "dDurationMs": 1944,
+    "segs": [ {
+      "utf8": "아니면 내 다리가 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 770060,
+    "dDurationMs": 1783,
+    "segs": [ {
+      "utf8": "그러면 거울 샷 뭔지 알죠?"
+    } ]
+  }, {
+    "tStartMs": 771844,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "그냥 본인한테 잘 맞는 걸 골라서 하는 걸 추천해 드립니다"
+    } ]
+  }, {
+    "tStartMs": 776407,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "지젤 연사 장인이라고"
+    } ]
+  }, {
+    "tStartMs": 778328,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "연사?"
+    } ]
+  }, {
+    "tStartMs": 779029,
+    "dDurationMs": 724,
+    "segs": [ {
+      "utf8": "연사가 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 779754,
+    "dDurationMs": 1175,
+    "segs": [ {
+      "utf8": "연속으로 사진 찍는 거"
+    } ]
+  }, {
+    "tStartMs": 781453,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 783104,
+    "dDurationMs": 1409,
+    "segs": [ {
+      "utf8": "드르르르륵 이런 느낌"
+    } ]
+  }, {
+    "tStartMs": 787312,
+    "dDurationMs": 1515,
+    "segs": [ {
+      "utf8": "뭐였지 이게?"
+    } ]
+  }, {
+    "tStartMs": 792888,
+    "dDurationMs": 678,
+    "segs": [ {
+      "utf8": "뭐?"
+    } ]
+  }, {
+    "tStartMs": 794329,
+    "dDurationMs": 3291,
+    "segs": [ {
+      "utf8": "순발력, 기억력, 센스 좋은..."
+    } ]
+  }, {
+    "tStartMs": 798082,
+    "dDurationMs": 994,
+    "segs": [ {
+      "utf8": "제, 제가요?"
+    } ]
+  }, {
+    "tStartMs": 799608,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "이번 싱크로드에서 당황했던 순간이 있다면?"
+    } ]
+  }, {
+    "tStartMs": 803619,
+    "dDurationMs": 2721,
+    "segs": [ {
+      "utf8": "이 부분은 아직 안 나왔지만"
+    } ]
+  }, {
+    "tStartMs": 807040,
+    "dDurationMs": 3898,
+    "segs": [ {
+      "utf8": "저희가, 이건 딱히 스포는 아닌 것 같아서"
+    } ]
+  }, {
+    "tStartMs": 811535,
+    "dDurationMs": 1839,
+    "segs": [ {
+      "utf8": "저희가 수도?"
+    } ]
+  }, {
+    "tStartMs": 813375,
+    "dDurationMs": 3379,
+    "segs": [ {
+      "utf8": "- 수도 게임?\n- 수도 퀴즈?"
+    } ]
+  }, {
+    "tStartMs": 816755,
+    "dDurationMs": 1426,
+    "segs": [ {
+      "utf8": "그걸 했었는데"
+    } ]
+  }, {
+    "tStartMs": 818182,
+    "dDurationMs": 3187,
+    "segs": [ {
+      "utf8": "제가 그래도 좀 잘 안다고 생각했거든요"
+    } ]
+  }, {
+    "tStartMs": 823362,
+    "dDurationMs": 2752,
+    "segs": [ {
+      "utf8": "이건 당연하지 이런 마인드로 했었는데"
+    } ]
+  }, {
+    "tStartMs": 826115,
+    "dDurationMs": 1046,
+    "segs": [ {
+      "utf8": "다 틀렸더라고요"
+    } ]
+  }, {
+    "tStartMs": 827162,
+    "dDurationMs": 3398,
+    "segs": [ {
+      "utf8": "그래서 진짜 저 자신한테 실망했어요"
+    } ]
+  }, {
+    "tStartMs": 830561,
+    "dDurationMs": 2098,
+    "segs": [ {
+      "utf8": "- 그럴 수 있지\n- 그럴 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 832660,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "다른 걸 잘하잖아 다"
+    } ]
+  }, {
+    "tStartMs": 835930,
+    "dDurationMs": 818,
+    "segs": [ {
+      "utf8": "아무튼 뭐"
+    } ]
+  }, {
+    "tStartMs": 836749,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "아무튼 그렇습니다"
+    } ]
+  }, {
+    "tStartMs": 839411,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "다음 멤버"
+    } ]
+  }, {
+    "tStartMs": 840786,
+    "dDurationMs": 3803,
+    "segs": [ {
+      "utf8": "저는 티저에서 민정이 왜 울었어요?"
+    } ]
+  }, {
+    "tStartMs": 844590,
+    "dDurationMs": 2242,
+    "segs": [ {
+      "utf8": "짧게라도 스포해주세요"
+    } ]
+  }, {
+    "tStartMs": 846833,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "- 라고 질문을 받았는데요\n- 저희도 궁금해요"
+    } ]
+  }, {
+    "tStartMs": 849370,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "과정을 못 봤어요"
+    } ]
+  }, {
+    "tStartMs": 850506,
+    "dDurationMs": 846,
+    "segs": [ {
+      "utf8": "그러네"
+    } ]
+  }, {
+    "tStartMs": 851353,
+    "dDurationMs": 1384,
+    "segs": [ {
+      "utf8": "맞아 우리도 못 봤어"
+    } ]
+  }, {
+    "tStartMs": 852738,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "그냥 울면서 들어온 것만 봤어"
+    } ]
+  }, {
+    "tStartMs": 854462,
+    "dDurationMs": 4243,
+    "segs": [ {
+      "utf8": "맞아요 여러분 저 혼자 나가서 어떤 수모를 당하고"
+    } ]
+  }, {
+    "tStartMs": 858706,
+    "dDurationMs": 3858,
+    "segs": [ {
+      "utf8": "온갖 수모를 다 겪고 들어왔어요"
+    } ]
+  }, {
+    "tStartMs": 863347,
+    "dDurationMs": 4008,
+    "segs": [ {
+      "utf8": "그런데 여러분 이거는 다음 주 수요일에 확인하실 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 870317,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "내일이 아니에요 여러분"
+    } ]
+  }, {
+    "tStartMs": 871584,
+    "dDurationMs": 1471,
+    "segs": [ {
+      "utf8": "다음 주 수요일"
+    } ]
+  }, {
+    "tStartMs": 873056,
+    "dDurationMs": 1395,
+    "segs": [ {
+      "utf8": "조금만 더 기다려요"
+    } ]
+  }, {
+    "tStartMs": 874989,
+    "dDurationMs": 1871,
+    "segs": [ {
+      "utf8": "5, 6화"
+    } ]
+  }, {
+    "tStartMs": 876861,
+    "dDurationMs": 938,
+    "segs": [ {
+      "utf8": "맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 879374,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "두 번째"
+    } ]
+  }, {
+    "tStartMs": 880314,
+    "dDurationMs": 1105,
+    "segs": [ {
+      "utf8": "먹짱..."
+    } ]
+  }, {
+    "tStartMs": 881420,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "왜 또 먹짱이야"
+    } ]
+  }, {
+    "tStartMs": 882987,
+    "dDurationMs": 1088,
+    "segs": [ {
+      "utf8": "왜 나 먹짱 됐지?"
+    } ]
+  }, {
+    "tStartMs": 884076,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "먹짱 김윈터 선생님 붕어빵은 어디부터 먹는 게 근본인가요?"
+    } ]
+  }, {
+    "tStartMs": 888546,
+    "dDurationMs": 1948,
+    "segs": [ {
+      "utf8": "머리부터? 꼬리부터?"
+    } ]
+  }, {
+    "tStartMs": 890495,
+    "dDurationMs": 2847,
+    "segs": [ {
+      "utf8": "저는 개인적으로 꼬리부터라고 생각해요"
+    } ]
+  }, {
+    "tStartMs": 893343,
+    "dDurationMs": 1097,
+    "segs": [ {
+      "utf8": "- 왜죠?\n- 왜냐하면"
+    } ]
+  }, {
+    "tStartMs": 895531,
+    "dDurationMs": 4017,
+    "segs": [ {
+      "utf8": "꼬리를 먹는 이유가 바삭한 것 때문이잖아요"
+    } ]
+  }, {
+    "tStartMs": 899549,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "그런데 나중에 먹으면 눅눅해져요"
+    } ]
+  }, {
+    "tStartMs": 901860,
+    "dDurationMs": 2628,
+    "segs": [ {
+      "utf8": "그러니까 꼬리 먼저 바삭하게 먹고"
+    } ]
+  }, {
+    "tStartMs": 904489,
+    "dDurationMs": 5111,
+    "segs": [ {
+      "utf8": "그다음에 반대로 팥 많은 쪽으로 올라가는 게"
+    } ]
+  }, {
+    "tStartMs": 909601,
+    "dDurationMs": 1588,
+    "segs": [ {
+      "utf8": "현명한 선택이라고 생각합니다"
+    } ]
+  }, {
+    "tStartMs": 912193,
+    "dDurationMs": 1059,
+    "segs": [ {
+      "utf8": "여러분은 어디부터 드세요?"
+    } ]
+  }, {
+    "tStartMs": 913253,
+    "dDurationMs": 1362,
+    "segs": [ {
+      "utf8": "나는 머리"
+    } ]
+  }, {
+    "tStartMs": 914616,
+    "dDurationMs": 832,
+    "segs": [ {
+      "utf8": "머리부터?"
+    } ]
+  }, {
+    "tStartMs": 915449,
+    "dDurationMs": 5498,
+    "segs": [ {
+      "utf8": "첫입에 팥이랑 빵이랑 같이 먹는"
+    } ]
+  }, {
+    "tStartMs": 920948,
+    "dDurationMs": 1782,
+    "segs": [ {
+      "utf8": "그 짜릿한 느낌 뭔지 알죠?"
+    } ]
+  }, {
+    "tStartMs": 923143,
+    "dDurationMs": 1386,
+    "segs": [ {
+      "utf8": "오케이 짜릿 추구"
+    } ]
+  }, {
+    "tStartMs": 924530,
+    "dDurationMs": 2345,
+    "segs": [ {
+      "utf8": "- 짜릿 추구\n- 짜릿함 추구"
+    } ]
+  }, {
+    "tStartMs": 926876,
+    "dDurationMs": 2376,
+    "segs": [ {
+      "utf8": "저는 또 다른 짜릿 추구인데"
+    } ]
+  }, {
+    "tStartMs": 929253,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "옆구리"
+    } ]
+  }, {
+    "tStartMs": 930664,
+    "dDurationMs": 913,
+    "segs": [ {
+      "utf8": "지느러미?"
+    } ]
+  }, {
+    "tStartMs": 931578,
+    "dDurationMs": 735,
+    "segs": [ {
+      "utf8": "지느러미가 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 932314,
+    "dDurationMs": 996,
+    "segs": [ {
+      "utf8": "옆에 이렇게 있는 거"
+    } ]
+  }, {
+    "tStartMs": 933311,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "아니 아니"
+    } ]
+  }, {
+    "tStartMs": 934242,
+    "dDurationMs": 3888,
+    "segs": [ {
+      "utf8": "나는 일단 반으로 찢어요"
+    } ]
+  }, {
+    "tStartMs": 938131,
+    "dDurationMs": 1945,
+    "segs": [ {
+      "utf8": "그리고 중간 부분을 먹고"
+    } ]
+  }, {
+    "tStartMs": 940077,
+    "dDurationMs": 962,
+    "segs": [ {
+      "utf8": "팥 많은 부분?"
+    } ]
+  }, {
+    "tStartMs": 941040,
+    "dDurationMs": 1387,
+    "segs": [ {
+      "utf8": "네 팥을 좋아하기 때문에"
+    } ]
+  }, {
+    "tStartMs": 942428,
+    "dDurationMs": 1865,
+    "segs": [ {
+      "utf8": "- 팥 추구\n- 팥 추구"
+    } ]
+  }, {
+    "tStartMs": 944294,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "그런데 맨끝 쪽은 그냥 안 먹어요"
+    } ]
+  }, {
+    "tStartMs": 948435,
+    "dDurationMs": 2582,
+    "segs": [ {
+      "utf8": "빵을 안 먹어요?"
+    } ]
+  }, {
+    "tStartMs": 951018,
+    "dDurationMs": 2487,
+    "segs": [ {
+      "utf8": "- 맛있는데\n- 맛있는데 약간 굳이..."
+    } ]
+  }, {
+    "tStartMs": 953506,
+    "dDurationMs": 1462,
+    "segs": [ {
+      "utf8": "그러면 꼬리도 안 먹어?"
+    } ]
+  }, {
+    "tStartMs": 954969,
+    "dDurationMs": 1612,
+    "segs": [ {
+      "utf8": "꼬리는 한 입 정도?"
+    } ]
+  }, {
+    "tStartMs": 957088,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "그러면 그냥 팥을 먹는 건가?"
+    } ]
+  }, {
+    "tStartMs": 958708,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "그렇지 그냥 팥을 먹는 거지"
+    } ]
+  }, {
+    "tStartMs": 959889,
+    "dDurationMs": 3247,
+    "segs": [ {
+      "utf8": "팥을 파먹는 거지만 약간 맛있는 부분..."
+    } ]
+  }, {
+    "tStartMs": 963137,
+    "dDurationMs": 2517,
+    "segs": [ {
+      "utf8": "또 다른 짜릿 추구랄까?"
+    } ]
+  }, {
+    "tStartMs": 965655,
+    "dDurationMs": 1675,
+    "segs": [ {
+      "utf8": "저는 지느러미부터 먹어요"
+    } ]
+  }, {
+    "tStartMs": 967331,
+    "dDurationMs": 1473,
+    "segs": [ {
+      "utf8": "옆 사이드 부분"
+    } ]
+  }, {
+    "tStartMs": 971137,
+    "dDurationMs": 1591,
+    "segs": [ {
+      "utf8": "그런데 저는"
+    } ]
+  }, {
+    "tStartMs": 972729,
+    "dDurationMs": 904,
+    "segs": [ {
+      "utf8": "그게 이건가?"
+    } ]
+  }, {
+    "tStartMs": 973634,
+    "dDurationMs": 958,
+    "segs": [ {
+      "utf8": "응 옆에 이거"
+    } ]
+  }, {
+    "tStartMs": 974593,
+    "dDurationMs": 998,
+    "segs": [ {
+      "utf8": "그 작은 애들?"
+    } ]
+  }, {
+    "tStartMs": 975592,
+    "dDurationMs": 3693,
+    "segs": [ {
+      "utf8": "- 니모\n- 맞아"
+    } ]
+  }, {
+    "tStartMs": 980583,
+    "dDurationMs": 2361,
+    "segs": [ {
+      "utf8": "지젤이는 붕어빵을 찢어"
+    } ]
+  }, {
+    "tStartMs": 982945,
+    "dDurationMs": 984,
+    "segs": [ {
+      "utf8": "찢어"
+    } ]
+  }, {
+    "tStartMs": 984516,
+    "dDurationMs": 1282,
+    "segs": [ {
+      "utf8": "진짜 어이가 없어"
+    } ]
+  }, {
+    "tStartMs": 985799,
+    "dDurationMs": 788,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 986588,
+    "dDurationMs": 1923,
+    "segs": [ {
+      "utf8": "이제 닝닝이의 질문"
+    } ]
+  }, {
+    "tStartMs": 990088,
+    "dDurationMs": 2543,
+    "segs": [ {
+      "utf8": "닝닝이의 포 라이프라는"
+    } ]
+  }, {
+    "tStartMs": 992632,
+    "dDurationMs": 3894,
+    "segs": [ {
+      "utf8": "낭만 넘치는 유행어는 어디서 시작된 건가요?"
+    } ]
+  }, {
+    "tStartMs": 997148,
+    "dDurationMs": 2582,
+    "segs": [ {
+      "utf8": "혹시 마이들끼리 만나서 써도 될까요?"
+    } ]
+  }, {
+    "tStartMs": 999731,
+    "dDurationMs": 5624,
+    "segs": [ {
+      "utf8": "또 어떤 상황에서 사용하면 찰떡일지도 알려주세요"
+    } ]
+  }, {
+    "tStartMs": 1005878,
+    "dDurationMs": 2675,
+    "segs": [ {
+      "utf8": "그거 사실 그냥 프리 스타일이었어요"
+    } ]
+  }, {
+    "tStartMs": 1009011,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "왜냐하면 그때 밥 먹고"
+    } ]
+  }, {
+    "tStartMs": 1012430,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "술을 마셨나요?"
+    } ]
+  }, {
+    "tStartMs": 1014086,
+    "dDurationMs": 1033,
+    "segs": [ {
+      "utf8": "동동주..."
+    } ]
+  }, {
+    "tStartMs": 1015120,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "짠할 때였어"
+    } ]
+  }, {
+    "tStartMs": 1016854,
+    "dDurationMs": 3122,
+    "segs": [ {
+      "utf8": "- 술 아니고 사이다였어요\n- 사이다 아니었나?"
+    } ]
+  }, {
+    "tStartMs": 1020805,
+    "dDurationMs": 4163,
+    "segs": [ {
+      "utf8": "그때 제가 소주 먹고 싶다고 했나요?"
+    } ]
+  }, {
+    "tStartMs": 1025646,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "맞죠?"
+    } ]
+  }, {
+    "tStartMs": 1026517,
+    "dDurationMs": 2006,
+    "segs": [ {
+      "utf8": "네가 사이다병을 소주인 줄 알았어"
+    } ]
+  }, {
+    "tStartMs": 1029636,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "소주 같네 하고 약간 짠 이런 느낌"
+    } ]
+  }, {
+    "tStartMs": 1032537,
+    "dDurationMs": 2495,
+    "segs": [ {
+      "utf8": "그리고 약간 그..."
+    } ]
+  }, {
+    "tStartMs": 1036306,
+    "dDurationMs": 979,
+    "segs": [ {
+      "utf8": "뭐라고 해야 하지?"
+    } ]
+  }, {
+    "tStartMs": 1037286,
+    "dDurationMs": 2854,
+    "segs": [ {
+      "utf8": "- 약간 그냥 그런 기분 좋은 거\n- 위하여"
+    } ]
+  }, {
+    "tStartMs": 1040141,
+    "dDurationMs": 2427,
+    "segs": [ {
+      "utf8": "인생을 위하여"
+    } ]
+  }, {
+    "tStartMs": 1042989,
+    "dDurationMs": 3032,
+    "segs": [ {
+      "utf8": "제가 인생 생각 많이 하거든요"
+    } ]
+  }, {
+    "tStartMs": 1047104,
+    "dDurationMs": 2245,
+    "segs": [ {
+      "utf8": "그냥 너무 행복했어요 그때"
+    } ]
+  }, {
+    "tStartMs": 1049350,
+    "dDurationMs": 4452,
+    "segs": [ {
+      "utf8": "밥 먹고 사이다 딱 마시고 너무 행복했어요 그냥"
+    } ]
+  }, {
+    "tStartMs": 1053803,
+    "dDurationMs": 1081,
+    "segs": [ {
+      "utf8": "인생!"
+    } ]
+  }, {
+    "tStartMs": 1054885,
+    "dDurationMs": 1513,
+    "segs": [ {
+      "utf8": "약간 이런 느낌이었어요"
+    } ]
+  }, {
+    "tStartMs": 1056399,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "마이들끼리 만나서 써도 돼죠"
+    } ]
+  }, {
+    "tStartMs": 1059416,
+    "dDurationMs": 2391,
+    "segs": [ {
+      "utf8": "- 마이들끼리 건배사로\n- 건배사로!"
+    } ]
+  }, {
+    "tStartMs": 1061808,
+    "dDurationMs": 948,
+    "segs": [ {
+      "utf8": "포 라이프"
+    } ]
+  }, {
+    "tStartMs": 1064033,
+    "dDurationMs": 2758,
+    "segs": [ {
+      "utf8": "송년회 때 저도 써먹었어요래요"
+    } ]
+  }, {
+    "tStartMs": 1066792,
+    "dDurationMs": 851,
+    "segs": [ {
+      "utf8": "그걸요?"
+    } ]
+  }, {
+    "tStartMs": 1068390,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "- 진짜요?\n- 다 같이 포 라이프 이렇게?"
+    } ]
+  }, {
+    "tStartMs": 1070270,
+    "dDurationMs": 2296,
+    "segs": [ {
+      "utf8": "- 반응이 어땠나요?\n- 너무 좋아요"
+    } ]
+  }, {
+    "tStartMs": 1072567,
+    "dDurationMs": 1141,
+    "segs": [ {
+      "utf8": "얼마나 힙해요"
+    } ]
+  }, {
+    "tStartMs": 1073709,
+    "dDurationMs": 1698,
+    "segs": [ {
+      "utf8": "뿌듯해요"
+    } ]
+  }, {
+    "tStartMs": 1076695,
+    "dDurationMs": 1312,
+    "segs": [ {
+      "utf8": "다음 질문"
+    } ]
+  }, {
+    "tStartMs": 1079690,
+    "dDurationMs": 4428,
+    "segs": [ {
+      "utf8": "닝닝이의 깔깔 웃는 모습이 너무 예뻤어요"
+    } ]
+  }, {
+    "tStartMs": 1084119,
+    "dDurationMs": 3227,
+    "segs": [ {
+      "utf8": "여행 중에 닝닝을 눈물 날 정도로"
+    } ]
+  }, {
+    "tStartMs": 1087347,
+    "dDurationMs": 4239,
+    "segs": [ {
+      "utf8": "웃게 한 순간이 있었다면 살짝 이야기해 주세요"
+    } ]
+  }, {
+    "tStartMs": 1092569,
+    "dDurationMs": 3725,
+    "segs": [ {
+      "utf8": "사실 그냥 다 너무 행복했어요"
+    } ]
+  }, {
+    "tStartMs": 1096295,
+    "dDurationMs": 3383,
+    "segs": [ {
+      "utf8": "제가 기억력이 안 좋아서 사실 지금 기억이 안 나요"
+    } ]
+  }, {
+    "tStartMs": 1099679,
+    "dDurationMs": 6716,
+    "segs": [ {
+      "utf8": "그런데 알파카랑 사진 찍을 때 알파카가 계속 침 튀겼어요"
+    } ]
+  }, {
+    "tStartMs": 1106396,
+    "dDurationMs": 5345,
+    "segs": [ {
+      "utf8": "알파카가 나한테 계속 뿜뿜 이렇게 할 때 너무 즐겼어요 그 느낌"
+    } ]
+  }, {
+    "tStartMs": 1113097,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "왜냐하면 동물의 침을 맞은 적은 거의 없잖아요"
+    } ]
+  }, {
+    "tStartMs": 1118812,
+    "dDurationMs": 5032,
+    "segs": [ {
+      "utf8": "그냥 어? 얘가 왜 이래?"
+    } ]
+  }, {
+    "tStartMs": 1126169,
+    "dDurationMs": 1952,
+    "segs": [ {
+      "utf8": "너무 재밌있었어요"
+    } ]
+  }, {
+    "tStartMs": 1128122,
+    "dDurationMs": 1805,
+    "segs": [ {
+      "utf8": "진짜 웃겨 어떡해"
+    } ]
+  }, {
+    "tStartMs": 1132804,
+    "dDurationMs": 2891,
+    "segs": [ {
+      "utf8": "여러분 그리고 공통 질문이 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 1136309,
+    "dDurationMs": 2589,
+    "segs": [ {
+      "utf8": "이번 리얼리티를 통해 알게 된 나의 모습"
+    } ]
+  }, {
+    "tStartMs": 1138899,
+    "dDurationMs": 4279,
+    "segs": [ {
+      "utf8": "그리고 멤버들의 새로운 모습이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1143179,
+    "dDurationMs": 1712,
+    "segs": [ {
+      "utf8": "이거를 한 명씩 말해주세요"
+    } ]
+  }, {
+    "tStartMs": 1147924,
+    "dDurationMs": 1543,
+    "segs": [ {
+      "utf8": "나 먼저 해도 돼?"
+    } ]
+  }, {
+    "tStartMs": 1149468,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "- 응\n- 좋아"
+    } ]
+  }, {
+    "tStartMs": 1150737,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "알게 된 나의 새로운 모습"
+    } ]
+  }, {
+    "tStartMs": 1156505,
+    "dDurationMs": 2048,
+    "segs": [ {
+      "utf8": "나의 모습이 아니라 그냥 약간..."
+    } ]
+  }, {
+    "tStartMs": 1160455,
+    "dDurationMs": 3513,
+    "segs": [ {
+      "utf8": "나는 무서운 거 안 무서워하는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1164804,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "왜냐하면 그..."
+    } ]
+  }, {
+    "tStartMs": 1166633,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "아 아직 안 나왔죠?"
+    } ]
+  }, {
+    "tStartMs": 1167868,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "그냥 두루뭉술하게 말해"
+    } ]
+  }, {
+    "tStartMs": 1171926,
+    "dDurationMs": 3622,
+    "segs": [ {
+      "utf8": "맞아요 윈터 언니가 울었는데"
+    } ]
+  }, {
+    "tStartMs": 1175549,
+    "dDurationMs": 4772,
+    "segs": [ {
+      "utf8": "제가 그걸 직접 했을 때는 많이 웃었어요 왜냐하면..."
+    } ]
+  }, {
+    "tStartMs": 1180322,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "이거 더 스포하면 안 되는데"
+    } ]
+  }, {
+    "tStartMs": 1182125,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "그냥 너무 웃겼어"
+    } ]
+  }, {
+    "tStartMs": 1183046,
+    "dDurationMs": 1096,
+    "segs": [ {
+      "utf8": "너무 웃겼어요"
+    } ]
+  }, {
+    "tStartMs": 1184143,
+    "dDurationMs": 3408,
+    "segs": [ {
+      "utf8": "왜냐하면 다 가짜라는 걸 알아서"
+    } ]
+  }, {
+    "tStartMs": 1187552,
+    "dDurationMs": 6641,
+    "segs": [ {
+      "utf8": "이분들은 우리를 위해서 이렇게 무섭게 해주는데 왜 안 무섭지?"
+    } ]
+  }, {
+    "tStartMs": 1194194,
+    "dDurationMs": 2063,
+    "segs": [ {
+      "utf8": "약간 그런 느낌이었어요"
+    } ]
+  }, {
+    "tStartMs": 1197772,
+    "dDurationMs": 2143,
+    "segs": [ {
+      "utf8": "- 너무 웃겨\n- 무서운 거 좋아하는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1200934,
+    "dDurationMs": 1482,
+    "segs": [ {
+      "utf8": "다음 주 꼭 봐주세요"
+    } ]
+  }, {
+    "tStartMs": 1205395,
+    "dDurationMs": 3113,
+    "segs": [ {
+      "utf8": "닝닝이는 동물의 침을 즐긴다 메모"
+    } ]
+  }, {
+    "tStartMs": 1211394,
+    "dDurationMs": 1657,
+    "segs": [ {
+      "utf8": "브이 왜 한 거야"
+    } ]
+  }, {
+    "tStartMs": 1214495,
+    "dDurationMs": 1875,
+    "segs": [ {
+      "utf8": "그다음 멤버들의 새로운 모습"
+    } ]
+  }, {
+    "tStartMs": 1216371,
+    "dDurationMs": 3311,
+    "segs": [ {
+      "utf8": "생각보다 다들 잘 먹는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1221005,
+    "dDurationMs": 3701,
+    "segs": [ {
+      "utf8": "왜냐하면 우리 항상 한 끼, 두 끼 이렇게 먹잖아요"
+    } ]
+  }, {
+    "tStartMs": 1224707,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "그런데 진짜 하루 세끼 다 챙겨 먹고"
+    } ]
+  }, {
+    "tStartMs": 1227886,
+    "dDurationMs": 845,
+    "segs": [ {
+      "utf8": "야식도 먹고"
+    } ]
+  }, {
+    "tStartMs": 1228732,
+    "dDurationMs": 1883,
+    "segs": [ {
+      "utf8": "3일 연속으로"
+    } ]
+  }, {
+    "tStartMs": 1230616,
+    "dDurationMs": 1422,
+    "segs": [ {
+      "utf8": "그래서 와우"
+    } ]
+  }, {
+    "tStartMs": 1232429,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "가면 또 먹어요? 하면서"
+    } ]
+  }, {
+    "tStartMs": 1233964,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "맛있네"
+    } ]
+  }, {
+    "tStartMs": 1235250,
+    "dDurationMs": 872,
+    "segs": [ {
+      "utf8": "또 먹어요?"
+    } ]
+  }, {
+    "tStartMs": 1236123,
+    "dDurationMs": 1073,
+    "segs": [ {
+      "utf8": "또 먹고"
+    } ]
+  }, {
+    "tStartMs": 1238768,
+    "dDurationMs": 6380,
+    "segs": [ {
+      "utf8": "저는 생각보다 내가 겁이 많다"
+    } ]
+  }, {
+    "tStartMs": 1245902,
+    "dDurationMs": 3288,
+    "segs": [ {
+      "utf8": "나는 강한 사람인 줄 알았네?"
+    } ]
+  }, {
+    "tStartMs": 1249948,
+    "dDurationMs": 4512,
+    "segs": [ {
+      "utf8": "그런데 또 언니도 재밌다고 해가지고"
+    } ]
+  }, {
+    "tStartMs": 1254461,
+    "dDurationMs": 5632,
+    "segs": [ {
+      "utf8": "그러니까 애초에 긴장을 좀 풀고 갔어요 그래가지고"
+    } ]
+  }, {
+    "tStartMs": 1260323,
+    "dDurationMs": 3679,
+    "segs": [ {
+      "utf8": "- 그런 일을 겪고서\n- 수모를 당했다"
+    } ]
+  }, {
+    "tStartMs": 1264003,
+    "dDurationMs": 2425,
+    "segs": [ {
+      "utf8": "그리고 멤버들의 새로운 모습은"
+    } ]
+  }, {
+    "tStartMs": 1266873,
+    "dDurationMs": 1779,
+    "segs": [ {
+      "utf8": "멤버... 뭔가"
+    } ]
+  }, {
+    "tStartMs": 1268653,
+    "dDurationMs": 3131,
+    "segs": [ {
+      "utf8": "모르겠어요 제가 이렇게 있고 세 명을 봤을 때"
+    } ]
+  }, {
+    "tStartMs": 1271785,
+    "dDurationMs": 2097,
+    "segs": [ {
+      "utf8": "너무 학생들 같은 거예요"
+    } ]
+  }, {
+    "tStartMs": 1274588,
+    "dDurationMs": 2378,
+    "segs": [ {
+      "utf8": "아직 낙엽 굴러가는 거 보고"
+    } ]
+  }, {
+    "tStartMs": 1276967,
+    "dDurationMs": 1798,
+    "segs": [ {
+      "utf8": "깔깔거리고"
+    } ]
+  }, {
+    "tStartMs": 1278766,
+    "dDurationMs": 2217,
+    "segs": [ {
+      "utf8": "여고생 같은 느낌이어서"
+    } ]
+  }, {
+    "tStartMs": 1280984,
+    "dDurationMs": 1886,
+    "segs": [ {
+      "utf8": "다행이다 우리 아직 동심이"
+    } ]
+  }, {
+    "tStartMs": 1282871,
+    "dDurationMs": 1896,
+    "segs": [ {
+      "utf8": "- 있네?\n- 파괴되지 않았구나"
+    } ]
+  }, {
+    "tStartMs": 1284768,
+    "dDurationMs": 2515,
+    "segs": [ {
+      "utf8": "이런 생각을 했던 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1287284,
+    "dDurationMs": 1696,
+    "segs": [ {
+      "utf8": "뭔가 일만 하다가 이렇게"
+    } ]
+  }, {
+    "tStartMs": 1288981,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "놀러 가니까 웃음도 되게 많고"
+    } ]
+  }, {
+    "tStartMs": 1291485,
+    "dDurationMs": 2696,
+    "segs": [ {
+      "utf8": "그런 밝은 모습들을 보게 된 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1296003,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 1296789,
+    "dDurationMs": 3336,
+    "segs": [ {
+      "utf8": "시즌2를 한다면 어떤 여행지에 가고 싶은지"
+    } ]
+  }, {
+    "tStartMs": 1303962,
+    "dDurationMs": 793,
+    "segs": [ {
+      "utf8": "있어?"
+    } ]
+  }, {
+    "tStartMs": 1306723,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "- 너무 많은데?\n- 언니 집"
+    } ]
+  }, {
+    "tStartMs": 1310514,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "- 집\n- 재밌겠다"
+    } ]
+  }, {
+    "tStartMs": 1311915,
+    "dDurationMs": 1018,
+    "segs": [ {
+      "utf8": "너무 재밌을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1312934,
+    "dDurationMs": 3968,
+    "segs": [ {
+      "utf8": "- 고향\n- 예를 들어 멤버들의 고향 가보기"
+    } ]
+  }, {
+    "tStartMs": 1319497,
+    "dDurationMs": 1236,
+    "segs": [ {
+      "utf8": "하얼빈도 가보고"
+    } ]
+  }, {
+    "tStartMs": 1320734,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "- 멀군\n- 가깝지"
+    } ]
+  }, {
+    "tStartMs": 1321935,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "- 양산도 가보고\n- 두시간"
+    } ]
+  }, {
+    "tStartMs": 1323903,
+    "dDurationMs": 1088,
+    "segs": [ {
+      "utf8": "- 두시간\n- 수원"
+    } ]
+  }, {
+    "tStartMs": 1324992,
+    "dDurationMs": 2007,
+    "segs": [ {
+      "utf8": "- 두시간 두시간\n- 수원도 가보고"
+    } ]
+  }, {
+    "tStartMs": 1327000,
+    "dDurationMs": 1894,
+    "segs": [ {
+      "utf8": "- 도쿄도 가보고\n- 두시간 두시간"
+    } ]
+  }, {
+    "tStartMs": 1329524,
+    "dDurationMs": 2097,
+    "segs": [ {
+      "utf8": "- 다 비슷하네요\n- 가는데 두시간 걸려?"
+    } ]
+  }, {
+    "tStartMs": 1331622,
+    "dDurationMs": 998,
+    "segs": [ {
+      "utf8": "응 다 두시간"
+    } ]
+  }, {
+    "tStartMs": 1332621,
+    "dDurationMs": 1646,
+    "segs": [ {
+      "utf8": "두시간 두시간 두시간"
+    } ]
+  }, {
+    "tStartMs": 1334268,
+    "dDurationMs": 1876,
+    "segs": [ {
+      "utf8": "- 괜찮네\n- 차 막힐 때 두시간"
+    } ]
+  }, {
+    "tStartMs": 1336145,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "차 막히면 두시간 걸리겠지 좋아 좋아"
+    } ]
+  }, {
+    "tStartMs": 1338747,
+    "dDurationMs": 1677,
+    "segs": [ {
+      "utf8": "나는 제주도"
+    } ]
+  }, {
+    "tStartMs": 1340776,
+    "dDurationMs": 2001,
+    "segs": [ {
+      "utf8": "- 너무 좋아\n- 제주도 너무 가보고 싶어"
+    } ]
+  }, {
+    "tStartMs": 1342778,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "맞아 따뜻하고"
+    } ]
+  }, {
+    "tStartMs": 1344513,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "나는 부산 가보고 싶어"
+    } ]
+  }, {
+    "tStartMs": 1346173,
+    "dDurationMs": 1784,
+    "segs": [ {
+      "utf8": "- 부산 너무 좋지\n- 부산도 좋지"
+    } ]
+  }, {
+    "tStartMs": 1347958,
+    "dDurationMs": 1678,
+    "segs": [ {
+      "utf8": "사투리 너무 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 1353158,
+    "dDurationMs": 1874,
+    "segs": [ {
+      "utf8": "그리고 밀면?"
+    } ]
+  }, {
+    "tStartMs": 1355033,
+    "dDurationMs": 2659,
+    "segs": [ {
+      "utf8": "물떡 그런 거 먹어보고 싶어"
+    } ]
+  }, {
+    "tStartMs": 1357693,
+    "dDurationMs": 1721,
+    "segs": [ {
+      "utf8": "거기의 음식들"
+    } ]
+  }, {
+    "tStartMs": 1360213,
+    "dDurationMs": 1309,
+    "segs": [ {
+      "utf8": "윈터는?"
+    } ]
+  }, {
+    "tStartMs": 1361523,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 1364243,
+    "dDurationMs": 1036,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 1366363,
+    "dDurationMs": 1478,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 1369053,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 1369954,
+    "dDurationMs": 996,
+    "segs": [ {
+      "utf8": "해외도 괜찮아"
+    } ]
+  }, {
+    "tStartMs": 1370951,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "해외요?"
+    } ]
+  }, {
+    "tStartMs": 1372458,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "- 따뜻한\n- 따뜻한 곳"
+    } ]
+  }, {
+    "tStartMs": 1374160,
+    "dDurationMs": 978,
+    "segs": [ {
+      "utf8": "하와이!"
+    } ]
+  }, {
+    "tStartMs": 1377449,
+    "dDurationMs": 6009,
+    "segs": [ {
+      "utf8": "그리고 우리 마이 분들이 댓글 많이 달아주는데 한번 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 1383784,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "카리나 목감기 다 나았어?"
+    } ]
+  }, {
+    "tStartMs": 1385515,
+    "dDurationMs": 1156,
+    "segs": [ {
+      "utf8": "당연하죠"
+    } ]
+  }, {
+    "tStartMs": 1387240,
+    "dDurationMs": 1647,
+    "segs": [ {
+      "utf8": "- 당연하죠\n- 한 달 전 일이에요"
+    } ]
+  }, {
+    "tStartMs": 1390913,
+    "dDurationMs": 2649,
+    "segs": [ {
+      "utf8": "민정아 멤버들한테 생일선물 뭐 받았어?"
+    } ]
+  }, {
+    "tStartMs": 1393563,
+    "dDurationMs": 1124,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 1395393,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "닝닝이한테 목도리"
+    } ]
+  }, {
+    "tStartMs": 1397163,
+    "dDurationMs": 4229,
+    "segs": [ {
+      "utf8": "- 왜냐면 항상 목도리 하고 다니거든요\n- 목도리 잘 하고 다니거든요"
+    } ]
+  }, {
+    "tStartMs": 1401393,
+    "dDurationMs": 3057,
+    "segs": [ {
+      "utf8": "그리고 지젤 언니한테는 가방"
+    } ]
+  }, {
+    "tStartMs": 1404451,
+    "dDurationMs": 3095,
+    "segs": [ {
+      "utf8": "귀여운 가방을 선물받았고"
+    } ]
+  }, {
+    "tStartMs": 1407547,
+    "dDurationMs": 3205,
+    "segs": [ {
+      "utf8": "또 카리나 언니한테는 패딩"
+    } ]
+  }, {
+    "tStartMs": 1410753,
+    "dDurationMs": 4322,
+    "segs": [ {
+      "utf8": "쪼끼 제가 자주 입는 핏의 패딩을 선물받았습니다"
+    } ]
+  }, {
+    "tStartMs": 1416124,
+    "dDurationMs": 1458,
+    "segs": [ {
+      "utf8": "잘 쓸게요 여러분"
+    } ]
+  }, {
+    "tStartMs": 1417583,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "박수는 뭐야"
+    } ]
+  }, {
+    "tStartMs": 1418688,
+    "dDurationMs": 1997,
+    "segs": [ {
+      "utf8": "팥붕 아니면 슈붕"
+    } ]
+  }, {
+    "tStartMs": 1420843,
+    "dDurationMs": 1605,
+    "segs": [ {
+      "utf8": "하나 둘 셋 하면 얘기할까?"
+    } ]
+  }, {
+    "tStartMs": 1422449,
+    "dDurationMs": 1295,
+    "segs": [ {
+      "utf8": "하나 둘 셋"
+    } ]
+  }, {
+    "tStartMs": 1423745,
+    "dDurationMs": 1503,
+    "segs": [ {
+      "utf8": "- 팥붕\n- 슈붕"
+    } ]
+  }, {
+    "tStartMs": 1425249,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "- 팥\n- 팥"
+    } ]
+  }, {
+    "tStartMs": 1426233,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "- 팥\n- 슈붕"
+    } ]
+  }, {
+    "tStartMs": 1427448,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "헤이 슈붕?"
+    } ]
+  }, {
+    "tStartMs": 1430673,
+    "dDurationMs": 2885,
+    "segs": [ {
+      "utf8": "그거 뭔지 알지? 하나씩 뺏어먹어 줄 수 있잖아"
+    } ]
+  }, {
+    "tStartMs": 1433559,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "지금은 팥붕이지만 내일은 슈붕"
+    } ]
+  }, {
+    "tStartMs": 1436698,
+    "dDurationMs": 3039,
+    "segs": [ {
+      "utf8": "- 지금 롸잇나우 팥붕\n- 존중 감사해"
+    } ]
+  }, {
+    "tStartMs": 1439738,
+    "dDurationMs": 996,
+    "segs": [ {
+      "utf8": "존중해요"
+    } ]
+  }, {
+    "tStartMs": 1440735,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "하나씩 사지 않아?"
+    } ]
+  }, {
+    "tStartMs": 1442166,
+    "dDurationMs": 3385,
+    "segs": [ {
+      "utf8": "- 3개 3개 어떻게 하나만 사요\n- 그렇지 반반..."
+    } ]
+  }, {
+    "tStartMs": 1445552,
+    "dDurationMs": 1819,
+    "segs": [ {
+      "utf8": "근데 그것도 맛있잖아 고구마"
+    } ]
+  }, {
+    "tStartMs": 1447372,
+    "dDurationMs": 1564,
+    "segs": [ {
+      "utf8": "자색고구마"
+    } ]
+  }, {
+    "tStartMs": 1448937,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "- 근데 피자 맛도 있잖아\n- 맞아 피자붕어빵"
+    } ]
+  }, {
+    "tStartMs": 1452266,
+    "dDurationMs": 1495,
+    "segs": [ {
+      "utf8": "고붕 고붕"
+    } ]
+  }, {
+    "tStartMs": 1453762,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "- 피붕 초붕\n- 초붕은 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 1456423,
+    "dDurationMs": 2178,
+    "segs": [ {
+      "utf8": "- 초코붕어빵\n- 초붕"
+    } ]
+  }, {
+    "tStartMs": 1459317,
+    "dDurationMs": 1287,
+    "segs": [ {
+      "utf8": "- 모르겠다 아무튼\n- 여기까지 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1460605,
+    "dDurationMs": 4467,
+    "segs": [ {
+      "utf8": "아무튼 그래서 2023년 새해 첫 날 에스파가 들은 노래 챔피언스입니다"
+    } ]
+  }, {
+    "tStartMs": 1465073,
+    "dDurationMs": 1748,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 1466822,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "- 조수미 선생님의\n- 그러네"
+    } ]
+  }, {
+    "tStartMs": 1468002,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "네 명 다 챔피언스입니다"
+    } ]
+  }, {
+    "tStartMs": 1470523,
+    "dDurationMs": 1189,
+    "segs": [ {
+      "utf8": "챔피언"
+    } ]
+  }, {
+    "tStartMs": 1472256,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "행복했죠"
+    } ]
+  }, {
+    "tStartMs": 1473557,
+    "dDurationMs": 1498,
+    "segs": [ {
+      "utf8": "너무 멋있으시더라고요"
+    } ]
+  }, {
+    "tStartMs": 1475056,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "윈터 쇼파에 누워있던 거"
+    } ]
+  }, {
+    "tStartMs": 1477257,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "- 여러분\n- 아니 여러분"
+    } ]
+  }, {
+    "tStartMs": 1478857,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "그거 저 정말 본가에 있는 줄 알았어요"
+    } ]
+  }, {
+    "tStartMs": 1482088,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "누가 찍은 줄 알았어요"
+    } ]
+  }, {
+    "tStartMs": 1483216,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "- 저희 깜짝 놀랐어요\n- 진짜 너무 리얼했어요"
+    } ]
+  }, {
+    "tStartMs": 1485637,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "이게 지금 올라갔다고? 괜찮나?"
+    } ]
+  }, {
+    "tStartMs": 1489676,
+    "dDurationMs": 3922,
+    "segs": [ {
+      "utf8": "- 정말 그 모습까지 사랑해주는 우리 마이들은 정말\n- 리스펙"
+    } ]
+  }, {
+    "tStartMs": 1493599,
+    "dDurationMs": 2552,
+    "segs": [ {
+      "utf8": "나의 모든 걸 보여줬다"
+    } ]
+  }, {
+    "tStartMs": 1499254,
+    "dDurationMs": 3732,
+    "segs": [ {
+      "utf8": "오늘의 TMI 하나씩 알려주세요"
+    } ]
+  }, {
+    "tStartMs": 1502987,
+    "dDurationMs": 1378,
+    "segs": [ {
+      "utf8": "오늘의 TMI?"
+    } ]
+  }, {
+    "tStartMs": 1504366,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "오늘의 TMI 저 금방 자색고구마라떼 먹었습니다"
+    } ]
+  }, {
+    "tStartMs": 1508337,
+    "dDurationMs": 2599,
+    "segs": [ {
+      "utf8": "그럼 저는 청포도 에이드 먹었습니다"
+    } ]
+  }, {
+    "tStartMs": 1510937,
+    "dDurationMs": 2201,
+    "segs": [ {
+      "utf8": "그럼 저는 유자차를 먹었습니다"
+    } ]
+  }, {
+    "tStartMs": 1513139,
+    "dDurationMs": 2797,
+    "segs": [ {
+      "utf8": "저는 아이스 아메리카노를 먹었습니다"
+    } ]
+  }, {
+    "tStartMs": 1515937,
+    "dDurationMs": 1269,
+    "segs": [ {
+      "utf8": "- 굿\n- 굿 굿"
+    } ]
+  }, {
+    "tStartMs": 1517208,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "통무 통관리는..."
+    } ]
+  }, {
+    "tStartMs": 1518778,
+    "dDurationMs": 2379,
+    "segs": [ {
+      "utf8": "- 통관리?\n- 총무 돈관리는 완벽했나요?"
+    } ]
+  }, {
+    "tStartMs": 1522114,
+    "dDurationMs": 1331,
+    "segs": [ {
+      "utf8": "그랬나요?"
+    } ]
+  }, {
+    "tStartMs": 1524214,
+    "dDurationMs": 2972,
+    "segs": [ {
+      "utf8": "저도 기억력이 안 좋아서 기억이 안 나네요"
+    } ]
+  }, {
+    "tStartMs": 1527187,
+    "dDurationMs": 1586,
+    "segs": [ {
+      "utf8": "근데 문제는 없었던 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1528774,
+    "dDurationMs": 2998,
+    "segs": [ {
+      "utf8": "- 나중에 각자 했던거라\n- 맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 1531773,
+    "dDurationMs": 1009,
+    "segs": [ {
+      "utf8": "괜찮았어요"
+    } ]
+  }, {
+    "tStartMs": 1532783,
+    "dDurationMs": 1688,
+    "segs": [ {
+      "utf8": "- 나쁘지 않았어요\n- 뭐가 중요합니까"
+    } ]
+  }, {
+    "tStartMs": 1534472,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "나눠써줬으면 됐죠"
+    } ]
+  }, {
+    "tStartMs": 1536173,
+    "dDurationMs": 4557,
+    "segs": [ {
+      "utf8": "그리고 여러분 지금 여러분이 보고 계시는 에스파의 싱크로드 스페셜 라이브"
+    } ]
+  }, {
+    "tStartMs": 1540764,
+    "dDurationMs": 3816,
+    "segs": [ {
+      "utf8": "이쯤에서 한 번 더 시청 방법을 안내해 드리겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1544581,
+    "dDurationMs": 4351,
+    "segs": [ {
+      "utf8": "국내 시청자분들은 웨이브 유튜브 채널에서"
+    } ]
+  }, {
+    "tStartMs": 1548933,
+    "dDurationMs": 4498,
+    "segs": [ {
+      "utf8": "해외 시청자분들은 SM CNC 스튜디오 유튜브 채널을 통해서"
+    } ]
+  }, {
+    "tStartMs": 1553432,
+    "dDurationMs": 2281,
+    "segs": [ {
+      "utf8": "지금 바로 저희와 함께하실 수 있으니까요"
+    } ]
+  }, {
+    "tStartMs": 1555714,
+    "dDurationMs": 3083,
+    "segs": [ {
+      "utf8": "- 많이 많이 시청해주시면 감사하겠습니다\n- 많이 봐주세요"
+    } ]
+  }, {
+    "tStartMs": 1558798,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "많이 봐주세요"
+    } ]
+  }, {
+    "tStartMs": 1560501,
+    "dDurationMs": 4897,
+    "segs": [ {
+      "utf8": "그럼 저희는 여기서 잠깐 다음 코너를 위해서 준비하고 다시 돌아오겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1565399,
+    "dDurationMs": 2311,
+    "segs": [ {
+      "utf8": "영상을 보시면서 잠시만 기다려주세요"
+    } ]
+  }, {
+    "tStartMs": 1567711,
+    "dDurationMs": 878,
+    "segs": [ {
+      "utf8": "조금만"
+    } ]
+  }, {
+    "tStartMs": 1568590,
+    "dDurationMs": 2563,
+    "segs": [ {
+      "utf8": "기다려요!"
+    } ]
+  }, {
+    "tStartMs": 1571503,
+    "dDurationMs": 2715,
+    "segs": [ {
+      "utf8": "[2주 차 예고 Next 로드는 어디?]"
+    } ]
+  }, {
+    "tStartMs": 1574219,
+    "dDurationMs": 2385,
+    "segs": [ {
+      "utf8": "[ae-key를 얻기 위한 Next 미션은?]\n무서워요"
+    } ]
+  }, {
+    "tStartMs": 1576605,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "뭐야 이게?"
+    } ]
+  }, {
+    "tStartMs": 1577720,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "이걸 어떻게 맞혀?"
+    } ]
+  }, {
+    "tStartMs": 1578841,
+    "dDurationMs": 1964,
+    "segs": [ {
+      "utf8": "[에스파를 당황시킨 어나더 Level 미션 등장!]\n이거 맞아요?"
+    } ]
+  }, {
+    "tStartMs": 1580806,
+    "dDurationMs": 1557,
+    "segs": [ {
+      "utf8": "이럴 수 없어!"
+    } ]
+  }, {
+    "tStartMs": 1582364,
+    "dDurationMs": 1315,
+    "segs": [ {
+      "utf8": "[ae-key에 닿을 때까지]\n그만 뛰어!"
+    } ]
+  }, {
+    "tStartMs": 1583680,
+    "dDurationMs": 2498,
+    "segs": [ {
+      "utf8": "[달려라 달려라 달려라]\n그걸 왜 이제 알려줘요?"
+    } ]
+  }, {
+    "tStartMs": 1586179,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "저 자신 없어요"
+    } ]
+  }, {
+    "tStartMs": 1587980,
+    "dDurationMs": 1397,
+    "segs": [ {
+      "utf8": "사기꾼 아니에요?"
+    } ]
+  }, {
+    "tStartMs": 1589378,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": "[에스파... 이대로 무너지나?]\n망했다 실패!"
+    } ]
+  }, {
+    "tStartMs": 1591022,
+    "dDurationMs": 852,
+    "segs": [ {
+      "utf8": "어떡해"
+    } ]
+  }, {
+    "tStartMs": 1591875,
+    "dDurationMs": 3283,
+    "segs": [ {
+      "utf8": "[혼돈 그 자체, 이 미션의 결과는?]"
+    } ]
+  }, {
+    "tStartMs": 1595729,
+    "dDurationMs": 2409,
+    "segs": [ {
+      "utf8": "[그래도 리얼리틴데 미션만 할 수 없지]\n- 바다 너무 좋아\n- 행복해요"
+    } ]
+  }, {
+    "tStartMs": 1598139,
+    "dDurationMs": 1859,
+    "segs": [ {
+      "utf8": "[에스파 첫 바다 여행 너무 행복행]\n너무 내 스타일이야"
+    } ]
+  }, {
+    "tStartMs": 1599999,
+    "dDurationMs": 1764,
+    "segs": [ {
+      "utf8": "지금 완전 난리도 아니야"
+    } ]
+  }, {
+    "tStartMs": 1601764,
+    "dDurationMs": 1258,
+    "segs": [ {
+      "utf8": "[신선한 바다의 맛]\n- 해산물이다 저녁은\n- 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 1603023,
+    "dDurationMs": 1343,
+    "segs": [ {
+      "utf8": "[먹스파 입으로 직행]\n가리비"
+    } ]
+  }, {
+    "tStartMs": 1604367,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "먹고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 1605608,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "[해산물은 못 참지]\n내가 회는 못 참는데"
+    } ]
+  }, {
+    "tStartMs": 1607069,
+    "dDurationMs": 1098,
+    "segs": [ {
+      "utf8": "너무 좋아 x2"
+    } ]
+  }, {
+    "tStartMs": 1608168,
+    "dDurationMs": 1764,
+    "segs": [ {
+      "utf8": "근데 다 맞혀야 이거 먹을 수 있는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 1609933,
+    "dDurationMs": 961,
+    "segs": [ {
+      "utf8": "너무 가혹하다"
+    } ]
+  }, {
+    "tStartMs": 1610895,
+    "dDurationMs": 1254,
+    "segs": [ {
+      "utf8": "망했어 잠시만요"
+    } ]
+  }, {
+    "tStartMs": 1612150,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "[절대 / 호락호락하지 않은 험난한 리얼리티 세상]\n회가 날라간다고?"
+    } ]
+  }, {
+    "tStartMs": 1613350,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "진짜 못 먹는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 1614885,
+    "dDurationMs": 2448,
+    "segs": [ {
+      "utf8": "우리 해산물 좋아하는데"
+    } ]
+  }, {
+    "tStartMs": 1617334,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "[에스파...]\n먹고살기 힘들다"
+    } ]
+  }, {
+    "tStartMs": 1618780,
+    "dDurationMs": 2345,
+    "segs": [ {
+      "utf8": "[밥 먹을 수 있을까?]"
+    } ]
+  }, {
+    "tStartMs": 1621126,
+    "dDurationMs": 2487,
+    "segs": [ {
+      "utf8": "[다음 회차에서 알려드릴게]"
+    } ]
+  }, {
+    "tStartMs": 1626613,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "그러면 계속해서 다음 코너를 진행해 볼텐데요"
+    } ]
+  }, {
+    "tStartMs": 1631034,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "저희가 이번에 리얼리티..."
+    } ]
+  }, {
+    "tStartMs": 1633454,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "찍으면서요"
+    } ]
+  }, {
+    "tStartMs": 1634634,
+    "dDurationMs": 2511,
+    "segs": [ {
+      "utf8": "게임을 진짜 많이 했잖아요 여러분 기억 나나요?"
+    } ]
+  }, {
+    "tStartMs": 1637146,
+    "dDurationMs": 2375,
+    "segs": [ {
+      "utf8": "네 처음부터 끝까지"
+    } ]
+  }, {
+    "tStartMs": 1639522,
+    "dDurationMs": 1436,
+    "segs": [ {
+      "utf8": "계속 게임"
+    } ]
+  }, {
+    "tStartMs": 1640959,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "계속 논스탑"
+    } ]
+  }, {
+    "tStartMs": 1642959,
+    "dDurationMs": 5524,
+    "segs": [ {
+      "utf8": "그래서 오늘도 저희 게임스파를 위해"
+    } ]
+  }, {
+    "tStartMs": 1648484,
+    "dDurationMs": 2329,
+    "segs": [ {
+      "utf8": "게임을 준비해 주셨다고 합니다"
+    } ]
+  }, {
+    "tStartMs": 1650814,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "오늘은 어떤 게임을 하나요?"
+    } ]
+  }, {
+    "tStartMs": 1658900,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "세대공감 필요하죠"
+    } ]
+  }, {
+    "tStartMs": 1660670,
+    "dDurationMs": 1195,
+    "segs": [ {
+      "utf8": "할머니"
+    } ]
+  }, {
+    "tStartMs": 1661866,
+    "dDurationMs": 2097,
+    "segs": [ {
+      "utf8": "요즘 그..."
+    } ]
+  }, {
+    "tStartMs": 1663964,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "- 왜 왜?\n- 아니야 아니야"
+    } ]
+  }, {
+    "tStartMs": 1665798,
+    "dDurationMs": 1518,
+    "segs": [ {
+      "utf8": "쏘리"
+    } ]
+  }, {
+    "tStartMs": 1667484,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "게임 마스터 에스파를 위해"
+    } ]
+  }, {
+    "tStartMs": 1669220,
+    "dDurationMs": 4011,
+    "segs": [ {
+      "utf8": "할머니 세대, 엄마 세대, 언니 세대 세대공감 3종 게임을 준비했습니다"
+    } ]
+  }, {
+    "tStartMs": 1673232,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "각 게임은 특별한 선물이 걸려있으니까 최선을 다해주세요"
+    } ]
+  }, {
+    "tStartMs": 1677519,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "- 파이팅\n- 이게 무슨 게임이지?"
+    } ]
+  }, {
+    "tStartMs": 1679201,
+    "dDurationMs": 1542,
+    "segs": [ {
+      "utf8": "이제 알면 돼"
+    } ]
+  }, {
+    "tStartMs": 1680744,
+    "dDurationMs": 2898,
+    "segs": [ {
+      "utf8": "- 할머니 세대\n- 할머니 세대부터 한번"
+    } ]
+  }, {
+    "tStartMs": 1683643,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "- 할머니 세대\n- 공감을 해보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1685845,
+    "dDurationMs": 3558,
+    "segs": [ {
+      "utf8": "- 할머니 또 아름다우신데?\n- 공감할 수 없어"
+    } ]
+  }, {
+    "tStartMs": 1689785,
+    "dDurationMs": 2819,
+    "segs": [ {
+      "utf8": "꼴찌 그랜마더"
+    } ]
+  }, {
+    "tStartMs": 1694535,
+    "dDurationMs": 2297,
+    "segs": [ {
+      "utf8": "할머니 세대 게임 달고나뽑기"
+    } ]
+  }, {
+    "tStartMs": 1696833,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "이거 진짜 해보고 싶었어"
+    } ]
+  }, {
+    "tStartMs": 1698833,
+    "dDurationMs": 2019,
+    "segs": [ {
+      "utf8": "- 우리 이거 해봤잖아\n- 이거 진짜 해보고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 1700853,
+    "dDurationMs": 1066,
+    "segs": [ {
+      "utf8": "근데 진짜 실패했어"
+    } ]
+  }, {
+    "tStartMs": 1701920,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "나 시작하자마자 깨졌잖아"
+    } ]
+  }, {
+    "tStartMs": 1703654,
+    "dDurationMs": 2694,
+    "segs": [ {
+      "utf8": "상자 속에는 각기 다른 모양의 달고나가 들어있습니다"
+    } ]
+  }, {
+    "tStartMs": 1706349,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "한 명씩 랜덤박스..."
+    } ]
+  }, {
+    "tStartMs": 1708865,
+    "dDurationMs": 1648,
+    "segs": [ {
+      "utf8": "- 랜덤박스\n- 를 선택하세요"
+    } ]
+  }, {
+    "tStartMs": 1710514,
+    "dDurationMs": 3502,
+    "segs": [ {
+      "utf8": "바늘을 이용해 가장 먼저 완벽하게 모양을 뽑아낸 사람에게 선물을 드립니다"
+    } ]
+  }, {
+    "tStartMs": 1714017,
+    "dDurationMs": 2591,
+    "segs": [ {
+      "utf8": "단 모양이 깨지면 즉시 탈락입니다"
+    } ]
+  }, {
+    "tStartMs": 1716609,
+    "dDurationMs": 1736,
+    "segs": [ {
+      "utf8": "게임 방법은요"
+    } ]
+  }, {
+    "tStartMs": 1718346,
+    "dDurationMs": 2605,
+    "segs": [ {
+      "utf8": "달고나가 된 상자를 한명씩 랜덤으로 뽑고"
+    } ]
+  }, {
+    "tStartMs": 1720952,
+    "dDurationMs": 3495,
+    "segs": [ {
+      "utf8": "바늘을 이용해서 가장 먼저 완벽하게 모양을 뽑아낸 사람이 승리"
+    } ]
+  }, {
+    "tStartMs": 1724448,
+    "dDurationMs": 3283,
+    "segs": [ {
+      "utf8": "뽑기 중에 달고나가 깨지거나 부서지면 탈락입니다"
+    } ]
+  }, {
+    "tStartMs": 1729095,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "그러면 이거 어떻게 한번 뽑아볼까요?"
+    } ]
+  }, {
+    "tStartMs": 1731095,
+    "dDurationMs": 4096,
+    "segs": [ {
+      "utf8": "뭔가 이거 실패하면 살아남을 수도 없을 것 같..."
+    } ]
+  }, {
+    "tStartMs": 1740121,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "안 됩니다"
+    } ]
+  }, {
+    "tStartMs": 1744095,
+    "dDurationMs": 1466,
+    "segs": [ {
+      "utf8": "안 내면 진 거"
+    } ]
+  }, {
+    "tStartMs": 1745562,
+    "dDurationMs": 975,
+    "segs": [ {
+      "utf8": "안 내면"
+    } ]
+  }, {
+    "tStartMs": 1746538,
+    "dDurationMs": 1846,
+    "segs": [ {
+      "utf8": "안 내면 진 거 가위바위보"
+    } ]
+  }, {
+    "tStartMs": 1748385,
+    "dDurationMs": 1169,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 1750602,
+    "dDurationMs": 1583,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 1752186,
+    "dDurationMs": 2332,
+    "segs": [ {
+      "utf8": "가위바위보 x3"
+    } ]
+  }, {
+    "tStartMs": 1754519,
+    "dDurationMs": 903,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 1756122,
+    "dDurationMs": 2371,
+    "segs": [ {
+      "utf8": "가위바위보 x3"
+    } ]
+  }, {
+    "tStartMs": 1758494,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "가위바위보 왜 하는 거야?"
+    } ]
+  }, {
+    "tStartMs": 1759895,
+    "dDurationMs": 1077,
+    "segs": [ {
+      "utf8": "뭐야 이거?"
+    } ]
+  }, {
+    "tStartMs": 1761399,
+    "dDurationMs": 2392,
+    "segs": [ {
+      "utf8": "- 왜 하는 거예요?\n- 이거 먼저 뽑으려고"
+    } ]
+  }, {
+    "tStartMs": 1764339,
+    "dDurationMs": 1614,
+    "segs": [ {
+      "utf8": "근데 난 이거..."
+    } ]
+  }, {
+    "tStartMs": 1765954,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "약간 난인도 있어요?"
+    } ]
+  }, {
+    "tStartMs": 1767253,
+    "dDurationMs": 1411,
+    "segs": [ {
+      "utf8": "- 이거 어차피 다 모르는 거면...\n- 난인도?"
+    } ]
+  }, {
+    "tStartMs": 1768665,
+    "dDurationMs": 1198,
+    "segs": [ {
+      "utf8": "난인도?"
+    } ]
+  }, {
+    "tStartMs": 1769864,
+    "dDurationMs": 2349,
+    "segs": [ {
+      "utf8": "- 근데 자기가 원하는 게 있을 수 있으니까\n- 난인도?"
+    } ]
+  }, {
+    "tStartMs": 1772214,
+    "dDurationMs": 1914,
+    "segs": [ {
+      "utf8": "- 그럴 수 있지\n- 가위바위보"
+    } ]
+  }, {
+    "tStartMs": 1774527,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "먼저 뽑..."
+    } ]
+  }, {
+    "tStartMs": 1776329,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "화이팅!"
+    } ]
+  }, {
+    "tStartMs": 1777896,
+    "dDurationMs": 1452,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 1779349,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "바늘 가져가세요"
+    } ]
+  }, {
+    "tStartMs": 1780647,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "이거 무서운데 약간"
+    } ]
+  }, {
+    "tStartMs": 1783905,
+    "dDurationMs": 1506,
+    "segs": [ {
+      "utf8": "이거 공개를 해도 되나요?"
+    } ]
+  }, {
+    "tStartMs": 1785412,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "핏 잡아주세요"
+    } ]
+  }, {
+    "tStartMs": 1787052,
+    "dDurationMs": 2098,
+    "segs": [ {
+      "utf8": "핏 잡아주세요"
+    } ]
+  }, {
+    "tStartMs": 1794242,
+    "dDurationMs": 1898,
+    "segs": [ {
+      "utf8": "- 물도 사용이 가능하대요\n- 물이 어딨어?"
+    } ]
+  }, {
+    "tStartMs": 1796141,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "저기..."
+    } ]
+  }, {
+    "tStartMs": 1798321,
+    "dDurationMs": 1677,
+    "segs": [ {
+      "utf8": "- 이거 어떻게 해요?\n- 침으로 할 수 없으니까"
+    } ]
+  }, {
+    "tStartMs": 1799999,
+    "dDurationMs": 1896,
+    "segs": [ {
+      "utf8": "저기 옆에다가 묻혀서"
+    } ]
+  }, {
+    "tStartMs": 1802385,
+    "dDurationMs": 2825,
+    "segs": [ {
+      "utf8": "이거 이거 열어도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 1805211,
+    "dDurationMs": 2078,
+    "segs": [ {
+      "utf8": "하나 둘 셋"
+    } ]
+  }, {
+    "tStartMs": 1808352,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "왜 안 열리지?"
+    } ]
+  }, {
+    "tStartMs": 1809354,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "제가 제일..."
+    } ]
+  }, {
+    "tStartMs": 1811015,
+    "dDurationMs": 2435,
+    "segs": [ {
+      "utf8": "제가 제일 어려운 거예요?"
+    } ]
+  }, {
+    "tStartMs": 1814415,
+    "dDurationMs": 1876,
+    "segs": [ {
+      "utf8": "왜 그러세요"
+    } ]
+  }, {
+    "tStartMs": 1817345,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "괜찮아요?"
+    } ]
+  }, {
+    "tStartMs": 1819935,
+    "dDurationMs": 3757,
+    "segs": [ {
+      "utf8": "- 야 네가 제일...\n- 내가 우산이에요 여러분"
+    } ]
+  }, {
+    "tStartMs": 1825653,
+    "dDurationMs": 1258,
+    "segs": [ {
+      "utf8": "쓰고 가자 x2"
+    } ]
+  }, {
+    "tStartMs": 1826912,
+    "dDurationMs": 1027,
+    "segs": [ {
+      "utf8": "그럼 지금부터 한번"
+    } ]
+  }, {
+    "tStartMs": 1827940,
+    "dDurationMs": 1725,
+    "segs": [ {
+      "utf8": "- 카메라에 한번\n- 카메라요?"
+    } ]
+  }, {
+    "tStartMs": 1830233,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "- 카메라\n- 어떤 모양인지"
+    } ]
+  }, {
+    "tStartMs": 1833335,
+    "dDurationMs": 1918,
+    "segs": [ {
+      "utf8": "- 동그라미\n- 트라이앵글"
+    } ]
+  }, {
+    "tStartMs": 1837205,
+    "dDurationMs": 2023,
+    "segs": [ {
+      "utf8": "꺼내서 먹어도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 1839229,
+    "dDurationMs": 1311,
+    "segs": [ {
+      "utf8": "해도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 1840541,
+    "dDurationMs": 1631,
+    "segs": [ {
+      "utf8": "- 하겠습니다\n- 아직"
+    } ]
+  }, {
+    "tStartMs": 1842173,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- 쟁반\n- 쟁반?"
+    } ]
+  }, {
+    "tStartMs": 1844285,
+    "dDurationMs": 2529,
+    "segs": [ {
+      "utf8": "이거를 쟁반에 올리고"
+    } ]
+  }, {
+    "tStartMs": 1846815,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "그럼 이걸 빼서 쟁반에 올려서"
+    } ]
+  }, {
+    "tStartMs": 1850175,
+    "dDurationMs": 1228,
+    "segs": [ {
+      "utf8": "생각보다"
+    } ]
+  }, {
+    "tStartMs": 1851404,
+    "dDurationMs": 3079,
+    "segs": [ {
+      "utf8": "- 무겁다\n- 먹을 걸로 장난치면 안 되는데"
+    } ]
+  }, {
+    "tStartMs": 1854484,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "이거 장난이 아니라 진심이라"
+    } ]
+  }, {
+    "tStartMs": 1856387,
+    "dDurationMs": 1487,
+    "segs": [ {
+      "utf8": "이거 하고 먹으면..."
+    } ]
+  }, {
+    "tStartMs": 1857875,
+    "dDurationMs": 1203,
+    "segs": [ {
+      "utf8": "하면 되죠?"
+    } ]
+  }, {
+    "tStartMs": 1859079,
+    "dDurationMs": 1716,
+    "segs": [ {
+      "utf8": "- 할게요\n- 저희 해요"
+    } ]
+  }, {
+    "tStartMs": 1862645,
+    "dDurationMs": 2927,
+    "segs": [ {
+      "utf8": "이거 두 시간 걸릴듯"
+    } ]
+  }, {
+    "tStartMs": 1870225,
+    "dDurationMs": 1529,
+    "segs": [ {
+      "utf8": "근데 이게 뭐예요?"
+    } ]
+  }, {
+    "tStartMs": 1871755,
+    "dDurationMs": 2798,
+    "segs": [ {
+      "utf8": "첫 번째로 하는 사람이 이기는 건가?"
+    } ]
+  }, {
+    "tStartMs": 1874554,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "근데 이거 약간 승부욕 없어요 어떡해요?"
+    } ]
+  }, {
+    "tStartMs": 1877705,
+    "dDurationMs": 1987,
+    "segs": [ {
+      "utf8": "할머니한테 물어봐야겠다 이거 해봤냐고"
+    } ]
+  }, {
+    "tStartMs": 1882245,
+    "dDurationMs": 4032,
+    "segs": [ {
+      "utf8": "이거는 근데 사 오신 건가?"
+    } ]
+  }, {
+    "tStartMs": 1887600,
+    "dDurationMs": 1864,
+    "segs": [ {
+      "utf8": "구우셨나?"
+    } ]
+  }, {
+    "tStartMs": 1889495,
+    "dDurationMs": 610,
+    "segs": [ {
+      "utf8": "근데 이거"
+    } ]
+  }, {
+    "tStartMs": 1890095,
+    "dDurationMs": 1128,
+    "segs": [ {
+      "utf8": "이거 우리 회사 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 1892967,
+    "dDurationMs": 1477,
+    "segs": [ {
+      "utf8": "그 카페"
+    } ]
+  }, {
+    "tStartMs": 1895366,
+    "dDurationMs": 1106,
+    "segs": [ {
+      "utf8": "카페에 달고나 팔아?"
+    } ]
+  }, {
+    "tStartMs": 1896473,
+    "dDurationMs": 822,
+    "segs": [ {
+      "utf8": "팔았었어"
+    } ]
+  }, {
+    "tStartMs": 1897855,
+    "dDurationMs": 842,
+    "segs": [ {
+      "utf8": "언제였더라?"
+    } ]
+  }, {
+    "tStartMs": 1898698,
+    "dDurationMs": 686,
+    "segs": [ {
+      "utf8": "까먹었어"
+    } ]
+  }, {
+    "tStartMs": 1901906,
+    "dDurationMs": 967,
+    "segs": [ {
+      "utf8": "나 이거"
+    } ]
+  }, {
+    "tStartMs": 1904216,
+    "dDurationMs": 908,
+    "segs": [ {
+      "utf8": "안돼"
+    } ]
+  }, {
+    "tStartMs": 1905125,
+    "dDurationMs": 1218,
+    "segs": [ {
+      "utf8": "제발 버텨줘"
+    } ]
+  }, {
+    "tStartMs": 1907280,
+    "dDurationMs": 613,
+    "segs": [ {
+      "utf8": "끝났어?"
+    } ]
+  }, {
+    "tStartMs": 1908137,
+    "dDurationMs": 456,
+    "segs": [ {
+      "utf8": "뭐야?"
+    } ]
+  }, {
+    "tStartMs": 1909455,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "내가 뭘 하니 너희들이랑 게임을"
+    } ]
+  }, {
+    "tStartMs": 1911349,
+    "dDurationMs": 1657,
+    "segs": [ {
+      "utf8": "나 이거 진짜 어려워"
+    } ]
+  }, {
+    "tStartMs": 1913007,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "우산이에요 우산"
+    } ]
+  }, {
+    "tStartMs": 1915070,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "원래 이거 든다고"
+    } ]
+  }, {
+    "tStartMs": 1918436,
+    "dDurationMs": 658,
+    "segs": [ {
+      "utf8": "아닌가?"
+    } ]
+  }, {
+    "tStartMs": 1919867,
+    "dDurationMs": 1373,
+    "segs": [ {
+      "utf8": "근데 떼면"
+    } ]
+  }, {
+    "tStartMs": 1921241,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "얘가 완성이에요, 얘가 완성이에요?"
+    } ]
+  }, {
+    "tStartMs": 1923668,
+    "dDurationMs": 544,
+    "segs": [ {
+      "utf8": "얘가?"
+    } ]
+  }, {
+    "tStartMs": 1927567,
+    "dDurationMs": 1089,
+    "segs": [ {
+      "utf8": "맞아요 이거?"
+    } ]
+  }, {
+    "tStartMs": 1932488,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "근데 냄새 너무 좋아"
+    } ]
+  }, {
+    "tStartMs": 1933469,
+    "dDurationMs": 1596,
+    "segs": [ {
+      "utf8": "저 달고나 냄새 너무 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 1935771,
+    "dDurationMs": 495,
+    "segs": [ {
+      "utf8": "약간 탄..."
+    } ]
+  }, {
+    "tStartMs": 1936267,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "거의 다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 1939081,
+    "dDurationMs": 782,
+    "segs": [ {
+      "utf8": "먹어도 되나?"
+    } ]
+  }, {
+    "tStartMs": 1940145,
+    "dDurationMs": 672,
+    "segs": [ {
+      "utf8": "먹었는데"
+    } ]
+  }, {
+    "tStartMs": 1942123,
+    "dDurationMs": 1052,
+    "segs": [ {
+      "utf8": "그럼 깨도 되는 거지?"
+    } ]
+  }, {
+    "tStartMs": 1948989,
+    "dDurationMs": 698,
+    "segs": [ {
+      "utf8": "맛있다"
+    } ]
+  }, {
+    "tStartMs": 1953574,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "맞아요?"
+    } ]
+  }, {
+    "tStartMs": 1955051,
+    "dDurationMs": 932,
+    "segs": [ {
+      "utf8": "물티슈 있을걸?"
+    } ]
+  }, {
+    "tStartMs": 1955984,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "맞아?"
+    } ]
+  }, {
+    "tStartMs": 1957139,
+    "dDurationMs": 1107,
+    "segs": [ {
+      "utf8": "맞아? 맞아?"
+    } ]
+  }, {
+    "tStartMs": 1958407,
+    "dDurationMs": 652,
+    "segs": [ {
+      "utf8": "왜 왜 왜?"
+    } ]
+  }, {
+    "tStartMs": 1968109,
+    "dDurationMs": 786,
+    "segs": [ {
+      "utf8": "안 돼요"
+    } ]
+  }, {
+    "tStartMs": 1968896,
+    "dDurationMs": 736,
+    "segs": [ {
+      "utf8": "안 돼 안 돼"
+    } ]
+  }, {
+    "tStartMs": 1972125,
+    "dDurationMs": 1763,
+    "segs": [ {
+      "utf8": "야 너 거 왜 이렇게 축축하냐"
+    } ]
+  }, {
+    "tStartMs": 1978839,
+    "dDurationMs": 736,
+    "segs": [ {
+      "utf8": "맛있다"
+    } ]
+  }, {
+    "tStartMs": 1986281,
+    "dDurationMs": 1517,
+    "segs": [ {
+      "utf8": "저 진짜 놀랐어요"
+    } ]
+  }, {
+    "tStartMs": 1988490,
+    "dDurationMs": 1074,
+    "segs": [ {
+      "utf8": "너무 영광이에요"
+    } ]
+  }, {
+    "tStartMs": 1990041,
+    "dDurationMs": 1002,
+    "segs": [ {
+      "utf8": "영광이에요"
+    } ]
+  }, {
+    "tStartMs": 1992947,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "먹어도 되죠?"
+    } ]
+  }, {
+    "tStartMs": 1994509,
+    "dDurationMs": 3412,
+    "segs": [ {
+      "utf8": "카리나 씨가 제일 먼저 성공하셨기 때문에"
+    } ]
+  }, {
+    "tStartMs": 1998143,
+    "dDurationMs": 1865,
+    "segs": [ {
+      "utf8": "선물은 카니라 씨에게 드리겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2000529,
+    "dDurationMs": 699,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 2001229,
+    "dDurationMs": 1525,
+    "segs": [ {
+      "utf8": "열어주세요"
+    } ]
+  }, {
+    "tStartMs": 2011866,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "그냥 바로 열..."
+    } ]
+  }, {
+    "tStartMs": 2020052,
+    "dDurationMs": 1113,
+    "segs": [ {
+      "utf8": "잘 안 쓸 것 같긴 한데요"
+    } ]
+  }, {
+    "tStartMs": 2022881,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "달고나랑 관련된 건가?"
+    } ]
+  }, {
+    "tStartMs": 2025260,
+    "dDurationMs": 1348,
+    "segs": [ {
+      "utf8": "미안 손 닦고 줬어"
+    } ]
+  }, {
+    "tStartMs": 2026625,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "괜찮아 괜찮아"
+    } ]
+  }, {
+    "tStartMs": 2027861,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "뭐가 중요하니"
+    } ]
+  }, {
+    "tStartMs": 2029505,
+    "dDurationMs": 1252,
+    "segs": [ {
+      "utf8": "뭐가 중요하니 괜찮아"
+    } ]
+  }, {
+    "tStartMs": 2032284,
+    "dDurationMs": 582,
+    "segs": [ {
+      "utf8": "괜찮아"
+    } ]
+  }, {
+    "tStartMs": 2033636,
+    "dDurationMs": 831,
+    "segs": [ {
+      "utf8": "침 뱉어도 됨"
+    } ]
+  }, {
+    "tStartMs": 2034678,
+    "dDurationMs": 553,
+    "segs": [ {
+      "utf8": "괜찮아"
+    } ]
+  }, {
+    "tStartMs": 2035232,
+    "dDurationMs": 519,
+    "segs": [ {
+      "utf8": "정말?"
+    } ]
+  }, {
+    "tStartMs": 2036239,
+    "dDurationMs": 474,
+    "segs": [ {
+      "utf8": "안 돼"
+    } ]
+  }, {
+    "tStartMs": 2037443,
+    "dDurationMs": 666,
+    "segs": [ {
+      "utf8": "알파카야?"
+    } ]
+  }, {
+    "tStartMs": 2038110,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "알파카야?"
+    } ]
+  }, {
+    "tStartMs": 2039361,
+    "dDurationMs": 685,
+    "segs": [ {
+      "utf8": "알파카야?"
+    } ]
+  }, {
+    "tStartMs": 2040158,
+    "dDurationMs": 825,
+    "segs": [ {
+      "utf8": "공개합니다"
+    } ]
+  }, {
+    "tStartMs": 2041201,
+    "dDurationMs": 976,
+    "segs": [ {
+      "utf8": "닝닝이는 좋아할 듯"
+    } ]
+  }, {
+    "tStartMs": 2042930,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "달고나 만들기 세트"
+    } ]
+  }, {
+    "tStartMs": 2047104,
+    "dDurationMs": 1791,
+    "segs": [ {
+      "utf8": "제가 꼭 심심할 때"
+    } ]
+  }, {
+    "tStartMs": 2049246,
+    "dDurationMs": 1322,
+    "segs": [ {
+      "utf8": "꼭 만들어 먹을게요 근데 이거..."
+    } ]
+  }, {
+    "tStartMs": 2052215,
+    "dDurationMs": 1839,
+    "segs": [ {
+      "utf8": "그 불이랑 다 있는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 2055143,
+    "dDurationMs": 748,
+    "segs": [ {
+      "utf8": "재밌겠는데?"
+    } ]
+  }, {
+    "tStartMs": 2055893,
+    "dDurationMs": 609,
+    "segs": [ {
+      "utf8": "괜찮은데요?"
+    } ]
+  }, {
+    "tStartMs": 2057226,
+    "dDurationMs": 1609,
+    "segs": [ {
+      "utf8": "그러면 우리가 직접 그거 만드는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 2059090,
+    "dDurationMs": 2723,
+    "segs": [ {
+      "utf8": "그러다가 이제 프라이팬 태워 먹고 엄마한테 등짝 맞고"
+    } ]
+  }, {
+    "tStartMs": 2061815,
+    "dDurationMs": 844,
+    "segs": [ {
+      "utf8": "이모님한테 혼나고"
+    } ]
+  }, {
+    "tStartMs": 2063255,
+    "dDurationMs": 609,
+    "segs": [ {
+      "utf8": "이모님"
+    } ]
+  }, {
+    "tStartMs": 2064108,
+    "dDurationMs": 754,
+    "segs": [ {
+      "utf8": "이거 누가 그랬어?"
+    } ]
+  }, {
+    "tStartMs": 2064862,
+    "dDurationMs": 995,
+    "segs": [ {
+      "utf8": "4명 다 나와"
+    } ]
+  }, {
+    "tStartMs": 2066239,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "아니에요 저"
+    } ]
+  }, {
+    "tStartMs": 2067860,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "왜 아니에요"
+    } ]
+  }, {
+    "tStartMs": 2068632,
+    "dDurationMs": 2277,
+    "segs": [ {
+      "utf8": "숙소에서 꼭 해보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2071250,
+    "dDurationMs": 534,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 2072047,
+    "dDurationMs": 761,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 2073446,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "땡큐 땡큐"
+    } ]
+  }, {
+    "tStartMs": 2077156,
+    "dDurationMs": 1137,
+    "segs": [ {
+      "utf8": "정리를 하고"
+    } ]
+  }, {
+    "tStartMs": 2078295,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "바로 다음 게임을 진행을 해볼게요"
+    } ]
+  }, {
+    "tStartMs": 2082167,
+    "dDurationMs": 1463,
+    "segs": [ {
+      "utf8": "이거 핀..."
+    } ]
+  }, {
+    "tStartMs": 2084070,
+    "dDurationMs": 895,
+    "segs": [ {
+      "utf8": "제가 봐야 돼요"
+    } ]
+  }, {
+    "tStartMs": 2085879,
+    "dDurationMs": 668,
+    "segs": [ {
+      "utf8": "죄송해요"
+    } ]
+  }, {
+    "tStartMs": 2088674,
+    "dDurationMs": 1141,
+    "segs": [ {
+      "utf8": "엄마 세대인가?"
+    } ]
+  }, {
+    "tStartMs": 2090155,
+    "dDurationMs": 461,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 2094808,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "정리하고"
+    } ]
+  }, {
+    "tStartMs": 2096333,
+    "dDurationMs": 1223,
+    "segs": [ {
+      "utf8": "그 물티슈 한 번만"
+    } ]
+  }, {
+    "tStartMs": 2098289,
+    "dDurationMs": 653,
+    "segs": [ {
+      "utf8": "죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 2100631,
+    "dDurationMs": 1696,
+    "segs": [ {
+      "utf8": "생각 없이 달고나를 먹어서"
+    } ]
+  }, {
+    "tStartMs": 2110329,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "엄마 세대 게임은 지우개 따먹기입니다"
+    } ]
+  }, {
+    "tStartMs": 2115274,
+    "dDurationMs": 1582,
+    "segs": [ {
+      "utf8": "손가락으로 내 지우개를 눌러서"
+    } ]
+  }, {
+    "tStartMs": 2116857,
+    "dDurationMs": 2011,
+    "segs": [ {
+      "utf8": "상대방의 지우개 위에 올리는 게임입니다"
+    } ]
+  }, {
+    "tStartMs": 2119255,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "한 번 성공할 때마다 1점 획득"
+    } ]
+  }, {
+    "tStartMs": 2121277,
+    "dDurationMs": 2081,
+    "segs": [ {
+      "utf8": "총 3점을 먼저 획득하면 승리입니다"
+    } ]
+  }, {
+    "tStartMs": 2123815,
+    "dDurationMs": 2324,
+    "segs": [ {
+      "utf8": "단, 한 번에 상대방 지우개 위로 완전히 올라가면"
+    } ]
+  }, {
+    "tStartMs": 2126140,
+    "dDurationMs": 1131,
+    "segs": [ {
+      "utf8": "바로 승리입니다"
+    } ]
+  }, {
+    "tStartMs": 2128159,
+    "dDurationMs": 735,
+    "segs": [ {
+      "utf8": "게임 방법"
+    } ]
+  }, {
+    "tStartMs": 2129410,
+    "dDurationMs": 1641,
+    "segs": [ {
+      "utf8": "손가락으로 내 지우개를 눌러서"
+    } ]
+  }, {
+    "tStartMs": 2131052,
+    "dDurationMs": 1662,
+    "segs": [ {
+      "utf8": "상대방 지우개 위로 올리는 게임"
+    } ]
+  }, {
+    "tStartMs": 2133211,
+    "dDurationMs": 1757,
+    "segs": [ {
+      "utf8": "한 번 성공할 때마다 1점"
+    } ]
+  }, {
+    "tStartMs": 2134969,
+    "dDurationMs": 2689,
+    "segs": [ {
+      "utf8": "총 3점을 먼저 획득하면 승리합니다"
+    } ]
+  }, {
+    "tStartMs": 2138194,
+    "dDurationMs": 1439,
+    "segs": [ {
+      "utf8": "한 번에 상대방 지우개 위로 올라가면"
+    } ]
+  }, {
+    "tStartMs": 2139634,
+    "dDurationMs": 1817,
+    "segs": [ {
+      "utf8": "점수와 상관없이 바로 승리"
+    } ]
+  }, {
+    "tStartMs": 2141988,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "해봤어요 근데?"
+    } ]
+  }, {
+    "tStartMs": 2143746,
+    "dDurationMs": 519,
+    "segs": [ {
+      "utf8": "안 해봤어요"
+    } ]
+  }, {
+    "tStartMs": 2144266,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "저는 안 해봤어요"
+    } ]
+  }, {
+    "tStartMs": 2145443,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "안 해봤어요"
+    } ]
+  }, {
+    "tStartMs": 2146607,
+    "dDurationMs": 741,
+    "segs": [ {
+      "utf8": "전 해봤어요"
+    } ]
+  }, {
+    "tStartMs": 2149292,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "근데 이거는..."
+    } ]
+  }, {
+    "tStartMs": 2150058,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "엄마 세대인가요?"
+    } ]
+  }, {
+    "tStartMs": 2153132,
+    "dDurationMs": 643,
+    "segs": [ {
+      "utf8": "엄마 안녕"
+    } ]
+  }, {
+    "tStartMs": 2155050,
+    "dDurationMs": 2557,
+    "segs": [ {
+      "utf8": "이번 게임은 토너먼트식으로 진행해서"
+    } ]
+  }, {
+    "tStartMs": 2157608,
+    "dDurationMs": 1829,
+    "segs": [ {
+      "utf8": "최종 1등을 뽑겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2159955,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "먼저 예선 1조 카리나 씨와 지젤 씨가 대결할게요"
+    } ]
+  }, {
+    "tStartMs": 2163773,
+    "dDurationMs": 589,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 2164464,
+    "dDurationMs": 532,
+    "segs": [ {
+      "utf8": "자기야"
+    } ]
+  }, {
+    "tStartMs": 2165936,
+    "dDurationMs": 1025,
+    "segs": [ {
+      "utf8": "나 자신 없는데"
+    } ]
+  }, {
+    "tStartMs": 2167058,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "자기야"
+    } ]
+  }, {
+    "tStartMs": 2167629,
+    "dDurationMs": 1847,
+    "segs": [ {
+      "utf8": "아이 해브 노 자신"
+    } ]
+  }, {
+    "tStartMs": 2170654,
+    "dDurationMs": 1832,
+    "segs": [ {
+      "utf8": "아니야 이거는 아까 다친 거"
+    } ]
+  }, {
+    "tStartMs": 2173229,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "조심하세요"
+    } ]
+  }, {
+    "tStartMs": 2175323,
+    "dDurationMs": 1236,
+    "segs": [ {
+      "utf8": "이거 어떻게 시작하는 거야?"
+    } ]
+  }, {
+    "tStartMs": 2177106,
+    "dDurationMs": 1063,
+    "segs": [ {
+      "utf8": "이렇게 놔두는 건가?"
+    } ]
+  }, {
+    "tStartMs": 2178170,
+    "dDurationMs": 943,
+    "segs": [ {
+      "utf8": "위치 이렇게?"
+    } ]
+  }, {
+    "tStartMs": 2180262,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "준비되시면 시작하시면 돼요"
+    } ]
+  }, {
+    "tStartMs": 2182137,
+    "dDurationMs": 1353,
+    "segs": [ {
+      "utf8": "준비됐나?"
+    } ]
+  }, {
+    "tStartMs": 2183650,
+    "dDurationMs": 625,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 2184352,
+    "dDurationMs": 992,
+    "segs": [ {
+      "utf8": "준비됐나요"
+    } ]
+  }, {
+    "tStartMs": 2186432,
+    "dDurationMs": 685,
+    "segs": [ {
+      "utf8": "곤란한데"
+    } ]
+  }, {
+    "tStartMs": 2187628,
+    "dDurationMs": 906,
+    "segs": [ {
+      "utf8": "이렇게 하는 건가?"
+    } ]
+  }, {
+    "tStartMs": 2188754,
+    "dDurationMs": 381,
+    "segs": [ {
+      "utf8": "어"
+    } ]
+  }, {
+    "tStartMs": 2191527,
+    "dDurationMs": 505,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 2198096,
+    "dDurationMs": 475,
+    "segs": [ {
+      "utf8": "도망"
+    } ]
+  }, {
+    "tStartMs": 2202736,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "재능을 찾았다"
+    } ]
+  }, {
+    "tStartMs": 2203957,
+    "dDurationMs": 1284,
+    "segs": [ {
+      "utf8": "이건 3점이에요?"
+    } ]
+  }, {
+    "tStartMs": 2205242,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "이거는 지젤이가 1등..."
+    } ]
+  }, {
+    "tStartMs": 2206593,
+    "dDurationMs": 796,
+    "segs": [ {
+      "utf8": "이긴 거예요"
+    } ]
+  }, {
+    "tStartMs": 2208105,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "이번 대결 승자 지젤 씨입니다"
+    } ]
+  }, {
+    "tStartMs": 2210854,
+    "dDurationMs": 1294,
+    "segs": [ {
+      "utf8": "바로 이렇게 이기는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 2212336,
+    "dDurationMs": 1672,
+    "segs": [ {
+      "utf8": "어머 여러분 영광입니다"
+    } ]
+  }, {
+    "tStartMs": 2214009,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 2215751,
+    "dDurationMs": 3238,
+    "segs": [ {
+      "utf8": "그럼 다음 예선 2조로 윈터 씨와 닝닝 씨 대결할게요"
+    } ]
+  }, {
+    "tStartMs": 2219855,
+    "dDurationMs": 1196,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 2221868,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "닝닝이 먼저"
+    } ]
+  }, {
+    "tStartMs": 2224817,
+    "dDurationMs": 955,
+    "segs": [ {
+      "utf8": "뒤집었어요"
+    } ]
+  }, {
+    "tStartMs": 2227279,
+    "dDurationMs": 756,
+    "segs": [ {
+      "utf8": "망했다"
+    } ]
+  }, {
+    "tStartMs": 2228036,
+    "dDurationMs": 1187,
+    "segs": [ {
+      "utf8": "일단 나 도망갈게"
+    } ]
+  }, {
+    "tStartMs": 2229498,
+    "dDurationMs": 666,
+    "segs": [ {
+      "utf8": "왜 가지?"
+    } ]
+  }, {
+    "tStartMs": 2231174,
+    "dDurationMs": 1207,
+    "segs": [ {
+      "utf8": "그럼 나도 도망갈게"
+    } ]
+  }, {
+    "tStartMs": 2233273,
+    "dDurationMs": 777,
+    "segs": [ {
+      "utf8": "뭐 하는 거야?"
+    } ]
+  }, {
+    "tStartMs": 2234444,
+    "dDurationMs": 521,
+    "segs": [ {
+      "utf8": "공격"
+    } ]
+  }, {
+    "tStartMs": 2235690,
+    "dDurationMs": 561,
+    "segs": [ {
+      "utf8": "공격"
+    } ]
+  }, {
+    "tStartMs": 2238540,
+    "dDurationMs": 1208,
+    "segs": [ {
+      "utf8": "여기 해도 되는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 2239749,
+    "dDurationMs": 613,
+    "segs": [ {
+      "utf8": "상관없어"
+    } ]
+  }, {
+    "tStartMs": 2241941,
+    "dDurationMs": 2098,
+    "segs": [ {
+      "utf8": "세로로 세우는 거 보고 싶다"
+    } ]
+  }, {
+    "tStartMs": 2245052,
+    "dDurationMs": 586,
+    "segs": [ {
+      "utf8": "내가 해야지"
+    } ]
+  }, {
+    "tStartMs": 2246142,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "안 돼"
+    } ]
+  }, {
+    "tStartMs": 2248458,
+    "dDurationMs": 732,
+    "segs": [ {
+      "utf8": "올라갔다!"
+    } ]
+  }, {
+    "tStartMs": 2249324,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": "1점"
+    } ]
+  }, {
+    "tStartMs": 2251007,
+    "dDurationMs": 1317,
+    "segs": [ {
+      "utf8": "그러면 닝닝이 탈락이에요"
+    } ]
+  }, {
+    "tStartMs": 2252410,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "- 나 탈락이야?\n- 올라갔는데요?"
+    } ]
+  }, {
+    "tStartMs": 2253642,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "이겼습니다"
+    } ]
+  }, {
+    "tStartMs": 2254681,
+    "dDurationMs": 471,
+    "segs": [ {
+      "utf8": "뭐야"
+    } ]
+  }, {
+    "tStartMs": 2256523,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "도망가지 말걸"
+    } ]
+  }, {
+    "tStartMs": 2258555,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "아싸"
+    } ]
+  }, {
+    "tStartMs": 2259337,
+    "dDurationMs": 2305,
+    "segs": [ {
+      "utf8": "이번 대결 승자 윈터 씨고요"
+    } ]
+  }, {
+    "tStartMs": 2263061,
+    "dDurationMs": 1047,
+    "segs": [ {
+      "utf8": "결승전이야"
+    } ]
+  }, {
+    "tStartMs": 2264331,
+    "dDurationMs": 1326,
+    "segs": [ {
+      "utf8": "최종 결승전을 할게요"
+    } ]
+  }, {
+    "tStartMs": 2266121,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "- 기대됩니다\n- 강자들의 싸움이지"
+    } ]
+  }, {
+    "tStartMs": 2267603,
+    "dDurationMs": 758,
+    "segs": [ {
+      "utf8": "화이팅이다"
+    } ]
+  }, {
+    "tStartMs": 2268835,
+    "dDurationMs": 1046,
+    "segs": [ {
+      "utf8": "가위바위보"
+    } ]
+  }, {
+    "tStartMs": 2270382,
+    "dDurationMs": 771,
+    "segs": [ {
+      "utf8": "나이스"
+    } ]
+  }, {
+    "tStartMs": 2271154,
+    "dDurationMs": 707,
+    "segs": [ {
+      "utf8": "고고"
+    } ]
+  }, {
+    "tStartMs": 2272416,
+    "dDurationMs": 456,
+    "segs": [ {
+      "utf8": "어머"
+    } ]
+  }, {
+    "tStartMs": 2273571,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "두 바퀴 돌았네"
+    } ]
+  }, {
+    "tStartMs": 2275019,
+    "dDurationMs": 638,
+    "segs": [ {
+      "utf8": "몰라"
+    } ]
+  }, {
+    "tStartMs": 2276086,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "뭐가 몰라요"
+    } ]
+  }, {
+    "tStartMs": 2277378,
+    "dDurationMs": 931,
+    "segs": [ {
+      "utf8": "자신 없어"
+    } ]
+  }, {
+    "tStartMs": 2278670,
+    "dDurationMs": 891,
+    "segs": [ {
+      "utf8": "자신 있어"
+    } ]
+  }, {
+    "tStartMs": 2280353,
+    "dDurationMs": 718,
+    "segs": [ {
+      "utf8": "1점"
+    } ]
+  }, {
+    "tStartMs": 2281364,
+    "dDurationMs": 1055,
+    "segs": [ {
+      "utf8": "그럼 이렇게 되면"
+    } ]
+  }, {
+    "tStartMs": 2283967,
+    "dDurationMs": 747,
+    "segs": [ {
+      "utf8": "어떻게 되는 거지?"
+    } ]
+  }, {
+    "tStartMs": 2284715,
+    "dDurationMs": 859,
+    "segs": [ {
+      "utf8": "- 이어서 하면 돼\n- 도망"
+    } ]
+  }, {
+    "tStartMs": 2286374,
+    "dDurationMs": 719,
+    "segs": [ {
+      "utf8": "올라갈 것 같아"
+    } ]
+  }, {
+    "tStartMs": 2287094,
+    "dDurationMs": 513,
+    "segs": [ {
+      "utf8": "올라가요"
+    } ]
+  }, {
+    "tStartMs": 2287608,
+    "dDurationMs": 1093,
+    "segs": [ {
+      "utf8": "난 못 올라갈 것 같아"
+    } ]
+  }, {
+    "tStartMs": 2288702,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "갈 수 있어"
+    } ]
+  }, {
+    "tStartMs": 2289303,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "괜찮아 지우개가 올라가는데"
+    } ]
+  }, {
+    "tStartMs": 2290741,
+    "dDurationMs": 526,
+    "segs": [ {
+      "utf8": "고"
+    } ]
+  }, {
+    "tStartMs": 2297421,
+    "dDurationMs": 912,
+    "segs": [ {
+      "utf8": "1점 1점"
+    } ]
+  }, {
+    "tStartMs": 2298334,
+    "dDurationMs": 754,
+    "segs": [ {
+      "utf8": "1 대 1"
+    } ]
+  }, {
+    "tStartMs": 2300301,
+    "dDurationMs": 639,
+    "segs": [ {
+      "utf8": "할 수 있어!"
+    } ]
+  }, {
+    "tStartMs": 2302514,
+    "dDurationMs": 894,
+    "segs": [ {
+      "utf8": "진짜 뭐 하는 거야"
+    } ]
+  }, {
+    "tStartMs": 2303409,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "낙은 어떻게 해?"
+    } ]
+  }, {
+    "tStartMs": 2304385,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "근데 이거 만약에 테이블에서 떨어지면"
+    } ]
+  }, {
+    "tStartMs": 2305752,
+    "dDurationMs": 1024,
+    "segs": [ {
+      "utf8": "그럼 바닥에서 이어서 하자"
+    } ]
+  }, {
+    "tStartMs": 2307028,
+    "dDurationMs": 672,
+    "segs": [ {
+      "utf8": "그래 그래"
+    } ]
+  }, {
+    "tStartMs": 2307701,
+    "dDurationMs": 1011,
+    "segs": [ {
+      "utf8": "그냥 도망갈게 일단"
+    } ]
+  }, {
+    "tStartMs": 2309500,
+    "dDurationMs": 1407,
+    "segs": [ {
+      "utf8": "- 일단 고\n- 멀리 못 가"
+    } ]
+  }, {
+    "tStartMs": 2311201,
+    "dDurationMs": 826,
+    "segs": [ {
+      "utf8": "멀리 못 가"
+    } ]
+  }, {
+    "tStartMs": 2313517,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "좀 이쪽으로 와"
+    } ]
+  }, {
+    "tStartMs": 2315594,
+    "dDurationMs": 630,
+    "segs": [ {
+      "utf8": "2점"
+    } ]
+  }, {
+    "tStartMs": 2317011,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "지금 마지막 점수 남았어요"
+    } ]
+  }, {
+    "tStartMs": 2319653,
+    "dDurationMs": 1329,
+    "segs": [ {
+      "utf8": "아주 유리한 상황 중"
+    } ]
+  }, {
+    "tStartMs": 2322004,
+    "dDurationMs": 929,
+    "segs": [ {
+      "utf8": "이거는"
+    } ]
+  }, {
+    "tStartMs": 2322934,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "3점 끝!"
+    } ]
+  }, {
+    "tStartMs": 2325657,
+    "dDurationMs": 1136,
+    "segs": [ {
+      "utf8": "- 나이스\n- 나이스 나이스"
+    } ]
+  }, {
+    "tStartMs": 2326794,
+    "dDurationMs": 1506,
+    "segs": [ {
+      "utf8": "윈터 씨입니다 축하합니다"
+    } ]
+  }, {
+    "tStartMs": 2328301,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "- 축하드립니다\n- 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 2331010,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "지우개 막 10개"
+    } ]
+  }, {
+    "tStartMs": 2332059,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "떡 세트 이런 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 2333425,
+    "dDurationMs": 1504,
+    "segs": [ {
+      "utf8": "나쁘지 않은데"
+    } ]
+  }, {
+    "tStartMs": 2334930,
+    "dDurationMs": 431,
+    "segs": [ {
+      "utf8": "그니까"
+    } ]
+  }, {
+    "tStartMs": 2335362,
+    "dDurationMs": 568,
+    "segs": [ {
+      "utf8": "무거워"
+    } ]
+  }, {
+    "tStartMs": 2335931,
+    "dDurationMs": 1024,
+    "segs": [ {
+      "utf8": "지우개인 것 같은데?"
+    } ]
+  }, {
+    "tStartMs": 2336956,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "지우개 세트"
+    } ]
+  }, {
+    "tStartMs": 2339482,
+    "dDurationMs": 1426,
+    "segs": [ {
+      "utf8": "근데 이거 너무 예쁘게 포장"
+    } ]
+  }, {
+    "tStartMs": 2340909,
+    "dDurationMs": 2619,
+    "segs": [ {
+      "utf8": "근데 약간 이거 좀 약간 좀 귀여워"
+    } ]
+  }, {
+    "tStartMs": 2344848,
+    "dDurationMs": 848,
+    "segs": [ {
+      "utf8": "기대합니다"
+    } ]
+  }, {
+    "tStartMs": 2346131,
+    "dDurationMs": 1082,
+    "segs": [ {
+      "utf8": "먹짱으로서"
+    } ]
+  }, {
+    "tStartMs": 2347925,
+    "dDurationMs": 656,
+    "segs": [ {
+      "utf8": "먹짱"
+    } ]
+  }, {
+    "tStartMs": 2348708,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "먹짱으로서"
+    } ]
+  }, {
+    "tStartMs": 2350235,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "지우개 뭐가 없나? 지우개..."
+    } ]
+  }, {
+    "tStartMs": 2352911,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "그냥 대왕 지우개"
+    } ]
+  }, {
+    "tStartMs": 2355860,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "떡 같지 않아?"
+    } ]
+  }, {
+    "tStartMs": 2356641,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "완전"
+    } ]
+  }, {
+    "tStartMs": 2357276,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "이거 완전 떡인데?"
+    } ]
+  }, {
+    "tStartMs": 2358487,
+    "dDurationMs": 636,
+    "segs": [ {
+      "utf8": "아니네"
+    } ]
+  }, {
+    "tStartMs": 2361317,
+    "dDurationMs": 572,
+    "segs": [ {
+      "utf8": "양갱?"
+    } ]
+  }, {
+    "tStartMs": 2362071,
+    "dDurationMs": 673,
+    "segs": [ {
+      "utf8": "양갱?"
+    } ]
+  }, {
+    "tStartMs": 2364629,
+    "dDurationMs": 1073,
+    "segs": [ {
+      "utf8": "- 진짜 맛있겠다\n- 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 2365703,
+    "dDurationMs": 806,
+    "segs": [ {
+      "utf8": "왜 내가 해?"
+    } ]
+  }, {
+    "tStartMs": 2367070,
+    "dDurationMs": 825,
+    "segs": [ {
+      "utf8": "열심히 할걸"
+    } ]
+  }, {
+    "tStartMs": 2368761,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "누가 준대?"
+    } ]
+  }, {
+    "tStartMs": 2370274,
+    "dDurationMs": 1453,
+    "segs": [ {
+      "utf8": "어머 웃기다 얘"
+    } ]
+  }, {
+    "tStartMs": 2371950,
+    "dDurationMs": 1817,
+    "segs": [ {
+      "utf8": "웃기다 얘 정말"
+    } ]
+  }, {
+    "tStartMs": 2374993,
+    "dDurationMs": 764,
+    "segs": [ {
+      "utf8": "너무 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 2375758,
+    "dDurationMs": 856,
+    "segs": [ {
+      "utf8": "너무 맛있겠다"
+    } ]
+  }, {
+    "tStartMs": 2376750,
+    "dDurationMs": 869,
+    "segs": [ {
+      "utf8": "진짜 맛있겠다"
+    } ]
+  }, {
+    "tStartMs": 2377916,
+    "dDurationMs": 723,
+    "segs": [ {
+      "utf8": "먹어도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 2381012,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "이걸로 할까?"
+    } ]
+  }, {
+    "tStartMs": 2383058,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "양갱으로 할까?"
+    } ]
+  }, {
+    "tStartMs": 2384215,
+    "dDurationMs": 629,
+    "segs": [ {
+      "utf8": "안 돼 안 돼"
+    } ]
+  }, {
+    "tStartMs": 2384845,
+    "dDurationMs": 1225,
+    "segs": [ {
+      "utf8": "먹는 거로 장난치면 안 돼"
+    } ]
+  }, {
+    "tStartMs": 2386071,
+    "dDurationMs": 488,
+    "segs": [ {
+      "utf8": "벌 받아"
+    } ]
+  }, {
+    "tStartMs": 2386560,
+    "dDurationMs": 943,
+    "segs": [ {
+      "utf8": "- 양갱\n- 이거 진짜 맛있겠다"
+    } ]
+  }, {
+    "tStartMs": 2387504,
+    "dDurationMs": 633,
+    "segs": [ {
+      "utf8": "양갱"
+    } ]
+  }, {
+    "tStartMs": 2388300,
+    "dDurationMs": 1676,
+    "segs": [ {
+      "utf8": "- 갱 갱 갱 갱 갱\n- 근데 이거 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 2389977,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "몰라 먹어보자"
+    } ]
+  }, {
+    "tStartMs": 2391033,
+    "dDurationMs": 530,
+    "segs": [ {
+      "utf8": "먹어 봐봐"
+    } ]
+  }, {
+    "tStartMs": 2391635,
+    "dDurationMs": 504,
+    "segs": [ {
+      "utf8": "지금?"
+    } ]
+  }, {
+    "tStartMs": 2393118,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "지금 먹어도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 2394294,
+    "dDurationMs": 2043,
+    "segs": [ {
+      "utf8": "이거 무슨 맛이에요?"
+    } ]
+  }, {
+    "tStartMs": 2396338,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "근데 난 이거 흑임..."
+    } ]
+  }, {
+    "tStartMs": 2397980,
+    "dDurationMs": 1583,
+    "segs": [ {
+      "utf8": "이거 막 해리포터 그런 것처럼"
+    } ]
+  }, {
+    "tStartMs": 2399564,
+    "dDurationMs": 1149,
+    "segs": [ {
+      "utf8": "코딱지 맛 이런 거 없죠?"
+    } ]
+  }, {
+    "tStartMs": 2401224,
+    "dDurationMs": 565,
+    "segs": [ {
+      "utf8": "제발"
+    } ]
+  }, {
+    "tStartMs": 2402331,
+    "dDurationMs": 1412,
+    "segs": [ {
+      "utf8": "근데 나 그건 먹어봤어"
+    } ]
+  }, {
+    "tStartMs": 2404224,
+    "dDurationMs": 377,
+    "segs": [ {
+      "utf8": "진짜?"
+    } ]
+  }, {
+    "tStartMs": 2404603,
+    "dDurationMs": 1658,
+    "segs": [ {
+      "utf8": "그 젤리 뭔지 알지? 그거 맞지?"
+    } ]
+  }, {
+    "tStartMs": 2406262,
+    "dDurationMs": 843,
+    "segs": [ {
+      "utf8": "콩 같이 생긴 거"
+    } ]
+  }, {
+    "tStartMs": 2407442,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "그런데 진짜 맛있게 생겼어요"
+    } ]
+  }, {
+    "tStartMs": 2409091,
+    "dDurationMs": 755,
+    "segs": [ {
+      "utf8": "양말"
+    } ]
+  }, {
+    "tStartMs": 2410816,
+    "dDurationMs": 1731,
+    "segs": [ {
+      "utf8": "양말이랑 무슨..."
+    } ]
+  }, {
+    "tStartMs": 2414868,
+    "dDurationMs": 646,
+    "segs": [ {
+      "utf8": "벌레"
+    } ]
+  }, {
+    "tStartMs": 2415829,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "그런 거 있어요"
+    } ]
+  }, {
+    "tStartMs": 2416707,
+    "dDurationMs": 1305,
+    "segs": [ {
+      "utf8": "바퀴벌레 맛 이런 거?"
+    } ]
+  }, {
+    "tStartMs": 2418013,
+    "dDurationMs": 3296,
+    "segs": [ {
+      "utf8": "근데 중간에 딸기 그냥 정상적인 맛 섞여 있고"
+    } ]
+  }, {
+    "tStartMs": 2421359,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "우유 맛 있고"
+    } ]
+  }, {
+    "tStartMs": 2422221,
+    "dDurationMs": 471,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 2423274,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "이게 좀 그나마..."
+    } ]
+  }, {
+    "tStartMs": 2424401,
+    "dDurationMs": 614,
+    "segs": [ {
+      "utf8": "정상"
+    } ]
+  }, {
+    "tStartMs": 2425282,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "원래 오리지널 같지?"
+    } ]
+  }, {
+    "tStartMs": 2426271,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "섞어 놔도 모르겠는데"
+    } ]
+  }, {
+    "tStartMs": 2428075,
+    "dDurationMs": 637,
+    "segs": [ {
+      "utf8": "나 먹어도 돼?"
+    } ]
+  }, {
+    "tStartMs": 2428713,
+    "dDurationMs": 689,
+    "segs": [ {
+      "utf8": "먹어 먹어 먹어"
+    } ]
+  }, {
+    "tStartMs": 2429403,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "너 어떤 거 먹을래?"
+    } ]
+  }, {
+    "tStartMs": 2430508,
+    "dDurationMs": 1117,
+    "segs": [ {
+      "utf8": "나 나중에 먹을래"
+    } ]
+  }, {
+    "tStartMs": 2431626,
+    "dDurationMs": 504,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 2433674,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "- 한번 먹어보겠습니다\n- 맛있어?"
+    } ]
+  }, {
+    "tStartMs": 2435195,
+    "dDurationMs": 1098,
+    "segs": [ {
+      "utf8": "맛있냐고? 맛있어"
+    } ]
+  }, {
+    "tStartMs": 2436294,
+    "dDurationMs": 569,
+    "segs": [ {
+      "utf8": "왜 맛있지?"
+    } ]
+  }, {
+    "tStartMs": 2436864,
+    "dDurationMs": 552,
+    "segs": [ {
+      "utf8": "아니 아니"
+    } ]
+  }, {
+    "tStartMs": 2438426,
+    "dDurationMs": 609,
+    "segs": [ {
+      "utf8": "먹고"
+    } ]
+  }, {
+    "tStartMs": 2440213,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "나도 물어보고 아차 했거든"
+    } ]
+  }, {
+    "tStartMs": 2441744,
+    "dDurationMs": 1124,
+    "segs": [ {
+      "utf8": "맛있어 너무 맛있어"
+    } ]
+  }, {
+    "tStartMs": 2443030,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "맛있겠다랑..."
+    } ]
+  }, {
+    "tStartMs": 2445629,
+    "dDurationMs": 2801,
+    "segs": [ {
+      "utf8": "나 양갱이랑 약과 너무 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 2448431,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "맛있어?"
+    } ]
+  }, {
+    "tStartMs": 2448952,
+    "dDurationMs": 523,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 2451391,
+    "dDurationMs": 618,
+    "segs": [ {
+      "utf8": "먹어 봐봐"
+    } ]
+  }, {
+    "tStartMs": 2452010,
+    "dDurationMs": 1821,
+    "segs": [ {
+      "utf8": "근데 나 이 검은색들이..."
+    } ]
+  }, {
+    "tStartMs": 2453832,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "흑임자 아니야 흑임자?"
+    } ]
+  }, {
+    "tStartMs": 2454695,
+    "dDurationMs": 1976,
+    "segs": [ {
+      "utf8": "그니까 흑임자이었으면 좋겠는데"
+    } ]
+  }, {
+    "tStartMs": 2457255,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "얘가 흑임자 같은데 그치?"
+    } ]
+  }, {
+    "tStartMs": 2460014,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "흑임자"
+    } ]
+  }, {
+    "tStartMs": 2461235,
+    "dDurationMs": 2364,
+    "segs": [ {
+      "utf8": "이것도 약간 오리지널 같은"
+    } ]
+  }, {
+    "tStartMs": 2464074,
+    "dDurationMs": 613,
+    "segs": [ {
+      "utf8": "이거는?"
+    } ]
+  }, {
+    "tStartMs": 2464688,
+    "dDurationMs": 1508,
+    "segs": [ {
+      "utf8": "이게 너무 먹음직스러워 보여"
+    } ]
+  }, {
+    "tStartMs": 2466538,
+    "dDurationMs": 856,
+    "segs": [ {
+      "utf8": "이거 먹어 볼래"
+    } ]
+  }, {
+    "tStartMs": 2468468,
+    "dDurationMs": 2022,
+    "segs": [ {
+      "utf8": "양갱 진짜 좋아해"
+    } ]
+  }, {
+    "tStartMs": 2472411,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "갑자기 먹방"
+    } ]
+  }, {
+    "tStartMs": 2474770,
+    "dDurationMs": 744,
+    "segs": [ {
+      "utf8": "똑같은데"
+    } ]
+  }, {
+    "tStartMs": 2475681,
+    "dDurationMs": 602,
+    "segs": [ {
+      "utf8": "똑같아?"
+    } ]
+  }, {
+    "tStartMs": 2476284,
+    "dDurationMs": 473,
+    "segs": [ {
+      "utf8": "응"
+    } ]
+  }, {
+    "tStartMs": 2476758,
+    "dDurationMs": 848,
+    "segs": [ {
+      "utf8": "똑같다는 소문이 있어"
+    } ]
+  }, {
+    "tStartMs": 2477607,
+    "dDurationMs": 595,
+    "segs": [ {
+      "utf8": "똑같아"
+    } ]
+  }, {
+    "tStartMs": 2478300,
+    "dDurationMs": 933,
+    "segs": [ {
+      "utf8": "어떻게 그럴 수가 있어?"
+    } ]
+  }, {
+    "tStartMs": 2479439,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "이건 일단 흑임자 냄새가 나"
+    } ]
+  }, {
+    "tStartMs": 2481783,
+    "dDurationMs": 1685,
+    "segs": [ {
+      "utf8": "근데 맛이 팥일 수도 있어"
+    } ]
+  }, {
+    "tStartMs": 2484856,
+    "dDurationMs": 998,
+    "segs": [ {
+      "utf8": "그거 고구마"
+    } ]
+  }, {
+    "tStartMs": 2486646,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "고구마말랭이 같은데?"
+    } ]
+  }, {
+    "tStartMs": 2488156,
+    "dDurationMs": 4184,
+    "segs": [ {
+      "utf8": "그래서 저희가 세 번째 게임을 준비하기 위해서"
+    } ]
+  }, {
+    "tStartMs": 2492341,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "여기서 잠깐 영상을 보고 오겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2494342,
+    "dDurationMs": 1756,
+    "segs": [ {
+      "utf8": "조금만 기다려"
+    } ]
+  }, {
+    "tStartMs": 2496099,
+    "dDurationMs": 975,
+    "segs": [ {
+      "utf8": "먹고 있을게요"
+    } ]
+  }, {
+    "tStartMs": 2497075,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "먹고 있을게요"
+    } ]
+  }, {
+    "tStartMs": 2503018,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "저희가 게임 지옥을 만들어 드릴게요"
+    } ]
+  }, {
+    "tStartMs": 2505505,
+    "dDurationMs": 1069,
+    "segs": [ {
+      "utf8": "[시간 불문]\n나랑 게임 할래??"
+    } ]
+  }, {
+    "tStartMs": 2506575,
+    "dDurationMs": 993,
+    "segs": [ {
+      "utf8": "[장소 불문]\n우리끼리 게임을 할까?"
+    } ]
+  }, {
+    "tStartMs": 2507779,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "[지옥에서 온 프로 게임러]\n난 게임하고 싶은데"
+    } ]
+  }, {
+    "tStartMs": 2509436,
+    "dDurationMs": 751,
+    "segs": [ {
+      "utf8": "[드루와]\n다 들어와"
+    } ]
+  }, {
+    "tStartMs": 2510188,
+    "dDurationMs": 914,
+    "segs": [ {
+      "utf8": "[드루와]\n다 들어와"
+    } ]
+  }, {
+    "tStartMs": 2512074,
+    "dDurationMs": 1691,
+    "segs": [ {
+      "utf8": "[겜리나 부스터 ON]\n참고로 전 많이 뛰어다닙니다"
+    } ]
+  }, {
+    "tStartMs": 2514043,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "왜 뛰어!"
+    } ]
+  }, {
+    "tStartMs": 2515002,
+    "dDurationMs": 1091,
+    "segs": [ {
+      "utf8": "선착순이래!"
+    } ]
+  }, {
+    "tStartMs": 2518996,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "카리나"
+    } ]
+  }, {
+    "tStartMs": 2519556,
+    "dDurationMs": 568,
+    "segs": [ {
+      "utf8": "카리나"
+    } ]
+  }, {
+    "tStartMs": 2520125,
+    "dDurationMs": 546,
+    "segs": [ {
+      "utf8": "[공격력 / 순발력]\n카리나"
+    } ]
+  }, {
+    "tStartMs": 2520672,
+    "dDurationMs": 1777,
+    "segs": [ {
+      "utf8": "[전투력]\n이거는 저희와의 싸움이에요"
+    } ]
+  }, {
+    "tStartMs": 2522885,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "자기야"
+    } ]
+  }, {
+    "tStartMs": 2524316,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "자기야 자기야"
+    } ]
+  }, {
+    "tStartMs": 2525585,
+    "dDurationMs": 2127,
+    "segs": [ {
+      "utf8": "[어차피 1등은 나야 자기야]"
+    } ]
+  }, {
+    "tStartMs": 2527713,
+    "dDurationMs": 2237,
+    "segs": [ {
+      "utf8": "[미쳐버린 게임 몰입도]\n우리 게임에 미친 사람 같아"
+    } ]
+  }, {
+    "tStartMs": 2530055,
+    "dDurationMs": 3096,
+    "segs": [ {
+      "utf8": "[미친 거 아니고 이게 리얼리티 미덕이야]\n미친 거 아니야? 나랑 접점이 없잖아"
+    } ]
+  }, {
+    "tStartMs": 2533152,
+    "dDurationMs": 2748,
+    "segs": [ {
+      "utf8": "[리얼리티가 체질]\n[물 만난 유지민]"
+    } ]
+  }, {
+    "tStartMs": 2536427,
+    "dDurationMs": 2874,
+    "segs": [ {
+      "utf8": "[싱크로드 프로 게임러 카리나]"
+    } ]
+  }, {
+    "tStartMs": 2539302,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "실패인가요...?"
+    } ]
+  }, {
+    "tStartMs": 2544577,
+    "dDurationMs": 2689,
+    "segs": [ {
+      "utf8": "저 게임... 빌런이에요 빌런"
+    } ]
+  }, {
+    "tStartMs": 2548494,
+    "dDurationMs": 1937,
+    "segs": [ {
+      "utf8": "[닝닝이는 게임 못해...]\n이런 거 진짜 못해요"
+    } ]
+  }, {
+    "tStartMs": 2553928,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "[게임 좀 못하면 어때]"
+    } ]
+  }, {
+    "tStartMs": 2556867,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "[우리 놀러 온 거잖아?]\n자연이야 자연"
+    } ]
+  }, {
+    "tStartMs": 2558758,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "[해맑]\n지면 마셔야 돼요?"
+    } ]
+  }, {
+    "tStartMs": 2561078,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "[오히려 좋아]"
+    } ]
+  }, {
+    "tStartMs": 2563702,
+    "dDurationMs": 2311,
+    "segs": [ {
+      "utf8": "[닝닝이는 게임보단 낭만...]\n낭만을 즐겨볼까"
+    } ]
+  }, {
+    "tStartMs": 2566671,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "[닝닝 낭만 어록 1]\n해 다 지면 바다 안 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 2568533,
+    "dDurationMs": 2038,
+    "segs": [ {
+      "utf8": "[낭만가에게 남는 건 사진뿐]\n사진 좀 찍고 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 2571304,
+    "dDurationMs": 1146,
+    "segs": [ {
+      "utf8": "알파카야 너도 사진 찍을래?"
+    } ]
+  }, {
+    "tStartMs": 2572451,
+    "dDurationMs": 1227,
+    "segs": [ {
+      "utf8": "[웅]"
+    } ]
+  }, {
+    "tStartMs": 2574084,
+    "dDurationMs": 1583,
+    "segs": [ {
+      "utf8": "[닝닝 낭만 어록 2]\nFor Life"
+    } ]
+  }, {
+    "tStartMs": 2575677,
+    "dDurationMs": 2652,
+    "segs": [ {
+      "utf8": "[For Life For 낭만 Life]"
+    } ]
+  }, {
+    "tStartMs": 2578705,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "별 없는데요?"
+    } ]
+  }, {
+    "tStartMs": 2580087,
+    "dDurationMs": 1151,
+    "segs": [ {
+      "utf8": "[닝닝 낭만 어록 3]\n만들어 줄게요"
+    } ]
+  }, {
+    "tStartMs": 2581239,
+    "dDurationMs": 1929,
+    "segs": [ {
+      "utf8": "[요기 요기]"
+    } ]
+  }, {
+    "tStartMs": 2583169,
+    "dDurationMs": 2439,
+    "segs": [ {
+      "utf8": "[한 번 사는 인생]\n인생 원래 이렇게 살아야 돼요"
+    } ]
+  }, {
+    "tStartMs": 2585610,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "[닝닝처럼]"
+    } ]
+  }, {
+    "tStartMs": 2592867,
+    "dDurationMs": 4625,
+    "segs": [ {
+      "utf8": "[싱크로드 낭만 지킴이 닝닝]"
+    } ]
+  }, {
+    "tStartMs": 2598561,
+    "dDurationMs": 2393,
+    "segs": [ {
+      "utf8": "그럼 세 번째 게임 시작해볼게요"
+    } ]
+  }, {
+    "tStartMs": 2604930,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "재밌겠다"
+    } ]
+  }, {
+    "tStartMs": 2607255,
+    "dDurationMs": 925,
+    "segs": [ {
+      "utf8": "언니 세대"
+    } ]
+  }, {
+    "tStartMs": 2608181,
+    "dDurationMs": 1554,
+    "segs": [ {
+      "utf8": "우리 언니 이거 안 해봤을 텐데"
+    } ]
+  }, {
+    "tStartMs": 2613061,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "고요 속의 외침"
+    } ]
+  }, {
+    "tStartMs": 2615099,
+    "dDurationMs": 1216,
+    "segs": [ {
+      "utf8": "팀별로"
+    } ]
+  }, {
+    "tStartMs": 2616316,
+    "dDurationMs": 1464,
+    "segs": [ {
+      "utf8": "우리 팀이 있었구나"
+    } ]
+  }, {
+    "tStartMs": 2617781,
+    "dDurationMs": 4213,
+    "segs": [ {
+      "utf8": "팀별로 헤드폰을 착용하고 한 명씩 돌아가면서 제시어를 설명합니다"
+    } ]
+  }, {
+    "tStartMs": 2621995,
+    "dDurationMs": 1598,
+    "segs": [ {
+      "utf8": "단, 동작 설명은 금지"
+    } ]
+  }, {
+    "tStartMs": 2624098,
+    "dDurationMs": 2215,
+    "segs": [ {
+      "utf8": "100초 안에 더 많이 맞힌 팀이 승리합니다"
+    } ]
+  }, {
+    "tStartMs": 2626533,
+    "dDurationMs": 711,
+    "segs": [ {
+      "utf8": "게임 방법"
+    } ]
+  }, {
+    "tStartMs": 2627245,
+    "dDurationMs": 3293,
+    "segs": [ {
+      "utf8": "게임에 참여한 두 명 모두 큰 소리로 음악이 나오는 헤드폰을 착용한다"
+    } ]
+  }, {
+    "tStartMs": 2630539,
+    "dDurationMs": 3592,
+    "segs": [ {
+      "utf8": "출제자는 손이나 몸을 쓰지 않고 말로만 제시어를 설명하고"
+    } ]
+  }, {
+    "tStartMs": 2634132,
+    "dDurationMs": 4112,
+    "segs": [ {
+      "utf8": "정답을 맞히는 사람은 입 모양만으로 무슨 말을 하는지 추측해서 제시어를 맞힌다"
+    } ]
+  }, {
+    "tStartMs": 2638891,
+    "dDurationMs": 2824,
+    "segs": [ {
+      "utf8": "제한 시간 100초 안에 더 많은 문제를 맞힌 팀이 승리"
+    } ]
+  }, {
+    "tStartMs": 2641716,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 2643350,
+    "dDurationMs": 1621,
+    "segs": [ {
+      "utf8": "좋아요 자신 없어요"
+    } ]
+  }, {
+    "tStartMs": 2645863,
+    "dDurationMs": 643,
+    "segs": [ {
+      "utf8": "나도"
+    } ]
+  }, {
+    "tStartMs": 2649183,
+    "dDurationMs": 1921,
+    "segs": [ {
+      "utf8": "카리나 씨와 닝닝 씨가 한 팀"
+    } ]
+  }, {
+    "tStartMs": 2651106,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "큰일 났다"
+    } ]
+  }, {
+    "tStartMs": 2652090,
+    "dDurationMs": 1072,
+    "segs": [ {
+      "utf8": "가보자고"
+    } ]
+  }, {
+    "tStartMs": 2653163,
+    "dDurationMs": 1518,
+    "segs": [ {
+      "utf8": "- 너 잘해?\n- 가보자고"
+    } ]
+  }, {
+    "tStartMs": 2654682,
+    "dDurationMs": 828,
+    "segs": [ {
+      "utf8": "나 이거 진짜 잘해"
+    } ]
+  }, {
+    "tStartMs": 2655511,
+    "dDurationMs": 971,
+    "segs": [ {
+      "utf8": "내가 가보자고?"
+    } ]
+  }, {
+    "tStartMs": 2656483,
+    "dDurationMs": 1814,
+    "segs": [ {
+      "utf8": "언니가 이렇게 들어야 되는 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 2659696,
+    "dDurationMs": 918,
+    "segs": [ {
+      "utf8": "어 맞아"
+    } ]
+  }, {
+    "tStartMs": 2660615,
+    "dDurationMs": 2187,
+    "segs": [ {
+      "utf8": "누가 출제고 누가 맞히는 거지?"
+    } ]
+  }, {
+    "tStartMs": 2662981,
+    "dDurationMs": 1076,
+    "segs": [ {
+      "utf8": "내가"
+    } ]
+  }, {
+    "tStartMs": 2664755,
+    "dDurationMs": 1592,
+    "segs": [ {
+      "utf8": "아 번갈아가면서"
+    } ]
+  }, {
+    "tStartMs": 2666766,
+    "dDurationMs": 1791,
+    "segs": [ {
+      "utf8": "나 여기 있으면 되죠?"
+    } ]
+  }, {
+    "tStartMs": 2668558,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "- 거기서 그냥 심판해\n- 오케이"
+    } ]
+  }, {
+    "tStartMs": 2672128,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "- 카리나\n- 내가 여기"
+    } ]
+  }, {
+    "tStartMs": 2678241,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "레츠고 여러분"
+    } ]
+  }, {
+    "tStartMs": 2679352,
+    "dDurationMs": 2292,
+    "segs": [ {
+      "utf8": "여러분 헤드폰 끼세요"
+    } ]
+  }, {
+    "tStartMs": 2681645,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "이걸 안 꼈네"
+    } ]
+  }, {
+    "tStartMs": 2684974,
+    "dDurationMs": 1627,
+    "segs": [ {
+      "utf8": "닝닝이 뒤에서"
+    } ]
+  }, {
+    "tStartMs": 2686602,
+    "dDurationMs": 1211,
+    "segs": [ {
+      "utf8": "어 재밌겠다"
+    } ]
+  }, {
+    "tStartMs": 2688756,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "음악 좋다"
+    } ]
+  }, {
+    "tStartMs": 2689861,
+    "dDurationMs": 743,
+    "segs": [ {
+      "utf8": "노래 안 나와"
+    } ]
+  }, {
+    "tStartMs": 2694309,
+    "dDurationMs": 1848,
+    "segs": [ {
+      "utf8": "소리 질러봐 서로 소리 들리는지"
+    } ]
+  }, {
+    "tStartMs": 2696957,
+    "dDurationMs": 1983,
+    "segs": [ {
+      "utf8": "소리 질러봐 서로 소리 들리는지"
+    } ]
+  }, {
+    "tStartMs": 2699442,
+    "dDurationMs": 574,
+    "segs": [ {
+      "utf8": "안 들리네"
+    } ]
+  }, {
+    "tStartMs": 2700017,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "아냐아냐 하면 될 거 같아"
+    } ]
+  }, {
+    "tStartMs": 2704455,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "근데 제가 내는 거죠?"
+    } ]
+  }, {
+    "tStartMs": 2707105,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "제가 내는 거"
+    } ]
+  }, {
+    "tStartMs": 2708045,
+    "dDurationMs": 1092,
+    "segs": [ {
+      "utf8": "그치 여기 있는데"
+    } ]
+  }, {
+    "tStartMs": 2709138,
+    "dDurationMs": 2129,
+    "segs": [ {
+      "utf8": "나 입 모양 진짜 별로야"
+    } ]
+  }, {
+    "tStartMs": 2711268,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "입 모양 별로야"
+    } ]
+  }, {
+    "tStartMs": 2712478,
+    "dDurationMs": 2378,
+    "segs": [ {
+      "utf8": "- 둘 다 진짜 별로야\n- 진짜 못해"
+    } ]
+  }, {
+    "tStartMs": 2714857,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "- 미안해\n- 괜찮아"
+    } ]
+  }, {
+    "tStartMs": 2716836,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "나도 못해"
+    } ]
+  }, {
+    "tStartMs": 2718206,
+    "dDurationMs": 907,
+    "segs": [ {
+      "utf8": "- 넌 잘해\n- 들리는데?"
+    } ]
+  }, {
+    "tStartMs": 2720931,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "그쵸?"
+    } ]
+  }, {
+    "tStartMs": 2721943,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "시작?"
+    } ]
+  }, {
+    "tStartMs": 2723224,
+    "dDurationMs": 892,
+    "segs": [ {
+      "utf8": "시작 안 했어"
+    } ]
+  }, {
+    "tStartMs": 2724117,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "자 준비되셨죠?"
+    } ]
+  }, {
+    "tStartMs": 2725508,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "- 들려\n- 그러니까"
+    } ]
+  }, {
+    "tStartMs": 2727370,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "이거 저희가 한번 들어볼게요"
+    } ]
+  }, {
+    "tStartMs": 2733557,
+    "dDurationMs": 584,
+    "segs": [ {
+      "utf8": "안 들려?"
+    } ]
+  }, {
+    "tStartMs": 2734142,
+    "dDurationMs": 576,
+    "segs": [ {
+      "utf8": "뭐라 말해봐"
+    } ]
+  }, {
+    "tStartMs": 2734719,
+    "dDurationMs": 928,
+    "segs": [ {
+      "utf8": "정답 소피 마르소"
+    } ]
+  }, {
+    "tStartMs": 2735648,
+    "dDurationMs": 1276,
+    "segs": [ {
+      "utf8": "정답 소피 마르소"
+    } ]
+  }, {
+    "tStartMs": 2738246,
+    "dDurationMs": 907,
+    "segs": [ {
+      "utf8": "살짝 들려요"
+    } ]
+  }, {
+    "tStartMs": 2739154,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "뭐야 나는 왜"
+    } ]
+  }, {
+    "tStartMs": 2741067,
+    "dDurationMs": 2253,
+    "segs": [ {
+      "utf8": "닝닝이 귀 안 좋은가?"
+    } ]
+  }, {
+    "tStartMs": 2748050,
+    "dDurationMs": 1163,
+    "segs": [ {
+      "utf8": "무슨 노래야?"
+    } ]
+  }, {
+    "tStartMs": 2750699,
+    "dDurationMs": 942,
+    "segs": [ {
+      "utf8": "링딩동"
+    } ]
+  }, {
+    "tStartMs": 2751642,
+    "dDurationMs": 1483,
+    "segs": [ {
+      "utf8": "나는 쏘리쏘리"
+    } ]
+  }, {
+    "tStartMs": 2754906,
+    "dDurationMs": 1193,
+    "segs": [ {
+      "utf8": "100퍼센트 들리는데"
+    } ]
+  }, {
+    "tStartMs": 2758157,
+    "dDurationMs": 2612,
+    "segs": [ {
+      "utf8": "우리 리얼리티 미션"
+    } ]
+  }, {
+    "tStartMs": 2760770,
+    "dDurationMs": 962,
+    "segs": [ {
+      "utf8": "리얼리티?"
+    } ]
+  }, {
+    "tStartMs": 2761733,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "미션"
+    } ]
+  }, {
+    "tStartMs": 2762714,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "팬티"
+    } ]
+  }, {
+    "tStartMs": 2767875,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "빈지노?"
+    } ]
+  }, {
+    "tStartMs": 2768810,
+    "dDurationMs": 955,
+    "segs": [ {
+      "utf8": "미션"
+    } ]
+  }, {
+    "tStartMs": 2771363,
+    "dDurationMs": 1095,
+    "segs": [ {
+      "utf8": "미션"
+    } ]
+  }, {
+    "tStartMs": 2772859,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "펜션"
+    } ]
+  }, {
+    "tStartMs": 2774176,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "미션!"
+    } ]
+  }, {
+    "tStartMs": 2776168,
+    "dDurationMs": 814,
+    "segs": [ {
+      "utf8": "뭐라고?"
+    } ]
+  }, {
+    "tStartMs": 2776983,
+    "dDurationMs": 971,
+    "segs": [ {
+      "utf8": "미션"
+    } ]
+  }, {
+    "tStartMs": 2778829,
+    "dDurationMs": 978,
+    "segs": [ {
+      "utf8": "우리"
+    } ]
+  }, {
+    "tStartMs": 2779808,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "다음 다음"
+    } ]
+  }, {
+    "tStartMs": 2781901,
+    "dDurationMs": 3913,
+    "segs": [ {
+      "utf8": "[캠핑]"
+    } ]
+  }, {
+    "tStartMs": 2785815,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "리얼리티에서"
+    } ]
+  }, {
+    "tStartMs": 2787676,
+    "dDurationMs": 1416,
+    "segs": [ {
+      "utf8": "리얼리티에서"
+    } ]
+  }, {
+    "tStartMs": 2789093,
+    "dDurationMs": 796,
+    "segs": [ {
+      "utf8": "차"
+    } ]
+  }, {
+    "tStartMs": 2791388,
+    "dDurationMs": 1438,
+    "segs": [ {
+      "utf8": "차 앞에서"
+    } ]
+  }, {
+    "tStartMs": 2792827,
+    "dDurationMs": 1556,
+    "segs": [ {
+      "utf8": "차 앞에서"
+    } ]
+  }, {
+    "tStartMs": 2795311,
+    "dDurationMs": 4273,
+    "segs": [ {
+      "utf8": "추운 날 우리 앉아서 떡볶이 먹고"
+    } ]
+  }, {
+    "tStartMs": 2800278,
+    "dDurationMs": 815,
+    "segs": [ {
+      "utf8": "떡국?"
+    } ]
+  }, {
+    "tStartMs": 2801094,
+    "dDurationMs": 2079,
+    "segs": [ {
+      "utf8": "여러분 잠깐만요"
+    } ]
+  }, {
+    "tStartMs": 2803174,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "스포 노"
+    } ]
+  }, {
+    "tStartMs": 2806103,
+    "dDurationMs": 1483,
+    "segs": [ {
+      "utf8": "미안해요"
+    } ]
+  }, {
+    "tStartMs": 2809210,
+    "dDurationMs": 2188,
+    "segs": [ {
+      "utf8": "[도깨비불]"
+    } ]
+  }, {
+    "tStartMs": 2811399,
+    "dDurationMs": 1293,
+    "segs": [ {
+      "utf8": "와 이거 진짜 어렵다"
+    } ]
+  }, {
+    "tStartMs": 2813730,
+    "dDurationMs": 1442,
+    "segs": [ {
+      "utf8": "will o' the wisp"
+    } ]
+  }, {
+    "tStartMs": 2815173,
+    "dDurationMs": 1424,
+    "segs": [ {
+      "utf8": "와 진짜 절대 몰라"
+    } ]
+  }, {
+    "tStartMs": 2817336,
+    "dDurationMs": 1175,
+    "segs": [ {
+      "utf8": "도깨비불?"
+    } ]
+  }, {
+    "tStartMs": 2818512,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "대박"
+    } ]
+  }, {
+    "tStartMs": 2820295,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "[동동주]\nFor Life!"
+    } ]
+  }, {
+    "tStartMs": 2821575,
+    "dDurationMs": 1439,
+    "segs": [ {
+      "utf8": "For Life? 소주?"
+    } ]
+  }, {
+    "tStartMs": 2823015,
+    "dDurationMs": 1046,
+    "segs": [ {
+      "utf8": "사이다?"
+    } ]
+  }, {
+    "tStartMs": 2824062,
+    "dDurationMs": 863,
+    "segs": [ {
+      "utf8": "For Life?"
+    } ]
+  }, {
+    "tStartMs": 2824926,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "For Life"
+    } ]
+  }, {
+    "tStartMs": 2825987,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "- 소주\n- 술"
+    } ]
+  }, {
+    "tStartMs": 2827055,
+    "dDurationMs": 932,
+    "segs": [ {
+      "utf8": "불고기"
+    } ]
+  }, {
+    "tStartMs": 2828842,
+    "dDurationMs": 696,
+    "segs": [ {
+      "utf8": "술"
+    } ]
+  }, {
+    "tStartMs": 2829539,
+    "dDurationMs": 973,
+    "segs": [ {
+      "utf8": "술 이름"
+    } ]
+  }, {
+    "tStartMs": 2831219,
+    "dDurationMs": 1369,
+    "segs": [ {
+      "utf8": "막걸리 말고"
+    } ]
+  }, {
+    "tStartMs": 2832589,
+    "dDurationMs": 1284,
+    "segs": [ {
+      "utf8": "팔월 말고"
+    } ]
+  }, {
+    "tStartMs": 2834376,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "막걸리 말고"
+    } ]
+  }, {
+    "tStartMs": 2835743,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "와인?"
+    } ]
+  }, {
+    "tStartMs": 2838031,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "우리 불고기 먹으면서 먹었던 거"
+    } ]
+  }, {
+    "tStartMs": 2842694,
+    "dDurationMs": 574,
+    "segs": [ {
+      "utf8": "회"
+    } ]
+  }, {
+    "tStartMs": 2843269,
+    "dDurationMs": 1797,
+    "segs": [ {
+      "utf8": "- For Life\n- 뭐?"
+    } ]
+  }, {
+    "tStartMs": 2845067,
+    "dDurationMs": 1845,
+    "segs": [ {
+      "utf8": "For Life! 짠!"
+    } ]
+  }, {
+    "tStartMs": 2847208,
+    "dDurationMs": 1009,
+    "segs": [ {
+      "utf8": "불고기"
+    } ]
+  }, {
+    "tStartMs": 2849204,
+    "dDurationMs": 782,
+    "segs": [ {
+      "utf8": "회"
+    } ]
+  }, {
+    "tStartMs": 2850213,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "술!"
+    } ]
+  }, {
+    "tStartMs": 2851451,
+    "dDurationMs": 522,
+    "segs": [ {
+      "utf8": "뭐?"
+    } ]
+  }, {
+    "tStartMs": 2851974,
+    "dDurationMs": 1139,
+    "segs": [ {
+      "utf8": "술!"
+    } ]
+  }, {
+    "tStartMs": 2853114,
+    "dDurationMs": 738,
+    "segs": [ {
+      "utf8": "굴?"
+    } ]
+  }, {
+    "tStartMs": 2854504,
+    "dDurationMs": 1807,
+    "segs": [ {
+      "utf8": "막걸리 말고 술"
+    } ]
+  }, {
+    "tStartMs": 2857010,
+    "dDurationMs": 1771,
+    "segs": [ {
+      "utf8": "막걸리 말고 술"
+    } ]
+  }, {
+    "tStartMs": 2858782,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "팔월 말고"
+    } ]
+  }, {
+    "tStartMs": 2864129,
+    "dDurationMs": 1825,
+    "segs": [ {
+      "utf8": "자기야 막걸리 말고 술"
+    } ]
+  }, {
+    "tStartMs": 2865955,
+    "dDurationMs": 704,
+    "segs": [ {
+      "utf8": "끝났나요?"
+    } ]
+  }, {
+    "tStartMs": 2867399,
+    "dDurationMs": 686,
+    "segs": [ {
+      "utf8": "막걸리"
+    } ]
+  }, {
+    "tStartMs": 2868086,
+    "dDurationMs": 837,
+    "segs": [ {
+      "utf8": "말고"
+    } ]
+  }, {
+    "tStartMs": 2868924,
+    "dDurationMs": 746,
+    "segs": [ {
+      "utf8": "싸우지 마세요"
+    } ]
+  }, {
+    "tStartMs": 2869671,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "소주"
+    } ]
+  }, {
+    "tStartMs": 2870767,
+    "dDurationMs": 1512,
+    "segs": [ {
+      "utf8": "아니지 우리 그때 짠했잖아"
+    } ]
+  }, {
+    "tStartMs": 2872280,
+    "dDurationMs": 1072,
+    "segs": [ {
+      "utf8": "- 동동주\n- 그래"
+    } ]
+  }, {
+    "tStartMs": 2874553,
+    "dDurationMs": 1369,
+    "segs": [ {
+      "utf8": "괜찮아 그럴 수 있어"
+    } ]
+  }, {
+    "tStartMs": 2876496,
+    "dDurationMs": 1443,
+    "segs": [ {
+      "utf8": "아니야 내가 설명을 못하는..."
+    } ]
+  }, {
+    "tStartMs": 2879928,
+    "dDurationMs": 1308,
+    "segs": [ {
+      "utf8": "진짜 어렵다"
+    } ]
+  }, {
+    "tStartMs": 2881237,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "비방용 나올 뻔"
+    } ]
+  }, {
+    "tStartMs": 2882877,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "뭐라고 했어 너?"
+    } ]
+  }, {
+    "tStartMs": 2887563,
+    "dDurationMs": 936,
+    "segs": [ {
+      "utf8": "구경해야지"
+    } ]
+  }, {
+    "tStartMs": 2891070,
+    "dDurationMs": 2065,
+    "segs": [ {
+      "utf8": "근데 맞힐 수 있을 거 같아"
+    } ]
+  }, {
+    "tStartMs": 2897505,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "언제"
+    } ]
+  }, {
+    "tStartMs": 2900158,
+    "dDurationMs": 1604,
+    "segs": [ {
+      "utf8": "언제부터 시작해요?"
+    } ]
+  }, {
+    "tStartMs": 2901763,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "- 자 갈게요\n- 네"
+    } ]
+  }, {
+    "tStartMs": 2902673,
+    "dDurationMs": 1687,
+    "segs": [ {
+      "utf8": "준비 시작"
+    } ]
+  }, {
+    "tStartMs": 2904693,
+    "dDurationMs": 3077,
+    "segs": [ {
+      "utf8": "[알파카]"
+    } ]
+  }, {
+    "tStartMs": 2908927,
+    "dDurationMs": 1087,
+    "segs": [ {
+      "utf8": "알파카"
+    } ]
+  }, {
+    "tStartMs": 2910613,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "죄송해요 죄송해요"
+    } ]
+  }, {
+    "tStartMs": 2912183,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "어쩔 수 없었어"
+    } ]
+  }, {
+    "tStartMs": 2914003,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "[단짠단짠]"
+    } ]
+  }, {
+    "tStartMs": 2914737,
+    "dDurationMs": 1281,
+    "segs": [ {
+      "utf8": "어쩔 수 없었어"
+    } ]
+  }, {
+    "tStartMs": 2918161,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "단..."
+    } ]
+  }, {
+    "tStartMs": 2919736,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "말하면 안돼 x2"
+    } ]
+  }, {
+    "tStartMs": 2922269,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "어떻게 알았지?"
+    } ]
+  }, {
+    "tStartMs": 2925721,
+    "dDurationMs": 908,
+    "segs": [ {
+      "utf8": "핑크"
+    } ]
+  }, {
+    "tStartMs": 2926630,
+    "dDurationMs": 813,
+    "segs": [ {
+      "utf8": "핑클"
+    } ]
+  }, {
+    "tStartMs": 2927444,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "핑크 과자 이름 뭐였지?"
+    } ]
+  }, {
+    "tStartMs": 2929512,
+    "dDurationMs": 836,
+    "segs": [ {
+      "utf8": "과자 이름"
+    } ]
+  }, {
+    "tStartMs": 2931429,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "우리가 좋아하는"
+    } ]
+  }, {
+    "tStartMs": 2932798,
+    "dDurationMs": 2362,
+    "segs": [ {
+      "utf8": "우리가 좋아하는 포도주스"
+    } ]
+  }, {
+    "tStartMs": 2935752,
+    "dDurationMs": 814,
+    "segs": [ {
+      "utf8": "델몬트?"
+    } ]
+  }, {
+    "tStartMs": 2937647,
+    "dDurationMs": 1891,
+    "segs": [ {
+      "utf8": "솔티 앤 스위트"
+    } ]
+  }, {
+    "tStartMs": 2940787,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "한 번 더"
+    } ]
+  }, {
+    "tStartMs": 2944877,
+    "dDurationMs": 945,
+    "segs": [ {
+      "utf8": "패스해도 돼"
+    } ]
+  }, {
+    "tStartMs": 2945823,
+    "dDurationMs": 2372,
+    "segs": [ {
+      "utf8": "패스 x4"
+    } ]
+  }, {
+    "tStartMs": 2948196,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "우리가 좋아하는..."
+    } ]
+  }, {
+    "tStartMs": 2949180,
+    "dDurationMs": 1174,
+    "segs": [ {
+      "utf8": "[짱구]\n언니 목소리"
+    } ]
+  }, {
+    "tStartMs": 2950865,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "언니 목소리"
+    } ]
+  }, {
+    "tStartMs": 2952589,
+    "dDurationMs": 1463,
+    "segs": [ {
+      "utf8": "- 짱구\n- 맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 2954605,
+    "dDurationMs": 3109,
+    "segs": [ {
+      "utf8": "[마이]"
+    } ]
+  }, {
+    "tStartMs": 2957715,
+    "dDurationMs": 3166,
+    "segs": [ {
+      "utf8": "지금 우리 라방 보고 있는 사람들"
+    } ]
+  }, {
+    "tStartMs": 2960882,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "제작진 분들"
+    } ]
+  }, {
+    "tStartMs": 2963473,
+    "dDurationMs": 1797,
+    "segs": [ {
+      "utf8": "- 라방 보고 있는 사람들\n- 라방? 마이!"
+    } ]
+  }, {
+    "tStartMs": 2966155,
+    "dDurationMs": 698,
+    "segs": [ {
+      "utf8": "마이!"
+    } ]
+  }, {
+    "tStartMs": 2966854,
+    "dDurationMs": 1962,
+    "segs": [ {
+      "utf8": "[옥시끼]"
+    } ]
+  }, {
+    "tStartMs": 2972186,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "사투리 사투리"
+    } ]
+  }, {
+    "tStartMs": 2973255,
+    "dDurationMs": 1253,
+    "segs": [ {
+      "utf8": "사투리? 옥시끼"
+    } ]
+  }, {
+    "tStartMs": 2974509,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "옥시끼도 잡숴봐요"
+    } ]
+  }, {
+    "tStartMs": 2976176,
+    "dDurationMs": 857,
+    "segs": [ {
+      "utf8": "옥수수"
+    } ]
+  }, {
+    "tStartMs": 2977034,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "[킹받다]"
+    } ]
+  }, {
+    "tStartMs": 2979002,
+    "dDurationMs": 1118,
+    "segs": [ {
+      "utf8": "나"
+    } ]
+  }, {
+    "tStartMs": 2981105,
+    "dDurationMs": 1142,
+    "segs": [ {
+      "utf8": "- 나\n- 밍굴이"
+    } ]
+  }, {
+    "tStartMs": 2982248,
+    "dDurationMs": 3049,
+    "segs": [ {
+      "utf8": "- 항상 나 보고\n- 너 디바 섹시"
+    } ]
+  }, {
+    "tStartMs": 2991012,
+    "dDurationMs": 1304,
+    "segs": [ {
+      "utf8": "닝깅이?"
+    } ]
+  }, {
+    "tStartMs": 2992317,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "항상 나 보고 하는 말"
+    } ]
+  }, {
+    "tStartMs": 2994852,
+    "dDurationMs": 1423,
+    "segs": [ {
+      "utf8": "너? 귀여워"
+    } ]
+  }, {
+    "tStartMs": 2996276,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "왜 그래 괜찮아?"
+    } ]
+  }, {
+    "tStartMs": 2997817,
+    "dDurationMs": 2572,
+    "segs": [ {
+      "utf8": "- 너 웃겨 웃수저\n- 아니 아니"
+    } ]
+  }, {
+    "tStartMs": 3000390,
+    "dDurationMs": 1474,
+    "segs": [ {
+      "utf8": "- 세 글자\n- 괜찮아?"
+    } ]
+  }, {
+    "tStartMs": 3003054,
+    "dDurationMs": 804,
+    "segs": [ {
+      "utf8": "왕"
+    } ]
+  }, {
+    "tStartMs": 3003859,
+    "dDurationMs": 764,
+    "segs": [ {
+      "utf8": "왕"
+    } ]
+  }, {
+    "tStartMs": 3004624,
+    "dDurationMs": 1849,
+    "segs": [ {
+      "utf8": "- 왕\n- 왕"
+    } ]
+  }, {
+    "tStartMs": 3006474,
+    "dDurationMs": 1894,
+    "segs": [ {
+      "utf8": "왕의 영어 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3008369,
+    "dDurationMs": 1498,
+    "segs": [ {
+      "utf8": "왕의 영어"
+    } ]
+  }, {
+    "tStartMs": 3010603,
+    "dDurationMs": 893,
+    "segs": [ {
+      "utf8": "왕개구리?"
+    } ]
+  }, {
+    "tStartMs": 3011497,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "- 영어 x3 해봐\n- 더 커?"
+    } ]
+  }, {
+    "tStartMs": 3013917,
+    "dDurationMs": 855,
+    "segs": [ {
+      "utf8": "영어"
+    } ]
+  }, {
+    "tStartMs": 3015428,
+    "dDurationMs": 1544,
+    "segs": [ {
+      "utf8": "영어 잉글리시"
+    } ]
+  }, {
+    "tStartMs": 3017362,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "왕의 영어 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3020362,
+    "dDurationMs": 2705,
+    "segs": [ {
+      "utf8": "왕이 왕개구리보다 더 커?"
+    } ]
+  }, {
+    "tStartMs": 3023068,
+    "dDurationMs": 1615,
+    "segs": [ {
+      "utf8": "패스 패스"
+    } ]
+  }, {
+    "tStartMs": 3024684,
+    "dDurationMs": 2095,
+    "segs": [ {
+      "utf8": "[해리포터]\n땡땡땡땡"
+    } ]
+  }, {
+    "tStartMs": 3027925,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "킹받아"
+    } ]
+  }, {
+    "tStartMs": 3028967,
+    "dDurationMs": 1829,
+    "segs": [ {
+      "utf8": "아 킹받아"
+    } ]
+  }, {
+    "tStartMs": 3030797,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "왕의 영어 뭐야"
+    } ]
+  }, {
+    "tStartMs": 3034183,
+    "dDurationMs": 1563,
+    "segs": [ {
+      "utf8": "와 진짜 너무 웃겨"
+    } ]
+  }, {
+    "tStartMs": 3035748,
+    "dDurationMs": 1921,
+    "segs": [ {
+      "utf8": "댓글이 닝닝이 보는데 왜 킹받냐고"
+    } ]
+  }, {
+    "tStartMs": 3037669,
+    "dDurationMs": 1249,
+    "segs": [ {
+      "utf8": "너무 웃기다"
+    } ]
+  }, {
+    "tStartMs": 3039030,
+    "dDurationMs": 1691,
+    "segs": [ {
+      "utf8": "모두 합쳐서 5개 맞혔습니다"
+    } ]
+  }, {
+    "tStartMs": 3040722,
+    "dDurationMs": 1724,
+    "segs": [ {
+      "utf8": "- 잘했네\n- 좋아요"
+    } ]
+  }, {
+    "tStartMs": 3043365,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "- 잘했는데?\n- 잘한 건가?"
+    } ]
+  }, {
+    "tStartMs": 3044316,
+    "dDurationMs": 1106,
+    "segs": [ {
+      "utf8": "만족하는데"
+    } ]
+  }, {
+    "tStartMs": 3046762,
+    "dDurationMs": 1876,
+    "segs": [ {
+      "utf8": "- 난 네가 왕개구리라고 하는 줄 알았어\n- 내가 먼저 맞혀볼게"
+    } ]
+  }, {
+    "tStartMs": 3048639,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "왕개구리"
+    } ]
+  }, {
+    "tStartMs": 3055687,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "누구세요?"
+    } ]
+  }, {
+    "tStartMs": 3056778,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "누구세요?"
+    } ]
+  }, {
+    "tStartMs": 3057961,
+    "dDurationMs": 1052,
+    "segs": [ {
+      "utf8": "누구지? 저요?"
+    } ]
+  }, {
+    "tStartMs": 3060952,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "기대됩니다"
+    } ]
+  }, {
+    "tStartMs": 3065352,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "지젤이 아니지"
+    } ]
+  }, {
+    "tStartMs": 3067062,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "카리나가 출제할 문제예요"
+    } ]
+  }, {
+    "tStartMs": 3068490,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "아니요 지젤이 출제해요"
+    } ]
+  }, {
+    "tStartMs": 3069992,
+    "dDurationMs": 1144,
+    "segs": [ {
+      "utf8": "미안합니다"
+    } ]
+  }, {
+    "tStartMs": 3071137,
+    "dDurationMs": 1292,
+    "segs": [ {
+      "utf8": "음악 나와요 지금?"
+    } ]
+  }, {
+    "tStartMs": 3072605,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "음악 안 나와요"
+    } ]
+  }, {
+    "tStartMs": 3076154,
+    "dDurationMs": 2288,
+    "segs": [ {
+      "utf8": "누가 거기 계시냐고"
+    } ]
+  }, {
+    "tStartMs": 3079040,
+    "dDurationMs": 1172,
+    "segs": [ {
+      "utf8": "중간에서 봐야지"
+    } ]
+  }, {
+    "tStartMs": 3080642,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "이거 모를 거 같은데"
+    } ]
+  }, {
+    "tStartMs": 3082782,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "그니까 모르면 패스하고"
+    } ]
+  }, {
+    "tStartMs": 3085002,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "알아"
+    } ]
+  }, {
+    "tStartMs": 3086043,
+    "dDurationMs": 1594,
+    "segs": [ {
+      "utf8": "[염소]"
+    } ]
+  }, {
+    "tStartMs": 3087638,
+    "dDurationMs": 989,
+    "segs": [ {
+      "utf8": "염소"
+    } ]
+  }, {
+    "tStartMs": 3089407,
+    "dDurationMs": 791,
+    "segs": [ {
+      "utf8": "염소"
+    } ]
+  }, {
+    "tStartMs": 3090199,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "안돼"
+    } ]
+  }, {
+    "tStartMs": 3091500,
+    "dDurationMs": 1008,
+    "segs": [ {
+      "utf8": "반칙이야"
+    } ]
+  }, {
+    "tStartMs": 3093114,
+    "dDurationMs": 1206,
+    "segs": [ {
+      "utf8": "- 지젤 그거 아니야\n- 아무것도 안 들려"
+    } ]
+  }, {
+    "tStartMs": 3094719,
+    "dDurationMs": 1317,
+    "segs": [ {
+      "utf8": "한 번도 안 들려?"
+    } ]
+  }, {
+    "tStartMs": 3096744,
+    "dDurationMs": 631,
+    "segs": [ {
+      "utf8": "설명해야 돼"
+    } ]
+  }, {
+    "tStartMs": 3097376,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "설명해야 돼?"
+    } ]
+  }, {
+    "tStartMs": 3099237,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "강철펀치"
+    } ]
+  }, {
+    "tStartMs": 3102685,
+    "dDurationMs": 1002,
+    "segs": [ {
+      "utf8": "단어를 얘기하면 안돼요"
+    } ]
+  }, {
+    "tStartMs": 3104880,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "맞네요"
+    } ]
+  }, {
+    "tStartMs": 3106001,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "죄송해요"
+    } ]
+  }, {
+    "tStartMs": 3108409,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "저 이 단어를 몰라가지고"
+    } ]
+  }, {
+    "tStartMs": 3111888,
+    "dDurationMs": 1056,
+    "segs": [ {
+      "utf8": "염소가 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3112945,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "염소 goat"
+    } ]
+  }, {
+    "tStartMs": 3118246,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "다시 시작해도 될까요?"
+    } ]
+  }, {
+    "tStartMs": 3119727,
+    "dDurationMs": 805,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 3120533,
+    "dDurationMs": 1273,
+    "segs": [ {
+      "utf8": "아 깜짝아"
+    } ]
+  }, {
+    "tStartMs": 3122762,
+    "dDurationMs": 918,
+    "segs": [ {
+      "utf8": "준비"
+    } ]
+  }, {
+    "tStartMs": 3123681,
+    "dDurationMs": 1782,
+    "segs": [ {
+      "utf8": "시작!"
+    } ]
+  }, {
+    "tStartMs": 3125741,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "[낄끼빠빠]"
+    } ]
+  }, {
+    "tStartMs": 3130527,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "저리 가?"
+    } ]
+  }, {
+    "tStartMs": 3132217,
+    "dDurationMs": 2001,
+    "segs": [ {
+      "utf8": "약간 어..."
+    } ]
+  }, {
+    "tStartMs": 3134219,
+    "dDurationMs": 743,
+    "segs": [ {
+      "utf8": "좀"
+    } ]
+  }, {
+    "tStartMs": 3135094,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "아 패스!"
+    } ]
+  }, {
+    "tStartMs": 3136792,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "[아마멘터]"
+    } ]
+  }, {
+    "tStartMs": 3138362,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "너 너"
+    } ]
+  }, {
+    "tStartMs": 3139225,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "나, 윈터"
+    } ]
+  }, {
+    "tStartMs": 3140559,
+    "dDurationMs": 1075,
+    "segs": [ {
+      "utf8": "윈터"
+    } ]
+  }, {
+    "tStartMs": 3142624,
+    "dDurationMs": 1784,
+    "segs": [ {
+      "utf8": "- 아마멘터!\n- 어어어"
+    } ]
+  }, {
+    "tStartMs": 3144409,
+    "dDurationMs": 952,
+    "segs": [ {
+      "utf8": "[스봉 (에스파 응원봉)]"
+    } ]
+  }, {
+    "tStartMs": 3145362,
+    "dDurationMs": 698,
+    "segs": [ {
+      "utf8": "스봉"
+    } ]
+  }, {
+    "tStartMs": 3146221,
+    "dDurationMs": 852,
+    "segs": [ {
+      "utf8": "아 죄송해요"
+    } ]
+  }, {
+    "tStartMs": 3148413,
+    "dDurationMs": 1708,
+    "segs": [ {
+      "utf8": "우리 응원봉"
+    } ]
+  }, {
+    "tStartMs": 3150122,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "[스봉(에스파 응원봉)]\n하고 응원봉"
+    } ]
+  }, {
+    "tStartMs": 3151726,
+    "dDurationMs": 1313,
+    "segs": [ {
+      "utf8": "- 응원봉\n- 안 돼 패스"
+    } ]
+  }, {
+    "tStartMs": 3153040,
+    "dDurationMs": 2897,
+    "segs": [ {
+      "utf8": "[강원도]\n- 우리가 리얼리티X2\n- 우리가"
+    } ]
+  }, {
+    "tStartMs": 3155938,
+    "dDurationMs": 924,
+    "segs": [ {
+      "utf8": "결지"
+    } ]
+  }, {
+    "tStartMs": 3156863,
+    "dDurationMs": 1848,
+    "segs": [ {
+      "utf8": "리얼리티 찍으러 간 데"
+    } ]
+  }, {
+    "tStartMs": 3159255,
+    "dDurationMs": 1038,
+    "segs": [ {
+      "utf8": "장소"
+    } ]
+  }, {
+    "tStartMs": 3160294,
+    "dDurationMs": 788,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 3161083,
+    "dDurationMs": 3053,
+    "segs": [ {
+      "utf8": "리얼리티 찍은 장소!"
+    } ]
+  }, {
+    "tStartMs": 3165307,
+    "dDurationMs": 1284,
+    "segs": [ {
+      "utf8": "리얼리티"
+    } ]
+  }, {
+    "tStartMs": 3166592,
+    "dDurationMs": 1026,
+    "segs": [ {
+      "utf8": "이 거리"
+    } ]
+  }, {
+    "tStartMs": 3167619,
+    "dDurationMs": 1284,
+    "segs": [ {
+      "utf8": "리얼리티"
+    } ]
+  }, {
+    "tStartMs": 3168904,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "리거리 리얼리티"
+    } ]
+  }, {
+    "tStartMs": 3170507,
+    "dDurationMs": 2441,
+    "segs": [ {
+      "utf8": "- 찍은X2 장소\n- 리얼리티"
+    } ]
+  }, {
+    "tStartMs": 3172949,
+    "dDurationMs": 1646,
+    "segs": [ {
+      "utf8": "- 타조X2\n- 장소"
+    } ]
+  }, {
+    "tStartMs": 3174596,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "- 장소\n- 타조"
+    } ]
+  }, {
+    "tStartMs": 3178754,
+    "dDurationMs": 1477,
+    "segs": [ {
+      "utf8": "리얼리티 타조"
+    } ]
+  }, {
+    "tStartMs": 3181788,
+    "dDurationMs": 2728,
+    "segs": [ {
+      "utf8": "리얼리티 찍은 장소 몰라 패스"
+    } ]
+  }, {
+    "tStartMs": 3185050,
+    "dDurationMs": 1543,
+    "segs": [ {
+      "utf8": "뭐야 패스 그만해"
+    } ]
+  }, {
+    "tStartMs": 3186594,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "[귀신]\n무서워X2"
+    } ]
+  }, {
+    "tStartMs": 3187685,
+    "dDurationMs": 1314,
+    "segs": [ {
+      "utf8": "무서워X2 귀신?"
+    } ]
+  }, {
+    "tStartMs": 3189000,
+    "dDurationMs": 1212,
+    "segs": [ {
+      "utf8": "귀신"
+    } ]
+  }, {
+    "tStartMs": 3190665,
+    "dDurationMs": 2012,
+    "segs": [ {
+      "utf8": "- 맞아 했어?\n- 어X2"
+    } ]
+  }, {
+    "tStartMs": 3192678,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "[닥터스트레인지]\n닥..."
+    } ]
+  }, {
+    "tStartMs": 3197362,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "미드"
+    } ]
+  }, {
+    "tStartMs": 3198164,
+    "dDurationMs": 1253,
+    "segs": [ {
+      "utf8": "- 점핑잭\n- 미드"
+    } ]
+  }, {
+    "tStartMs": 3199418,
+    "dDurationMs": 1015,
+    "segs": [ {
+      "utf8": "빈티지"
+    } ]
+  }, {
+    "tStartMs": 3200434,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "미국"
+    } ]
+  }, {
+    "tStartMs": 3201316,
+    "dDurationMs": 916,
+    "segs": [ {
+      "utf8": "- 미국\n- 드라마"
+    } ]
+  }, {
+    "tStartMs": 3202233,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "- 드라마\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3203433,
+    "dDurationMs": 1347,
+    "segs": [ {
+      "utf8": "미국 드라마?"
+    } ]
+  }, {
+    "tStartMs": 3204781,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "의사 의사 선생님"
+    } ]
+  }, {
+    "tStartMs": 3206752,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "- 이수만 선생님?\n- 의사"
+    } ]
+  }, {
+    "tStartMs": 3208813,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "패스X2"
+    } ]
+  }, {
+    "tStartMs": 3210245,
+    "dDurationMs": 1007,
+    "segs": [ {
+      "utf8": "어 나X2"
+    } ]
+  }, {
+    "tStartMs": 3211253,
+    "dDurationMs": 1684,
+    "segs": [ {
+      "utf8": "[젤리]\n- 너X3\n- 나X2"
+    } ]
+  }, {
+    "tStartMs": 3212938,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "- 나 먹는 거\n- 지젤"
+    } ]
+  }, {
+    "tStartMs": 3215629,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "단백질"
+    } ]
+  }, {
+    "tStartMs": 3216923,
+    "dDurationMs": 1398,
+    "segs": [ {
+      "utf8": "- 단백질X2\n- 나X2"
+    } ]
+  }, {
+    "tStartMs": 3218322,
+    "dDurationMs": 2047,
+    "segs": [ {
+      "utf8": "어 언니 프로틴"
+    } ]
+  }, {
+    "tStartMs": 3220370,
+    "dDurationMs": 1262,
+    "segs": [ {
+      "utf8": "뭘 먹어?"
+    } ]
+  }, {
+    "tStartMs": 3222512,
+    "dDurationMs": 1062,
+    "segs": [ {
+      "utf8": "먹는 거"
+    } ]
+  }, {
+    "tStartMs": 3223575,
+    "dDurationMs": 2431,
+    "segs": [ {
+      "utf8": "- 프로틴\n- 달아X3"
+    } ]
+  }, {
+    "tStartMs": 3226007,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "- 달아 초콜릿?\n- 달아"
+    } ]
+  }, {
+    "tStartMs": 3227784,
+    "dDurationMs": 728,
+    "segs": [ {
+      "utf8": "아니X2"
+    } ]
+  }, {
+    "tStartMs": 3229076,
+    "dDurationMs": 1121,
+    "segs": [ {
+      "utf8": "- 끝\n- 끝"
+    } ]
+  }, {
+    "tStartMs": 3230198,
+    "dDurationMs": 1012,
+    "segs": [ {
+      "utf8": "- 뭐야\n- 젤리"
+    } ]
+  }, {
+    "tStartMs": 3231211,
+    "dDurationMs": 1398,
+    "segs": [ {
+      "utf8": "- 아무것도 안 들려\n- 젤리X2"
+    } ]
+  }, {
+    "tStartMs": 3232610,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "정말 아까 뭐였어요 그 타조?"
+    } ]
+  }, {
+    "tStartMs": 3235047,
+    "dDurationMs": 896,
+    "segs": [ {
+      "utf8": "타조"
+    } ]
+  }, {
+    "tStartMs": 3235944,
+    "dDurationMs": 1322,
+    "segs": [ {
+      "utf8": "- 사줘?\n- 장소"
+    } ]
+  }, {
+    "tStartMs": 3237267,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "- 강원도였어\n- 너 뭐라고 했어?"
+    } ]
+  }, {
+    "tStartMs": 3238967,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "- 뭐 리얼리티 타조\n- 타조"
+    } ]
+  }, {
+    "tStartMs": 3241684,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "근데 언니가 어 맞아 이러는 거야"
+    } ]
+  }, {
+    "tStartMs": 3244543,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "진짜 너무 답답해"
+    } ]
+  }, {
+    "tStartMs": 3245829,
+    "dDurationMs": 1838,
+    "segs": [ {
+      "utf8": "- 아무것도 안 들려\n- 어 진짜 안 들려"
+    } ]
+  }, {
+    "tStartMs": 3247971,
+    "dDurationMs": 905,
+    "segs": [ {
+      "utf8": "재밌다"
+    } ]
+  }, {
+    "tStartMs": 3248877,
+    "dDurationMs": 2277,
+    "segs": [ {
+      "utf8": "- 내가 그 맞지?\n- 저 목소리 컸어요?"
+    } ]
+  }, {
+    "tStartMs": 3251155,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "- 너무 컸죠?\n- 쏘리"
+    } ]
+  }, {
+    "tStartMs": 3252646,
+    "dDurationMs": 1224,
+    "segs": [ {
+      "utf8": "- 어 아니야\n- 네 죄송..."
+    } ]
+  }, {
+    "tStartMs": 3253871,
+    "dDurationMs": 1875,
+    "segs": [ {
+      "utf8": "네 죄송..."
+    } ]
+  }, {
+    "tStartMs": 3255747,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "내가 잘해보도록 할게"
+    } ]
+  }, {
+    "tStartMs": 3262791,
+    "dDurationMs": 961,
+    "segs": [ {
+      "utf8": "준비"
+    } ]
+  }, {
+    "tStartMs": 3265128,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "시작"
+    } ]
+  }, {
+    "tStartMs": 3267040,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "[싱크로드]"
+    } ]
+  }, {
+    "tStartMs": 3267982,
+    "dDurationMs": 2818,
+    "segs": [ {
+      "utf8": "- 우리 리얼리티 이름X2\n- 우리 리얼리티"
+    } ]
+  }, {
+    "tStartMs": 3270801,
+    "dDurationMs": 1854,
+    "segs": [ {
+      "utf8": "- 이름 싱크로드\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3273857,
+    "dDurationMs": 1529,
+    "segs": [ {
+      "utf8": "[프로틴]\n언니가 먹는 거"
+    } ]
+  }, {
+    "tStartMs": 3275387,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "- 내가 먹는 거?\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3276259,
+    "dDurationMs": 1325,
+    "segs": [ {
+      "utf8": "- 초콜릿\n- 아니X3"
+    } ]
+  }, {
+    "tStartMs": 3277585,
+    "dDurationMs": 1188,
+    "segs": [ {
+      "utf8": "- 건강한 거\n- 옥수수X2"
+    } ]
+  }, {
+    "tStartMs": 3278773,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "- 프로틴\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3280232,
+    "dDurationMs": 3777,
+    "segs": [ {
+      "utf8": "[뷰티풀 크리스마스]\n- 우리 레드벨벳X2 언니들이랑\n- 뭐?"
+    } ]
+  }, {
+    "tStartMs": 3284010,
+    "dDurationMs": 1748,
+    "segs": [ {
+      "utf8": "- 레드벨벳\n- 레드벨벳"
+    } ]
+  }, {
+    "tStartMs": 3285759,
+    "dDurationMs": 1306,
+    "segs": [ {
+      "utf8": "- 언니들이랑\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3287066,
+    "dDurationMs": 2022,
+    "segs": [ {
+      "utf8": "- 크리스마스 뷰티풀 크리스마스\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3289089,
+    "dDurationMs": 1047,
+    "segs": [ {
+      "utf8": "야 잘한다"
+    } ]
+  }, {
+    "tStartMs": 3290137,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "[대게라면]\n- 잘한다\n- 라면인데"
+    } ]
+  }, {
+    "tStartMs": 3291907,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "- 라면\n- 라면"
+    } ]
+  }, {
+    "tStartMs": 3293547,
+    "dDurationMs": 2095,
+    "segs": [ {
+      "utf8": "근데 대게가 들어갔어"
+    } ]
+  }, {
+    "tStartMs": 3296012,
+    "dDurationMs": 1007,
+    "segs": [ {
+      "utf8": "- 자기야\n- 뭐?"
+    } ]
+  }, {
+    "tStartMs": 3297020,
+    "dDurationMs": 2204,
+    "segs": [ {
+      "utf8": "- 답이잖아\n- 대게가 들어간 라면"
+    } ]
+  }, {
+    "tStartMs": 3299225,
+    "dDurationMs": 1325,
+    "segs": [ {
+      "utf8": "- 대게\n- 대게라면?"
+    } ]
+  }, {
+    "tStartMs": 3300551,
+    "dDurationMs": 2181,
+    "segs": [ {
+      "utf8": "- 어\n- 이건 반칙이지"
+    } ]
+  }, {
+    "tStartMs": 3302733,
+    "dDurationMs": 1314,
+    "segs": [ {
+      "utf8": "[탑건]\n그 영화"
+    } ]
+  }, {
+    "tStartMs": 3304048,
+    "dDurationMs": 1511,
+    "segs": [ {
+      "utf8": "- 영화\n- 어 근데"
+    } ]
+  }, {
+    "tStartMs": 3306198,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "조종사 파일럿"
+    } ]
+  }, {
+    "tStartMs": 3308259,
+    "dDurationMs": 1931,
+    "segs": [ {
+      "utf8": "파일럿 비행기X2"
+    } ]
+  }, {
+    "tStartMs": 3310191,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "비행기 비행기가 나오는 영화"
+    } ]
+  }, {
+    "tStartMs": 3312470,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "비행기 나오는 영화"
+    } ]
+  }, {
+    "tStartMs": 3314090,
+    "dDurationMs": 1028,
+    "segs": [ {
+      "utf8": "톰 크루즈"
+    } ]
+  }, {
+    "tStartMs": 3315119,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "- 어?\n- 톰 크루즈"
+    } ]
+  }, {
+    "tStartMs": 3316581,
+    "dDurationMs": 986,
+    "segs": [ {
+      "utf8": "- 뭐?\n- 맞죠?"
+    } ]
+  }, {
+    "tStartMs": 3317568,
+    "dDurationMs": 2308,
+    "segs": [ {
+      "utf8": "- 그 영어 발음으로 해줘야 하네\n- 톰 크루즈가 나오는 영화?"
+    } ]
+  }, {
+    "tStartMs": 3320432,
+    "dDurationMs": 851,
+    "segs": [ {
+      "utf8": "어떤 영화?"
+    } ]
+  }, {
+    "tStartMs": 3321284,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "- '캐치 미 이프 유 캔'\n- 패스X2"
+    } ]
+  }, {
+    "tStartMs": 3323999,
+    "dDurationMs": 1808,
+    "segs": [ {
+      "utf8": "[오징어 게임]\n달고나"
+    } ]
+  }, {
+    "tStartMs": 3326506,
+    "dDurationMs": 1951,
+    "segs": [ {
+      "utf8": "달고나 한"
+    } ]
+  }, {
+    "tStartMs": 3328458,
+    "dDurationMs": 1111,
+    "segs": [ {
+      "utf8": "- 아니 달\n- 네가 노래한"
+    } ]
+  }, {
+    "tStartMs": 3329570,
+    "dDurationMs": 1425,
+    "segs": [ {
+      "utf8": "달고나"
+    } ]
+  }, {
+    "tStartMs": 3330996,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "- 랄로따?\n- 넷플릭스"
+    } ]
+  }, {
+    "tStartMs": 3332630,
+    "dDurationMs": 887,
+    "segs": [ {
+      "utf8": "때쁠링?"
+    } ]
+  }, {
+    "tStartMs": 3333518,
+    "dDurationMs": 1928,
+    "segs": [ {
+      "utf8": "- 넷플릭스\n- 넷플릭스"
+    } ]
+  }, {
+    "tStartMs": 3335447,
+    "dDurationMs": 1006,
+    "segs": [ {
+      "utf8": "달고나"
+    } ]
+  }, {
+    "tStartMs": 3340232,
+    "dDurationMs": 1438,
+    "segs": [ {
+      "utf8": "- 야X4\n- 그게 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3341671,
+    "dDurationMs": 1545,
+    "segs": [ {
+      "utf8": "달고나 했는데..."
+    } ]
+  }, {
+    "tStartMs": 3344613,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "- 오징어 게임\n- 어 맞아X2"
+    } ]
+  }, {
+    "tStartMs": 3347304,
+    "dDurationMs": 2481,
+    "segs": [ {
+      "utf8": "[서울숲]\n- 우리 여기 어디야?\n- 어?"
+    } ]
+  }, {
+    "tStartMs": 3349786,
+    "dDurationMs": 2076,
+    "segs": [ {
+      "utf8": "우리 여기 회사 위치"
+    } ]
+  }, {
+    "tStartMs": 3351863,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "- 여긴 광야야\n- 회사"
+    } ]
+  }, {
+    "tStartMs": 3353349,
+    "dDurationMs": 1232,
+    "segs": [ {
+      "utf8": "- 화사?\n- 어"
+    } ]
+  }, {
+    "tStartMs": 3355601,
+    "dDurationMs": 2158,
+    "segs": [ {
+      "utf8": "- 여기 광야\n- 과자"
+    } ]
+  }, {
+    "tStartMs": 3357760,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "- 과자X2\n- 광야X2"
+    } ]
+  }, {
+    "tStartMs": 3359206,
+    "dDurationMs": 1286,
+    "segs": [ {
+      "utf8": "화나X2"
+    } ]
+  }, {
+    "tStartMs": 3360493,
+    "dDurationMs": 1929,
+    "segs": [ {
+      "utf8": "어디야 성수동 어디야?"
+    } ]
+  }, {
+    "tStartMs": 3362423,
+    "dDurationMs": 1417,
+    "segs": [ {
+      "utf8": "성수동"
+    } ]
+  }, {
+    "tStartMs": 3363841,
+    "dDurationMs": 2163,
+    "segs": [ {
+      "utf8": "정수난 손?"
+    } ]
+  }, {
+    "tStartMs": 3366005,
+    "dDurationMs": 1981,
+    "segs": [ {
+      "utf8": "- 우리 회사 앞에\n- 무슨 소리야"
+    } ]
+  }, {
+    "tStartMs": 3367987,
+    "dDurationMs": 1875,
+    "segs": [ {
+      "utf8": "앞에 성수동X2"
+    } ]
+  }, {
+    "tStartMs": 3369863,
+    "dDurationMs": 1478,
+    "segs": [ {
+      "utf8": "- 어X2\n- 성수동"
+    } ]
+  }, {
+    "tStartMs": 3371342,
+    "dDurationMs": 2773,
+    "segs": [ {
+      "utf8": "- 근데 그게 숲이 있어\n- 숲"
+    } ]
+  }, {
+    "tStartMs": 3374116,
+    "dDurationMs": 1607,
+    "segs": [ {
+      "utf8": "- 숲 숲이 있어\n- 숲"
+    } ]
+  }, {
+    "tStartMs": 3375724,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "- 숲이 있어 숲\n- 숲"
+    } ]
+  }, {
+    "tStartMs": 3379396,
+    "dDurationMs": 1102,
+    "segs": [ {
+      "utf8": "패스"
+    } ]
+  }, {
+    "tStartMs": 3381184,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "서울숲X2"
+    } ]
+  }, {
+    "tStartMs": 3382975,
+    "dDurationMs": 1785,
+    "segs": [ {
+      "utf8": "[우리들의 블루스]\n- 서울숲X2\n- 서울숲X2"
+    } ]
+  }, {
+    "tStartMs": 3386312,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "저 진짜 너무 힘들어요"
+    } ]
+  }, {
+    "tStartMs": 3388233,
+    "dDurationMs": 1782,
+    "segs": [ {
+      "utf8": "아니 정수남수가 누구야?"
+    } ]
+  }, {
+    "tStartMs": 3390016,
+    "dDurationMs": 2015,
+    "segs": [ {
+      "utf8": "이겼어 역시"
+    } ]
+  }, {
+    "tStartMs": 3392032,
+    "dDurationMs": 1378,
+    "segs": [ {
+      "utf8": "축하한다X2"
+    } ]
+  }, {
+    "tStartMs": 3393411,
+    "dDurationMs": 1376,
+    "segs": [ {
+      "utf8": "축하해"
+    } ]
+  }, {
+    "tStartMs": 3394788,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "오랜만이고"
+    } ]
+  }, {
+    "tStartMs": 3395691,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "진짜"
+    } ]
+  }, {
+    "tStartMs": 3397081,
+    "dDurationMs": 1306,
+    "segs": [ {
+      "utf8": "진짜 어이없어"
+    } ]
+  }, {
+    "tStartMs": 3398388,
+    "dDurationMs": 2618,
+    "segs": [ {
+      "utf8": "근데 너무 힘들어요 저 진짜 소리 지른 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 3401007,
+    "dDurationMs": 1937,
+    "segs": [ {
+      "utf8": "- 정수남이 누구야?\n- 죄송해요 여러분들"
+    } ]
+  }, {
+    "tStartMs": 3402945,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "- 정수남이라 그랬어?\n- 귀 괜찮으세요?"
+    } ]
+  }, {
+    "tStartMs": 3404774,
+    "dDurationMs": 993,
+    "segs": [ {
+      "utf8": "- 지젤\n- 네"
+    } ]
+  }, {
+    "tStartMs": 3406571,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "윈터 씨 6개로 우승하셨습니다"
+    } ]
+  }, {
+    "tStartMs": 3412189,
+    "dDurationMs": 1337,
+    "segs": [ {
+      "utf8": "우리 목소리 좀 컸죠?"
+    } ]
+  }, {
+    "tStartMs": 3413527,
+    "dDurationMs": 1581,
+    "segs": [ {
+      "utf8": "여러분 축하해요"
+    } ]
+  }, {
+    "tStartMs": 3416382,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "뭐지 이거?"
+    } ]
+  }, {
+    "tStartMs": 3418075,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "- 뜯어볼까요?\n- 선물"
+    } ]
+  }, {
+    "tStartMs": 3419211,
+    "dDurationMs": 2247,
+    "segs": [ {
+      "utf8": "염소가 생각나서 너무 웃김"
+    } ]
+  }, {
+    "tStartMs": 3421459,
+    "dDurationMs": 697,
+    "segs": [ {
+      "utf8": "염소"
+    } ]
+  }, {
+    "tStartMs": 3422157,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "아니 근데"
+    } ]
+  }, {
+    "tStartMs": 3423258,
+    "dDurationMs": 1593,
+    "segs": [ {
+      "utf8": "염소가 아니야 뭐였죠?"
+    } ]
+  }, {
+    "tStartMs": 3424852,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "- 염소는 애리가 염소라고\n- 맞다X2"
+    } ]
+  }, {
+    "tStartMs": 3428056,
+    "dDurationMs": 2073,
+    "segs": [ {
+      "utf8": "킹받 킹받아는"
+    } ]
+  }, {
+    "tStartMs": 3430130,
+    "dDurationMs": 3553,
+    "segs": [ {
+      "utf8": "- 킹받는다는 이제 닝받다\n- 킹받다는 이제 닝받았다"
+    } ]
+  }, {
+    "tStartMs": 3433684,
+    "dDurationMs": 1414,
+    "segs": [ {
+      "utf8": "- 닝받다\n- 닝받다"
+    } ]
+  }, {
+    "tStartMs": 3435099,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "진짜 나는 킹이야"
+    } ]
+  }, {
+    "tStartMs": 3436585,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "닝받다"
+    } ]
+  }, {
+    "tStartMs": 3438533,
+    "dDurationMs": 1548,
+    "segs": [ {
+      "utf8": "- 요\n- 프로틴"
+    } ]
+  }, {
+    "tStartMs": 3441052,
+    "dDurationMs": 1006,
+    "segs": [ {
+      "utf8": "이거 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3442059,
+    "dDurationMs": 2289,
+    "segs": [ {
+      "utf8": "- 이거 우리 멤버 한 명씩\n- 이게 뭐예요?"
+    } ]
+  }, {
+    "tStartMs": 3444349,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "어머"
+    } ]
+  }, {
+    "tStartMs": 3445739,
+    "dDurationMs": 892,
+    "segs": [ {
+      "utf8": "- 뭐예요?\n- 뭐예요?"
+    } ]
+  }, {
+    "tStartMs": 3446632,
+    "dDurationMs": 2392,
+    "segs": [ {
+      "utf8": "- 약간 할머니\n- 몸빼다 몸빼"
+    } ]
+  }, {
+    "tStartMs": 3449025,
+    "dDurationMs": 1428,
+    "segs": [ {
+      "utf8": "약간 할머니"
+    } ]
+  }, {
+    "tStartMs": 3450454,
+    "dDurationMs": 1045,
+    "segs": [ {
+      "utf8": "- 양말\n- 버선"
+    } ]
+  }, {
+    "tStartMs": 3451500,
+    "dDurationMs": 2095,
+    "segs": [ {
+      "utf8": "- 귀여운데?\n- 귀여운데?"
+    } ]
+  }, {
+    "tStartMs": 3453596,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "귀여운데?"
+    } ]
+  }, {
+    "tStartMs": 3455716,
+    "dDurationMs": 776,
+    "segs": [ {
+      "utf8": "이거 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 3456493,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "패션"
+    } ]
+  }, {
+    "tStartMs": 3457836,
+    "dDurationMs": 1779,
+    "segs": [ {
+      "utf8": "- 아이템\n- 베스트 퀄리티"
+    } ]
+  }, {
+    "tStartMs": 3459616,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "여러분 잘 입을게요"
+    } ]
+  }, {
+    "tStartMs": 3461445,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 3463089,
+    "dDurationMs": 1383,
+    "segs": [ {
+      "utf8": "요즘 잇템이래"
+    } ]
+  }, {
+    "tStartMs": 3464473,
+    "dDurationMs": 1348,
+    "segs": [ {
+      "utf8": "요즘 잇템이랑 버선"
+    } ]
+  }, {
+    "tStartMs": 3465822,
+    "dDurationMs": 1037,
+    "segs": [ {
+      "utf8": "- 좋아\n- 진짜?"
+    } ]
+  }, {
+    "tStartMs": 3466860,
+    "dDurationMs": 1827,
+    "segs": [ {
+      "utf8": "숙소에서 입고 나서 돌아다니자"
+    } ]
+  }, {
+    "tStartMs": 3468688,
+    "dDurationMs": 892,
+    "segs": [ {
+      "utf8": "좋아"
+    } ]
+  }, {
+    "tStartMs": 3469581,
+    "dDurationMs": 986,
+    "segs": [ {
+      "utf8": "- 감사합니다\n- 귀여울 것 같아"
+    } ]
+  }, {
+    "tStartMs": 3470568,
+    "dDurationMs": 2277,
+    "segs": [ {
+      "utf8": "여기에다가 어그 신으면 너무 멋있을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 3472846,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "- 그러니까 인정\n- 너무 패션"
+    } ]
+  }, {
+    "tStartMs": 3474138,
+    "dDurationMs": 1689,
+    "segs": [ {
+      "utf8": "- 서울숲 한번 돌자고\n- 서울숲"
+    } ]
+  }, {
+    "tStartMs": 3475828,
+    "dDurationMs": 945,
+    "segs": [ {
+      "utf8": "왜 그래"
+    } ]
+  }, {
+    "tStartMs": 3476999,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "- 이제 앉아보자\n- 앉도록 할까요?"
+    } ]
+  }, {
+    "tStartMs": 3479436,
+    "dDurationMs": 1124,
+    "segs": [ {
+      "utf8": "이거 너무 재밌네"
+    } ]
+  }, {
+    "tStartMs": 3483328,
+    "dDurationMs": 1106,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 3484435,
+    "dDurationMs": 853,
+    "segs": [ {
+      "utf8": "뭐야"
+    } ]
+  }, {
+    "tStartMs": 3486643,
+    "dDurationMs": 3952,
+    "segs": [ {
+      "utf8": "그럼 이렇게 3종 게임은 여기서 마무리를 하고요"
+    } ]
+  }, {
+    "tStartMs": 3490596,
+    "dDurationMs": 4032,
+    "segs": [ {
+      "utf8": "저희는 여기서 또 잠깐 마지막으로 영상을 보고 돌아오겠습니다"
+    } ]
+  }, {
+    "tStartMs": 3494629,
+    "dDurationMs": 2197,
+    "segs": [ {
+      "utf8": "- 잠시만 기다려주세요\n- 기다려주세요"
+    } ]
+  }, {
+    "tStartMs": 3496827,
+    "dDurationMs": 1049,
+    "segs": [ {
+      "utf8": "안녕"
+    } ]
+  }, {
+    "tStartMs": 3500711,
+    "dDurationMs": 2651,
+    "segs": [ {
+      "utf8": "[Synk Road]"
+    } ]
+  }, {
+    "tStartMs": 3503670,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "왜 줄 안 서지 배가 불렀네"
+    } ]
+  }, {
+    "tStartMs": 3507666,
+    "dDurationMs": 2599,
+    "segs": [ {
+      "utf8": "[배부른 게 뭐야?]\n- 잘 먹겠습니다\n- 잘 먹겠습니다"
+    } ]
+  }, {
+    "tStartMs": 3510266,
+    "dDurationMs": 1130,
+    "segs": [ {
+      "utf8": "[선수 입장]"
+    } ]
+  }, {
+    "tStartMs": 3511663,
+    "dDurationMs": 1192,
+    "segs": [ {
+      "utf8": "[육]\n고기X2"
+    } ]
+  }, {
+    "tStartMs": 3512856,
+    "dDurationMs": 2628,
+    "segs": [ {
+      "utf8": "[해]\n- 회는 못 참는데 내가\n- 진짜"
+    } ]
+  }, {
+    "tStartMs": 3515485,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "[공(?)]\n계란이 왔어요"
+    } ]
+  }, {
+    "tStartMs": 3518896,
+    "dDurationMs": 1788,
+    "segs": [ {
+      "utf8": "[제철 맞아 입 터진 겨울이]"
+    } ]
+  }, {
+    "tStartMs": 3520930,
+    "dDurationMs": 2096,
+    "segs": [ {
+      "utf8": "[나만 맛난 거 먹을 수 없지! / (알파카 한입)]\n귀여워 밥 먹어"
+    } ]
+  }, {
+    "tStartMs": 3523027,
+    "dDurationMs": 2095,
+    "segs": [ {
+      "utf8": "[(토끼들 한입)]\n- 얘들아 밥 먹자\n- 진짜 귀여워"
+    } ]
+  }, {
+    "tStartMs": 3525389,
+    "dDurationMs": 1158,
+    "segs": [ {
+      "utf8": "[(나도 또 한입)]\n이거 진짜 맛있다"
+    } ]
+  }, {
+    "tStartMs": 3526548,
+    "dDurationMs": 1286,
+    "segs": [ {
+      "utf8": "[뺏어 먹는 거 아님]"
+    } ]
+  }, {
+    "tStartMs": 3528163,
+    "dDurationMs": 1582,
+    "segs": [ {
+      "utf8": "[밥만 잘 먹게요?]"
+    } ]
+  }, {
+    "tStartMs": 3529746,
+    "dDurationMs": 2527,
+    "segs": [ {
+      "utf8": "[분량은 또 얼마나 먹었게요? / (분량)]\n분량 다 뽑고 자자"
+    } ]
+  }, {
+    "tStartMs": 3532848,
+    "dDurationMs": 1069,
+    "segs": [ {
+      "utf8": "[잘 웃고]"
+    } ]
+  }, {
+    "tStartMs": 3533918,
+    "dDurationMs": 1745,
+    "segs": [ {
+      "utf8": "[잘 놀았을 뿐인데]\n다 죽었어"
+    } ]
+  }, {
+    "tStartMs": 3535951,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "[분량이 이 정도라고?]"
+    } ]
+  }, {
+    "tStartMs": 3538766,
+    "dDurationMs": 2712,
+    "segs": [ {
+      "utf8": "[(분량) / 울면서 분량까지 씹어먹는 중]\n진짜 울었네"
+    } ]
+  }, {
+    "tStartMs": 3541479,
+    "dDurationMs": 2527,
+    "segs": [ {
+      "utf8": "[분량마저 먹부림 해버린 겨울이]\n잘 먹었습니다 다 먹었어요"
+    } ]
+  }, {
+    "tStartMs": 3544417,
+    "dDurationMs": 3349,
+    "segs": [ {
+      "utf8": "[느슨해진 먹방계에 긴장감을 쏘러 왔다]\n이제 먹을 게 없어요"
+    } ]
+  }, {
+    "tStartMs": 3547767,
+    "dDurationMs": 1437,
+    "segs": [ {
+      "utf8": "나 너무 에이스인데?"
+    } ]
+  }, {
+    "tStartMs": 3549205,
+    "dDurationMs": 3143,
+    "segs": [ {
+      "utf8": "[싱크로드 블랙맘마 / 윈터]"
+    } ]
+  }, {
+    "tStartMs": 3553067,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "프로틴..."
+    } ]
+  }, {
+    "tStartMs": 3557834,
+    "dDurationMs": 3062,
+    "segs": [ {
+      "utf8": "작게 읊조리지 마 프로틴을"
+    } ]
+  }, {
+    "tStartMs": 3560897,
+    "dDurationMs": 3328,
+    "segs": [ {
+      "utf8": "[크게 외쳐 / It's 프로틴 타임!]\n프로틴X3 타임"
+    } ]
+  }, {
+    "tStartMs": 3564226,
+    "dDurationMs": 1314,
+    "segs": [ {
+      "utf8": "[(단백질+1)]\n닭가슴살 없나?"
+    } ]
+  }, {
+    "tStartMs": 3565541,
+    "dDurationMs": 1273,
+    "segs": [ {
+      "utf8": "[(단백질+2)]\n고기"
+    } ]
+  }, {
+    "tStartMs": 3566815,
+    "dDurationMs": 1006,
+    "segs": [ {
+      "utf8": "[(단백질+3)]\n참치"
+    } ]
+  }, {
+    "tStartMs": 3568150,
+    "dDurationMs": 1787,
+    "segs": [ {
+      "utf8": "[프로틴 충전 완료]"
+    } ]
+  }, {
+    "tStartMs": 3569938,
+    "dDurationMs": 2568,
+    "segs": [ {
+      "utf8": "[남다른 체력으로]\n김애리 뭐라고?"
+    } ]
+  }, {
+    "tStartMs": 3572507,
+    "dDurationMs": 1683,
+    "segs": [ {
+      "utf8": "[리얼리티 본전 뽑아 버려]\n뭐야 이거 이건가?"
+    } ]
+  }, {
+    "tStartMs": 3574191,
+    "dDurationMs": 1726,
+    "segs": [ {
+      "utf8": "[지젤의 능력1. 체력]\n나 이거 하루종일 할 수 있어"
+    } ]
+  }, {
+    "tStartMs": 3575918,
+    "dDurationMs": 2012,
+    "segs": [ {
+      "utf8": "[보고 듣는 족족 두뇌에 저장]\n엘리베이터 주차장"
+    } ]
+  }, {
+    "tStartMs": 3577931,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": "[흔들리는 와중에도]\n닝닝 붕어빵"
+    } ]
+  }, {
+    "tStartMs": 3579964,
+    "dDurationMs": 2014,
+    "segs": [ {
+      "utf8": "[흔들리지 않는 전자두뇌]"
+    } ]
+  }, {
+    "tStartMs": 3581979,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "[지젤의 능력2. 기억력]\n쏘 이지 맨"
+    } ]
+  }, {
+    "tStartMs": 3584630,
+    "dDurationMs": 3102,
+    "segs": [ {
+      "utf8": "[예리]\n카메라의 방향을 보면 꼭 알 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 3587733,
+    "dDurationMs": 697,
+    "segs": [ {
+      "utf8": "[쪼기]"
+    } ]
+  }, {
+    "tStartMs": 3589540,
+    "dDurationMs": 822,
+    "segs": [ {
+      "utf8": "[스-윽]"
+    } ]
+  }, {
+    "tStartMs": 3590670,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "[두뇌 회전만큼 빠른 눈치]\n가지고 있으면 되는 거죠?"
+    } ]
+  }, {
+    "tStartMs": 3592438,
+    "dDurationMs": 2444,
+    "segs": [ {
+      "utf8": "나는 고프로 없으면 ae-key 없다고 생각해"
+    } ]
+  }, {
+    "tStartMs": 3594883,
+    "dDurationMs": 1951,
+    "segs": [ {
+      "utf8": "[제작진 의도 완벽 파악]\n약간 흐름을 좀 알겠지?"
+    } ]
+  }, {
+    "tStartMs": 3596835,
+    "dDurationMs": 2239,
+    "segs": [ {
+      "utf8": "[지젤의 능력3. 통찰력]\n이제 좀 파악이 됐어요"
+    } ]
+  }, {
+    "tStartMs": 3599403,
+    "dDurationMs": 2301,
+    "segs": [ {
+      "utf8": "나 좀 잘하는 것 같아 (훗)"
+    } ]
+  }, {
+    "tStartMs": 3601705,
+    "dDurationMs": 2773,
+    "segs": [ {
+      "utf8": "[싱크로드 능력좌 / 지젤]\n생각보다 잘하죠?"
+    } ]
+  }, {
+    "tStartMs": 3607072,
+    "dDurationMs": 1372,
+    "segs": [ {
+      "utf8": "- 오예\n- 안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 3608445,
+    "dDurationMs": 1029,
+    "segs": [ {
+      "utf8": "왔어요"
+    } ]
+  }, {
+    "tStartMs": 3609475,
+    "dDurationMs": 4928,
+    "segs": [ {
+      "utf8": "여러분 이제 에스파 싱크로드 스페셜 라이브를 벌써 마무리할 시간인데요"
+    } ]
+  }, {
+    "tStartMs": 3614404,
+    "dDurationMs": 3615,
+    "segs": [ {
+      "utf8": "이렇게 신나게 웃고 떠들다 보니까 벌써 1시간이 뚝딱 지났네요"
+    } ]
+  }, {
+    "tStartMs": 3618020,
+    "dDurationMs": 2873,
+    "segs": [ {
+      "utf8": "오늘 멤버들 라이브 한 소감이 어땠어요?"
+    } ]
+  }, {
+    "tStartMs": 3620894,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "정말 역대급"
+    } ]
+  }, {
+    "tStartMs": 3622671,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "- 좀 웃겼어요\n- 역대급"
+    } ]
+  }, {
+    "tStartMs": 3623938,
+    "dDurationMs": 1634,
+    "segs": [ {
+      "utf8": "- 깔깔\n- 재밌었어요 정말"
+    } ]
+  }, {
+    "tStartMs": 3625573,
+    "dDurationMs": 894,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 3628053,
+    "dDurationMs": 2131,
+    "segs": [ {
+      "utf8": "- 어?\n- 입고 버블 보내줘"
+    } ]
+  }, {
+    "tStartMs": 3630185,
+    "dDurationMs": 1098,
+    "segs": [ {
+      "utf8": "그거요?"
+    } ]
+  }, {
+    "tStartMs": 3631284,
+    "dDurationMs": 3893,
+    "segs": [ {
+      "utf8": "한번 조합 잘해서"
+    } ]
+  }, {
+    "tStartMs": 3635178,
+    "dDurationMs": 1047,
+    "segs": [ {
+      "utf8": "- 힙하게\n- 예쁘게"
+    } ]
+  }, {
+    "tStartMs": 3636226,
+    "dDurationMs": 2012,
+    "segs": [ {
+      "utf8": "달고나 만들기 라방 켜서 해줘"
+    } ]
+  }, {
+    "tStartMs": 3638239,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "나쁘지 않아요"
+    } ]
+  }, {
+    "tStartMs": 3639199,
+    "dDurationMs": 1176,
+    "segs": [ {
+      "utf8": "진짜 노력해볼게요 제가"
+    } ]
+  }, {
+    "tStartMs": 3640376,
+    "dDurationMs": 1556,
+    "segs": [ {
+      "utf8": "일단 이모님한테 허락받고"
+    } ]
+  }, {
+    "tStartMs": 3642307,
+    "dDurationMs": 1317,
+    "segs": [ {
+      "utf8": "- 맞아요\n- 불나면 어떡해요"
+    } ]
+  }, {
+    "tStartMs": 3643625,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "그러니까"
+    } ]
+  }, {
+    "tStartMs": 3645141,
+    "dDurationMs": 4483,
+    "segs": [ {
+      "utf8": "저희가 지금 에스파의 싱크로드 방송과 함께 또 많은 것들을"
+    } ]
+  }, {
+    "tStartMs": 3649625,
+    "dDurationMs": 1606,
+    "segs": [ {
+      "utf8": "- 그럼요\n- 준비하고 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 3651232,
+    "dDurationMs": 3589,
+    "segs": [ {
+      "utf8": "또 우리 마이분들이 좋아할 만한 그런 소식들도"
+    } ]
+  }, {
+    "tStartMs": 3654822,
+    "dDurationMs": 3573,
+    "segs": [ {
+      "utf8": "가지고 조만간 또 찾아올 테니까 꼭 기다려주세요"
+    } ]
+  }, {
+    "tStartMs": 3658396,
+    "dDurationMs": 4479,
+    "segs": [ {
+      "utf8": "매주 수요일 오전 11시 웨이브에서 공개되는"
+    } ]
+  }, {
+    "tStartMs": 3662876,
+    "dDurationMs": 3487,
+    "segs": [ {
+      "utf8": "에스파의 싱크로드 많은 관심과 사랑 부탁드리고요"
+    } ]
+  }, {
+    "tStartMs": 3666363,
+    "dDurationMs": 4048,
+    "segs": [ {
+      "utf8": "그리고 내일 방송될 3, 4회도 재밌게 봐주세요"
+    } ]
+  }, {
+    "tStartMs": 3670411,
+    "dDurationMs": 2738,
+    "segs": [ {
+      "utf8": "저희의 게임 능력치를 확인할 수 있을 거예요"
+    } ]
+  }, {
+    "tStartMs": 3674147,
+    "dDurationMs": 2132,
+    "segs": [ {
+      "utf8": "진짜 재밌을 거니까 꼭 보세요"
+    } ]
+  }, {
+    "tStartMs": 3676280,
+    "dDurationMs": 978,
+    "segs": [ {
+      "utf8": "맞아요"
+    } ]
+  }, {
+    "tStartMs": 3677259,
+    "dDurationMs": 4099,
+    "segs": [ {
+      "utf8": "그리고 또 지금 웨이브 앱과 SM C\u0026C 스튜디오 공식 인스타그램에서"
+    } ]
+  }, {
+    "tStartMs": 3681359,
+    "dDurationMs": 2619,
+    "segs": [ {
+      "utf8": "본방사수 이벤트도 진행 중이라고 하니까"
+    } ]
+  }, {
+    "tStartMs": 3683979,
+    "dDurationMs": 2259,
+    "segs": [ {
+      "utf8": "여러분의 많은 참여 부탁드립니다"
+    } ]
+  }, {
+    "tStartMs": 3686239,
+    "dDurationMs": 719,
+    "segs": [ {
+      "utf8": "예스"
+    } ]
+  }, {
+    "tStartMs": 3686959,
+    "dDurationMs": 4314,
+    "segs": [ {
+      "utf8": "그리고 또 본방송에서 볼 수 없었던 비하인드 영상들은"
+    } ]
+  }, {
+    "tStartMs": 3691274,
+    "dDurationMs": 2506,
+    "segs": [ {
+      "utf8": "비욘드 라이브를 통해 공개될 예정이니까요"
+    } ]
+  }, {
+    "tStartMs": 3693781,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "그것도 많이많이 기대를 해주시면 좋겠습니다"
+    } ]
+  }, {
+    "tStartMs": 3697725,
+    "dDurationMs": 806,
+    "segs": [ {
+      "utf8": "왜 그러시죠?"
+    } ]
+  }, {
+    "tStartMs": 3698532,
+    "dDurationMs": 3323,
+    "segs": [ {
+      "utf8": "- 아직 여파가 가시질 않았나요?\n- 네 아직 조금 남아있어요"
+    } ]
+  }, {
+    "tStartMs": 3701856,
+    "dDurationMs": 2545,
+    "segs": [ {
+      "utf8": "- 게임 한판 더\n- 아직 '링딩동'이 지금 맴돌아요 지금"
+    } ]
+  }, {
+    "tStartMs": 3704402,
+    "dDurationMs": 1891,
+    "segs": [ {
+      "utf8": "- 나 무슨 노래 들었는지도 몰라\n- '쏘리쏘리' 아니야?"
+    } ]
+  }, {
+    "tStartMs": 3706294,
+    "dDurationMs": 2588,
+    "segs": [ {
+      "utf8": "- 여기 '쏘리쏘리' 여기 '링딩동'\n- 진짜 나 그냥 너무"
+    } ]
+  }, {
+    "tStartMs": 3708883,
+    "dDurationMs": 1129,
+    "segs": [ {
+      "utf8": "아무튼 네"
+    } ]
+  }, {
+    "tStartMs": 3710013,
+    "dDurationMs": 1479,
+    "segs": [ {
+      "utf8": "그래서 이제 너무 많이..."
+    } ]
+  }, {
+    "tStartMs": 3712322,
+    "dDurationMs": 1673,
+    "segs": [ {
+      "utf8": "아쉽지만..."
+    } ]
+  }, {
+    "tStartMs": 3713996,
+    "dDurationMs": 3796,
+    "segs": [ {
+      "utf8": "인사드리면서 마무리하도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 3718211,
+    "dDurationMs": 863,
+    "segs": [ {
+      "utf8": "매주"
+    } ]
+  }, {
+    "tStartMs": 3720167,
+    "dDurationMs": 1003,
+    "segs": [ {
+      "utf8": "울지 마"
+    } ]
+  }, {
+    "tStartMs": 3723964,
+    "dDurationMs": 2054,
+    "segs": [ {
+      "utf8": "야 정신 차려X2"
+    } ]
+  }, {
+    "tStartMs": 3726019,
+    "dDurationMs": 2273,
+    "segs": [ {
+      "utf8": "매주 수요일 11시"
+    } ]
+  }, {
+    "tStartMs": 3728293,
+    "dDurationMs": 3344,
+    "segs": [ {
+      "utf8": "저희의 첫 리얼리티 에스파의 싱크로드 보러 웨이브로"
+    } ]
+  }, {
+    "tStartMs": 3731638,
+    "dDurationMs": 5724,
+    "segs": [ {
+      "utf8": "- 따라와 지켜봐 놀랄걸 We coming\n- 따라와 지켜봐 놀랄걸 We coming"
+    } ]
+  }, {
+    "tStartMs": 3737363,
+    "dDurationMs": 2156,
+    "segs": [ {
+      "utf8": "지금까지 에스파였습니다 여러분"
+    } ]
+  }, {
+    "tStartMs": 3739520,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "- 새해 복 많이 받으세요\n- 새해 복 많이 받으세요"
+    } ]
+  }, {
+    "tStartMs": 3742992,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "- 안녕\n- 새해 복 많이 받으세요"
+    } ]
+  }, {
+    "tStartMs": 3746012,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "[Synk Road LIVE 방송이 종료되었습니다]"
+    } ]
+  } ]
+}
