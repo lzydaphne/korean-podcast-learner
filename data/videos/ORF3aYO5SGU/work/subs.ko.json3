@@ -1,0 +1,589 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 700,
+    "dDurationMs": 1675,
+    "segs": [ {
+      "utf8": "[이 프로그램에는 간접광고 및 가상광고가 포함되어 있습니다]"
+    } ]
+  }, {
+    "tStartMs": 5295,
+    "dDurationMs": 1683,
+    "segs": [ {
+      "utf8": "[해발 1,256m에서 맛보는 간식 3대장은 어떨지?]\n잘 먹겠습니다"
+    } ]
+  }, {
+    "tStartMs": 6979,
+    "dDurationMs": 1563,
+    "segs": [ {
+      "utf8": "잘 먹겠습니다"
+    } ]
+  }, {
+    "tStartMs": 9111,
+    "dDurationMs": 1172,
+    "segs": [ {
+      "utf8": "[서윗]\n이거 앞접시"
+    } ]
+  }, {
+    "tStartMs": 11063,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 14008,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "[먼저 속을 따뜻하게 데워줄 어묵탕부터]\n일단은 어묵탕"
+    } ]
+  }, {
+    "tStartMs": 16042,
+    "dDurationMs": 883,
+    "segs": [ {
+      "utf8": "나도 어묵탕"
+    } ]
+  }, {
+    "tStartMs": 17701,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "[뜨끈한 국물부터 호로록]"
+    } ]
+  }, {
+    "tStartMs": 18824,
+    "dDurationMs": 1545,
+    "segs": [ {
+      "utf8": "손에 올리면 따뜻해"
+    } ]
+  }, {
+    "tStartMs": 20370,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "따뜻해"
+    } ]
+  }, {
+    "tStartMs": 22614,
+    "dDurationMs": 1272,
+    "segs": [ {
+      "utf8": "아 너무 맛있어"
+    } ]
+  }, {
+    "tStartMs": 24013,
+    "dDurationMs": 2896,
+    "segs": [ {
+      "utf8": "[간식 대장도 호로록]"
+    } ]
+  }, {
+    "tStartMs": 27576,
+    "dDurationMs": 2538,
+    "segs": [ {
+      "utf8": "[먹선생은 국물 홀릭]"
+    } ]
+  }, {
+    "tStartMs": 30813,
+    "dDurationMs": 4198,
+    "segs": [ {
+      "utf8": "[닝닝이는 어묵부터 한 입]"
+    } ]
+  }, {
+    "tStartMs": 35401,
+    "dDurationMs": 1725,
+    "segs": [ {
+      "utf8": "[그렇다면 나도 한입]"
+    } ]
+  }, {
+    "tStartMs": 37127,
+    "dDurationMs": 1496,
+    "segs": [ {
+      "utf8": "아!"
+    } ]
+  }, {
+    "tStartMs": 39485,
+    "dDurationMs": 1431,
+    "segs": [ {
+      "utf8": "[세상 얼큰한 리액션...]"
+    } ]
+  }, {
+    "tStartMs": 40917,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "오이시데스"
+    } ]
+  }, {
+    "tStartMs": 42722,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "진짜 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 44837,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "근데 마이크가 너무 가까이 있는데?"
+    } ]
+  }, {
+    "tStartMs": 46108,
+    "dDurationMs": 1022,
+    "segs": [ {
+      "utf8": "들리세요?"
+    } ]
+  }, {
+    "tStartMs": 49051,
+    "dDurationMs": 2408,
+    "segs": [ {
+      "utf8": "[후루루루루룹]"
+    } ]
+  }, {
+    "tStartMs": 51674,
+    "dDurationMs": 2465,
+    "segs": [ {
+      "utf8": "[갑분 ASMR]\n저희가 어묵탕을 먹어보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 55272,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "[닝닝이도 ASMR 합류]\nASMR"
+    } ]
+  }, {
+    "tStartMs": 60371,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "맛있네요"
+    } ]
+  }, {
+    "tStartMs": 63662,
+    "dDurationMs": 1454,
+    "segs": [ {
+      "utf8": "[에스파의 ASMR TIME]"
+    } ]
+  }, {
+    "tStartMs": 65117,
+    "dDurationMs": 2456,
+    "segs": [ {
+      "utf8": "저희가 어묵탕을 먹어보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 70199,
+    "dDurationMs": 804,
+    "segs": [ {
+      "utf8": "[ASMR}\n닭강정..."
+    } ]
+  }, {
+    "tStartMs": 71004,
+    "dDurationMs": 1336,
+    "segs": [ {
+      "utf8": "근데 나 닭강정 궁금해"
+    } ]
+  }, {
+    "tStartMs": 72495,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "[ASMR}\n닭강정..."
+    } ]
+  }, {
+    "tStartMs": 73197,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "[쩌렁쩌렁 / 지젤의 얼큰한 ASMR]\n나 닭강정 궁금해! 석초 닭강정!"
+    } ]
+  }, {
+    "tStartMs": 75813,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "[맛있는 닭강정 소식에]\n속초!"
+    } ]
+  }, {
+    "tStartMs": 76579,
+    "dDurationMs": 932,
+    "segs": [ {
+      "utf8": "[ASMR 급 마무리]\n속초?"
+    } ]
+  }, {
+    "tStartMs": 78335,
+    "dDurationMs": 2204,
+    "segs": [ {
+      "utf8": "[근데 속초 닭강정 유명한 거잖아]\n속초 닭강정 유명한 거"
+    } ]
+  }, {
+    "tStartMs": 80540,
+    "dDurationMs": 691,
+    "segs": [ {
+      "utf8": "유명해"
+    } ]
+  }, {
+    "tStartMs": 81619,
+    "dDurationMs": 2762,
+    "segs": [ {
+      "utf8": "[먹선생 먹레이더에 들어온 닭강정]\n- 줄 서서 먹어\n- 진짜?"
+    } ]
+  }, {
+    "tStartMs": 84973,
+    "dDurationMs": 1882,
+    "segs": [ {
+      "utf8": "[제가 한번 먹어보겠습니다]\n닭강정을 먹어보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 90098,
+    "dDurationMs": 3077,
+    "segs": [ {
+      "utf8": "[특제 소스로 범벅된 닭강정 하나]"
+    } ]
+  }, {
+    "tStartMs": 93726,
+    "dDurationMs": 1822,
+    "segs": [ {
+      "utf8": "[진실의 미간]"
+    } ]
+  }, {
+    "tStartMs": 96426,
+    "dDurationMs": 1418,
+    "segs": [ {
+      "utf8": "[강원도 명물 맞네]\n맛있어"
+    } ]
+  }, {
+    "tStartMs": 98688,
+    "dDurationMs": 2006,
+    "segs": [ {
+      "utf8": "[설렘]\n이걸 줄 서서 먹는다면서요?"
+    } ]
+  }, {
+    "tStartMs": 101158,
+    "dDurationMs": 806,
+    "segs": [ {
+      "utf8": "[닝닝이]\n귀여워"
+    } ]
+  }, {
+    "tStartMs": 102007,
+    "dDurationMs": 1277,
+    "segs": [ {
+      "utf8": "얼마나 맛있는지!"
+    } ]
+  }, {
+    "tStartMs": 105000,
+    "dDurationMs": 3124,
+    "segs": [ {
+      "utf8": "[신중하게 음미 중]"
+    } ]
+  }, {
+    "tStartMs": 109149,
+    "dDurationMs": 2749,
+    "segs": [ {
+      "utf8": "[맛있는 거 제가 인정할게요]"
+    } ]
+  }, {
+    "tStartMs": 112207,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "나 닭강정 하나 주면 안 돼?"
+    } ]
+  }, {
+    "tStartMs": 114206,
+    "dDurationMs": 1304,
+    "segs": [ {
+      "utf8": "앞으로 가지고 오려고 했어"
+    } ]
+  }, {
+    "tStartMs": 115511,
+    "dDurationMs": 747,
+    "segs": [ {
+      "utf8": "좋아 좋아"
+    } ]
+  }, {
+    "tStartMs": 116259,
+    "dDurationMs": 713,
+    "segs": [ {
+      "utf8": "멀더라고"
+    } ]
+  }, {
+    "tStartMs": 117820,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "[또다시 시작된 지민정의 ASMR]"
+    } ]
+  }, {
+    "tStartMs": 122343,
+    "dDurationMs": 1854,
+    "segs": [ {
+      "utf8": "[근데 데시벨 올라가는 맛이야]"
+    } ]
+  }, {
+    "tStartMs": 124407,
+    "dDurationMs": 1287,
+    "segs": [ {
+      "utf8": "치킨이잖아"
+    } ]
+  }, {
+    "tStartMs": 125892,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "[심지어 양념치킨!]\n양념치킨이잖아!"
+    } ]
+  }, {
+    "tStartMs": 127823,
+    "dDurationMs": 1938,
+    "segs": [ {
+      "utf8": "[치느님에 쿨하게 ASMR 포기]\n너무 맛있어"
+    } ]
+  }, {
+    "tStartMs": 130786,
+    "dDurationMs": 558,
+    "segs": [ {
+      "utf8": "왜?"
+    } ]
+  }, {
+    "tStartMs": 131593,
+    "dDurationMs": 2154,
+    "segs": [ {
+      "utf8": "나 오렌지 음료 하나 줄 수 있어요?"
+    } ]
+  }, {
+    "tStartMs": 134138,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "오렌지 맛 좋아해?"
+    } ]
+  }, {
+    "tStartMs": 135464,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "아니 지금 당겨!"
+    } ]
+  }, {
+    "tStartMs": 137505,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "[당기는 오렌지 음료로 목 한번 축이고]"
+    } ]
+  }, {
+    "tStartMs": 138727,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "탐스가 제일 맛있어"
+    } ]
+  }, {
+    "tStartMs": 139970,
+    "dDurationMs": 692,
+    "segs": [ {
+      "utf8": "그건 맞아"
+    } ]
+  }, {
+    "tStartMs": 140781,
+    "dDurationMs": 745,
+    "segs": [ {
+      "utf8": "난 초록색"
+    } ]
+  }, {
+    "tStartMs": 141703,
+    "dDurationMs": 1048,
+    "segs": [ {
+      "utf8": "요즘 제로 음료가 유행이야"
+    } ]
+  }, {
+    "tStartMs": 143607,
+    "dDurationMs": 2297,
+    "segs": [ {
+      "utf8": "이거 요즘 제일 잘 나가는 제로"
+    } ]
+  }, {
+    "tStartMs": 146014,
+    "dDurationMs": 1757,
+    "segs": [ {
+      "utf8": "[다들 많이 마시더라]\n그래서 다들 탐스 진짜 많이 마시더라"
+    } ]
+  }, {
+    "tStartMs": 147772,
+    "dDurationMs": 1676,
+    "segs": [ {
+      "utf8": "우리 방송하면서도 많이 마셨잖아"
+    } ]
+  }, {
+    "tStartMs": 149805,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "[맛있는 거 인정]"
+    } ]
+  }, {
+    "tStartMs": 151556,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "우리 광고 찍을 때도 엄청 많이 마셨잖아"
+    } ]
+  }, {
+    "tStartMs": 156101,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "[사과 키위 맛]\n그건 맞아 난 초록색"
+    } ]
+  }, {
+    "tStartMs": 158980,
+    "dDurationMs": 1074,
+    "segs": [ {
+      "utf8": "한번 마셔볼까?"
+    } ]
+  }, {
+    "tStartMs": 160965,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "먹어볼까"
+    } ]
+  }, {
+    "tStartMs": 164463,
+    "dDurationMs": 2457,
+    "segs": [ {
+      "utf8": "[꿀꺽 / 꿀꺽]"
+    } ]
+  }, {
+    "tStartMs": 168839,
+    "dDurationMs": 1807,
+    "segs": [ {
+      "utf8": "여기서 이거 마시고 트림하면?"
+    } ]
+  }, {
+    "tStartMs": 172223,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "[닝닝 꾸러기]"
+    } ]
+  }, {
+    "tStartMs": 173803,
+    "dDurationMs": 1506,
+    "segs": [ {
+      "utf8": "[호재야]\n맛있었다는 증거"
+    } ]
+  }, {
+    "tStartMs": 176828,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "[한편, 쉬지 않고 움직이는 입도 맛있다는 증거]"
+    } ]
+  }, {
+    "tStartMs": 179529,
+    "dDurationMs": 1024,
+    "segs": [ {
+      "utf8": "[힐끗]"
+    } ]
+  }, {
+    "tStartMs": 181399,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "떡볶이 먹을래?"
+    } ]
+  }, {
+    "tStartMs": 182473,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": "응!"
+    } ]
+  }, {
+    "tStartMs": 183791,
+    "dDurationMs": 878,
+    "segs": [ {
+      "utf8": "[떡 or 어묵?]\n떡 아니면 어묵?"
+    } ]
+  }, {
+    "tStartMs": 184670,
+    "dDurationMs": 1457,
+    "segs": [ {
+      "utf8": "떡 어묵 둘 다!"
+    } ]
+  }, {
+    "tStartMs": 186329,
+    "dDurationMs": 1455,
+    "segs": [ {
+      "utf8": "떡과 어묵 둘 다 주세요"
+    } ]
+  }, {
+    "tStartMs": 189680,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "[(야무지게) (둘 다 받고)]"
+    } ]
+  }, {
+    "tStartMs": 192381,
+    "dDurationMs": 3489,
+    "segs": [ {
+      "utf8": "[이번엔 떡볶이 공략!]"
+    } ]
+  }, {
+    "tStartMs": 196627,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "[먹선생도 양념이 스며든 떡 한 입]"
+    } ]
+  }, {
+    "tStartMs": 203167,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "이거 약간..."
+    } ]
+  }, {
+    "tStartMs": 205542,
+    "dDurationMs": 3907,
+    "segs": [ {
+      "utf8": "[옛날 분식집 떡볶이 맛이다]\n옛날 분식집 같은 데 가면 다 퍼져가지고 약간 이런 맛인데"
+    } ]
+  }, {
+    "tStartMs": 210163,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "그럼 이 떡은 무슨 떡이야?"
+    } ]
+  }, {
+    "tStartMs": 212161,
+    "dDurationMs": 866,
+    "segs": [ {
+      "utf8": "쌀? 쌀인가?"
+    } ]
+  }, {
+    "tStartMs": 214604,
+    "dDurationMs": 3414,
+    "segs": [ {
+      "utf8": "[떡 식감까지 연구하는 먹스파]\n왜 이렇게 약간 처음 먹어본 식감..."
+    } ]
+  }, {
+    "tStartMs": 218622,
+    "dDurationMs": 1078,
+    "segs": [ {
+      "utf8": "근데 너무 맛있어"
+    } ]
+  }, {
+    "tStartMs": 222820,
+    "dDurationMs": 1025,
+    "segs": [ {
+      "utf8": "[먹선생 PICK]\n닭강정 너무 맛있는데?"
+    } ]
+  }, {
+    "tStartMs": 223846,
+    "dDurationMs": 677,
+    "segs": [ {
+      "utf8": "그러니까!"
+    } ]
+  }, {
+    "tStartMs": 226025,
+    "dDurationMs": 1388,
+    "segs": [ {
+      "utf8": "숙소 가서 치킨 한 마리..."
+    } ]
+  }, {
+    "tStartMs": 228839,
+    "dDurationMs": 2359,
+    "segs": [ {
+      "utf8": "[멤버들이 먹다 말고 놀란 이유는?]\n[Wavve에서 공개됩니다!]"
+    } ]
+  }, {
+    "tStartMs": 231199,
+    "dDurationMs": 9718,
+    "segs": [ {
+      "utf8": "[매주 (수) 오전 11시 Wavve]"
+    } ]
+  } ]
+}
