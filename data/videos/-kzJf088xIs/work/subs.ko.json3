@@ -1,0 +1,2215 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5234,
+    "dDurationMs": 814,
+    "segs": [ {
+      "utf8": "아 죽었다"
+    } ]
+  }, {
+    "tStartMs": 6313,
+    "dDurationMs": 1737,
+    "segs": [ {
+      "utf8": "(KARINA)"
+    } ]
+  }, {
+    "tStartMs": 8522,
+    "dDurationMs": 928,
+    "segs": [ {
+      "utf8": "지젤 몇 시야?"
+    } ]
+  }, {
+    "tStartMs": 10928,
+    "dDurationMs": 1585,
+    "segs": [ {
+      "utf8": "(GISELLE)"
+    } ]
+  }, {
+    "tStartMs": 13588,
+    "dDurationMs": 927,
+    "segs": [ {
+      "utf8": "10분 남았다"
+    } ]
+  }, {
+    "tStartMs": 15344,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "윈터야 나와"
+    } ]
+  }, {
+    "tStartMs": 18163,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "어 알았어"
+    } ]
+  }, {
+    "tStartMs": 21313,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "(WINTER)"
+    } ]
+  }, {
+    "tStartMs": 28847,
+    "dDurationMs": 1084,
+    "segs": [ {
+      "utf8": "Better Things"
+    } ]
+  }, {
+    "tStartMs": 30822,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "(NINGNING)"
+    } ]
+  }, {
+    "tStartMs": 45325,
+    "dDurationMs": 1138,
+    "segs": [ {
+      "utf8": "아 살려줘"
+    } ]
+  }, {
+    "tStartMs": 46947,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": "아 살려주세요"
+    } ]
+  }, {
+    "tStartMs": 48913,
+    "dDurationMs": 2521,
+    "segs": [ {
+      "utf8": "여기 너무 어두워요 너무 이상해요"
+    } ]
+  }, {
+    "tStartMs": 52094,
+    "dDurationMs": 1815,
+    "segs": [ {
+      "utf8": "무슨, 무슨..."
+    } ]
+  }, {
+    "tStartMs": 54041,
+    "dDurationMs": 918,
+    "segs": [ {
+      "utf8": "무슨 꿈을 꿔?"
+    } ]
+  }, {
+    "tStartMs": 58613,
+    "dDurationMs": 1131,
+    "segs": [ {
+      "utf8": "야 눈 떠 눈 떠"
+    } ]
+  }, {
+    "tStartMs": 61341,
+    "dDurationMs": 406,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 63128,
+    "dDurationMs": 519,
+    "segs": [ {
+      "utf8": "눈 떠"
+    } ]
+  }, {
+    "tStartMs": 66284,
+    "dDurationMs": 1754,
+    "segs": [ {
+      "utf8": "아니 나 방금 꿈꿨는데"
+    } ]
+  }, {
+    "tStartMs": 69075,
+    "dDurationMs": 1621,
+    "segs": [ {
+      "utf8": "진짜 이상한 악몽이었어"
+    } ]
+  }, {
+    "tStartMs": 71056,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "뭔데?"
+    } ]
+  }, {
+    "tStartMs": 71655,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "아니 우리가 배를 타고 있었는데"
+    } ]
+  }, {
+    "tStartMs": 73156,
+    "dDurationMs": 2878,
+    "segs": [ {
+      "utf8": "갑자기 뭔가 큰 물고기가 오는 거야"
+    } ]
+  }, {
+    "tStartMs": 76034,
+    "dDurationMs": 2788,
+    "segs": [ {
+      "utf8": "그래서 막 배를 향해 오는데"
+    } ]
+  }, {
+    "tStartMs": 78829,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "갑자기 우리가 뱃속에 있는 거야"
+    } ]
+  }, {
+    "tStartMs": 80738,
+    "dDurationMs": 758,
+    "segs": [ {
+      "utf8": "물고기 뱃속에?"
+    } ]
+  }, {
+    "tStartMs": 81498,
+    "dDurationMs": 677,
+    "segs": [ {
+      "utf8": "어"
+    } ]
+  }, {
+    "tStartMs": 82991,
+    "dDurationMs": 1552,
+    "segs": [ {
+      "utf8": "근데 우리가 거기 안에 갇혀있어"
+    } ]
+  }, {
+    "tStartMs": 84766,
+    "dDurationMs": 1362,
+    "segs": [ {
+      "utf8": "으 느낌 이상할 거 같아"
+    } ]
+  }, {
+    "tStartMs": 88281,
+    "dDurationMs": 1044,
+    "segs": [ {
+      "utf8": "근데 닝닝이는 어디야?"
+    } ]
+  }, {
+    "tStartMs": 89666,
+    "dDurationMs": 1091,
+    "segs": [ {
+      "utf8": "닝닝이 알바 갔어"
+    } ]
+  }, {
+    "tStartMs": 92772,
+    "dDurationMs": 1562,
+    "segs": [ {
+      "utf8": "커피 나왔습니다"
+    } ]
+  }, {
+    "tStartMs": 95894,
+    "dDurationMs": 1729,
+    "segs": [ {
+      "utf8": "우리도 알바라도 해야지"
+    } ]
+  }, {
+    "tStartMs": 98000,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 98688,
+    "dDurationMs": 3287,
+    "segs": [ {
+      "utf8": "아니 우리 알바 면접 날짜 이제 얼마 안 남았잖아"
+    } ]
+  }, {
+    "tStartMs": 101977,
+    "dDurationMs": 3201,
+    "segs": [ {
+      "utf8": "그러니까. 나 진짜 어제부터 밥이 안 넘어가"
+    } ]
+  }, {
+    "tStartMs": 105328,
+    "dDurationMs": 1821,
+    "segs": [ {
+      "utf8": "근데 되게 긴장이 안 돼보인다"
+    } ]
+  }, {
+    "tStartMs": 107228,
+    "dDurationMs": 2673,
+    "segs": [ {
+      "utf8": "아니 뭐 떨어지면 다른 알바 찾으면 되니까"
+    } ]
+  }, {
+    "tStartMs": 110444,
+    "dDurationMs": 2034,
+    "segs": [ {
+      "utf8": "그러면 우리끼리 연습이라도 해볼까?"
+    } ]
+  }, {
+    "tStartMs": 112487,
+    "dDurationMs": 2628,
+    "segs": [ {
+      "utf8": "그럼 약간 돈 세는 거 해볼래?"
+    } ]
+  }, {
+    "tStartMs": 115306,
+    "dDurationMs": 2222,
+    "segs": [ {
+      "utf8": "알바의 꽃은 카운터지, 카운터"
+    } ]
+  }, {
+    "tStartMs": 117534,
+    "dDurationMs": 569,
+    "segs": [ {
+      "utf8": "그렇지"
+    } ]
+  }, {
+    "tStartMs": 118118,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "여기 우리 또 돈 모아둔 거 있잖아"
+    } ]
+  }, {
+    "tStartMs": 119786,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "아, 오케이"
+    } ]
+  }, {
+    "tStartMs": 120662,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "뭔지 알지?"
+    } ]
+  }, {
+    "tStartMs": 121371,
+    "dDurationMs": 2709,
+    "segs": [ {
+      "utf8": "돈만 세면 재미없으니까 약간 뭐 추가해가지고"
+    } ]
+  }, {
+    "tStartMs": 124082,
+    "dDurationMs": 1821,
+    "segs": [ {
+      "utf8": "우리 에스파 좋아하잖아"
+    } ]
+  }, {
+    "tStartMs": 125918,
+    "dDurationMs": 1376,
+    "segs": [ {
+      "utf8": "에스파 노래 불러볼까?"
+    } ]
+  }, {
+    "tStartMs": 127294,
+    "dDurationMs": 1115,
+    "segs": [ {
+      "utf8": "부르면서 하자"
+    } ]
+  }, {
+    "tStartMs": 128420,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "내가 감히 불러도 될까?"
+    } ]
+  }, {
+    "tStartMs": 129589,
+    "dDurationMs": 1705,
+    "segs": [ {
+      "utf8": "그분들이 기분 안 좋아하시면 어떡해?"
+    } ]
+  }, {
+    "tStartMs": 131298,
+    "dDurationMs": 1752,
+    "segs": [ {
+      "utf8": "그러니까. 아, 안 보셨으면 좋겠다"
+    } ]
+  }, {
+    "tStartMs": 133131,
+    "dDurationMs": 572,
+    "segs": [ {
+      "utf8": "뭐를?"
+    } ]
+  }, {
+    "tStartMs": 133991,
+    "dDurationMs": 642,
+    "segs": [ {
+      "utf8": "이거를"
+    } ]
+  }, {
+    "tStartMs": 134635,
+    "dDurationMs": 709,
+    "segs": [ {
+      "utf8": "우리의 일상을?"
+    } ]
+  }, {
+    "tStartMs": 135738,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "어떻게 봐, 정신 차려"
+    } ]
+  }, {
+    "tStartMs": 136929,
+    "dDurationMs": 957,
+    "segs": [ {
+      "utf8": "- 어, 그러네\n- 꿈이야? 꿈 꿔?"
+    } ]
+  }, {
+    "tStartMs": 137888,
+    "dDurationMs": 2215,
+    "segs": [ {
+      "utf8": "- 어 약간 트루먼쇼인 줄 알고\n- 지금 뭐 여기 뭐 물고기야?"
+    } ]
+  }, {
+    "tStartMs": 140497,
+    "dDurationMs": 1884,
+    "segs": [ {
+      "utf8": "그러면 에스파 노래 부르면서"
+    } ]
+  }, {
+    "tStartMs": 142392,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "스톱하면 얼만지 말하기"
+    } ]
+  }, {
+    "tStartMs": 144527,
+    "dDurationMs": 1398,
+    "segs": [ {
+      "utf8": "나 멀티 진짜 못 하는데"
+    } ]
+  }, {
+    "tStartMs": 145938,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "할게"
+    } ]
+  }, {
+    "tStartMs": 147094,
+    "dDurationMs": 2525,
+    "segs": [ {
+      "utf8": "3, 2, 1 GO"
+    } ]
+  }, {
+    "tStartMs": 153559,
+    "dDurationMs": 1054,
+    "segs": [ {
+      "utf8": "너무 느린 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 165222,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "스톱"
+    } ]
+  }, {
+    "tStartMs": 166319,
+    "dDurationMs": 550,
+    "segs": [ {
+      "utf8": "몇 장이야?"
+    } ]
+  }, {
+    "tStartMs": 166875,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "와 진짜 어려워"
+    } ]
+  }, {
+    "tStartMs": 168037,
+    "dDurationMs": 1172,
+    "segs": [ {
+      "utf8": "몰라 21장?"
+    } ]
+  }, {
+    "tStartMs": 169211,
+    "dDurationMs": 614,
+    "segs": [ {
+      "utf8": "세봐 세봐"
+    } ]
+  }, {
+    "tStartMs": 170263,
+    "dDurationMs": 2521,
+    "segs": [ {
+      "utf8": "하나 둘 셋 넷"
+    } ]
+  }, {
+    "tStartMs": 172798,
+    "dDurationMs": 2627,
+    "segs": [ {
+      "utf8": "다섯 여섯 일곱"
+    } ]
+  }, {
+    "tStartMs": 175697,
+    "dDurationMs": 919,
+    "segs": [ {
+      "utf8": "아홉 열"
+    } ]
+  }, {
+    "tStartMs": 176635,
+    "dDurationMs": 812,
+    "segs": [ {
+      "utf8": "맞을 거 같아"
+    } ]
+  }, {
+    "tStartMs": 177449,
+    "dDurationMs": 1557,
+    "segs": [ {
+      "utf8": "열넷 열다섯"
+    } ]
+  }, {
+    "tStartMs": 179391,
+    "dDurationMs": 1081,
+    "segs": [ {
+      "utf8": "열아홉 스물"
+    } ]
+  }, {
+    "tStartMs": 180472,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": "스물하나 스물둘"
+    } ]
+  }, {
+    "tStartMs": 182713,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "야, 너 아주 우승 후보에 가까워"
+    } ]
+  }, {
+    "tStartMs": 184283,
+    "dDurationMs": 944,
+    "segs": [ {
+      "utf8": "비슷해 비슷해"
+    } ]
+  }, {
+    "tStartMs": 185338,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "너"
+    } ]
+  }, {
+    "tStartMs": 186575,
+    "dDurationMs": 695,
+    "segs": [ {
+      "utf8": "나다"
+    } ]
+  }, {
+    "tStartMs": 187271,
+    "dDurationMs": 1507,
+    "segs": [ {
+      "utf8": "오케이 무슨 노래 부를 거야?"
+    } ]
+  }, {
+    "tStartMs": 189188,
+    "dDurationMs": 1159,
+    "segs": [ {
+      "utf8": "Hold On Tight 부를게"
+    } ]
+  }, {
+    "tStartMs": 190347,
+    "dDurationMs": 537,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 190899,
+    "dDurationMs": 673,
+    "segs": [ {
+      "utf8": "내 최애 곡"
+    } ]
+  }, {
+    "tStartMs": 191931,
+    "dDurationMs": 453,
+    "segs": [ {
+      "utf8": "그래"
+    } ]
+  }, {
+    "tStartMs": 192442,
+    "dDurationMs": 1449,
+    "segs": [ {
+      "utf8": "아 떨려... 할게"
+    } ]
+  }, {
+    "tStartMs": 194500,
+    "dDurationMs": 822,
+    "segs": [ {
+      "utf8": "시작"
+    } ]
+  }, {
+    "tStartMs": 208481,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "스톱"
+    } ]
+  }, {
+    "tStartMs": 209042,
+    "dDurationMs": 1023,
+    "segs": [ {
+      "utf8": "그만해야겠다"
+    } ]
+  }, {
+    "tStartMs": 210752,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "몇 장이에요?"
+    } ]
+  }, {
+    "tStartMs": 211852,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "스물... 두 장"
+    } ]
+  }, {
+    "tStartMs": 213927,
+    "dDurationMs": 486,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 214430,
+    "dDurationMs": 1877,
+    "segs": [ {
+      "utf8": "하나 둘 셋 넷"
+    } ]
+  }, {
+    "tStartMs": 216549,
+    "dDurationMs": 2847,
+    "segs": [ {
+      "utf8": "다섯 여섯 일곱 여덟 아홉 열"
+    } ]
+  }, {
+    "tStartMs": 219871,
+    "dDurationMs": 1774,
+    "segs": [ {
+      "utf8": "일곱 여덟 아홉 열"
+    } ]
+  }, {
+    "tStartMs": 221645,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "하나.."
+    } ]
+  }, {
+    "tStartMs": 223433,
+    "dDurationMs": 1297,
+    "segs": [ {
+      "utf8": "반대 스물한장"
+    } ]
+  }, {
+    "tStartMs": 224732,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "우리 둘이 바뀌었으면 딱인데"
+    } ]
+  }, {
+    "tStartMs": 226525,
+    "dDurationMs": 1052,
+    "segs": [ {
+      "utf8": "- 그러니까 신기하다\n- 그럼 애리가 꼴등인데"
+    } ]
+  }, {
+    "tStartMs": 227578,
+    "dDurationMs": 1231,
+    "segs": [ {
+      "utf8": "애리언니 중간으로 와"
+    } ]
+  }, {
+    "tStartMs": 228819,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "이리 와"
+    } ]
+  }, {
+    "tStartMs": 230275,
+    "dDurationMs": 608,
+    "segs": [ {
+      "utf8": "뭐 부를래?"
+    } ]
+  }, {
+    "tStartMs": 230905,
+    "dDurationMs": 753,
+    "segs": [ {
+      "utf8": "Black Mamba"
+    } ]
+  }, {
+    "tStartMs": 231660,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "Black Mamba 오케이"
+    } ]
+  }, {
+    "tStartMs": 232771,
+    "dDurationMs": 2513,
+    "segs": [ {
+      "utf8": "준비 시작"
+    } ]
+  }, {
+    "tStartMs": 243974,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "스탑"
+    } ]
+  }, {
+    "tStartMs": 247177,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "열장?"
+    } ]
+  }, {
+    "tStartMs": 247927,
+    "dDurationMs": 635,
+    "segs": [ {
+      "utf8": "열장?"
+    } ]
+  }, {
+    "tStartMs": 248768,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "셋 넷 다섯 여섯.."
+    } ]
+  }, {
+    "tStartMs": 251099,
+    "dDurationMs": 574,
+    "segs": [ {
+      "utf8": "일곱"
+    } ]
+  }, {
+    "tStartMs": 251675,
+    "dDurationMs": 2251,
+    "segs": [ {
+      "utf8": "일곱 여덟 아홉 열 열하나"
+    } ]
+  }, {
+    "tStartMs": 253928,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "열하나"
+    } ]
+  }, {
+    "tStartMs": 254921,
+    "dDurationMs": 831,
+    "segs": [ {
+      "utf8": "우리 동점인데?"
+    } ]
+  }, {
+    "tStartMs": 255763,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "와 이게 가능해?"
+    } ]
+  }, {
+    "tStartMs": 257014,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "솔직히 다른 것도 해보고 싶잖아"
+    } ]
+  }, {
+    "tStartMs": 258557,
+    "dDurationMs": 417,
+    "segs": [ {
+      "utf8": "알바를 어떻게.."
+    } ]
+  }, {
+    "tStartMs": 258975,
+    "dDurationMs": 399,
+    "segs": [ {
+      "utf8": "그렇지"
+    } ]
+  }, {
+    "tStartMs": 259391,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "약간 주문 받을 때"
+    } ]
+  }, {
+    "tStartMs": 260642,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "기억력 이런 거 좋아야 되니까"
+    } ]
+  }, {
+    "tStartMs": 261422,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "기억력이 좋아야 되니까"
+    } ]
+  }, {
+    "tStartMs": 262353,
+    "dDurationMs": 1237,
+    "segs": [ {
+      "utf8": "기억력 테스트를 한번 해볼까?"
+    } ]
+  }, {
+    "tStartMs": 263590,
+    "dDurationMs": 528,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 264120,
+    "dDurationMs": 1484,
+    "segs": [ {
+      "utf8": "멤버 따라하는 거 어때?"
+    } ]
+  }, {
+    "tStartMs": 265606,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "아 뭔가 멤버의 특징 이런 거?"
+    } ]
+  }, {
+    "tStartMs": 266774,
+    "dDurationMs": 709,
+    "segs": [ {
+      "utf8": "어, 어"
+    } ]
+  }, {
+    "tStartMs": 267483,
+    "dDurationMs": 1141,
+    "segs": [ {
+      "utf8": "닝닝이할까 그러면?"
+    } ]
+  }, {
+    "tStartMs": 268624,
+    "dDurationMs": 525,
+    "segs": [ {
+      "utf8": "닝닝이?"
+    } ]
+  }, {
+    "tStartMs": 269151,
+    "dDurationMs": 1045,
+    "segs": [ {
+      "utf8": "닝닝이부터 할까?"
+    } ]
+  }, {
+    "tStartMs": 270318,
+    "dDurationMs": 1375,
+    "segs": [ {
+      "utf8": "그래 닝닝이 알바 갔으니까"
+    } ]
+  }, {
+    "tStartMs": 271695,
+    "dDurationMs": 2378,
+    "segs": [ {
+      "utf8": "그러면 닝닝이를 따라하자"
+    } ]
+  }, {
+    "tStartMs": 274590,
+    "dDurationMs": 1525,
+    "segs": [ {
+      "utf8": "움치치 움치치"
+    } ]
+  }, {
+    "tStartMs": 277658,
+    "dDurationMs": 1725,
+    "segs": [ {
+      "utf8": "닝닝이를 따라해 꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 282498,
+    "dDurationMs": 717,
+    "segs": [ {
+      "utf8": "괜찮지?"
+    } ]
+  }, {
+    "tStartMs": 284274,
+    "dDurationMs": 722,
+    "segs": [ {
+      "utf8": "그냥 하자 이걸로"
+    } ]
+  }, {
+    "tStartMs": 285000,
+    "dDurationMs": 332,
+    "segs": [ {
+      "utf8": "그래"
+    } ]
+  }, {
+    "tStartMs": 285334,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "그래"
+    } ]
+  }, {
+    "tStartMs": 285876,
+    "dDurationMs": 876,
+    "segs": [ {
+      "utf8": "그래 좋아 고마워"
+    } ]
+  }, {
+    "tStartMs": 287590,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "너부터 해"
+    } ]
+  }, {
+    "tStartMs": 288587,
+    "dDurationMs": 593,
+    "segs": [ {
+      "utf8": "시작"
+    } ]
+  }, {
+    "tStartMs": 289182,
+    "dDurationMs": 2148,
+    "segs": [ {
+      "utf8": "닝닝이를 따라해 꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 295693,
+    "dDurationMs": 756,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 297993,
+    "dDurationMs": 803,
+    "segs": [ {
+      "utf8": "커피 있나요?"
+    } ]
+  }, {
+    "tStartMs": 302268,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "커피 있나요?"
+    } ]
+  }, {
+    "tStartMs": 305424,
+    "dDurationMs": 509,
+    "segs": [ {
+      "utf8": "응?"
+    } ]
+  }, {
+    "tStartMs": 305938,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "하품"
+    } ]
+  }, {
+    "tStartMs": 308149,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "나 언니인 줄 알았어"
+    } ]
+  }, {
+    "tStartMs": 309525,
+    "dDurationMs": 1002,
+    "segs": [ {
+      "utf8": "그러면"
+    } ]
+  }, {
+    "tStartMs": 310955,
+    "dDurationMs": 2144,
+    "segs": [ {
+      "utf8": "5, 4, 3..."
+    } ]
+  }, {
+    "tStartMs": 313658,
+    "dDurationMs": 494,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 314602,
+    "dDurationMs": 426,
+    "segs": [ {
+      "utf8": "2..."
+    } ]
+  }, {
+    "tStartMs": 315030,
+    "dDurationMs": 1678,
+    "segs": [ {
+      "utf8": "이거 다음에 언니가 뭐였지?"
+    } ]
+  }, {
+    "tStartMs": 316708,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "탈락"
+    } ]
+  }, {
+    "tStartMs": 318409,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "닝닝이에게 관심을 닝닝이에게 관심을"
+    } ]
+  }, {
+    "tStartMs": 321245,
+    "dDurationMs": 1198,
+    "segs": [ {
+      "utf8": "연습 게임으로 치자"
+    } ]
+  }, {
+    "tStartMs": 322455,
+    "dDurationMs": 2125,
+    "segs": [ {
+      "utf8": "그럼 틀린 윈터를 주제로 하자"
+    } ]
+  }, {
+    "tStartMs": 324582,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "따라해보자"
+    } ]
+  }, {
+    "tStartMs": 326262,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "그럼 나 먼저야?"
+    } ]
+  }, {
+    "tStartMs": 327027,
+    "dDurationMs": 724,
+    "segs": [ {
+      "utf8": "너 먼저야"
+    } ]
+  }, {
+    "tStartMs": 328021,
+    "dDurationMs": 1188,
+    "segs": [ {
+      "utf8": "잠깐만 생각해봐야겠다"
+    } ]
+  }, {
+    "tStartMs": 329211,
+    "dDurationMs": 1083,
+    "segs": [ {
+      "utf8": "와 근데 너무 어렵다"
+    } ]
+  }, {
+    "tStartMs": 330296,
+    "dDurationMs": 712,
+    "segs": [ {
+      "utf8": "어 진짜 어려워"
+    } ]
+  }, {
+    "tStartMs": 331010,
+    "dDurationMs": 2053,
+    "segs": [ {
+      "utf8": "멤버에게 관심을 멤버에게 관심을"
+    } ]
+  }, {
+    "tStartMs": 333280,
+    "dDurationMs": 2207,
+    "segs": [ {
+      "utf8": "윈터를 따라해 꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 337487,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 339415,
+    "dDurationMs": 447,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 340124,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "에이"
+    } ]
+  }, {
+    "tStartMs": 341098,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "야 그거는..."
+    } ]
+  }, {
+    "tStartMs": 341675,
+    "dDurationMs": 1171,
+    "segs": [ {
+      "utf8": "- 그건 모든 사람의...\n- 솔직히 맞음"
+    } ]
+  }, {
+    "tStartMs": 342850,
+    "dDurationMs": 833,
+    "segs": [ {
+      "utf8": "내 사촌 동생도 함"
+    } ]
+  }, {
+    "tStartMs": 343684,
+    "dDurationMs": 1196,
+    "segs": [ {
+      "utf8": "아니야 아니야 그게 있어"
+    } ]
+  }, {
+    "tStartMs": 344881,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "독특한 그"
+    } ]
+  }, {
+    "tStartMs": 348446,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "넘어가줄게"
+    } ]
+  }, {
+    "tStartMs": 349439,
+    "dDurationMs": 249,
+    "segs": [ {
+      "utf8": "그래"
+    } ]
+  }, {
+    "tStartMs": 349690,
+    "dDurationMs": 362,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 355587,
+    "dDurationMs": 396,
+    "segs": [ {
+      "utf8": "뭐?"
+    } ]
+  }, {
+    "tStartMs": 356277,
+    "dDurationMs": 831,
+    "segs": [ {
+      "utf8": "이거 윈터.."
+    } ]
+  }, {
+    "tStartMs": 357114,
+    "dDurationMs": 1926,
+    "segs": [ {
+      "utf8": "도쿄돔 나왔으니까 지금이면"
+    } ]
+  }, {
+    "tStartMs": 359042,
+    "dDurationMs": 891,
+    "segs": [ {
+      "utf8": "윈터 솔로곡"
+    } ]
+  }, {
+    "tStartMs": 359950,
+    "dDurationMs": 624,
+    "segs": [ {
+      "utf8": "솔로곡 연습"
+    } ]
+  }, {
+    "tStartMs": 360576,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "아, 솔로곡 연습 오케이 오케이"
+    } ]
+  }, {
+    "tStartMs": 366615,
+    "dDurationMs": 728,
+    "segs": [ {
+      "utf8": "그다음에"
+    } ]
+  }, {
+    "tStartMs": 369521,
+    "dDurationMs": 778,
+    "segs": [ {
+      "utf8": "맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 377077,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "이건.. 이 음악은 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 379380,
+    "dDurationMs": 924,
+    "segs": [ {
+      "utf8": "BGM"
+    } ]
+  }, {
+    "tStartMs": 380304,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "앞머리 하는 거"
+    } ]
+  }, {
+    "tStartMs": 381138,
+    "dDurationMs": 708,
+    "segs": [ {
+      "utf8": "그리고"
+    } ]
+  }, {
+    "tStartMs": 385184,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "좀 애매하게 해"
+    } ]
+  }, {
+    "tStartMs": 386477,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "이상한데요?"
+    } ]
+  }, {
+    "tStartMs": 387478,
+    "dDurationMs": 1115,
+    "segs": [ {
+      "utf8": "이거 내 사촌 동생이라니까 이거?"
+    } ]
+  }, {
+    "tStartMs": 388604,
+    "dDurationMs": 876,
+    "segs": [ {
+      "utf8": "그러니까"
+    } ]
+  }, {
+    "tStartMs": 389480,
+    "dDurationMs": 1372,
+    "segs": [ {
+      "utf8": "아니 그거 있어 그 표정이"
+    } ]
+  }, {
+    "tStartMs": 390852,
+    "dDurationMs": 719,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 399330,
+    "dDurationMs": 827,
+    "segs": [ {
+      "utf8": "내가 언제"
+    } ]
+  }, {
+    "tStartMs": 403949,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "그게 뭐야?"
+    } ]
+  }, {
+    "tStartMs": 405149,
+    "dDurationMs": 944,
+    "segs": [ {
+      "utf8": "이거 맞아"
+    } ]
+  }, {
+    "tStartMs": 407824,
+    "dDurationMs": 672,
+    "segs": [ {
+      "utf8": "뚜껑"
+    } ]
+  }, {
+    "tStartMs": 409996,
+    "dDurationMs": 1047,
+    "segs": [ {
+      "utf8": "오케이 오케이 고"
+    } ]
+  }, {
+    "tStartMs": 413627,
+    "dDurationMs": 794,
+    "segs": [ {
+      "utf8": "이거 이거"
+    } ]
+  }, {
+    "tStartMs": 414421,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "그다음에"
+    } ]
+  }, {
+    "tStartMs": 415705,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "어 이거야"
+    } ]
+  }, {
+    "tStartMs": 417133,
+    "dDurationMs": 958,
+    "segs": [ {
+      "utf8": "그다음에"
+    } ]
+  }, {
+    "tStartMs": 418092,
+    "dDurationMs": 1316,
+    "segs": [ {
+      "utf8": "오케이 오케이"
+    } ]
+  }, {
+    "tStartMs": 419427,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "태어나서 처음 보는데요?"
+    } ]
+  }, {
+    "tStartMs": 420428,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "이거 자주해"
+    } ]
+  }, {
+    "tStartMs": 424012,
+    "dDurationMs": 409,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 425258,
+    "dDurationMs": 658,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 427227,
+    "dDurationMs": 958,
+    "segs": [ {
+      "utf8": "이거는 언니야"
+    } ]
+  }, {
+    "tStartMs": 428185,
+    "dDurationMs": 564,
+    "segs": [ {
+      "utf8": "아 근데 맞아 약간"
+    } ]
+  }, {
+    "tStartMs": 428769,
+    "dDurationMs": 1084,
+    "segs": [ {
+      "utf8": "어 이거 약간"
+    } ]
+  }, {
+    "tStartMs": 430718,
+    "dDurationMs": 465,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 431346,
+    "dDurationMs": 1051,
+    "segs": [ {
+      "utf8": "아 이제 너무 많다"
+    } ]
+  }, {
+    "tStartMs": 437802,
+    "dDurationMs": 1394,
+    "segs": [ {
+      "utf8": "변질된 거 같은데요"
+    } ]
+  }, {
+    "tStartMs": 442890,
+    "dDurationMs": 997,
+    "segs": [ {
+      "utf8": "뭐 하는 거야"
+    } ]
+  }, {
+    "tStartMs": 444121,
+    "dDurationMs": 731,
+    "segs": [ {
+      "utf8": "뭐야?"
+    } ]
+  }, {
+    "tStartMs": 444869,
+    "dDurationMs": 689,
+    "segs": [ {
+      "utf8": "나 무서워"
+    } ]
+  }, {
+    "tStartMs": 445578,
+    "dDurationMs": 1542,
+    "segs": [ {
+      "utf8": "변질, 변질됐어"
+    } ]
+  }, {
+    "tStartMs": 447393,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "탈락 탈락"
+    } ]
+  }, {
+    "tStartMs": 448497,
+    "dDurationMs": 542,
+    "segs": [ {
+      "utf8": "아 이거..."
+    } ]
+  }, {
+    "tStartMs": 449224,
+    "dDurationMs": 916,
+    "segs": [ {
+      "utf8": "갑자기"
+    } ]
+  }, {
+    "tStartMs": 450471,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "너가 한걸 까먹었어"
+    } ]
+  }, {
+    "tStartMs": 452084,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "탈락한 카리나 언니"
+    } ]
+  }, {
+    "tStartMs": 452851,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "탈락한 카리마"
+    } ]
+  }, {
+    "tStartMs": 453919,
+    "dDurationMs": 1705,
+    "segs": [ {
+      "utf8": "카리마? 누고?"
+    } ]
+  }, {
+    "tStartMs": 455796,
+    "dDurationMs": 1441,
+    "segs": [ {
+      "utf8": "지민언니 은근 어려워"
+    } ]
+  }, {
+    "tStartMs": 457565,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "그러면 너부터 하자"
+    } ]
+  }, {
+    "tStartMs": 458612,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "나 탈락했다고"
+    } ]
+  }, {
+    "tStartMs": 460426,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "아 우리 하는 거야?"
+    } ]
+  }, {
+    "tStartMs": 461510,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "그러면 너무 아쉬우니까"
+    } ]
+  }, {
+    "tStartMs": 463213,
+    "dDurationMs": 415,
+    "segs": [ {
+      "utf8": "끼워줘?"
+    } ]
+  }, {
+    "tStartMs": 463630,
+    "dDurationMs": 582,
+    "segs": [ {
+      "utf8": "셋이 하자"
+    } ]
+  }, {
+    "tStartMs": 464214,
+    "dDurationMs": 527,
+    "segs": [ {
+      "utf8": "고마워"
+    } ]
+  }, {
+    "tStartMs": 464756,
+    "dDurationMs": 1072,
+    "segs": [ {
+      "utf8": "그래 재밌게 그냥"
+    } ]
+  }, {
+    "tStartMs": 465840,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "그래그래"
+    } ]
+  }, {
+    "tStartMs": 466675,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "카리나부터 카리나"
+    } ]
+  }, {
+    "tStartMs": 467592,
+    "dDurationMs": 3668,
+    "segs": [ {
+      "utf8": "카리나를 따라해 꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 471262,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 472497,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 474432,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "와 나 하려고 그랬어"
+    } ]
+  }, {
+    "tStartMs": 476359,
+    "dDurationMs": 697,
+    "segs": [ {
+      "utf8": "못 봤어 뭐했어?"
+    } ]
+  }, {
+    "tStartMs": 477060,
+    "dDurationMs": 943,
+    "segs": [ {
+      "utf8": "꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 481314,
+    "dDurationMs": 1486,
+    "segs": [ {
+      "utf8": "나 지금도 하고 있었어"
+    } ]
+  }, {
+    "tStartMs": 483225,
+    "dDurationMs": 578,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 483817,
+    "dDurationMs": 917,
+    "segs": [ {
+      "utf8": "꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 492141,
+    "dDurationMs": 1352,
+    "segs": [ {
+      "utf8": "에스파가 친구 없는..."
+    } ]
+  }, {
+    "tStartMs": 497100,
+    "dDurationMs": 703,
+    "segs": [ {
+      "utf8": "맞아 맞아"
+    } ]
+  }, {
+    "tStartMs": 497805,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "에스파가 친구 없는 이유"
+    } ]
+  }, {
+    "tStartMs": 498707,
+    "dDurationMs": 1118,
+    "segs": [ {
+      "utf8": "에스파가 친구 없는 이유"
+    } ]
+  }, {
+    "tStartMs": 500200,
+    "dDurationMs": 828,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 501042,
+    "dDurationMs": 1146,
+    "segs": [ {
+      "utf8": "꿍꿍꿍"
+    } ]
+  }, {
+    "tStartMs": 504692,
+    "dDurationMs": 1587,
+    "segs": [ {
+      "utf8": "에스파가 친구 없는 이유"
+    } ]
+  }, {
+    "tStartMs": 506298,
+    "dDurationMs": 462,
+    "segs": [ {
+      "utf8": "어, 탈락"
+    } ]
+  }, {
+    "tStartMs": 506760,
+    "dDurationMs": 438,
+    "segs": [ {
+      "utf8": "왜?"
+    } ]
+  }, {
+    "tStartMs": 508210,
+    "dDurationMs": 704,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 509839,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "야"
+    } ]
+  }, {
+    "tStartMs": 510927,
+    "dDurationMs": 1293,
+    "segs": [ {
+      "utf8": "잠깐 나갔다 올래?"
+    } ]
+  }, {
+    "tStartMs": 515139,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "우리 진짜 게임 못한다"
+    } ]
+  }, {
+    "tStartMs": 516998,
+    "dDurationMs": 1269,
+    "segs": [ {
+      "utf8": "나 면접 떨어지겠는데"
+    } ]
+  }, {
+    "tStartMs": 518268,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "아니 잠깐만 근데 나"
+    } ]
+  }, {
+    "tStartMs": 519269,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "지금 생각한거 딱 있었는데 기억이 안 나네"
+    } ]
+  }, {
+    "tStartMs": 521438,
+    "dDurationMs": 438,
+    "segs": [ {
+      "utf8": "힘들어"
+    } ]
+  }, {
+    "tStartMs": 521896,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "그냥 이런 거만 해도 되는데"
+    } ]
+  }, {
+    "tStartMs": 523231,
+    "dDurationMs": 411,
+    "segs": [ {
+      "utf8": "아, 아"
+    } ]
+  }, {
+    "tStartMs": 523643,
+    "dDurationMs": 583,
+    "segs": [ {
+      "utf8": "막 이런 거"
+    } ]
+  }, {
+    "tStartMs": 524232,
+    "dDurationMs": 947,
+    "segs": [ {
+      "utf8": "아"
+    } ]
+  }, {
+    "tStartMs": 526523,
+    "dDurationMs": 506,
+    "segs": [ {
+      "utf8": "그리고"
+    } ]
+  }, {
+    "tStartMs": 529017,
+    "dDurationMs": 528,
+    "segs": [ {
+      "utf8": "이거"
+    } ]
+  }, {
+    "tStartMs": 529914,
+    "dDurationMs": 532,
+    "segs": [ {
+      "utf8": "그치?"
+    } ]
+  }, {
+    "tStartMs": 531014,
+    "dDurationMs": 828,
+    "segs": [ {
+      "utf8": "지금도 했어"
+    } ]
+  }, {
+    "tStartMs": 531844,
+    "dDurationMs": 1145,
+    "segs": [ {
+      "utf8": "아 맞다 이거, 이거"
+    } ]
+  }, {
+    "tStartMs": 532991,
+    "dDurationMs": 1479,
+    "segs": [ {
+      "utf8": "아 그리고 두둥탁"
+    } ]
+  }, {
+    "tStartMs": 534470,
+    "dDurationMs": 631,
+    "segs": [ {
+      "utf8": "어"
+    } ]
+  }, {
+    "tStartMs": 535118,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "두둥탁"
+    } ]
+  }, {
+    "tStartMs": 537998,
+    "dDurationMs": 2041,
+    "segs": [ {
+      "utf8": "제발 저 모자이크 해주세요"
+    } ]
+  }, {
+    "tStartMs": 541499,
+    "dDurationMs": 2411,
+    "segs": [ {
+      "utf8": "자 그러면 우리 아쉬우니까 애리언니도 한번 하고"
+    } ]
+  }, {
+    "tStartMs": 543918,
+    "dDurationMs": 1008,
+    "segs": [ {
+      "utf8": "야 나 눈물나"
+    } ]
+  }, {
+    "tStartMs": 547573,
+    "dDurationMs": 756,
+    "segs": [ {
+      "utf8": "안될거같아"
+    } ]
+  }, {
+    "tStartMs": 549173,
+    "dDurationMs": 1012,
+    "segs": [ {
+      "utf8": "에스파가 친구 없는 이유"
+    } ]
+  }, {
+    "tStartMs": 550187,
+    "dDurationMs": 695,
+    "segs": [ {
+      "utf8": "약간 이런 것도 아니야"
+    } ]
+  }, {
+    "tStartMs": 550884,
+    "dDurationMs": 1207,
+    "segs": [ {
+      "utf8": "약간 예쁘게도 안해"
+    } ]
+  }, {
+    "tStartMs": 552093,
+    "dDurationMs": 749,
+    "segs": [ {
+      "utf8": "약간"
+    } ]
+  }, {
+    "tStartMs": 552844,
+    "dDurationMs": 875,
+    "segs": [ {
+      "utf8": "두둥탁"
+    } ]
+  }, {
+    "tStartMs": 555722,
+    "dDurationMs": 1779,
+    "segs": [ {
+      "utf8": "야 내가 언제 그랬어"
+    } ]
+  }, {
+    "tStartMs": 558576,
+    "dDurationMs": 972,
+    "segs": [ {
+      "utf8": "에브리데이 에브리타임"
+    } ]
+  }, {
+    "tStartMs": 559559,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "에브리데이"
+    } ]
+  }, {
+    "tStartMs": 560845,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "자중하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 561728,
+    "dDurationMs": 1251,
+    "segs": [ {
+      "utf8": "지젤언니를 한번 해보자"
+    } ]
+  }, {
+    "tStartMs": 563023,
+    "dDurationMs": 444,
+    "segs": [ {
+      "utf8": "오케이"
+    } ]
+  }, {
+    "tStartMs": 563480,
+    "dDurationMs": 855,
+    "segs": [ {
+      "utf8": "아 안 끝났어?"
+    } ]
+  }, {
+    "tStartMs": 564770,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "아쉬우니까"
+    } ]
+  }, {
+    "tStartMs": 566551,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "음이탈"
+    } ]
+  }, {
+    "tStartMs": 567317,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "음이탈"
+    } ]
+  }, {
+    "tStartMs": 568234,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "아 또 이랬어"
+    } ]
+  }, {
+    "tStartMs": 570485,
+    "dDurationMs": 619,
+    "segs": [ {
+      "utf8": "아 힘들어"
+    } ]
+  }, {
+    "tStartMs": 571363,
+    "dDurationMs": 1104,
+    "segs": [ {
+      "utf8": "나 그만 웃겨 힘드니까"
+    } ]
+  }, {
+    "tStartMs": 572469,
+    "dDurationMs": 466,
+    "segs": [ {
+      "utf8": "오케이 오케이"
+    } ]
+  }, {
+    "tStartMs": 573545,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "아 빨리 합시다"
+    } ]
+  }, {
+    "tStartMs": 575232,
+    "dDurationMs": 885,
+    "segs": [ {
+      "utf8": "마지막 라운드"
+    } ]
+  }, {
+    "tStartMs": 576117,
+    "dDurationMs": 459,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 582401,
+    "dDurationMs": 623,
+    "segs": [ {
+      "utf8": "하고"
+    } ]
+  }, {
+    "tStartMs": 592385,
+    "dDurationMs": 913,
+    "segs": [ {
+      "utf8": "오케이 오케이"
+    } ]
+  }, {
+    "tStartMs": 597592,
+    "dDurationMs": 665,
+    "segs": [ {
+      "utf8": "그리고"
+    } ]
+  }, {
+    "tStartMs": 598504,
+    "dDurationMs": 463,
+    "segs": [ {
+      "utf8": "아 이거"
+    } ]
+  }, {
+    "tStartMs": 599320,
+    "dDurationMs": 846,
+    "segs": [ {
+      "utf8": "아아"
+    } ]
+  }, {
+    "tStartMs": 601210,
+    "dDurationMs": 544,
+    "segs": [ {
+      "utf8": "이거"
+    } ]
+  }, {
+    "tStartMs": 602045,
+    "dDurationMs": 590,
+    "segs": [ {
+      "utf8": "그다음에"
+    } ]
+  }, {
+    "tStartMs": 603654,
+    "dDurationMs": 803,
+    "segs": [ {
+      "utf8": "앞머리 촥"
+    } ]
+  }, {
+    "tStartMs": 604964,
+    "dDurationMs": 1931,
+    "segs": [ {
+      "utf8": "그다음에 그 피팅룸에서"
+    } ]
+  }, {
+    "tStartMs": 608470,
+    "dDurationMs": 721,
+    "segs": [ {
+      "utf8": "인정"
+    } ]
+  }, {
+    "tStartMs": 610070,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "이렇게 해야 돼"
+    } ]
+  }, {
+    "tStartMs": 612988,
+    "dDurationMs": 916,
+    "segs": [ {
+      "utf8": "그렇지 그렇지"
+    } ]
+  }, {
+    "tStartMs": 616729,
+    "dDurationMs": 528,
+    "segs": [ {
+      "utf8": "왜?"
+    } ]
+  }, {
+    "tStartMs": 618020,
+    "dDurationMs": 1187,
+    "segs": [ {
+      "utf8": "약간 변질인데"
+    } ]
+  }, {
+    "tStartMs": 619209,
+    "dDurationMs": 1452,
+    "segs": [ {
+      "utf8": "아니야 아니야 킵고잉 킵고잉"
+    } ]
+  }, {
+    "tStartMs": 621414,
+    "dDurationMs": 1075,
+    "segs": [ {
+      "utf8": "오마이갓"
+    } ]
+  }, {
+    "tStartMs": 627002,
+    "dDurationMs": 708,
+    "segs": [ {
+      "utf8": "앞머리 촥"
+    } ]
+  }, {
+    "tStartMs": 627954,
+    "dDurationMs": 1174,
+    "segs": [ {
+      "utf8": "피팅룸 찰칵"
+    } ]
+  }, {
+    "tStartMs": 629317,
+    "dDurationMs": 1187,
+    "segs": [ {
+      "utf8": "그다음에 언니"
+    } ]
+  }, {
+    "tStartMs": 632570,
+    "dDurationMs": 937,
+    "segs": [ {
+      "utf8": "아니지 아니지"
+    } ]
+  }, {
+    "tStartMs": 634645,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "맞아 남들한테"
+    } ]
+  }, {
+    "tStartMs": 637432,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "아 또 나야?"
+    } ]
+  }, {
+    "tStartMs": 642317,
+    "dDurationMs": 1187,
+    "segs": [ {
+      "utf8": "퇴근할게요"
+    } ]
+  }, {
+    "tStartMs": 645089,
+    "dDurationMs": 679,
+    "segs": [ {
+      "utf8": "이거야?"
+    } ]
+  }, {
+    "tStartMs": 645770,
+    "dDurationMs": 678,
+    "segs": [ {
+      "utf8": "어"
+    } ]
+  }, {
+    "tStartMs": 646810,
+    "dDurationMs": 753,
+    "segs": [ {
+      "utf8": "퇴근한다고"
+    } ]
+  }, {
+    "tStartMs": 647564,
+    "dDurationMs": 1542,
+    "segs": [ {
+      "utf8": "야 근데 솔직히 우리"
+    } ]
+  }, {
+    "tStartMs": 649123,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "기억력 진짜 좋은 듯"
+    } ]
+  }, {
+    "tStartMs": 650608,
+    "dDurationMs": 396,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 651014,
+    "dDurationMs": 719,
+    "segs": [ {
+      "utf8": "이정도면은"
+    } ]
+  }, {
+    "tStartMs": 651735,
+    "dDurationMs": 1679,
+    "segs": [ {
+      "utf8": "솔직히 알바 진짜"
+    } ]
+  }, {
+    "tStartMs": 653486,
+    "dDurationMs": 487,
+    "segs": [ {
+      "utf8": "잘할거야"
+    } ]
+  }, {
+    "tStartMs": 653987,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "근데 몇시야 우리 지금?"
+    } ]
+  }, {
+    "tStartMs": 656192,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "우리 지금 면접갈 시간 다 된거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 658033,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": "빨리 가자"
+    } ]
+  }, {
+    "tStartMs": 658989,
+    "dDurationMs": 2128,
+    "segs": [ {
+      "utf8": "근데 면접 날짜가 10일 목요일 아니야?"
+    } ]
+  }, {
+    "tStartMs": 661117,
+    "dDurationMs": 503,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 662329,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "근데 오늘 11일이야"
+    } ]
+  }, {
+    "tStartMs": 663976,
+    "dDurationMs": 925,
+    "segs": [ {
+      "utf8": "엥? 금요일?"
+    } ]
+  }, {
+    "tStartMs": 664914,
+    "dDurationMs": 656,
+    "segs": [ {
+      "utf8": "금요일이야"
+    } ]
+  }, {
+    "tStartMs": 666882,
+    "dDurationMs": 1028,
+    "segs": [ {
+      "utf8": "글렀네"
+    } ]
+  }, {
+    "tStartMs": 667912,
+    "dDurationMs": 1463,
+    "segs": [ {
+      "utf8": "앉아 뭐... 몰라"
+    } ]
+  }, {
+    "tStartMs": 669377,
+    "dDurationMs": 2115,
+    "segs": [ {
+      "utf8": "- 그래 무슨 면접이야\n- 뭔 돈을 벌겠다고 그치?"
+    } ]
+  }, {
+    "tStartMs": 671745,
+    "dDurationMs": 478,
+    "segs": [ {
+      "utf8": "티비나 보자"
+    } ]
+  }, {
+    "tStartMs": 672225,
+    "dDurationMs": 954,
+    "segs": [ {
+      "utf8": "티비나 봐"
+    } ]
+  }, {
+    "tStartMs": 700879,
+    "dDurationMs": 2448,
+    "segs": [ {
+      "utf8": "우와 나도 저 사람들처럼 티비 나오고 싶다"
+    } ]
+  }, {
+    "tStartMs": 703328,
+    "dDurationMs": 2486,
+    "segs": [ {
+      "utf8": "근데 티비 나오려면 어떻게 해야 되는 거지?"
+    } ]
+  }, {
+    "tStartMs": 706320,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "어 근데 역 드라마 엑스트라 모집한대"
+    } ]
+  }, {
+    "tStartMs": 709864,
+    "dDurationMs": 656,
+    "segs": [ {
+      "utf8": "우리 한번 해볼까?"
+    } ]
+  }, {
+    "tStartMs": 710607,
+    "dDurationMs": 477,
+    "segs": [ {
+      "utf8": "진짜로"
+    } ]
+  }, {
+    "tStartMs": 711086,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "하자 하자 하자 하자"
+    } ]
+  }, {
+    "tStartMs": 711878,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "나 완전 나 드라마에 출연하고 싶단 말이야"
+    } ]
+  }, {
+    "tStartMs": 714476,
+    "dDurationMs": 2031,
+    "segs": [ {
+      "utf8": "근데 우리 그럼 연기 연습부터 해야 되는 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 716851,
+    "dDurationMs": 694,
+    "segs": [ {
+      "utf8": "맞아"
+    } ]
+  }, {
+    "tStartMs": 718385,
+    "dDurationMs": 1688,
+    "segs": [ {
+      "utf8": "거기에 어울리는 게임이 뭐가 있지?"
+    } ]
+  }, {
+    "tStartMs": 720979,
+    "dDurationMs": 742,
+    "segs": [ {
+      "utf8": "또 시작인데?"
+    } ]
+  }, {
+    "tStartMs": 722498,
+    "dDurationMs": 1128,
+    "segs": [ {
+      "utf8": "- 아니야 근데 해보자\n- 적당히 할까?"
+    } ]
+  }, {
+    "tStartMs": 723640,
+    "dDurationMs": 1555,
+    "segs": [ {
+      "utf8": "할 수 있어 할 수 있을 거 같아"
+    } ]
+  }, {
+    "tStartMs": 725357,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "봐봐"
+    } ]
+  }, {
+    "tStartMs": 727519,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "오디션 지원 영상 촬영 후 전송"
+    } ]
+  }, {
+    "tStartMs": 730563,
+    "dDurationMs": 1376,
+    "segs": [ {
+      "utf8": "영상 찍어서 보내달라는데?"
+    } ]
+  }, {
+    "tStartMs": 731940,
+    "dDurationMs": 1084,
+    "segs": [ {
+      "utf8": "우리 찍어볼까?"
+    } ]
+  }, {
+    "tStartMs": 733417,
+    "dDurationMs": 556,
+    "segs": [ {
+      "utf8": "지금 할까?"
+    } ]
+  }, {
+    "tStartMs": 734676,
+    "dDurationMs": 375,
+    "segs": [ {
+      "utf8": "그래"
+    } ]
+  }, {
+    "tStartMs": 739739,
+    "dDurationMs": 2548,
+    "segs": [ {
+      "utf8": "안녕하세요 저는 ENFP 카리나입니다"
+    } ]
+  }, {
+    "tStartMs": 742288,
+    "dDurationMs": 2585,
+    "segs": [ {
+      "utf8": "매력 넘치는 GIGI입니다"
+    } ]
+  }, {
+    "tStartMs": 744979,
+    "dDurationMs": 1479,
+    "segs": [ {
+      "utf8": "저는 양산에서 자랐고요"
+    } ]
+  }, {
+    "tStartMs": 746459,
+    "dDurationMs": 2286,
+    "segs": [ {
+      "utf8": "저는 평소에 드라마를 너무 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 748753,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "꼭 드라마에 출연하고 싶어서"
+    } ]
+  } ]
+}
