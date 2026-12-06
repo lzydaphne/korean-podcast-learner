@@ -1,0 +1,1849 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 6,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "[BDNS PRESENTS]"
+    } ]
+  }, {
+    "tStartMs": 2089,
+    "dDurationMs": 2554,
+    "segs": [ {
+      "utf8": "오늘 또 새로운 조교님이 \n오시기로 했단 말이야"
+    } ]
+  }, {
+    "tStartMs": 4644,
+    "dDurationMs": 1316,
+    "segs": [ {
+      "utf8": "아 진짜"
+    } ]
+  }, {
+    "tStartMs": 5960,
+    "dDurationMs": 2583,
+    "segs": [ {
+      "utf8": " 왜 조교님들 중에\n 제대로 된 분을 본 적이 없어"
+    } ]
+  }, {
+    "tStartMs": 8544,
+    "dDurationMs": 2398,
+    "segs": [ {
+      "utf8": "다 이상한 분들만 \n조교로 오고 그래서..."
+    } ]
+  }, {
+    "tStartMs": 10943,
+    "dDurationMs": 1771,
+    "segs": [ {
+      "utf8": "라고 내가 원장님한테 얘기를 했더니"
+    } ]
+  }, {
+    "tStartMs": 12715,
+    "dDurationMs": 2199,
+    "segs": [ {
+      "utf8": "원장님이 \"이번엔 걱정하지 마라\""
+    } ]
+  }, {
+    "tStartMs": 14915,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "\"이전 학원에서도 완전 엘리트 \nFM쌤이었다\""
+    } ]
+  }, {
+    "tStartMs": 17919,
+    "dDurationMs": 2188,
+    "segs": [ {
+      "utf8": "이분들 발명이 AI래 AI"
+    } ]
+  }, {
+    "tStartMs": 20108,
+    "dDurationMs": 2406,
+    "segs": [ {
+      "utf8": "근데 오늘 두 분 오시기로 해가지고"
+    } ]
+  }, {
+    "tStartMs": 22515,
+    "dDurationMs": 1424,
+    "segs": [ {
+      "utf8": "두 분 중에 한 분을 내가 골라내야 돼"
+    } ]
+  }, {
+    "tStartMs": 23940,
+    "dDurationMs": 1312,
+    "segs": [ {
+      "utf8": "너네도 같이 봐라 알겠지?"
+    } ]
+  }, {
+    "tStartMs": 25253,
+    "dDurationMs": 1307,
+    "segs": [ {
+      "utf8": "이제 오늘 하루 같이 일 해보고"
+    } ]
+  }, {
+    "tStartMs": 26560,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": " 나랑 좀 맞는 분들 모시려고 하는데"
+    } ]
+  }, {
+    "tStartMs": 28440,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "TO는 한 명이니까 \n너희들 케어하는 선생님은"
+    } ]
+  }, {
+    "tStartMs": 32005,
+    "dDurationMs": 1978,
+    "segs": [ {
+      "utf8": "딱 처음 봤을 때부터 \n느낌이 왔으면 좋겠는데"
+    } ]
+  }, {
+    "tStartMs": 34473,
+    "dDurationMs": 1118,
+    "segs": [ {
+      "utf8": " 어떤 분이 있을까?"
+    } ]
+  }, {
+    "tStartMs": 36473,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "- 아 예\n- 안녕하십니까"
+    } ]
+  }, {
+    "tStartMs": 38108,
+    "dDurationMs": 736,
+    "segs": [ {
+      "utf8": "처음 뵙겠습니다"
+    } ]
+  }, {
+    "tStartMs": 38847,
+    "dDurationMs": 985,
+    "segs": [ {
+      "utf8": "예 안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 41029,
+    "dDurationMs": 555,
+    "segs": [ {
+      "utf8": "어우"
+    } ]
+  }, {
+    "tStartMs": 44999,
+    "dDurationMs": 885,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 45884,
+    "dDurationMs": 2805,
+    "segs": [ {
+      "utf8": "카리나라고 하고요 \n앞으로 잘 부탁드립니다"
+    } ]
+  }, {
+    "tStartMs": 48690,
+    "dDurationMs": 1395,
+    "segs": [ {
+      "utf8": "- 아 성함이 카리나 쌤이세요? \n- 네"
+    } ]
+  }, {
+    "tStartMs": 50085,
+    "dDurationMs": 1575,
+    "segs": [ {
+      "utf8": "어우 어떻게 성함도 카리나 쌤이시지"
+    } ]
+  }, {
+    "tStartMs": 52483,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "약간 일을 잘할 것 같은 느낌이"
+    } ]
+  }, {
+    "tStartMs": 53901,
+    "dDurationMs": 1941,
+    "segs": [ {
+      "utf8": " 확 드네요 그런 느낌이 \n좀 약간 이렇게"
+    } ]
+  }, {
+    "tStartMs": 55843,
+    "dDurationMs": 1671,
+    "segs": [ {
+      "utf8": "그래서 뭐 볼 것도 없겠네요\n이제 사실 뭐"
+    } ]
+  }, {
+    "tStartMs": 57515,
+    "dDurationMs": 1339,
+    "segs": [ {
+      "utf8": "뒤에 분들도 뵙기로 했는데"
+    } ]
+  }, {
+    "tStartMs": 58855,
+    "dDurationMs": 1153,
+    "segs": [ {
+      "utf8": "- 카리나?\n- 카리나"
+    } ]
+  }, {
+    "tStartMs": 60009,
+    "dDurationMs": 2218,
+    "segs": [ {
+      "utf8": "카리나 쌤보다 더 좋은 분이 올까?"
+    } ]
+  }, {
+    "tStartMs": 62228,
+    "dDurationMs": 1519,
+    "segs": [ {
+      "utf8": "라는 그런 생각이 \n약간 드는 것 같긴 한데"
+    } ]
+  }, {
+    "tStartMs": 63750,
+    "dDurationMs": 1328,
+    "segs": [ {
+      "utf8": "근데 그래도 진짜 행운이신 게"
+    } ]
+  }, {
+    "tStartMs": 65079,
+    "dDurationMs": 2547,
+    "segs": [ {
+      "utf8": "원래는 오늘 제가 \n두 분을 보기로 했어요"
+    } ]
+  }, {
+    "tStartMs": 67627,
+    "dDurationMs": 2272,
+    "segs": [ {
+      "utf8": "- 아\n- 사실은 원래 20분이 계셨거든요?"
+    } ]
+  }, {
+    "tStartMs": 69900,
+    "dDurationMs": 2136,
+    "segs": [ {
+      "utf8": "합격하셨습니다 하니까\n 다 전화를 안 받고 그래서"
+    } ]
+  }, {
+    "tStartMs": 72037,
+    "dDurationMs": 3206,
+    "segs": [ {
+      "utf8": "지금 추추추추추추추 \n추가 합격입니다 지금"
+    } ]
+  }, {
+    "tStartMs": 75244,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "카리나 쌤이 지금 18번째, 19번째"
+    } ]
+  }, {
+    "tStartMs": 77848,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "등수가 그렇다는 게 아니라"
+    } ]
+  }, {
+    "tStartMs": 79049,
+    "dDurationMs": 1474,
+    "segs": [ {
+      "utf8": "앞에 분들이 다 나가가지고"
+    } ]
+  }, {
+    "tStartMs": 80524,
+    "dDurationMs": 1521,
+    "segs": [ {
+      "utf8": "굉장히 운이 좋으신 거예요 지금"
+    } ]
+  }, {
+    "tStartMs": 82045,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "- 럭키..\n- 네 굉장히"
+    } ]
+  }, {
+    "tStartMs": 83259,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 84141,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "아 좀 더우세요?"
+    } ]
+  }, {
+    "tStartMs": 85311,
+    "dDurationMs": 1239,
+    "segs": [ {
+      "utf8": "약간 발그레해지셨는데?"
+    } ]
+  }, {
+    "tStartMs": 86550,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "아하하 제가요?"
+    } ]
+  }, {
+    "tStartMs": 88111,
+    "dDurationMs": 1269,
+    "segs": [ {
+      "utf8": "예예예 약간.."
+    } ]
+  }, {
+    "tStartMs": 89381,
+    "dDurationMs": 936,
+    "segs": [ {
+      "utf8": "일은 일이니까요"
+    } ]
+  }, {
+    "tStartMs": 90317,
+    "dDurationMs": 1771,
+    "segs": [ {
+      "utf8": "공과 사를 또 \n구분을 해야 되니까 그쵸?"
+    } ]
+  }, {
+    "tStartMs": 92089,
+    "dDurationMs": 1311,
+    "segs": [ {
+      "utf8": "일단 수업 준비를 해야 되니깐"
+    } ]
+  }, {
+    "tStartMs": 93400,
+    "dDurationMs": 1572,
+    "segs": [ {
+      "utf8": "유인물만 좀 정리 좀 부탁드립니다"
+    } ]
+  }, {
+    "tStartMs": 94973,
+    "dDurationMs": 823,
+    "segs": [ {
+      "utf8": "이쪽?"
+    } ]
+  }, {
+    "tStartMs": 95797,
+    "dDurationMs": 775,
+    "segs": [ {
+      "utf8": "아 여기"
+    } ]
+  }, {
+    "tStartMs": 98600,
+    "dDurationMs": 774,
+    "segs": [ {
+      "utf8": "진짜 죄송해요"
+    } ]
+  }, {
+    "tStartMs": 99374,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "괜찮습니다 이거 뭐 마셔봐야 뭐"
+    } ]
+  }, {
+    "tStartMs": 100916,
+    "dDurationMs": 1311,
+    "segs": [ {
+      "utf8": "수업 중에 오줌만 마렵죠"
+    } ]
+  }, {
+    "tStartMs": 102228,
+    "dDurationMs": 2052,
+    "segs": [ {
+      "utf8": "저기 걸레 있으니까 \n저걸로 좀 닦을까요?"
+    } ]
+  }, {
+    "tStartMs": 104281,
+    "dDurationMs": 2815,
+    "segs": [ {
+      "utf8": "이게 물이 \n이게 나무판자인데 이게 지금"
+    } ]
+  }, {
+    "tStartMs": 107096,
+    "dDurationMs": 1337,
+    "segs": [ {
+      "utf8": "나무 판자.."
+    } ]
+  }, {
+    "tStartMs": 110739,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "땀을 왜 이렇게 흘리세요?\n더우세요 혹시?"
+    } ]
+  }, {
+    "tStartMs": 112220,
+    "dDurationMs": 1294,
+    "segs": [ {
+      "utf8": "아 괜찮아요 근데 이거 잠깐만 이거"
+    } ]
+  }, {
+    "tStartMs": 113515,
+    "dDurationMs": 1128,
+    "segs": [ {
+      "utf8": " 걸레 아닌가요 이거?"
+    } ]
+  }, {
+    "tStartMs": 114644,
+    "dDurationMs": 869,
+    "segs": [ {
+      "utf8": "어 죄송해요!"
+    } ]
+  }, {
+    "tStartMs": 115513,
+    "dDurationMs": 847,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 116360,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "어 죄송해요 실수를 막.."
+    } ]
+  }, {
+    "tStartMs": 118560,
+    "dDurationMs": 1647,
+    "segs": [ {
+      "utf8": "괜찮습니다 뭐 실수하실 수도 있죠"
+    } ]
+  }, {
+    "tStartMs": 120208,
+    "dDurationMs": 1125,
+    "segs": [ {
+      "utf8": "일부러 그러신 것도 아닌데 이게"
+    } ]
+  }, {
+    "tStartMs": 121979,
+    "dDurationMs": 1413,
+    "segs": [ {
+      "utf8": "아 물도 다 마셨네"
+    } ]
+  }, {
+    "tStartMs": 124152,
+    "dDurationMs": 903,
+    "segs": [ {
+      "utf8": "아이 그러면은"
+    } ]
+  }, {
+    "tStartMs": 125055,
+    "dDurationMs": 2497,
+    "segs": [ {
+      "utf8": " 카메라 세팅 같은 거는\n 좀 보실 줄 아시죠?"
+    } ]
+  }, {
+    "tStartMs": 127553,
+    "dDurationMs": 644,
+    "segs": [ {
+      "utf8": "어 네네"
+    } ]
+  }, {
+    "tStartMs": 128197,
+    "dDurationMs": 1185,
+    "segs": [ {
+      "utf8": "얼추 되어 있긴 할 텐데"
+    } ]
+  }, {
+    "tStartMs": 129383,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "화면 잘 나온지만 좀 봐주시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 133691,
+    "dDurationMs": 1105,
+    "segs": [ {
+      "utf8": "잘 나옵니다"
+    } ]
+  }, {
+    "tStartMs": 135539,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 136390,
+    "dDurationMs": 1169,
+    "segs": [ {
+      "utf8": "잘 나와요"
+    } ]
+  }, {
+    "tStartMs": 137560,
+    "dDurationMs": 3155,
+    "segs": [ {
+      "utf8": " 아니 그니깐 여기서 제가 \n초점이 잘 나오는지를 봐주셔야죠"
+    } ]
+  }, {
+    "tStartMs": 140715,
+    "dDurationMs": 1025,
+    "segs": [ {
+      "utf8": "아"
+    } ]
+  }, {
+    "tStartMs": 141740,
+    "dDurationMs": 1537,
+    "segs": [ {
+      "utf8": "아 괜찮아요 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 143277,
+    "dDurationMs": 1598,
+    "segs": [ {
+      "utf8": "잘 나오면 되니까요"
+    } ]
+  }, {
+    "tStartMs": 145440,
+    "dDurationMs": 1643,
+    "segs": [ {
+      "utf8": " 가까이 있는 거 잘 나오면 되니까요"
+    } ]
+  }, {
+    "tStartMs": 147083,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "근데 뭐 좀 묻은 거 같은데"
+    } ]
+  }, {
+    "tStartMs": 148860,
+    "dDurationMs": 1616,
+    "segs": [ {
+      "utf8": "렌즈만 한 번만 닦아주세요"
+    } ]
+  }, {
+    "tStartMs": 150477,
+    "dDurationMs": 1744,
+    "segs": [ {
+      "utf8": "- 아 여기요?\n- 네 렌즈 한 번만"
+    } ]
+  }, {
+    "tStartMs": 153982,
+    "dDurationMs": 2558,
+    "segs": [ {
+      "utf8": "아니 손으로 렌즈를 닦으시네?"
+    } ]
+  }, {
+    "tStartMs": 156543,
+    "dDurationMs": 1513,
+    "segs": [ {
+      "utf8": "안경닦이가 지금 없어가지고"
+    } ]
+  }, {
+    "tStartMs": 158057,
+    "dDurationMs": 631,
+    "segs": [ {
+      "utf8": "아 네 네"
+    } ]
+  }, {
+    "tStartMs": 158688,
+    "dDurationMs": 1029,
+    "segs": [ {
+      "utf8": "아아야야야"
+    } ]
+  }, {
+    "tStartMs": 159717,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "알겠습니다"
+    } ]
+  }, {
+    "tStartMs": 162924,
+    "dDurationMs": 1857,
+    "segs": [ {
+      "utf8": "아 기스가 엄청 났네"
+    } ]
+  }, {
+    "tStartMs": 164781,
+    "dDurationMs": 896,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 165677,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "카메라는 됐으니까 \n마이크만 테스트하면 되거든요"
+    } ]
+  }, {
+    "tStartMs": 168513,
+    "dDurationMs": 1597,
+    "segs": [ {
+      "utf8": "마이크 테스트 할 줄 아세요?"
+    } ]
+  }, {
+    "tStartMs": 170111,
+    "dDurationMs": 704,
+    "segs": [ {
+      "utf8": "그 마이크요?"
+    } ]
+  }, {
+    "tStartMs": 170816,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "그럼 일단 제가 한번 보여드릴게요"
+    } ]
+  }, {
+    "tStartMs": 172416,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "저기 저쪽 마이크 보이시죠?"
+    } ]
+  }, {
+    "tStartMs": 174057,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "카메라 앞쪽으로 가셔가지고"
+    } ]
+  }, {
+    "tStartMs": 175157,
+    "dDurationMs": 1284,
+    "segs": [ {
+      "utf8": "- 저기\n- 네 저쪽 가서"
+    } ]
+  }, {
+    "tStartMs": 176442,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "하나 둘 셋 마이크 볼륨 체크만 \n해주시면 됩니다"
+    } ]
+  }, {
+    "tStartMs": 178176,
+    "dDurationMs": 1384,
+    "segs": [ {
+      "utf8": "- 아 알겠습니다\n- 제가 이거 듣고 있을게요"
+    } ]
+  }, {
+    "tStartMs": 180316,
+    "dDurationMs": 739,
+    "segs": [ {
+      "utf8": "아"
+    } ]
+  }, {
+    "tStartMs": 181055,
+    "dDurationMs": 2392,
+    "segs": [ {
+      "utf8": "아 아 아!! 들리세요?"
+    } ]
+  }, {
+    "tStartMs": 183448,
+    "dDurationMs": 1551,
+    "segs": [ {
+      "utf8": "들리세요?"
+    } ]
+  }, {
+    "tStartMs": 185591,
+    "dDurationMs": 1489,
+    "segs": [ {
+      "utf8": "아아!!!"
+    } ]
+  }, {
+    "tStartMs": 187323,
+    "dDurationMs": 1323,
+    "segs": [ {
+      "utf8": "되셨... 되셨나?"
+    } ]
+  }, {
+    "tStartMs": 194753,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 195663,
+    "dDurationMs": 1423,
+    "segs": [ {
+      "utf8": "괜찮으세요?"
+    } ]
+  }, {
+    "tStartMs": 198099,
+    "dDurationMs": 2142,
+    "segs": [ {
+      "utf8": "제가 귀이개 좀 가져올게요"
+    } ]
+  }, {
+    "tStartMs": 200246,
+    "dDurationMs": 787,
+    "segs": [ {
+      "utf8": " 네 다녀오세요"
+    } ]
+  }, {
+    "tStartMs": 201033,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "아 죄송해요 진짜 죄송해요"
+    } ]
+  }, {
+    "tStartMs": 203034,
+    "dDurationMs": 1019,
+    "segs": [ {
+      "utf8": "아 아 아"
+    } ]
+  }, {
+    "tStartMs": 204053,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "아 아"
+    } ]
+  }, {
+    "tStartMs": 210055,
+    "dDurationMs": 3601,
+    "segs": [ {
+      "utf8": "그.. 여기 혹시 \n문쌤 수업 조교 뽑는.."
+    } ]
+  }, {
+    "tStartMs": 213660,
+    "dDurationMs": 1651,
+    "segs": [ {
+      "utf8": "- 아 그 새로 오신?\n- 네"
+    } ]
+  }, {
+    "tStartMs": 215311,
+    "dDurationMs": 2743,
+    "segs": [ {
+      "utf8": "지젤이라고 하는데 \n혹시 성함이 어떻게 되세요?"
+    } ]
+  }, {
+    "tStartMs": 218055,
+    "dDurationMs": 1145,
+    "segs": [ {
+      "utf8": "성함이 지젤..?"
+    } ]
+  }, {
+    "tStartMs": 219201,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "아 네"
+    } ]
+  }, {
+    "tStartMs": 219912,
+    "dDurationMs": 1607,
+    "segs": [ {
+      "utf8": "아 전 카리나라고 합니다"
+    } ]
+  }, {
+    "tStartMs": 221520,
+    "dDurationMs": 1396,
+    "segs": [ {
+      "utf8": "- 카..\n- 카리나"
+    } ]
+  }, {
+    "tStartMs": 222917,
+    "dDurationMs": 1664,
+    "segs": [ {
+      "utf8": "카리.. 카타리.."
+    } ]
+  }, {
+    "tStartMs": 224582,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "- 카리나\n- 카리나~"
+    } ]
+  }, {
+    "tStartMs": 226619,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "근데 수업하러 오신 거 아니세요?"
+    } ]
+  }, {
+    "tStartMs": 227921,
+    "dDurationMs": 786,
+    "segs": [ {
+      "utf8": "아 맞아요"
+    } ]
+  }, {
+    "tStartMs": 228707,
+    "dDurationMs": 1739,
+    "segs": [ {
+      "utf8": "일해보신 적 없으신가 봐요?"
+    } ]
+  }, {
+    "tStartMs": 230447,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "첫날이신데 염색하고 가죽바지 입으셨네?"
+    } ]
+  }, {
+    "tStartMs": 233051,
+    "dDurationMs": 2841,
+    "segs": [ {
+      "utf8": "아 제가 좀 스타일링 쪽에 \n관심이 많아서.."
+    } ]
+  }, {
+    "tStartMs": 237485,
+    "dDurationMs": 1724,
+    "segs": [ {
+      "utf8": "인수인계 해드릴 건데요"
+    } ]
+  }, {
+    "tStartMs": 239209,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": " 저 두 번 말 안 하니까 \n한 번에 알아들으세요"
+    } ]
+  }, {
+    "tStartMs": 240940,
+    "dDurationMs": 2082,
+    "segs": [ {
+      "utf8": "앞으로 문쌤 수업 도와주시면 되고"
+    } ]
+  }, {
+    "tStartMs": 243023,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "- 저건 빔 프로젝터거든요?\n- 아"
+    } ]
+  }, {
+    "tStartMs": 245392,
+    "dDurationMs": 2596,
+    "segs": [ {
+      "utf8": "저거를 수업 끝나고 \n끄시고 칠판 지우시고"
+    } ]
+  }, {
+    "tStartMs": 247989,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "근데 제가 반 배정은 아직 \n미정이라고 들어가지고"
+    } ]
+  }, {
+    "tStartMs": 250949,
+    "dDurationMs": 2342,
+    "segs": [ {
+      "utf8": "아 그건 잘 모르겠고 \n일단 저는 아니어서"
+    } ]
+  }, {
+    "tStartMs": 253292,
+    "dDurationMs": 1863,
+    "segs": [ {
+      "utf8": "문쌤 담당하시면 될 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 255155,
+    "dDurationMs": 1656,
+    "segs": [ {
+      "utf8": "- 문쌤?\n- 네"
+    } ]
+  }, {
+    "tStartMs": 257756,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "어.. 네"
+    } ]
+  }, {
+    "tStartMs": 258556,
+    "dDurationMs": 2256,
+    "segs": [ {
+      "utf8": "그리고 되도록이면 뿌염 좀 제때제때 \n하시면 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 260812,
+    "dDurationMs": 769,
+    "segs": [ {
+      "utf8": "아"
+    } ]
+  }, {
+    "tStartMs": 261581,
+    "dDurationMs": 3325,
+    "segs": [ {
+      "utf8": "아~ 두 분이서 벌써 \n얘기를 하고 계셨어요?"
+    } ]
+  }, {
+    "tStartMs": 264907,
+    "dDurationMs": 1144,
+    "segs": [ {
+      "utf8": "네 아유 뭐 어떻게"
+    } ]
+  }, {
+    "tStartMs": 266052,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "- 새로 오신..\n- 네"
+    } ]
+  }, {
+    "tStartMs": 267234,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "아 여기 카리나 쌤이 먼저 오셔가지고"
+    } ]
+  }, {
+    "tStartMs": 269513,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "조금 점수를 좀 땄어요 이제"
+    } ]
+  }, {
+    "tStartMs": 271375,
+    "dDurationMs": 937,
+    "segs": [ {
+      "utf8": "쉽지 않을 것 같아"
+    } ]
+  }, {
+    "tStartMs": 272316,
+    "dDurationMs": 3191,
+    "segs": [ {
+      "utf8": "문쌤 반 조교를 \n아무나 하는 게 아니에요 이게"
+    } ]
+  }, {
+    "tStartMs": 275508,
+    "dDurationMs": 1272,
+    "segs": [ {
+      "utf8": "근데 제가 죄송한데 진짜"
+    } ]
+  }, {
+    "tStartMs": 276781,
+    "dDurationMs": 1323,
+    "segs": [ {
+      "utf8": "고양이 밥을 안 주고 와가지고 제가"
+    } ]
+  }, {
+    "tStartMs": 278105,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "아 고양이 밥?"
+    } ]
+  }, {
+    "tStartMs": 278891,
+    "dDurationMs": 749,
+    "segs": [ {
+      "utf8": "아 츄르 주면 돼"
+    } ]
+  }, {
+    "tStartMs": 279641,
+    "dDurationMs": 1375,
+    "segs": [ {
+      "utf8": "아니 저희 고양이가 밥만 먹어요"
+    } ]
+  }, {
+    "tStartMs": 281017,
+    "dDurationMs": 1832,
+    "segs": [ {
+      "utf8": "제가 이렇게 안 주면 못 먹어요 얘가"
+    } ]
+  }, {
+    "tStartMs": 282849,
+    "dDurationMs": 1359,
+    "segs": [ {
+      "utf8": "아니 괜찮은데 어디 가는데"
+    } ]
+  }, {
+    "tStartMs": 284208,
+    "dDurationMs": 1608,
+    "segs": [ {
+      "utf8": "어우 고양이 너무 보고 싶어"
+    } ]
+  }, {
+    "tStartMs": 285820,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "어디 가는데"
+    } ]
+  }, {
+    "tStartMs": 288614,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "아..."
+    } ]
+  }, {
+    "tStartMs": 290927,
+    "dDurationMs": 1272,
+    "segs": [ {
+      "utf8": "고양이.. 키워요?"
+    } ]
+  }, {
+    "tStartMs": 292200,
+    "dDurationMs": 1045,
+    "segs": [ {
+      "utf8": "저 알레르지 있어서"
+    } ]
+  }, {
+    "tStartMs": 293246,
+    "dDurationMs": 1226,
+    "segs": [ {
+      "utf8": "아 알레르지 있구나"
+    } ]
+  }, {
+    "tStartMs": 294473,
+    "dDurationMs": 899,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 295376,
+    "dDurationMs": 1206,
+    "segs": [ {
+      "utf8": " 아무튼 뭐 잘해봐요 뭐"
+    } ]
+  }, {
+    "tStartMs": 296582,
+    "dDurationMs": 2265,
+    "segs": [ {
+      "utf8": "카리나 쌤도 \"아 우리 반 너무 하고 싶다\""
+    } ]
+  }, {
+    "tStartMs": 298848,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "울며 불며 막 죄송하다 \n제발 좀 끼워달라"
+    } ]
+  }, {
+    "tStartMs": 301339,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "막 이렇게 했었는데"
+    } ]
+  }, {
+    "tStartMs": 302383,
+    "dDurationMs": 2524,
+    "segs": [ {
+      "utf8": "어 자기는 절대 안 할 거라고"
+    } ]
+  }, {
+    "tStartMs": 304908,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "원래 한국인들이 다 그렇게 말해요"
+    } ]
+  }, {
+    "tStartMs": 306779,
+    "dDurationMs": 1441,
+    "segs": [ {
+      "utf8": "겸손하게 얘기하고"
+    } ]
+  }, {
+    "tStartMs": 308220,
+    "dDurationMs": 3556,
+    "segs": [ {
+      "utf8": "덕분에 지젤 조교님한테 \n기회가 왔습니다"
+    } ]
+  }, {
+    "tStartMs": 311777,
+    "dDurationMs": 1428,
+    "segs": [ {
+      "utf8": "기회가 오면 또 붙잡는 스타일이에요?"
+    } ]
+  }, {
+    "tStartMs": 313648,
+    "dDurationMs": 637,
+    "segs": [ {
+      "utf8": "어 네 네"
+    } ]
+  }, {
+    "tStartMs": 314285,
+    "dDurationMs": 2192,
+    "segs": [ {
+      "utf8": "네 꽉 잡아 붙잡아요"
+    } ]
+  }, {
+    "tStartMs": 316477,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "문쌤 동앗줄을 타면"
+    } ]
+  }, {
+    "tStartMs": 317748,
+    "dDurationMs": 2643,
+    "segs": [ {
+      "utf8": "훨훨 전국구로 날아갈 수 있으니까"
+    } ]
+  }, {
+    "tStartMs": 320392,
+    "dDurationMs": 1595,
+    "segs": [ {
+      "utf8": "인기가 너무 많은 것도 죄야 죄"
+    } ]
+  }, {
+    "tStartMs": 321988,
+    "dDurationMs": 2045,
+    "segs": [ {
+      "utf8": "- 아 그리고 하나 부탁할게요\n- 네"
+    } ]
+  }, {
+    "tStartMs": 324036,
+    "dDurationMs": 2243,
+    "segs": [ {
+      "utf8": "공과 사는 확실히 \n구분해줬으면 좋겠어요"
+    } ]
+  }, {
+    "tStartMs": 326280,
+    "dDurationMs": 1948,
+    "segs": [ {
+      "utf8": "- 공가사 \n- 공과 사"
+    } ]
+  }, {
+    "tStartMs": 328228,
+    "dDurationMs": 615,
+    "segs": [ {
+      "utf8": "공과 사"
+    } ]
+  }, {
+    "tStartMs": 328843,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "예 이거 수업할 때 수업하고"
+    } ]
+  }, {
+    "tStartMs": 330512,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "저한테 개인적인 질문은 \n좀 안 해주셨으면 좋겠어요"
+    } ]
+  }, {
+    "tStartMs": 333079,
+    "dDurationMs": 669,
+    "segs": [ {
+      "utf8": "아"
+    } ]
+  }, {
+    "tStartMs": 333749,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "지금 물어볼 수 있는 기회 줄게 \n두 개만 물어봐요"
+    } ]
+  }, {
+    "tStartMs": 336168,
+    "dDurationMs": 1925,
+    "segs": [ {
+      "utf8": "아 괜찮습니다 저는 네"
+    } ]
+  }, {
+    "tStartMs": 338093,
+    "dDurationMs": 2683,
+    "segs": [ {
+      "utf8": "아 궁금한 거 있으면 \n말해줄 수도 있고 내가"
+    } ]
+  }, {
+    "tStartMs": 340776,
+    "dDurationMs": 869,
+    "segs": [ {
+      "utf8": " 궁금한 거 있어요?"
+    } ]
+  }, {
+    "tStartMs": 342241,
+    "dDurationMs": 1637,
+    "segs": [ {
+      "utf8": "아 없어요 네"
+    } ]
+  }, {
+    "tStartMs": 343879,
+    "dDurationMs": 897,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 344777,
+    "dDurationMs": 1818,
+    "segs": [ {
+      "utf8": "오늘 왜 저 옷 따라 입고 왔어요?"
+    } ]
+  }, {
+    "tStartMs": 346596,
+    "dDurationMs": 1355,
+    "segs": [ {
+      "utf8": "아니 문쌤이 아무리 좋아도 그렇지"
+    } ]
+  }, {
+    "tStartMs": 347952,
+    "dDurationMs": 1994,
+    "segs": [ {
+      "utf8": "그걸 시밀러 룩으로 입고 오면 어떡해"
+    } ]
+  }, {
+    "tStartMs": 349947,
+    "dDurationMs": 2309,
+    "segs": [ {
+      "utf8": "안경 평상시에 쓰는 거 보고 \n안경도 따라 쓰신 거죠?"
+    } ]
+  }, {
+    "tStartMs": 352257,
+    "dDurationMs": 992,
+    "segs": [ {
+      "utf8": "아 그럼 오늘"
+    } ]
+  }, {
+    "tStartMs": 353249,
+    "dDurationMs": 2073,
+    "segs": [ {
+      "utf8": " 첫날이니까 내가 특별히 맞춰 드릴게요"
+    } ]
+  }, {
+    "tStartMs": 355322,
+    "dDurationMs": 1638,
+    "segs": [ {
+      "utf8": "수업할 때 다른 생각 \n하면 안 돼요 알겠죠?"
+    } ]
+  }, {
+    "tStartMs": 356960,
+    "dDurationMs": 1804,
+    "segs": [ {
+      "utf8": "- 네 네\n- 학생들이 보고 있잖아"
+    } ]
+  }, {
+    "tStartMs": 358765,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "그렇죠 네"
+    } ]
+  }, {
+    "tStartMs": 362619,
+    "dDurationMs": 1027,
+    "segs": [ {
+      "utf8": "이래서 그랬구나"
+    } ]
+  }, {
+    "tStartMs": 363646,
+    "dDurationMs": 905,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 364551,
+    "dDurationMs": 1688,
+    "segs": [ {
+      "utf8": "저는 마음은 정한 거 같아요"
+    } ]
+  }, {
+    "tStartMs": 366240,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "지젤 쌤이 저희\n조교 쌤이 되면 좋을 거 같고"
+    } ]
+  }, {
+    "tStartMs": 368291,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "아 그래도 한 번은 해보시고"
+    } ]
+  }, {
+    "tStartMs": 370781,
+    "dDurationMs": 1379,
+    "segs": [ {
+      "utf8": "잘못 결정하시면 안 되니까"
+    } ]
+  }, {
+    "tStartMs": 372160,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "아 역시 FM다운 대답"
+    } ]
+  }, {
+    "tStartMs": 373883,
+    "dDurationMs": 973,
+    "segs": [ {
+      "utf8": " 굉장히 훌륭합니다"
+    } ]
+  }, {
+    "tStartMs": 374856,
+    "dDurationMs": 1183,
+    "segs": [ {
+      "utf8": "그러면 딴 거 필요 없고"
+    } ]
+  }, {
+    "tStartMs": 376040,
+    "dDurationMs": 2256,
+    "segs": [ {
+      "utf8": "저랑 일하기 위한 조건들을 \n딱 말씀드리겠습니다"
+    } ]
+  }, {
+    "tStartMs": 378297,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "저는 딱 하나만 필요합니다"
+    } ]
+  }, {
+    "tStartMs": 379420,
+    "dDurationMs": 1507,
+    "segs": [ {
+      "utf8": "말이 잘 통해야 돼요 우리가"
+    } ]
+  }, {
+    "tStartMs": 380928,
+    "dDurationMs": 1715,
+    "segs": [ {
+      "utf8": "소통이 잘 되고 말이 잘 통하고"
+    } ]
+  }, {
+    "tStartMs": 382644,
+    "dDurationMs": 1472,
+    "segs": [ {
+      "utf8": "죄송하지만 무슨 말씀이세요?"
+    } ]
+  }, {
+    "tStartMs": 384843,
+    "dDurationMs": 1262,
+    "segs": [ {
+      "utf8": "- 에?\n- え?"
+    } ]
+  }, {
+    "tStartMs": 386105,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "아니 지금까지 한국말 \n잘하셨던 것 같은데.."
+    } ]
+  }, {
+    "tStartMs": 387845,
+    "dDurationMs": 3073,
+    "segs": [ {
+      "utf8": "아 제가 일본어로 말하는 게\n좀 더 편해서"
+    } ]
+  }, {
+    "tStartMs": 390919,
+    "dDurationMs": 2441,
+    "segs": [ {
+      "utf8": "한국어는 좀 어려워요 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 393360,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "え"
+    } ]
+  }, {
+    "tStartMs": 395129,
+    "dDurationMs": 1888,
+    "segs": [ {
+      "utf8": "- 일본어가 더 편하세요?\n- 네.."
+    } ]
+  }, {
+    "tStartMs": 397017,
+    "dDurationMs": 2179,
+    "segs": [ {
+      "utf8": "일본어를 조금 할 줄 알아요"
+    } ]
+  }, {
+    "tStartMs": 399493,
+    "dDurationMs": 749,
+    "segs": [ {
+      "utf8": "아.."
+    } ]
+  }, {
+    "tStartMs": 400245,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "- 저의 이름은 문쌤입니다\n- 네.."
+    } ]
+  }, {
+    "tStartMs": 406444,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "Oh"
+    } ]
+  }, {
+    "tStartMs": 407224,
+    "dDurationMs": 3077,
+    "segs": [ {
+      "utf8": "근데 사실은 저한테는\n영어가 좀 더 편해요"
+    } ]
+  }, {
+    "tStartMs": 410302,
+    "dDurationMs": 2758,
+    "segs": [ {
+      "utf8": "영어로 말씀해주시면 저는 더 좋긴한데"
+    } ]
+  }, {
+    "tStartMs": 413061,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "어려우실 것 같아서.."
+    } ]
+  }, {
+    "tStartMs": 414728,
+    "dDurationMs": 1255,
+    "segs": [ {
+      "utf8": "진짜요?"
+    } ]
+  }, {
+    "tStartMs": 416391,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "정말로요?"
+    } ]
+  }, {
+    "tStartMs": 417181,
+    "dDurationMs": 1877,
+    "segs": [ {
+      "utf8": "어때요 괜찮죠?"
+    } ]
+  }, {
+    "tStartMs": 419567,
+    "dDurationMs": 2232,
+    "segs": [ {
+      "utf8": "미국에서 왔어요?"
+    } ]
+  }, {
+    "tStartMs": 421800,
+    "dDurationMs": 1172,
+    "segs": [ {
+      "utf8": "God damm!"
+    } ]
+  }, {
+    "tStartMs": 422972,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 423883,
+    "dDurationMs": 895,
+    "segs": [ {
+      "utf8": "저도 좋아요"
+    } ]
+  }, {
+    "tStartMs": 424781,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "고향이 어디세요?"
+    } ]
+  }, {
+    "tStartMs": 425645,
+    "dDurationMs": 1474,
+    "segs": [ {
+      "utf8": "- 미국에서 왔어요?\n- 안녕하세요!"
+    } ]
+  }, {
+    "tStartMs": 427120,
+    "dDurationMs": 2322,
+    "segs": [ {
+      "utf8": "저는 사실 프랑스어만 할 줄 알아요"
+    } ]
+  }, {
+    "tStartMs": 429443,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "프랑스어요?"
+    } ]
+  }, {
+    "tStartMs": 430432,
+    "dDurationMs": 1613,
+    "segs": [ {
+      "utf8": "프랑스어만 한다구요?"
+    } ]
+  }, {
+    "tStartMs": 432296,
+    "dDurationMs": 2345,
+    "segs": [ {
+      "utf8": "- 아 네..\n- 이런 이런.."
+    } ]
+  }, {
+    "tStartMs": 434642,
+    "dDurationMs": 1537,
+    "segs": [ {
+      "utf8": "어때요? 괜찮죠?"
+    } ]
+  }, {
+    "tStartMs": 436179,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "oui oui oui oui"
+    } ]
+  }, {
+    "tStartMs": 437720,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "프랑스어 좀 하죠?"
+    } ]
+  }, {
+    "tStartMs": 439536,
+    "dDurationMs": 1452,
+    "segs": [ {
+      "utf8": "잘하시네요.."
+    } ]
+  }, {
+    "tStartMs": 441499,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 443903,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "혹시 다른 분을 \n찾아보시는 건 어떨까요?"
+    } ]
+  }, {
+    "tStartMs": 445703,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "아~ 그럴 순 없죠~"
+    } ]
+  }, {
+    "tStartMs": 448293,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "스페인어도 괜찮으세요?"
+    } ]
+  }, {
+    "tStartMs": 450293,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 450993,
+    "dDurationMs": 1387,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 452384,
+    "dDurationMs": 964,
+    "segs": [ {
+      "utf8": "얘들아 진짜 소통이 잘 된다"
+    } ]
+  }, {
+    "tStartMs": 453348,
+    "dDurationMs": 1504,
+    "segs": [ {
+      "utf8": "어떡해 이런 분 처음이야"
+    } ]
+  }, {
+    "tStartMs": 454852,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "이 정도로 소통이 잘 되는 게\n너무 처음이야"
+    } ]
+  }, {
+    "tStartMs": 456559,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "이런 게 운명인가? 지금 봐봐"
+    } ]
+  }, {
+    "tStartMs": 457623,
+    "dDurationMs": 1323,
+    "segs": [ {
+      "utf8": "자세까지 똑같잖아 지금 맞지?"
+    } ]
+  }, {
+    "tStartMs": 460300,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "우리 조교 선생님 드디어 정해졌다?"
+    } ]
+  }, {
+    "tStartMs": 461720,
+    "dDurationMs": 1499,
+    "segs": [ {
+      "utf8": "아니요 아직.."
+    } ]
+  }, {
+    "tStartMs": 463220,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "아이 뭐를 아니 됐습니다"
+    } ]
+  }, {
+    "tStartMs": 464781,
+    "dDurationMs": 2626,
+    "segs": [ {
+      "utf8": "이미 여태까지 온 분들 중에서 \n소통이 제일 잘 되고"
+    } ]
+  }, {
+    "tStartMs": 467408,
+    "dDurationMs": 1698,
+    "segs": [ {
+      "utf8": "말귀도 제일 잘 통하는 것 같아요 진짜"
+    } ]
+  }, {
+    "tStartMs": 469107,
+    "dDurationMs": 1133,
+    "segs": [ {
+      "utf8": "얘들아 조교 쌤 박수 한번 줘라"
+    } ]
+  }, {
+    "tStartMs": 470241,
+    "dDurationMs": 1616,
+    "segs": [ {
+      "utf8": "반가워요 지젤 조교쌤"
+    } ]
+  }, {
+    "tStartMs": 474436,
+    "dDurationMs": 1003,
+    "segs": [ {
+      "utf8": "어 여보세요?"
+    } ]
+  }, {
+    "tStartMs": 475921,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "뭐라고?"
+    } ]
+  }, {
+    "tStartMs": 476812,
+    "dDurationMs": 1203,
+    "segs": [ {
+      "utf8": "집에 초신성.."
+    } ]
+  }, {
+    "tStartMs": 478717,
+    "dDurationMs": 1216,
+    "segs": [ {
+      "utf8": "초신성이 떨어졌대요"
+    } ]
+  }, {
+    "tStartMs": 479934,
+    "dDurationMs": 865,
+    "segs": [ {
+      "utf8": "헉 어떡해?"
+    } ]
+  }, {
+    "tStartMs": 481639,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "- 좋은 거야?\n- 아"
+    } ]
+  }, {
+    "tStartMs": 483124,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "- 어 알았어\n- 아니 누군데 지금"
+    } ]
+  }, {
+    "tStartMs": 484060,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "- 잠깐만요 어디 가시는데요\n- 어 그럼 지금 바로 갈게"
+    } ]
+  }, {
+    "tStartMs": 485940,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "초신성이 떨어졌는데 어떻게 지금"
+    } ]
+  }, {
+    "tStartMs": 486801,
+    "dDurationMs": 815,
+    "segs": [ {
+      "utf8": "바로 갈게"
+    } ]
+  }, {
+    "tStartMs": 487617,
+    "dDurationMs": 879,
+    "segs": [ {
+      "utf8": "어떻게 전화가 돼요?"
+    } ]
+  }, {
+    "tStartMs": 488496,
+    "dDurationMs": 896,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 489852,
+    "dDurationMs": 3025,
+    "segs": [ {
+      "utf8": "- 아까 죄송했어요 \n- 음 아니에요"
+    } ]
+  }, {
+    "tStartMs": 492877,
+    "dDurationMs": 1503,
+    "segs": [ {
+      "utf8": "그 어디 반 가셨어요?"
+    } ]
+  }, {
+    "tStartMs": 494380,
+    "dDurationMs": 1331,
+    "segs": [ {
+      "utf8": "화학반 김성식쌤 아세요?"
+    } ]
+  }, {
+    "tStartMs": 495713,
+    "dDurationMs": 1536,
+    "segs": [ {
+      "utf8": "음 네 잘 가셨네요"
+    } ]
+  }, {
+    "tStartMs": 497249,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "맞아요 거기서 하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 498289,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": " 저는 그 사회문화.."
+    } ]
+  }, {
+    "tStartMs": 500289,
+    "dDurationMs": 1691,
+    "segs": [ {
+      "utf8": "아 사회문화 가셨구나"
+    } ]
+  }, {
+    "tStartMs": 501980,
+    "dDurationMs": 1538,
+    "segs": [ {
+      "utf8": " 너무 고생하셨어요"
+    } ]
+  }, {
+    "tStartMs": 503519,
+    "dDurationMs": 794,
+    "segs": [ {
+      "utf8": "아니에요"
+    } ]
+  }, {
+    "tStartMs": 504313,
+    "dDurationMs": 897,
+    "segs": [ {
+      "utf8": "앞으로 잘 해봅시다"
+    } ]
+  }, {
+    "tStartMs": 505748,
+    "dDurationMs": 628,
+    "segs": [ {
+      "utf8": "다행이에요"
+    } ]
+  }, {
+    "tStartMs": 506376,
+    "dDurationMs": 1003,
+    "segs": [ {
+      "utf8": "아이고 제가 뭘 두고가서"
+    } ]
+  }, {
+    "tStartMs": 507379,
+    "dDurationMs": 1507,
+    "segs": [ {
+      "utf8": "아이고 두 분 여기서 뭐하세요"
+    } ]
+  }, {
+    "tStartMs": 508887,
+    "dDurationMs": 2475,
+    "segs": [ {
+      "utf8": "아직도 미련이 그렇게 \n남아있는 거예요 이 반에?"
+    } ]
+  }, {
+    "tStartMs": 511363,
+    "dDurationMs": 888,
+    "segs": [ {
+      "utf8": "에?"
+    } ]
+  }, {
+    "tStartMs": 512252,
+    "dDurationMs": 3588,
+    "segs": [ {
+      "utf8": "아니 제가 두 분 다 \n너무 훌륭한 인재인데"
+    } ]
+  }, {
+    "tStartMs": 515841,
+    "dDurationMs": 823,
+    "segs": [ {
+      "utf8": "두 분이 아니라"
+    } ]
+  }, {
+    "tStartMs": 516664,
+    "dDurationMs": 1728,
+    "segs": [ {
+      "utf8": "내가 두 분을 모실 그릇이 안 돼"
+    } ]
+  }, {
+    "tStartMs": 518393,
+    "dDurationMs": 859,
+    "segs": [ {
+      "utf8": "너무 상심하지 마시고"
+    } ]
+  }, {
+    "tStartMs": 519252,
+    "dDurationMs": 1872,
+    "segs": [ {
+      "utf8": " 다음 번에도 \n좋은 기회가 있을 테니까요"
+    } ]
+  }, {
+    "tStartMs": 521125,
+    "dDurationMs": 2557,
+    "segs": [ {
+      "utf8": "열심히 하시면은 또 저랑 같이 \n일할 기회가 생길 겁니다"
+    } ]
+  }, {
+    "tStartMs": 523682,
+    "dDurationMs": 1128,
+    "segs": [ {
+      "utf8": "- 아시겠죠?\n- 네 네"
+    } ]
+  }, {
+    "tStartMs": 524810,
+    "dDurationMs": 546,
+    "segs": [ {
+      "utf8": "네 네"
+    } ]
+  }, {
+    "tStartMs": 525800,
+    "dDurationMs": 1287,
+    "segs": [ {
+      "utf8": "- 화이팅!\n- 화이팅!"
+    } ]
+  }, {
+    "tStartMs": 527087,
+    "dDurationMs": 642,
+    "segs": [ {
+      "utf8": "와~"
+    } ]
+  }, {
+    "tStartMs": 527729,
+    "dDurationMs": 2327,
+    "segs": [ {
+      "utf8": "울지마!"
+    } ]
+  }, {
+    "tStartMs": 534377,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "짠이라도.."
+    } ]
+  }, {
+    "tStartMs": 536880,
+    "dDurationMs": 908,
+    "segs": [ {
+      "utf8": "[한국지리 일타강사 문 쌤]"
+    } ]
+  }, {
+    "tStartMs": 538267,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "네 OK입니다"
+    } ]
+  }, {
+    "tStartMs": 539553,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "어떡해 너무 많이 쏟았어!!"
+    } ]
+  }, {
+    "tStartMs": 541474,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": " 괜찮아요 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 548108,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "어떻게 하신 거예요?"
+    } ]
+  }, {
+    "tStartMs": 550762,
+    "dDurationMs": 1149,
+    "segs": [ {
+      "utf8": "- 이렇게 해도 되나요?\n- 어 네 네"
+    } ]
+  }, {
+    "tStartMs": 551911,
+    "dDurationMs": 889,
+    "segs": [ {
+      "utf8": "그거 뭔 말이에요?"
+    } ]
+  }, {
+    "tStartMs": 552800,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "네 뭔 말이에요"
+    } ]
+  }, {
+    "tStartMs": 553723,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": " 아 '뭔 말이에요?'라는 뜻이에요?"
+    } ]
+  }, {
+    "tStartMs": 554430,
+    "dDurationMs": 894,
+    "segs": [ {
+      "utf8": "네 '뭔 말이에요?'"
+    } ]
+  } ]
+}
