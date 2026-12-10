@@ -1,0 +1,2143 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "안녕하세요 여러분 쏠 선생님입니다"
+    } ]
+  }, {
+    "tStartMs": 2650,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "선생님의 한국어 팟캐스트에 돌아와 주셔서 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 7820,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "다들 한 주 잘 보내고 있나요?"
+    } ]
+  }, {
+    "tStartMs": 10720,
+    "dDurationMs": 6930,
+    "segs": [ {
+      "utf8": "혹시 여러분들 중에서 한국에 살고 있는 사람들이 많이 있나요?"
+    } ]
+  }, {
+    "tStartMs": 17650,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "아니면 한국에 여행, 여행한 적이 있거나"
+    } ]
+  }, {
+    "tStartMs": 22340,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "여행할 계획이 있는 사람들이 많은지 궁금한데요."
+    } ]
+  }, {
+    "tStartMs": 27150,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "한국에서 진짜 한국 사람들이 쓰는"
+    } ]
+  }, {
+    "tStartMs": 30720,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "그런 아주 자연스러운 대화와 표현들을"
+    } ]
+  }, {
+    "tStartMs": 35280,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "여러분들이랑 같이 공부할까 합니다"
+    } ]
+  }, {
+    "tStartMs": 38490,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "특히 여러 상황에서"
+    } ]
+  }, {
+    "tStartMs": 40210,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "뭐 병원이든 약국이든"
+    } ]
+  }, {
+    "tStartMs": 43180,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "식당에서"
+    } ]
+  }, {
+    "tStartMs": 44690,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "우리가 정말 어떻게 말하는지"
+    } ]
+  }, {
+    "tStartMs": 47980,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "특히 공손하게 말을 해야 하거든요"
+    } ]
+  }, {
+    "tStartMs": 51380,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "우리는 잘 모르는 사람이기 때문에"
+    } ]
+  }, {
+    "tStartMs": 54480,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "모르는 사람들을 만났을 때"
+    } ]
+  }, {
+    "tStartMs": 57220,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "어떻게 대화를 할 수 있는지,"
+    } ]
+  }, {
+    "tStartMs": 60010,
+    "dDurationMs": 7070,
+    "segs": [ {
+      "utf8": "다른 상황에서 여러분들이 정말 쓸 수 있는 표현들을 공부하려고 합니다"
+    } ]
+  }, {
+    "tStartMs": 67080,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "특히 제가 여러분들한테 질문을 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 71070,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "내가 정말 이런 식당 사장님처럼"
+    } ]
+  }, {
+    "tStartMs": 74300,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "\"어서 오세요.\""
+    } ]
+  }, {
+    "tStartMs": 75700,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "이렇게 롤플레잉 하는 것처럼 물어볼 테니까"
+    } ]
+  }, {
+    "tStartMs": 79650,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "여러분들도 팟캐스트 들으면서"
+    } ]
+  }, {
+    "tStartMs": 83020,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "혼자 대답하고 혼자 말하면서"
+    } ]
+  }, {
+    "tStartMs": 85810,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "오늘 팟캐스트를 듣길 바라겠습니다"
+    } ]
+  }, {
+    "tStartMs": 89090,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "선생님이랑 같이 오늘 팟캐스트 시작해 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 97850,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "첫 번째 상황은 식당, 식당입니다"
+    } ]
+  }, {
+    "tStartMs": 101550,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "가장 쉽고 가장 여러분이 많이 가고"
+    } ]
+  }, {
+    "tStartMs": 105670,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "별로 어렵지 않은 식당이죠"
+    } ]
+  }, {
+    "tStartMs": 109040,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "사실 한국에서 특히 서울 같은 곳에는"
+    } ]
+  }, {
+    "tStartMs": 112860,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "이제 식당에 가면 키오스크라고 해서"
+    } ]
+  }, {
+    "tStartMs": 116510,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "이런 기계, 아이패드 같은 태블릿이 있어요"
+    } ]
+  }, {
+    "tStartMs": 120360,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "보통 테이블마다 태블릿이 있어서"
+    } ]
+  }, {
+    "tStartMs": 123760,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "어 쉽게 주문할 수 있습니다"
+    } ]
+  }, {
+    "tStartMs": 126150,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "키오스크 태블릿으로 띵띵 주문하면 끝나는데요"
+    } ]
+  }, {
+    "tStartMs": 131080,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "그래도 이런 키오스크가 없는 식당들도 있죠"
+    } ]
+  }, {
+    "tStartMs": 135780,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "일단 여러분, 처음에 우리가 식당에 들어가요"
+    } ]
+  }, {
+    "tStartMs": 139920,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "직원이 \"어서 오세요 몇 분이세요?\" 이렇게 물어보죠"
+    } ]
+  }, {
+    "tStartMs": 145070,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "여러분들 어떻게 대답할 거예요?"
+    } ]
+  }, {
+    "tStartMs": 148070,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "\"어서 오세요 몇 분이세요?\""
+    } ]
+  }, {
+    "tStartMs": 151540,
+    "dDurationMs": 6260,
+    "segs": [ {
+      "utf8": "\"아, 저희는 세 명, 세 명이에요.\""
+    } ]
+  }, {
+    "tStartMs": 157800,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "어 \"저희는 네 명이에요.\""
+    } ]
+  }, {
+    "tStartMs": 160510,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "아니면 \"아, 저 혼자예요 혼자예요"
+    } ]
+  }, {
+    "tStartMs": 164740,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "몇 분이세요?"
+    } ]
+  }, {
+    "tStartMs": 166480,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "요 \"분\"은 \"명, 명\"을 조금 더 공손하게 말한 거예요"
+    } ]
+  }, {
+    "tStartMs": 172320,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "그래서 식당 직원, 종업원이라고도 해요"
+    } ]
+  }, {
+    "tStartMs": 175930,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "저 식당 직원이요"
+    } ]
+  }, {
+    "tStartMs": 177640,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "\"아, 편한 자리에 앉으세요.\""
+    } ]
+  }, {
+    "tStartMs": 180530,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "\"편한 자리에 앉으세요.\""
+    } ]
+  }, {
+    "tStartMs": 182940,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "아니면 원하시는 자리 있으세요?"
+    } ]
+  }, {
+    "tStartMs": 186750,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "원하시는 자리 있으세요? 이렇게 물어볼 수 있죠"
+    } ]
+  }, {
+    "tStartMs": 191070,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "자, 여러분 창문 쪽에 앉고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 194300,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "어떻게 대답할까요?"
+    } ]
+  }, {
+    "tStartMs": 196130,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "창문 옆에 앉고 싶어"
+    } ]
+  }, {
+    "tStartMs": 199980,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "창가 자리 주세요"
+    } ]
+  }, {
+    "tStartMs": 202110,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "창가예요 창가 자리 있나요?"
+    } ]
+  }, {
+    "tStartMs": 206150,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "창가 자리 있나요?"
+    } ]
+  }, {
+    "tStartMs": 208170,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "아니면 아, 저희는 아무 데나 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 211500,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "아무 데나 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 213720,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "그러면 직원분이 어, 편하신 데 앉으세요"
+    } ]
+  }, {
+    "tStartMs": 217580,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "편하신 데 앉으세요 이렇게 말하죠"
+    } ]
+  }, {
+    "tStartMs": 220480,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "자, 우리가 자리에 앉았어요"
+    } ]
+  }, {
+    "tStartMs": 222440,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "이렇게 메뉴판을 들고 옵니다"
+    } ]
+  }, {
+    "tStartMs": 225030,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "한국에서 수저, 휴지"
+    } ]
+  }, {
+    "tStartMs": 227880,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "이런 거는 보통 테이블 옆에 있어요"
+    } ]
+  }, {
+    "tStartMs": 231960,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "테이블 옆에 보면은 작은 서랍이 있거든요"
+    } ]
+  }, {
+    "tStartMs": 235380,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "서랍을 열면은 숟가락, 젓가락 있습니다"
+    } ]
+  }, {
+    "tStartMs": 239280,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "포크는 보통 없어요"
+    } ]
+  }, {
+    "tStartMs": 240940,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그래서 포크는 필요하면 말을 해야 돼요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 244430,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "어떻게 말할까요?"
+    } ]
+  }, {
+    "tStartMs": 245800,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "나 포크가 필요해"
+    } ]
+  }, {
+    "tStartMs": 249020,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "아, 혹시, 혹시 포크 있나요?"
+    } ]
+  }, {
+    "tStartMs": 253030,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "포크 있나요?"
+    } ]
+  }, {
+    "tStartMs": 254530,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "그리고 여러분들이 주문을 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 258750,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "우리는 삼겹살 집에 있어요"
+    } ]
+  }, {
+    "tStartMs": 261310,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "고기를 먹으러 왔습니다, 여러분"
+    } ]
+  }, {
+    "tStartMs": 263840,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "자, 여러분 세 명이에요"
+    } ]
+  }, {
+    "tStartMs": 265890,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "어떻게 시킬 것 같아요?"
+    } ]
+  }, {
+    "tStartMs": 271370,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "먼저 고기 이름을 말하죠 뭐 삼겹살,"
+    } ]
+  }, {
+    "tStartMs": 275560,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "자, 세 명은요 3인분이라고 해요"
+    } ]
+  }, {
+    "tStartMs": 279240,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "삼겹살 3인분 주세요"
+    } ]
+  }, {
+    "tStartMs": 282150,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "삼겹살 3인분 주세요"
+    } ]
+  }, {
+    "tStartMs": 284790,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "아니면 삼겹살 2인분, 목살,"
+    } ]
+  }, {
+    "tStartMs": 289090,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "목살 1인분 주세요"
+    } ]
+  }, {
+    "tStartMs": 291890,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "보통 이런 고깃집에는 어, 최소 주문량이 있어요"
+    } ]
+  }, {
+    "tStartMs": 296590,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "보통은 2인분부터 가능합니다"
+    } ]
+  }, {
+    "tStartMs": 299920,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "혼자 가도 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 301490,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "대신 혼자 갔을 때는 물어봐야 돼요"
+    } ]
+  }, {
+    "tStartMs": 305110,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "어 사장님 저 혼자인데 먹을 수 있나요?\" 하시면"
+    } ]
+  }, {
+    "tStartMs": 309330,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "뭐 사장님이 아, \"2인분 이상 시키시면 가능해요.\" 하면"
+    } ]
+  }, {
+    "tStartMs": 314120,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "여러분은 2인분을 시키면 됩니다"
+    } ]
+  }, {
+    "tStartMs": 316630,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "뭐 삼겹살 2인분,"
+    } ]
+  }, {
+    "tStartMs": 318130,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "삼겹살 1인분,"
+    } ]
+  }, {
+    "tStartMs": 319520,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "목살 1인분"
+    } ]
+  }, {
+    "tStartMs": 321200,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "그리고 뭐 찌개 같은 거 있죠"
+    } ]
+  }, {
+    "tStartMs": 323850,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "음, 여러분 김치찌개, 된장찌개 좋아하시나요?"
+    } ]
+  }, {
+    "tStartMs": 328110,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "어, 김치찌개도 하나 주고 밥,"
+    } ]
+  }, {
+    "tStartMs": 331380,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "밥을 공기밥이라고 많이 말해요, 식당에서는"
+    } ]
+  }, {
+    "tStartMs": 336120,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "그래서 김치찌개 하나랑 공기밥도 하나 주세요"
+    } ]
+  }, {
+    "tStartMs": 340490,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "요렇게 하면 끝나죠"
+    } ]
+  }, {
+    "tStartMs": 342750,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "끝나는데 예를 들어서"
+    } ]
+  }, {
+    "tStartMs": 345210,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "여러분 친구가 음, 비건이에요"
+    } ]
+  }, {
+    "tStartMs": 347810,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "고기를 안 먹어"
+    } ]
+  }, {
+    "tStartMs": 349460,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "그럴 때 식당에 어떻게 물어볼 것 같아요, 여러분?"
+    } ]
+  }, {
+    "tStartMs": 353320,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "자, 우린 고깃집은 아니야"
+    } ]
+  }, {
+    "tStartMs": 355050,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "다른 식당에 왔는데 메뉴를 물어보고 싶어"
+    } ]
+  }, {
+    "tStartMs": 358670,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "고기 없는 메뉴를 물어봐야 돼"
+    } ]
+  }, {
+    "tStartMs": 361970,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "그럴 때는 직원분한테"
+    } ]
+  }, {
+    "tStartMs": 364060,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "\"어, 사장님 혹시 여기 비건 메뉴 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 368340,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "채식, \"채식 메뉴가 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 372130,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "여러분 뭐 해산물 알레르기 있으면 어,"
+    } ]
+  }, {
+    "tStartMs": 375430,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "해산물 안 들어간 음식, 어"
+    } ]
+  }, {
+    "tStartMs": 378770,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "제가 해산물 알레르기가 있어서 그런데,"
+    } ]
+  }, {
+    "tStartMs": 383080,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "있어서 그런데 뭐 해산물 안 들어간 음식 추천해 줄 수 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 388340,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "어。아니면 여러분이 김치찌개를 시켰는데"
+    } ]
+  }, {
+    "tStartMs": 392360,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "갑자기 된장찌개가 먹고 싶어"
+    } ]
+  }, {
+    "tStartMs": 394860,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "갑자기 바꾸고 싶어"
+    } ]
+  }, {
+    "tStartMs": 396390,
+    "dDurationMs": 8510,
+    "segs": [ {
+      "utf8": "방금 주문을 했어, 여러분 어떻게 말하면 될까요?"
+    } ]
+  }, {
+    "tStartMs": 404900,
+    "dDurationMs": 5660,
+    "segs": [ {
+      "utf8": "아, 저 방금 김치찌개 주문했는데 혹시,"
+    } ]
+  }, {
+    "tStartMs": 410560,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "혹시 된장찌개로 바꿀 수 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 414720,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "저 방금 김치찌개 주문했는데"
+    } ]
+  }, {
+    "tStartMs": 417290,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "아, 혹시 된장찌개로 바꿀 수 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 421070,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "안 되면 괜찮습니다 뭐 안 되면 괜찮습니다"
+    } ]
+  }, {
+    "tStartMs": 424960,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "이렇게 메뉴를 잘못 주문했을 때"
+    } ]
+  }, {
+    "tStartMs": 428690,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "또 바꿀 수도 있겠죠"
+    } ]
+  }, {
+    "tStartMs": 430720,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "자, 여러분 음식이 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 433310,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "음식이 나왔는데 잘못 나온 거예요"
+    } ]
+  }, {
+    "tStartMs": 436590,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "나의 된장찌개가 나오지 않고"
+    } ]
+  }, {
+    "tStartMs": 439070,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "또 다른 찌개가 나왔어"
+    } ]
+  }, {
+    "tStartMs": 441040,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "그럴 때 어떻게 말하면 될까요, 여러분?"
+    } ]
+  }, {
+    "tStartMs": 445680,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "\"어, 우리는 빨리 불러야 돼요"
+    } ]
+  }, {
+    "tStartMs": 447190,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "\"어, 저기요 어, 사장님"
+    } ]
+  }, {
+    "tStartMs": 449970,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "저 이거 안 시켰는데 저 이거 안 시켰는데.\""
+    } ]
+  }, {
+    "tStartMs": 454700,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "아니면 어, 된장찌개 시켰는데"
+    } ]
+  }, {
+    "tStartMs": 457690,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "이렇게 문장을 안 끝내도 돼요 여러분"
+    } ]
+  }, {
+    "tStartMs": 462040,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "'는데'로 하면 됩니다"
+    } ]
+  }, {
+    "tStartMs": 464770,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "그냥 \"어, 저 이거 안 시켰는데 어, 저 된장찌개 시켰는데.\""
+    } ]
+  }, {
+    "tStartMs": 470410,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "'는데'로 끝나면"
+    } ]
+  }, {
+    "tStartMs": 471980,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "바로 \"오, 죄송합니다 바꿔드릴게요 바꿔드릴게요.\""
+    } ]
+  }, {
+    "tStartMs": 477270,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "주문 확인하고 바꿔드릴게요"
+    } ]
+  }, {
+    "tStartMs": 480110,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "이렇게 말을 해주실 거예요"
+    } ]
+  }, {
+    "tStartMs": 482320,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "이거는 사실 여러분한테 주고 싶은 팁인데"
+    } ]
+  }, {
+    "tStartMs": 485940,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "한국어에서 문장을 안 끝내도 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 490390,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "안 끝내도 돼"
+    } ]
+  }, {
+    "tStartMs": 492310,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "그냥 \"사장님 화장실\" 하면은"
+    } ]
+  }, {
+    "tStartMs": 495790,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "\"아, 화장실 저기,"
+    } ]
+  }, {
+    "tStartMs": 497640,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "그냥 화장실 하면은 다 알아요"
+    } ]
+  }, {
+    "tStartMs": 500670,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "그냥 \"화장실이 어디?\" 이렇게만 해도 다 알아요"
+    } ]
+  }, {
+    "tStartMs": 504550,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "\"저 계산대가 어디?\""
+    } ]
+  }, {
+    "tStartMs": 506570,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "어, \"저 어디에서 계산?\""
+    } ]
+  }, {
+    "tStartMs": 509010,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "이렇게 단어만 말해도 다 압니다"
+    } ]
+  }, {
+    "tStartMs": 511900,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "저는 이렇게 많이 말해요"
+    } ]
+  }, {
+    "tStartMs": 513920,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "어, 계산 어, 저 화장실 단어만"
+    } ]
+  }, {
+    "tStartMs": 517970,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "아주 아주 간단하죠"
+    } ]
+  }, {
+    "tStartMs": 520050,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "그리고 이제 밥을 다 먹고 계산할 때"
+    } ]
+  }, {
+    "tStartMs": 523840,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "보통은 계산대, 계산대에 가서 직접 계산을 하죠"
+    } ]
+  }, {
+    "tStartMs": 529840,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "계산대에 우리가 일어서서 가면은 직원이 와요"
+    } ]
+  }, {
+    "tStartMs": 534160,
+    "dDurationMs": 6250,
+    "segs": [ {
+      "utf8": "직원이 안 오면은 좀 부르면 됩니다 \"저기요 계산할게요.\" 이렇게 \"계산할게요.\""
+    } ]
+  }, {
+    "tStartMs": 540410,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "하면은 직원이 오죠"
+    } ]
+  }, {
+    "tStartMs": 542540,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "그러면 저희는 보통 테이블 번호, 음,"
+    } ]
+  }, {
+    "tStartMs": 546280,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "테이블 넘버만 알려주면 돼요"
+    } ]
+  }, {
+    "tStartMs": 548580,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "\"아, 저희 3번 테이블이에요"
+    } ]
+  }, {
+    "tStartMs": 551170,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "아, 저희 10번 테이블이었어요.\""
+    } ]
+  }, {
+    "tStartMs": 553800,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "직원들도 몇 번 테이블인지 잘 모르니까"
+    } ]
+  }, {
+    "tStartMs": 557030,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "\"아, 저 계산할게요 저희 3번 테이블이에요"
+    } ]
+  }, {
+    "tStartMs": 560740,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "이렇게 말하면은 이제 다 카드로 슉슉 이렇게 긁고"
+    } ]
+  }, {
+    "tStartMs": 565120,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "그리고 항상 직원분이 \"영수증 드릴까요?\""
+    } ]
+  }, {
+    "tStartMs": 568880,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "\"영수증 드릴까요?\""
+    } ]
+  }, {
+    "tStartMs": 570900,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "우리는 \"아니요, 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 575690,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "아니요 영수증 괜찮아요.\""
+    } ]
+  }, {
+    "tStartMs": 577930,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "받고 싶으면 \"네, 영수증 주세요"
+    } ]
+  }, {
+    "tStartMs": 581520,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "이렇게 하면은 보통 식당에서는 다 할 수 있습니다"
+    } ]
+  }, {
+    "tStartMs": 586020,
+    "dDurationMs": 6780,
+    "segs": [ {
+      "utf8": "가끔 식당에서 반찬 이런 거 반찬 리필도 가능해요, 한국에서는"
+    } ]
+  }, {
+    "tStartMs": 592800,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "그럴 때 그냥 \"아, 사장님, 저희 이거 반찬 더 주세요 하면 되고"
+    } ]
+  }, {
+    "tStartMs": 598400,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "뭐 알레르기가 있어서 못 먹는 거가 있다"
+    } ]
+  }, {
+    "tStartMs": 601730,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "그러면 이거 빼고 주세요,"
+    } ]
+  }, {
+    "tStartMs": 604650,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "빼고 주세요 이렇게"
+    } ]
+  }, {
+    "tStartMs": 607050,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "저는 오이 싫어하거든요"
+    } ]
+  }, {
+    "tStartMs": 609070,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "김밥 시킬 때 항상 사장님 저 김밥에 오이 빼고 주세요.\""
+    } ]
+  }, {
+    "tStartMs": 614820,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "못 먹는 거 있으면 \"빼고 주세요.\" 이렇게 말하면 됩니다"
+    } ]
+  }, {
+    "tStartMs": 619130,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "자, 그리고 카페도 너무너무 비슷하죠"
+    } ]
+  }, {
+    "tStartMs": 622710,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "한국 카페도 사실 이제 다 키오스크가 있어서"
+    } ]
+  }, {
+    "tStartMs": 627010,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "키오스크로 주문을 하지만"
+    } ]
+  }, {
+    "tStartMs": 629280,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "아직 작은 동네 카페, 그런 작은 카페에서는"
+    } ]
+  }, {
+    "tStartMs": 633070,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "직접 가서 주문을 해야 하죠"
+    } ]
+  }, {
+    "tStartMs": 635700,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "한국 카페는 다른 점이요"
+    } ]
+  }, {
+    "tStartMs": 637840,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "여러분, 우유 커스텀이 거의 안 돼요"
+    } ]
+  }, {
+    "tStartMs": 640930,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "뭐 두유,"
+    } ]
+  }, {
+    "tStartMs": 642090,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "어, 오트밀크, 귀리우유, 오트밀크, 귀리우유,"
+    } ]
+  }, {
+    "tStartMs": 646540,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "뭐 아몬드우유 바꾸는 곳은 거의 없어요"
+    } ]
+  }, {
+    "tStartMs": 650800,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "스타벅스만 가능합니다"
+    } ]
+  }, {
+    "tStartMs": 653120,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "그래서 우유 바꾸는 거는 조금 힘들다"
+    } ]
+  }, {
+    "tStartMs": 656280,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "대신 뭐 휘핑크림 더 주세요"
+    } ]
+  }, {
+    "tStartMs": 659720,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "뭐 초콜릿 드리즐 더 많이 주세요 이런 거는 주문할 수 있죠"
+    } ]
+  }, {
+    "tStartMs": 665390,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "보통은 카페도 똑같아요"
+    } ]
+  }, {
+    "tStartMs": 667890,
+    "dDurationMs": 6050,
+    "segs": [ {
+      "utf8": "어, 제가 직원이에요 어떤 거 주문하시겠어요? 주문하시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 673940,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "하면은 여러분은 뭐 주문하시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 677820,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "뭐 주문할 거예요?"
+    } ]
+  }, {
+    "tStartMs": 680880,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "저는 좀 어렵게 어 따뜻한 바닐라 라떼에,"
+    } ]
+  }, {
+    "tStartMs": 685750,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "시럽 반만 넣고 휘핑크림 많이 올려서 주세요"
+    } ]
+  }, {
+    "tStartMs": 691210,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "아니면 초콜릿 프라푸치노에 초콜릿 칩 더 추가하고"
+    } ]
+  }, {
+    "tStartMs": 697000,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "휘핑크림은 빼고 덜 달게 해주세요"
+    } ]
+  }, {
+    "tStartMs": 701840,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "뭐 이렇게 어렵게 주문할 수도 있죠"
+    } ]
+  }, {
+    "tStartMs": 704990,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "자, 그리고 우리가 또 케이크를 주문했어"
+    } ]
+  }, {
+    "tStartMs": 708150,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "예를 들어서"
+    } ]
+  }, {
+    "tStartMs": 709240,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "\"당근 케이크 하나 주세요.\" 했는데 직원이요"
+    } ]
+  }, {
+    "tStartMs": 713540,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "\"어, 죄송한데 저희 당근 케이크가 다 나갔어요.\""
+    } ]
+  }, {
+    "tStartMs": 718590,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "저희 당근 케이크가 다 나가서요 다 나갔어요"
+    } ]
+  }, {
+    "tStartMs": 723620,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "이렇게 말을 하면"
+    } ]
+  }, {
+    "tStartMs": 725120,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "여러분 어떻게 대답할 거예요? 아,"
+    } ]
+  }, {
+    "tStartMs": 731840,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "그러면 그거 빼고 주세요"
+    } ]
+  }, {
+    "tStartMs": 735380,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "그러면 당근 케이크 빼고 주세요"
+    } ]
+  }, {
+    "tStartMs": 738670,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "아니면은 아, 그럼 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 742100,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "그럼 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 743570,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "그럼 당근 케이크 말고 레드벨벳 케이크로 바꿔주세요"
+    } ]
+  }, {
+    "tStartMs": 749250,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "당근 케이크 말고 레드벨벳 케이크 할게요"
+    } ]
+  }, {
+    "tStartMs": 752420,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "직원이 가끔 할인 멤버십 있으세요? 이렇게 물어봐요"
+    } ]
+  }, {
+    "tStartMs": 756790,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "할인"
+    } ]
+  }, {
+    "tStartMs": 757500,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "멤버십"
+    } ]
+  }, {
+    "tStartMs": 758260,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "뭐 할인이 있으세요?"
+    } ]
+  }, {
+    "tStartMs": 759970,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "멤버십 있으세요?"
+    } ]
+  }, {
+    "tStartMs": 761800,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "어 아마 여러분은 없을 것 같아서"
+    } ]
+  }, {
+    "tStartMs": 764330,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "어 없습니다 이렇게 말하면 되고"
+    } ]
+  }, {
+    "tStartMs": 766900,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "어 포인트, 포인트 적립하시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 770500,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "그 올리브영 가면은 항상 물어봐요"
+    } ]
+  }, {
+    "tStartMs": 773160,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "\"CJ 포인트 적립하시겠어요?\""
+    } ]
+  }, {
+    "tStartMs": 775690,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "그러면 \"아 아니요 괜찮아요.\""
+    } ]
+  }, {
+    "tStartMs": 777670,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "아 적립 안 할게요"
+    } ]
+  }, {
+    "tStartMs": 779540,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "또 마지막에 \"영수증 드릴까요?"
+    } ]
+  }, {
+    "tStartMs": 783030,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "\"아 네, 주세요.\" 아니면 \"음 괜찮습니다"
+    } ]
+  }, {
+    "tStartMs": 787820,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "여러분 제가 까먹은 게 있는데"
+    } ]
+  }, {
+    "tStartMs": 791140,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "한국 카페에서는 보통 \"드시고 가세요?\" 항상 이렇게 물어봐요"
+    } ]
+  }, {
+    "tStartMs": 795990,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "\"드시고 가세요?\", \"드시고 가세요?\""
+    } ]
+  }, {
+    "tStartMs": 799410,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "한국 카페 안에서 플라스틱 컵을 못 쓰거든요"
+    } ]
+  }, {
+    "tStartMs": 803470,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "이렇게 물었을 때 \"아, 네, 먹고 가요 먹고 갈게요.\","
+    } ]
+  }, {
+    "tStartMs": 808330,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "네, 먹고 가요 이렇게 대답하거나"
+    } ]
+  }, {
+    "tStartMs": 811550,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "\"어, 아니요 테이크아웃 해주세요.\","
+    } ]
+  }, {
+    "tStartMs": 814010,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "\"테이크아웃으로 해주세요.\" 이렇게 말을 해야 됩니다"
+    } ]
+  }, {
+    "tStartMs": 817760,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "나중에 카페에서 음료수 먹고 남았을 때"
+    } ]
+  }, {
+    "tStartMs": 821400,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "직원분한테 다시 말하면 돼요"
+    } ]
+  }, {
+    "tStartMs": 824310,
+    "dDurationMs": 6340,
+    "segs": [ {
+      "utf8": "\"저 이거 음료 조금 남았는데 테이크아웃 잔으로 바꿀 수 있을까요?\","
+    } ]
+  }, {
+    "tStartMs": 830650,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "\"테이크아웃 잔으로 바꿀 수 있을까요?\""
+    } ]
+  }, {
+    "tStartMs": 833630,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "이렇게 물어봐야 합니다"
+    } ]
+  }, {
+    "tStartMs": 835980,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "한국 카페에서는 보통 진동벨을 주죠"
+    } ]
+  }, {
+    "tStartMs": 839420,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "이 윙 하는 진동벨을"
+    } ]
+  }, {
+    "tStartMs": 841670,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "직원이 \"진동벨 드릴게요.\""
+    } ]
+  }, {
+    "tStartMs": 843860,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "하면은 진동벨 들고 자리로 가서"
+    } ]
+  }, {
+    "tStartMs": 847770,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "기다리면은 나중에 진동벨이 윙 하고 울리죠"
+    } ]
+  }, {
+    "tStartMs": 852280,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "필요한 거 있으면 더 달라고 할 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 855940,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "예를 들어서 어 휴지 혹시 여기 휴지 있나요?"
+    } ]
+  }, {
+    "tStartMs": 861000,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "혹시 여기 휴지 있나요?"
+    } ]
+  }, {
+    "tStartMs": 863430,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "혹시 여기 물티슈 있나요?"
+    } ]
+  }, {
+    "tStartMs": 866630,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "물티슈 있나요?"
+    } ]
+  }, {
+    "tStartMs": 868110,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "아니면 포크 포크 하나 더 주실 수 있나요?"
+    } ]
+  }, {
+    "tStartMs": 873200,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "포크 하나 더 주실 수 있나요?"
+    } ]
+  }, {
+    "tStartMs": 876150,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "'나요' 엔딩을 쓰는 게 가장 자연스럽습니다, 여러분"
+    } ]
+  }, {
+    "tStartMs": 880770,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "'포크 있어요?'보다 '포크 있나요?'가 조금 더 공손해요"
+    } ]
+  }, {
+    "tStartMs": 886170,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "조금 더 공손하니까 뭐 더 필요할 때 '있나요?'로 항상 물어보세요"
+    } ]
+  }, {
+    "tStartMs": 891990,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "자, 그리고 빠르게 편의점"
+    } ]
+  }, {
+    "tStartMs": 894410,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "여러분 편의점 자주 가죠?"
+    } ]
+  }, {
+    "tStartMs": 896300,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "CU,  GS25, 세븐일레븐 한국에 편의점이 정말 정말 많은데"
+    } ]
+  }, {
+    "tStartMs": 902480,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "편의점은 어 직원이 있어요"
+    } ]
+  }, {
+    "tStartMs": 904880,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "직원이랑 대화를 안 해도 되는데"
+    } ]
+  }, {
+    "tStartMs": 908750,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "편의점에서 보통 물어보는 게 있습니다 자,"
+    } ]
+  }, {
+    "tStartMs": 911930,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "한국 편의점에 원쁠원 있죠"
+    } ]
+  }, {
+    "tStartMs": 914960,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "원 플러스 원"
+    } ]
+  }, {
+    "tStartMs": 916480,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "그래서 어떤 제품을 샀을 때"
+    } ]
+  }, {
+    "tStartMs": 918990,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "직원이 원쁠원이라서 하나 더 가져오세요.\""
+    } ]
+  }, {
+    "tStartMs": 923380,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "이거 투쁠원이라서 하나 더 가져오시면 돼요"
+    } ]
+  }, {
+    "tStartMs": 927920,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "하나 더 가져오시면 돼요.\" 하면 여러분"
+    } ]
+  }, {
+    "tStartMs": 930450,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "이렇게 가서 하나 더 가져올 수도 있고"
+    } ]
+  }, {
+    "tStartMs": 933690,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "아이템이 없다"
+    } ]
+  }, {
+    "tStartMs": 935340,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "그러면은 한국에서 이 영수증, 영수증에 적어줘요"
+    } ]
+  }, {
+    "tStartMs": 940570,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "이렇게 원쁠원 아이템 못 받았음"
+    } ]
+  }, {
+    "tStartMs": 944890,
+    "dDurationMs": 6210,
+    "segs": [ {
+      "utf8": "그래서 어 이 영수증 다음번에 들고 오시면 하나 더 드릴게요"
+    } ]
+  }, {
+    "tStartMs": 951100,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "다음번에 영수증 들고 가면은"
+    } ]
+  }, {
+    "tStartMs": 953690,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "한 개 더 받을 수도 있어요"
+    } ]
+  }, {
+    "tStartMs": 956280,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "그래서 이런 원쁠원, 투쁠원 제품이 있고"
+    } ]
+  }, {
+    "tStartMs": 960920,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "또 한국에서 버스, 지하철 탈 때 티머니,"
+    } ]
+  }, {
+    "tStartMs": 965450,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "티머니 카드 쓰죠 여러분?"
+    } ]
+  }, {
+    "tStartMs": 967960,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "편의점에서 충전할 수 있습니다"
+    } ]
+  }, {
+    "tStartMs": 971330,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "현금만 되는 걸로 알고 있어요"
+    } ]
+  }, {
+    "tStartMs": 974090,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "그래서 여러분이 어 만원,"
+    } ]
+  }, {
+    "tStartMs": 976620,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "만원 교통카드 티머니 충전하고 싶어"
+    } ]
+  }, {
+    "tStartMs": 980530,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "어떻게 말할 것 같아요?"
+    } ]
+  }, {
+    "tStartMs": 983800,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "보통 아까 말했듯이 '는데'를 많이 씁니다"
+    } ]
+  }, {
+    "tStartMs": 988460,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "\"아, 저 교통카드 만원 충전하려고 하는데요.\""
+    } ]
+  }, {
+    "tStartMs": 993680,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "교통카드 만원 충전하려고 하는데요"
+    } ]
+  }, {
+    "tStartMs": 996980,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "아니면 그냥 \"저 교통카드 만원 충전할게요.\""
+    } ]
+  }, {
+    "tStartMs": 1001960,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "\"교통카드 5000원 충전할게요.\" 이렇게 하시면"
+    } ]
+  }, {
+    "tStartMs": 1006020,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "직원분이 \"아, 여기 교통카드 대 주세요.\""
+    } ]
+  }, {
+    "tStartMs": 1010230,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "\"여기에 교통카드 대 주세요.\" 대다"
+    } ]
+  }, {
+    "tStartMs": 1014260,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "이렇게 \"대 주세요.\""
+    } ]
+  }, {
+    "tStartMs": 1016450,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "아니면 \"여기에 교통카드 놓아주세요.\" 이렇게 말하죠"
+    } ]
+  }, {
+    "tStartMs": 1021110,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "\"여기 교통카드 놓아주세요.\" 하고"
+    } ]
+  }, {
+    "tStartMs": 1023840,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "음 \"충전되었습니다.\" 티머니 교통카드도 충전할 수 있고"
+    } ]
+  }, {
+    "tStartMs": 1029330,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "그리고 한국 편의점에서 물건 샀을 때"
+    } ]
+  }, {
+    "tStartMs": 1032750,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "여러분 봉투 값을 내야 돼요"
+    } ]
+  }, {
+    "tStartMs": 1036680,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "봉투가 공짜가 아닙니다"
+    } ]
+  }, {
+    "tStartMs": 1039610,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "그래서 항상 물어봐요"
+    } ]
+  }, {
+    "tStartMs": 1041180,
+    "dDurationMs": 5300,
+    "segs": [ {
+      "utf8": "편의점에서 어 \"봉투 100원인데 드릴까요?\""
+    } ]
+  }, {
+    "tStartMs": 1046480,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "\"봉투 50원인데 드릴까요?\""
+    } ]
+  }, {
+    "tStartMs": 1049270,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "했을 때"
+    } ]
+  }, {
+    "tStartMs": 1049810,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "여러분이 \"아, 네 주세요.\""
+    } ]
+  }, {
+    "tStartMs": 1052910,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "아니면 \"아, 봉투 괜찮아요.\""
+    } ]
+  }, {
+    "tStartMs": 1055730,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "편의점은 그 정도인 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1058490,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "뭐 영수증은 똑같고 똑같이 대답하면 되고"
+    } ]
+  }, {
+    "tStartMs": 1062260,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "그리고 마지막으로 약국, 약국 얘기를 하려고 하는데요"
+    } ]
+  }, {
+    "tStartMs": 1067130,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "여러분 한국에 왔는데 아프다"
+    } ]
+  }, {
+    "tStartMs": 1070080,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "어 갑자기 배가 너무 아파"
+    } ]
+  }, {
+    "tStartMs": 1072020,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "갑자기 머리가 너무 아파"
+    } ]
+  }, {
+    "tStartMs": 1073700,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "그럴 때는 네이버 지도,"
+    } ]
+  }, {
+    "tStartMs": 1075970,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "카카오맵에 약국 이렇게 검색하면은 정말 많아요"
+    } ]
+  }, {
+    "tStartMs": 1080930,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "한국에 약국이 아무데나 다 있기 때문에"
+    } ]
+  }, {
+    "tStartMs": 1084520,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "약국 검색하고 가면 되는데요"
+    } ]
+  }, {
+    "tStartMs": 1087650,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "가서요 그냥 \"아,"
+    } ]
+  }, {
+    "tStartMs": 1089730,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "제가 머리가 아파서 그런데 두통약, 두통약이 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 1095070,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "두통약, 머리 아플 때 쓰는 약이에요"
+    } ]
+  }, {
+    "tStartMs": 1098270,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "아니면 제가 뭐 배,"
+    } ]
+  }, {
+    "tStartMs": 1099970,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "\"배가 아파서 그런데 어 배탈약,"
+    } ]
+  }, {
+    "tStartMs": 1104320,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "배 아플 때 먹는 약 있나요?"
+    } ]
+  }, {
+    "tStartMs": 1108030,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "배탈약이 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 1109880,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "제가 감기 기운이 있는데, 감기 기운이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1114340,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "어 머리도 아프고 콧물도 나고 목도 아파요.\""
+    } ]
+  }, {
+    "tStartMs": 1118760,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "목도 아픈데 감기약이 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 1121990,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "이렇게 증상, 증상을 말해줘야 돼요"
+    } ]
+  }, {
+    "tStartMs": 1125000,
+    "dDurationMs": 6420,
+    "segs": [ {
+      "utf8": "어디가 아픈지, 말하고 \"그래서 그런데 약이 있나요?\" 하시면은"
+    } ]
+  }, {
+    "tStartMs": 1131420,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "약국에서 약을 줍니다"
+    } ]
+  }, {
+    "tStartMs": 1133960,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "별로 비싸지 않아요"
+    } ]
+  }, {
+    "tStartMs": 1135140,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "보통은 뭐 3000원, 4000원에 살 수 있으니까"
+    } ]
+  }, {
+    "tStartMs": 1138890,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "여러분 어디가 아프다 약국에 꼭 가시고"
+    } ]
+  }, {
+    "tStartMs": 1142330,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "많이 아플 때는 어 약 센 거"
+    } ]
+  }, {
+    "tStartMs": 1145550,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "뭐 \"감기약 센 거 있나요?"
+    } ]
+  }, {
+    "tStartMs": 1148240,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "감기약 센 거 있나요?\""
+    } ]
+  }, {
+    "tStartMs": 1150680,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "뭐 알레르기약"
+    } ]
+  }, {
+    "tStartMs": 1152070,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "지금 제가 알레르기약을 먹는데"
+    } ]
+  }, {
+    "tStartMs": 1154240,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "알레르기약이 되게 졸려요"
+    } ]
+  }, {
+    "tStartMs": 1156890,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "그래서 \"안 졸리는 알레르기약 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 1160520,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "안 졸리는 알레르기약 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 1162900,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "많이 아프면 병원에, 병원에 가야 되는데"
+    } ]
+  }, {
+    "tStartMs": 1166640,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "사실 한국에도 병원이 정말 많죠"
+    } ]
+  }, {
+    "tStartMs": 1169740,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "약간 너무 많은 게 문제인데"
+    } ]
+  }, {
+    "tStartMs": 1171850,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "정말 종류별로 다 있어요"
+    } ]
+  }, {
+    "tStartMs": 1174110,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "이런 병원 얘기는 이어서 또 다음 시간에 알려드리도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1179930,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "뭐 병원이나 어 미용실, 부동산, 집 찾는 거 이런 거"
+    } ]
+  }, {
+    "tStartMs": 1184560,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "여러분들이 정말 쓸 수 있게,"
+    } ]
+  }, {
+    "tStartMs": 1186980,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "어 제가 항상 쓰는 그런 문장들,"
+    } ]
+  }, {
+    "tStartMs": 1189690,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "단어들 알려드릴 테니까요"
+    } ]
+  }, {
+    "tStartMs": 1191980,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "오늘은 일단 여기까지 하고"
+    } ]
+  }, {
+    "tStartMs": 1194320,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "선생님이랑 다음 시간에 또 이어서"
+    } ]
+  }, {
+    "tStartMs": 1196940,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "어 2탄으로 계속해서 병원부터 알려드리도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1201540,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "오늘도 팟캐스트 들어주신 여러분 고맙고요"
+    } ]
+  }, {
+    "tStartMs": 1204950,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "오늘 알려준 표현들 잘 외워서"
+    } ]
+  }, {
+    "tStartMs": 1207620,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "꼭 실생활에서 잘 쓸 수 있길 바라겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1211210,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "선생님이랑 다음 시간에 또 공부해요 여러분 감사합니다"
+    } ]
+  } ]
+}
