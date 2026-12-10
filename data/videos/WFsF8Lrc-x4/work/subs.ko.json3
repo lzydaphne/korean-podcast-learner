@@ -1,0 +1,811 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2160,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 3810,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "저는 오늘 쉬는 날이에요"
+    } ]
+  }, {
+    "tStartMs": 6420,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "지금 밖에 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 9660,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "폴댄스 학원에 가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 13640,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "보통 일하는 날에는 시간이 없어서"
+    } ]
+  }, {
+    "tStartMs": 17270,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "쉬는 날에 폴댄스 학원에 가요"
+    } ]
+  }, {
+    "tStartMs": 20860,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "집에서 학원까지 걸어서"
+    } ]
+  }, {
+    "tStartMs": 24160,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "40분 정도 걸려요"
+    } ]
+  }, {
+    "tStartMs": 26770,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "근데 지금 걸어가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 29800,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "왜냐하면 날씨도 너무 좋고"
+    } ]
+  }, {
+    "tStartMs": 32970,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "오늘 걸으면서"
+    } ]
+  }, {
+    "tStartMs": 34700,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "여러분하고 얘기도 조금 하고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 39370,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "지금 천천히 산책하면서 걸어가요"
+    } ]
+  }, {
+    "tStartMs": 43750,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "가는 길에 편의점이 있으면"
+    } ]
+  }, {
+    "tStartMs": 46340,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "편의점에 들러서"
+    } ]
+  }, {
+    "tStartMs": 48490,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "음료수도 하나 사고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 50790,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "날씨가 너무 좋죠?"
+    } ]
+  }, {
+    "tStartMs": 53260,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "오늘은 너무 춥지도 않고"
+    } ]
+  }, {
+    "tStartMs": 56100,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "너무 덥지도 않아서"
+    } ]
+  }, {
+    "tStartMs": 58070,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "날씨가 딱 좋아요"
+    } ]
+  }, {
+    "tStartMs": 60570,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "지금 기온이 18도 정도예요"
+    } ]
+  }, {
+    "tStartMs": 63990,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "오후에는 최고 기온이"
+    } ]
+  }, {
+    "tStartMs": 66560,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "20도 정도인 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 71760,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "그리고 바람도 살랑살랑 불어서"
+    } ]
+  }, {
+    "tStartMs": 74990,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "기분 좋은 날씨에요"
+    } ]
+  }, {
+    "tStartMs": 76930,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "지금 편의점을 찾고 있는데"
+    } ]
+  }, {
+    "tStartMs": 79870,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "편의점이 하나도 안보여요"
+    } ]
+  }, {
+    "tStartMs": 88770,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 109600,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "2500원입니다"
+    } ]
+  }, {
+    "tStartMs": 112220,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "저는 편의점에서 음료수를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 116830,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "사실 커피를 사고 싶었지만"
+    } ]
+  }, {
+    "tStartMs": 119710,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "이따가 카페에 갈 거라서"
+    } ]
+  }, {
+    "tStartMs": 122340,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "그냥 음료수를 샀어요"
+    } ]
+  }, {
+    "tStartMs": 125220,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "요즘 커피를 너무 많이 마시는 것 같아서"
+    } ]
+  }, {
+    "tStartMs": 129440,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "조금 줄이려고요"
+    } ]
+  }, {
+    "tStartMs": 131100,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "근데 음료수를 하나만 샀는데"
+    } ]
+  }, {
+    "tStartMs": 134500,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "두 개를 받았어요"
+    } ]
+  }, {
+    "tStartMs": 136190,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "음료수가 원 플러스 원이에요"
+    } ]
+  }, {
+    "tStartMs": 139360,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "한국 편의점에는 이렇게"
+    } ]
+  }, {
+    "tStartMs": 141700,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "원 플러스 원, 투 플러스 원"
+    } ]
+  }, {
+    "tStartMs": 144450,
+    "dDurationMs": 6490,
+    "segs": [ {
+      "utf8": "이런 행사가 진짜 많아요"
+    } ]
+  }, {
+    "tStartMs": 150940,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "지금 이렇게 산책로를 걷고 있어요"
+    } ]
+  }, {
+    "tStartMs": 155120,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "가는 길에 작은 강이랑"
+    } ]
+  }, {
+    "tStartMs": 157850,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "산책로가 이렇게 있어서"
+    } ]
+  }, {
+    "tStartMs": 161180,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "산책하면서 걷고 있어요"
+    } ]
+  }, {
+    "tStartMs": 164280,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "서울에는 높은 빌딩도 많고"
+    } ]
+  }, {
+    "tStartMs": 167710,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "자연이 별로 없지만"
+    } ]
+  }, {
+    "tStartMs": 170340,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "이렇게 작은 강이나 산책로가"
+    } ]
+  }, {
+    "tStartMs": 173630,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "여기저기 있어서"
+    } ]
+  }, {
+    "tStartMs": 175800,
+    "dDurationMs": 12900,
+    "segs": [ {
+      "utf8": "산책하기 좋아요"
+    } ]
+  }, {
+    "tStartMs": 188700,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "저는 지금 학원에 도착했어요"
+    } ]
+  }, {
+    "tStartMs": 191730,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "원래 오래 걸리는데"
+    } ]
+  }, {
+    "tStartMs": 193980,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "여러분하고 같이 얘기하면서 오니까"
+    } ]
+  }, {
+    "tStartMs": 197190,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "금방 왔어요"
+    } ]
+  }, {
+    "tStartMs": 198760,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "저는 한 시간 동안 수업을 듣고 올게요"
+    } ]
+  }, {
+    "tStartMs": 202400,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "저는 폴댄스 수업을 듣고"
+    } ]
+  }, {
+    "tStartMs": 205120,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "집에 가서 샤워를 하고"
+    } ]
+  }, {
+    "tStartMs": 207590,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "다시 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 209460,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "지금 카페에 가려고 버스를 기다려요"
+    } ]
+  }, {
+    "tStartMs": 213010,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "근데 여러분, 그거 알아요?"
+    } ]
+  }, {
+    "tStartMs": 215520,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "한국 버스에서는 음료수를 들고 타면 안 돼요"
+    } ]
+  }, {
+    "tStartMs": 219870,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "이런 뚜껑이 있는 음료수는 괜찮은데"
+    } ]
+  }, {
+    "tStartMs": 223640,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "뚜껑이 없는 테이크아웃 컵은"
+    } ]
+  }, {
+    "tStartMs": 226060,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "들고 타면 안돼요"
+    } ]
+  }, {
+    "tStartMs": 228560,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "기사님이 \"커피 안돼요\" 이렇게 말할 거예요"
+    } ]
+  }, {
+    "tStartMs": 233090,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "아, 그리고 요즘 한국 버스에서는"
+    } ]
+  }, {
+    "tStartMs": 236340,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "버스 요금을 계좌이체로 보낼 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 240800,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "아까 폴댄스 학원에서 집에 오는 길에"
+    } ]
+  }, {
+    "tStartMs": 244980,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "교통카드를 집에 두고 왔어요"
+    } ]
+  }, {
+    "tStartMs": 247840,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "그래서 버스를 탔을 때"
+    } ]
+  }, {
+    "tStartMs": 250430,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "조금 당황했어요"
+    } ]
+  }, {
+    "tStartMs": 252480,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "근데 기사님께 계좌이체로 돈을 보내고"
+    } ]
+  }, {
+    "tStartMs": 256850,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "버스를 탈 수 있었어요"
+    } ]
+  }, {
+    "tStartMs": 274240,
+    "dDurationMs": 8720,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 282960,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "저 아이스 라떼 한 잔 하고요"
+    } ]
+  }, {
+    "tStartMs": 285540,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "샌드위치 있나요?"
+    } ]
+  }, {
+    "tStartMs": 287430,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "샌드위치도 하나 주시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 289160,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "아이스 라떼는 저희가 고소한 원두랑"
+    } ]
+  }, {
+    "tStartMs": 291280,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "산미 있는 원두 있는데"
+    } ]
+  }, {
+    "tStartMs": 292190,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "둘 중에 뭘로 드릴까요?"
+    } ]
+  }, {
+    "tStartMs": 293440,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "고소한... 고소한 원두로 주세요"
+    } ]
+  }, {
+    "tStartMs": 298750,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "드시고 가시죠?"
+    } ]
+  }, {
+    "tStartMs": 303260,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "샌드위치는 7분에서 8분 정도 걸리는데..."
+    } ]
+  }, {
+    "tStartMs": 306080,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "-네, 괜찮아요\n-커피 먼저 드릴까요?"
+    } ]
+  }, {
+    "tStartMs": 307630,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "같이 주세요"
+    } ]
+  }, {
+    "tStartMs": 309520,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "적립 번호 한 번 입력해 주세요"
+    } ]
+  }, {
+    "tStartMs": 311780,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "적립 안 할게요"
+    } ]
+  }, {
+    "tStartMs": 319500,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "-금방 준비해 드릴게요\n-감사합니다"
+    } ]
+  }, {
+    "tStartMs": 321520,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "저는 지금 카페에서 주문하고 앉았어요"
+    } ]
+  }, {
+    "tStartMs": 325100,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "지난번에 온 카페에 또 왔어요"
+    } ]
+  }, {
+    "tStartMs": 328400,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "저는 한 번 좋아하는 게 생기면"
+    } ]
+  }, {
+    "tStartMs": 331560,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "그것만 계속해요"
+    } ]
+  }, {
+    "tStartMs": 334080,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "좋아하는 카페만 계속 가고"
+    } ]
+  }, {
+    "tStartMs": 337220,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "좋아하는 음식만 계속 먹고"
+    } ]
+  }, {
+    "tStartMs": 341110,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "좋아하는 사람만 계속 만나요"
+    } ]
+  }, {
+    "tStartMs": 343520,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "오늘은 평일이라서"
+    } ]
+  }, {
+    "tStartMs": 345230,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "카페 사람이 별로 없고 조용해요"
+    } ]
+  }, {
+    "tStartMs": 349120,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "저는 사람이 없고"
+    } ]
+  }, {
+    "tStartMs": 350640,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "조용한 카페를 진짜 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 354650,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "아, 그리고 폴댄스는 정말 재미있었어요"
+    } ]
+  }, {
+    "tStartMs": 359420,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "근데 조금 어려웠어요"
+    } ]
+  }, {
+    "tStartMs": 362650,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "우리 반에서 제가 제일 못했어요, 진짜로"
+    } ]
+  }, {
+    "tStartMs": 367170,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "우리 반에 학생이 10명 정도 있었는데,"
+    } ]
+  }, {
+    "tStartMs": 371110,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "다들 2년, 3년씩 폴댄스를 하신 분들이었어요"
+    } ]
+  }, {
+    "tStartMs": 376510,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "그래서 우리 반에서 제가 제일 못했어요"
+    } ]
+  }, {
+    "tStartMs": 381240,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "저는 오늘 두 번째 수업이어서"
+    } ]
+  }, {
+    "tStartMs": 386050,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "너무 어려웠어요"
+    } ]
+  }, {
+    "tStartMs": 388220,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "근데 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 390240,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "취미라서 잘해야 된다는 부담이 없어서"
+    } ]
+  }, {
+    "tStartMs": 393670,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "더 재미있는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 395490,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "왜냐하면 저는 일할 때"
+    } ]
+  }, {
+    "tStartMs": 398380,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "제 자신한테 진짜 엄격해요"
+    } ]
+  }, {
+    "tStartMs": 401900,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "그래서 항상 좋은 수업을 해야 되고"
+    } ]
+  }, {
+    "tStartMs": 405820,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "학생들을 잘 가르쳐야 되고"
+    } ]
+  }, {
+    "tStartMs": 408580,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "재밌는 수업을 해야 된다는 부담이 좀 있어요"
+    } ]
+  }, {
+    "tStartMs": 413740,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "근데 이건 취미라서"
+    } ]
+  }, {
+    "tStartMs": 416480,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "내가 여기서 제일 못해도 괜찮아"
+    } ]
+  }, {
+    "tStartMs": 420100,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "이런 생각이 있어서"
+    } ]
+  }, {
+    "tStartMs": 423510,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "마음이 더 편하고 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 449340,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "저는 지금 여기에서 일을 조금 하다가"
+    } ]
+  }, {
+    "tStartMs": 453260,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "집에 갈 거에요"
+    } ]
+  }, {
+    "tStartMs": 455170,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "제 일상이 너무 단조롭죠?"
+    } ]
+  }, {
+    "tStartMs": 457820,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "여러분 공부에 도움이 되고 싶어서"
+    } ]
+  }, {
+    "tStartMs": 460950,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "영상을 만들고 있는데"
+    } ]
+  }, {
+    "tStartMs": 464190,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "너무 제 일상이 단조로워서"
+    } ]
+  }, {
+    "tStartMs": 466980,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "재미가 없을까 봐 걱정이에요"
+    } ]
+  }, {
+    "tStartMs": 471160,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "그래서 다른 영상도 한 번 만들어 보고 싶은데"
+    } ]
+  }, {
+    "tStartMs": 475320,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "혹시 여러분이 보고 싶은 영상이 있으면"
+    } ]
+  }, {
+    "tStartMs": 479140,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "저한테 아이디어를 조금 주세요"
+    } ]
+  }, {
+    "tStartMs": 482480,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "생각해 볼게요"
+    } ]
+  }, {
+    "tStartMs": 484830,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "오늘도 제 하루를 같이 보내줘서 고마워요"
+    } ]
+  }, {
+    "tStartMs": 489250,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "우리 또 만나요"
+    } ]
+  } ]
+}
