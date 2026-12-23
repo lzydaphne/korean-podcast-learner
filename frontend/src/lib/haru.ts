@@ -5,6 +5,7 @@ import type {
   Segment,
   VocabEntry,
 } from '../types/video'
+import { HARU_URL } from './site'
 
 /** What a card needs from its video: the link and the explanations. */
 export type CardVideo = Pick<ReadyVideo, 'url' | 'vocabulary' | 'grammar'>
@@ -151,6 +152,14 @@ export function grammarCard(entry: GrammarEntry, url: string): HaruCard {
     kind: 'grammar',
     source: url,
   }
+}
+
+/**
+ * A link that shows the card in Haru, which saves it only when the viewer
+ * confirms. The part after # stays in the browser. Needs Haru 1.25.
+ */
+export function haruLink(card: HaruCard): string {
+  return `${HARU_URL}#add=${encodeURIComponent(JSON.stringify(card))}`
 }
 
 interface BridgeReply {

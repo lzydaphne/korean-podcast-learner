@@ -767,6 +767,7 @@ export default function WatchPage() {
                 <span className="mt-1.5">
                   <HaruButton
                     label="收藏句子到 Haru"
+                    text={current.ko}
                     card={(video) => sentenceCard(current, video)}
                   />
                 </span>

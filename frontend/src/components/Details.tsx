@@ -87,6 +87,7 @@ function Occurrence({ segment, mark = '', onSeek }: OccurrenceProps) {
       <span className="mt-1">
         <HaruButton
           label="收藏句子到 Haru"
+          text={segment.ko}
           card={(video) => sentenceCard(segment, video)}
         />
       </span>

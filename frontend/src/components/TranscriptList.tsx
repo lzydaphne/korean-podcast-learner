@@ -70,6 +70,7 @@ function TranscriptList({
           <div className="mt-0.5 self-start">
             <HaruButton
               label="收藏句子到 Haru"
+              text={segment.ko}
               card={(video) => sentenceCard(segment, video)}
             />
           </div>

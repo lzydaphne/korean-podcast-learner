@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
 import {
   haruAvailable,
+  haruLink,
   saveToHaru,
   type CardVideo,
   type HaruCard,
@@ -14,6 +15,8 @@ interface Props {
   card: (video: CardVideo) => HaruCard
   /** What is saved, for the accessible name: 「收藏句子到 Haru」. */
   label: string
+  /** The sentence to save. Haru takes only text with Korean in it. */
+  text?: string
 }
 
 type State = 'idle' | 'saving' | 'saved' | 'error'
@@ -23,15 +26,44 @@ const MISSING =
 const NOTE_MS = 5000
 
 /**
- * Save to Haru, the flashcard extension. The extension answers only pages
- * on this computer or its network, so the hosted copy has no button.
+ * Save to Haru. The extension answers only pages on this computer or its
+ * network, so the hosted copy opens Haru with the card instead.
  */
 export default function HaruButton(props: Props) {
-  return READ_ONLY ? null : <SaveButton {...props} />
+  if (props.text !== undefined && !/[가-힣]/.test(props.text)) {
+    return null
+  }
+  return READ_ONLY ? <OpenButton {...props} /> : <SaveButton {...props} />
+}
+
+function useCard(build: Props['card']) {
+  const video = useOutletContext<ReadyVideo | undefined>()
+  return () =>
+    build(video ?? { url: location.href, vocabulary: [], grammar: [] })
+}
+
+function OpenButton({ card, label }: Props) {
+  const build = useCard(card)
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      title={label}
+      className="inline-flex min-h-9 shrink-0 items-center gap-0.5 rounded-full border border-line px-2.5 text-xs text-muted hover:border-accent hover:bg-accent-soft hover:text-accent"
+      onClick={(event) => {
+        event.stopPropagation()
+        // Built on the click: a page has hundreds of these. The name makes
+        // the next card reuse the same tab.
+        window.open(haruLink(build()), 'haru')
+      }}
+    >
+      <span aria-hidden="true">＋ Haru</span>
+    </button>
+  )
 }
 
 function SaveButton({ card, label }: Props) {
-  const video = useOutletContext<ReadyVideo | undefined>()
+  const build = useCard(card)
   const [state, setState] = useState<State>('idle')
   const [message, setMessage] = useState('')
   const [note, setNote] = useState(false)
@@ -54,9 +86,7 @@ function SaveButton({ card, label }: Props) {
         report('error', MISSING)
         return
       }
-      const result = await saveToHaru([
-        card(video ?? { url: location.href, vocabulary: [], grammar: [] }),
-      ])
+      const result = await saveToHaru([build()])
       report(
         'saved',
         result.syncWarning ||

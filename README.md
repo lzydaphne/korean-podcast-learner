@@ -77,6 +77,10 @@ and patterns, and a link to its moment in the video. The extension talks to the 
 `window.postMessage` and accepts a save only from a click. Without the
 extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
 
+The hosted copy, and so a phone, needs no extension: its **＋ Haru** button
+opens the Haru site with the card, and you confirm it there. This needs Haru
+1.25 or later.
+
 See `plan.md` for the design.
 
 ## Tech Stack
