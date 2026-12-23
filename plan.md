@@ -62,15 +62,24 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      `whisper-large-v3-turbo`: mlx-whisper on Apple Silicon, faster-whisper
      on Windows, Linux, and Intel Macs (CUDA when it works, else the CPU). The audio file is
      deleted afterwards.
-   - YouTube auto-generated captions are not used. They have no punctuation
-     and no sentence boundaries, so Whisper gives better lines to study.
+     Word timestamps are on: without them a line after a pause can start
+     ten seconds early.
+   - YouTube auto-generated captions are not the transcript. They have no
+     punctuation and no sentence boundaries, so Whisper gives better lines
+     to study. They do help to proofread it.
    - The cleaned transcript is saved, so a retry never transcribes twice.
 3. **Proofreading** (Whisper transcripts only, `proofread.py`). Whisper
    picks wrong homophones and misspells names. Claude reads the transcript
    in chunks and returns only the lines that have a clear recognition
-   error. Spoken style is kept. A correction that halves or doubles the
-   length of a line is a rewrite, so it is ignored. The timing and the
-   number of lines never change. Uploaded subtitles are not proofread.
+   error. Spoken style is kept. Each chunk carries two more tracks of the
+   same time span when the video has them (`work/captions.json`): `auto`,
+   the Korean captions that YouTube recognized (`ko-orig`; a plain `ko` can
+   be a machine translation), and `reference`, one uploaded subtitle track
+   in another language. A correction that halves or doubles the length of a
+   line is a rewrite, so it is ignored unless `auto` has the same words. An
+   empty correction removes a line that Whisper invented, only when `auto`
+   does not have it. The timing never changes. Uploaded subtitles are not
+   proofread.
 4. **Tokens.** Kiwi (kiwipiepy) splits every line into morphemes. A token
    is a word between spaces (어절), with the punctuation around it split
    off; a word that holds two content words (한국어공부를) is split in two.

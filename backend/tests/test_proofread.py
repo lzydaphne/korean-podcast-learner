@@ -119,4 +119,51 @@ def test_proofread_reports_a_failing_runner(tmp_path):
     with pytest.raises(errors.PipelineError, match="校對失敗：boom"):
         proofread.proofread("題", segments_of("고양이를 본다."), runner, tmp_path)
 
+
+def cue(start, text):
+    return {"start": start, "end": start + 1.0, "text": text}
+
+
+def test_proofread_shows_claude_the_captions_of_the_same_time(tmp_path):
+    prompts = []
+
+    def runner(prompt, system, schema):
+        prompts.append(json.loads(prompt))
+        return {"corrections": []}
+
+    proofread.proofread(
+        "題", segments_of("개립비티."), runner, tmp_path,
+        {"auto": [cue(0.5, "겟잇뷰티"), cue(60.0, "나중에")],
+         "reference": [cue(0.0, "Get It Beauty")]})
+
+    assert prompts[0]["segments"] == [{"id": 0, "ko": "개립비티.", "t": 0.0}]
+    assert prompts[0]["auto"] == [{"t": 0.5, "text": "겟잇뷰티"}]
+    assert prompts[0]["reference"] == [{"t": 0.0, "text": "Get It Beauty"}]
+
+
+def test_proofread_accepts_a_rewrite_that_youtube_heard_too(tmp_path):
+    segments = segments_of("이것은 전혀 다른 문장이에요.")
+    runner = fakes.FakeRunner(corrections={0: "피자를 만들어서 왔어요."})
+
+    alone = proofread.proofread("題", segments, runner, tmp_path / "a")
+    supported = proofread.proofread(
+        "題", segments, runner, tmp_path / "b",
+        {"auto": [cue(0.0, "밑에서 피자를 만들어서 왔어요 이제")]})
+
+    assert alone == segments
+    assert supported[0]["text"] == "피자를 만들어서 왔어요."
+
+
+def test_proofread_removes_only_a_line_that_youtube_did_not_hear(tmp_path):
+    segments = segments_of("시청해주셔서 감사합니다.", "우산을 챙겼어요.")
+    runner = fakes.FakeRunner(corrections={0: "", 1: ""})
+
+    without = proofread.proofread("題", segments, runner, tmp_path / "a")
+    result = proofread.proofread(
+        "題", segments, runner, tmp_path / "b",
+        {"auto": [cue(1.0, "우산을 챙겼어요")]})
+
+    assert without == segments
+    assert result == segments[1:]
+
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

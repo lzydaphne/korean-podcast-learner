@@ -16,6 +16,9 @@ _VIDEO_FORMAT = (
     "bv*[height<=720][vcodec^=avc1]+ba[ext=m4a]/"
     "b[height<=720][ext=mp4]/bv*[height<=720]+ba/b[height<=720]/b")
 
+# Translations that help to proofread, the most common one first.
+_REFERENCE_LANGUAGES = ("en", "ja", "zh")
+
 _ID_RE = re.compile(r"[A-Za-z0-9_-]{11}")
 _PATH_PREFIXES = ("shorts", "embed", "live", "v")
 _QUIET = {"quiet": True, "no_warnings": True, "noprogress": True}
@@ -62,6 +65,10 @@ def fetch_info(video_id):
     or None. Auto-generated captions do not count: they have no punctuation
     or sentence boundaries, so local transcription gives a better result.
 
+    ``auto_lang`` is the track of those captions, and ``reference_lang`` an
+    uploaded track in another language. Both are None when missing. They
+    serve to proofread the local transcription.
+
     ``embeddable`` is False when the player on another site refuses the
     video.
     """
@@ -82,8 +89,32 @@ def fetch_info(video_id):
         "duration": info.get("duration") or 0,
         "thumbnail": f"https://i.ytimg.com/vi/{video_id}/mqdefault.jpg",
         "subtitle_lang": subtitle_lang,
+        "auto_lang": _auto_lang(info),
+        "reference_lang": _reference_lang(languages),
         "embeddable": embeddable,
     }
+
+
+def _auto_lang(info):
+    """Return the track of the captions recognized from Korean speech.
+
+    For speech in another language, ``ko`` is a machine translation.
+    """
+    tracks = info.get("automatic_captions") or {}
+    if "ko-orig" in tracks:
+        return "ko-orig"
+    spoken = info.get("language") or ""
+    return "ko" if "ko" in tracks and spoken.startswith("ko") else None
+
+
+def _reference_lang(languages):
+    others = [lang for lang in languages
+              if lang != "live_chat" and not lang.startswith("ko")]
+    for prefix in _REFERENCE_LANGUAGES:
+        for lang in others:
+            if lang.split("-")[0] == prefix:
+                return lang
+    return others[0] if others else None
 
 
 def _is_embeddable(ydl, video_id):
@@ -109,13 +140,17 @@ def parse_embed_status(page):
     return match.group(1) if match else None
 
 
-def download_subtitles(video_id, lang, dest_dir):
-    """Return the parsed ``json3`` document of one subtitle track."""
+def download_subtitles(video_id, lang, dest_dir, automatic=False):
+    """Return the parsed ``json3`` document of one subtitle track.
+
+    :param automatic: Take the auto-generated track.
+    """
     dest_dir = pathlib.Path(dest_dir)
     options = {
         **_QUIET,
         "skip_download": True,
-        "writesubtitles": True,
+        "writesubtitles": not automatic,
+        "writeautomaticsub": automatic,
         "subtitleslangs": [lang],
         "subtitlesformat": "json3",
         "outtmpl": str(dest_dir / "subs.%(ext)s"),

@@ -12,7 +12,9 @@ Paste the link of a Korean YouTube video. The backend then:
    the video has them. Otherwise it downloads the audio and transcribes it on
    your computer with Whisper (MLX on a Mac with Apple Silicon,
    faster-whisper on Windows). Claude then corrects the clear recognition
-   errors of the Whisper transcript.
+   errors of the Whisper transcript. It compares each part with YouTube's
+   automatic Korean captions and with uploaded subtitles in another
+   language (English, Japanese, or Chinese first), when the video has them.
 2. Translates every line to Traditional Chinese with Claude Code
    (`claude -p`).
 3. Lists the vocabulary (pronunciation, the hanja of Sino-Korean words,

@@ -44,4 +44,25 @@ def test_parse_video_id_rejects_everything_else(url):
 def test_parse_embed_status_reads_the_player_answer(page, status):
     assert youtube.parse_embed_status(page) == status
 
+
+@pytest.mark.parametrize("info, expected", [
+    ({"automatic_captions": {"ko": [], "ko-orig": []}}, "ko-orig"),
+    ({"automatic_captions": {"ko": []}, "language": "ko"}, "ko"),
+    # Machine translated from English speech.
+    ({"automatic_captions": {"ko": []}, "language": "en-US"}, None),
+    ({}, None),
+])
+def test_auto_lang_is_never_a_machine_translation(info, expected):
+    assert youtube._auto_lang(info) == expected
+
+
+@pytest.mark.parametrize("languages, expected", [
+    (["en-US", "es-419", "id", "ja"], "en-US"),
+    (["id", "ja", "ko"], "ja"),
+    (["fr", "live_chat"], "fr"),
+    (["ko", "live_chat"], None),
+])
+def test_reference_lang_is_an_uploaded_translation(languages, expected):
+    assert youtube._reference_lang(languages) == expected
+
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

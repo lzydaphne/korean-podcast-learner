@@ -15,10 +15,13 @@ class FakeSource:
     parse_video_id = staticmethod(youtube.parse_video_id)
     watch_url = staticmethod(youtube.watch_url)
 
-    def __init__(self, subtitle_lang="ko", fail=False, embeddable=True):
+    def __init__(self, subtitle_lang="ko", fail=False, embeddable=True,
+                 captions=None):
         self.subtitle_lang = subtitle_lang
         self.fail = fail
         self.embeddable = embeddable
+        # Caption text by track name: "ko-orig" and "en".
+        self.captions = captions or {}
         self.info_fetches = 0
         self.video_downloads = 0
         self.video_fails = False
@@ -34,10 +37,19 @@ class FakeSource:
             "duration": 10,
             "thumbnail": "",
             "subtitle_lang": self.subtitle_lang,
+            "auto_lang": "ko-orig" if "ko-orig" in self.captions else None,
+            "reference_lang": "en" if "en" in self.captions else None,
             "embeddable": self.embeddable,
         }
 
-    def download_subtitles(self, video_id, lang, dest_dir):
+    def download_subtitles(self, video_id, lang, dest_dir, automatic=False):
+        if lang in self.captions:
+            text = self.captions[lang]
+            if text is None:
+                raise errors.PipelineError("無法下載字幕：測試")
+            return {"events": [
+                {"tStartMs": 0, "dDurationMs": 2000,
+                 "segs": [{"utf8": text}]}]}
         return {"events": [
             {"tStartMs": 0, "dDurationMs": 2000,
              "segs": [{"utf8": "고양이를 봐 버렸어요."}]},

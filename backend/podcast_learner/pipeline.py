@@ -157,7 +157,8 @@ class Pipeline:
             raise errors.NotEmbeddableError(
                 "這部影片不允許在 YouTube 以外的網站播放（上傳者關閉了嵌入，"
                 "或影片有觀看限制）。可以把影片下載到本機來觀看。")
-        subtitle_lang = info.pop("subtitle_lang")
+        tracks = {key: info.pop(key) for key in (
+            "subtitle_lang", "auto_lang", "reference_lang")}
 
         with self._lock:
             existing = self._existing(video_id)
@@ -179,7 +180,7 @@ class Pipeline:
             }
             self.store.save_meta(meta)
             self._active.add(video_id)
-        self._executor.submit(self._run, video_id, subtitle_lang, download)
+        self._executor.submit(self._run, video_id, tracks, download)
         return meta
 
     def _existing(self, video_id):
@@ -241,9 +242,9 @@ class Pipeline:
             video_id, self.store.work_dir(video_id), throttled)
         os.replace(path, self.store.video_path(video_id))
 
-    def _run(self, video_id, subtitle_lang, download):
+    def _run(self, video_id, tracks, download):
         try:
-            self._process(video_id, subtitle_lang, download)
+            self._process(video_id, tracks, download)
         except errors.PipelineError as exc:
             self.store.update_meta(video_id, status="failed", error=str(exc))
         except Exception as exc:
@@ -254,7 +255,7 @@ class Pipeline:
             with self._lock:
                 self._active.discard(video_id)
 
-    def _process(self, video_id, subtitle_lang, download):
+    def _process(self, video_id, tracks, download):
         update = functools.partial(self.store.update_meta, video_id)
         work_dir = self.store.work_dir(video_id)
         title = self.store.get_meta(video_id)["title"]
@@ -266,7 +267,7 @@ class Pipeline:
                 video_id, lambda fraction: update(progress=fraction))
             update(local_video=True)
         segments, transcript_source = self._transcript(
-            video_id, subtitle_lang, work_dir, update)
+            video_id, tracks["subtitle_lang"], work_dir, update)
         update(transcript_source=transcript_source)
 
         def on_progress(done, total):
@@ -274,9 +275,10 @@ class Pipeline:
 
         if transcript_source == "whisper":
             update(stage="proofread", progress=0)
+            captions = self._captions(video_id, tracks, work_dir)
             segments = proofread.proofread(
                 title, segments, self._runner,
-                work_dir / "proofread", on_progress=on_progress,
+                work_dir / "proofread", captions, on_progress=on_progress,
                 workers=self._settings.claude_workers)
 
         update(stage="analyze", progress=0)
@@ -288,6 +290,28 @@ class Pipeline:
             status="ready", stage="done", progress=1,
             counts={key: len(value) for key, value in content.items()})
         self.publish(video_id, f"Add the analysis of {title}")
+
+    def _captions(self, video_id, tracks, work_dir):
+        """Return the caption tracks to proofread against.
+
+        They only help, so a track that cannot be fetched is left out.
+        """
+        saved_path = work_dir / "captions.json"
+        captions = store_module.read_json(saved_path) or {}
+        for name in ("auto", "reference"):
+            lang = tracks[f"{name}_lang"]
+            if lang is None or name in captions:
+                continue
+            try:
+                document = self._source.download_subtitles(
+                    video_id, lang, work_dir, automatic=name == "auto")
+            except errors.PipelineError as exc:
+                _LOG.warning("no %s captions of %s: %s", name, video_id, exc)
+                continue
+            captions[name] = transcript.clean(
+                transcript.parse_json3(document))
+        store_module.write_json(saved_path, captions)
+        return captions
 
     def _transcript(self, video_id, subtitle_lang, work_dir, update):
         # Transcription is the slow step, so a retry reuses its result.

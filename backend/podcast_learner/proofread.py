@@ -1,11 +1,13 @@
 """Correct the recognition errors of a speech-to-text transcript.
 
 Whisper writes what it hears, so it picks the wrong homophone or misspells
-a name. Claude reads the lines in context and fixes only what is clearly
-wrong. The timing and the number of lines never change.
+a name, and it can invent a line where nobody speaks. Claude reads the lines
+in context, next to the captions that YouTube has, and fixes only what is
+clearly wrong. The timing of a line never changes.
 """
 
 import difflib
+import re
 
 from podcast_learner import analysis
 from podcast_learner import chunks as chunks_module
@@ -13,29 +15,45 @@ from podcast_learner import errors
 
 SHORT_LINE = 8
 MIN_SIMILARITY = 0.5
+MIN_SUPPORT = 0.7
+# Captions this many seconds around the lines go with them.
+CAPTION_MARGIN = 3
+_NOT_LETTER_RE = re.compile(r"[\W_]+")
 
 SYSTEM = """\
 你是韓語逐字稿的校對者。你會收到一份 JSON，內容是語音辨識（Whisper）產生的
 韓語 Podcast 逐字稿片段：
 - title：節目標題。
 - context：這個片段之前的幾句話，只供理解上下文，不要修改。
-- segments：要校對的字幕，每筆有 id 和韓文 ko。
+- segments：要校對的字幕，每筆有 id、開始秒數 t 和韓文 ko。
+- auto：YouTube 對同一段聲音自動辨識的韓文（可能沒有）。它是另一次獨立的
+  辨識，也會有錯，斷句的位置和 segments 不同，請用秒數對照。
+- reference：人工製作的其他語言字幕（可能沒有）。它的意思可靠，但可能意譯、
+  省略，或夾雜畫面上的文字和說明。
 
 請找出明顯的辨識錯誤並修正，例如：
 - 同音或近音的錯字（收尾音（받침）寫錯、助詞聽錯、平音／激音／緊音聽錯、
   連音造成的拼寫錯誤）。
 - 依上下文或標題可以確定的人名、節目名、專有名詞的錯誤寫法。
 - 不成詞、語意不通，但依上下文可以確定原本說了什麼的片段。
+- 意思和 reference 不合，而讀音相近的另一個說法就符合的片段。
+- auto 和 segments 不同時，選讀音合理、語意通順又符合 reference 的那一個。
 
 規則：
 - 只改有把握的錯誤。不確定原本說了什麼就保持原樣。
 - 這是口語逐字稿。口語、方言、省略、重複、語助詞、不完整的句子都不是
   錯誤，不要潤飾、改寫、補字或刪字，也不要把口語改成書面語。
+- reference 只用來判斷意思。不要把它翻譯成韓文來取代聽到的內容，也不要加入
+  只出現在 reference 的內容。
+- 語音辨識在音樂或沒人說話的地方會憑空產生句子（例如「시청해주셔서
+  감사합니다」）。auto 和 reference 在那個時間都沒有對應的內容，而且句子和
+  前後文無關時，ko 回傳空字串來刪除。短的感嘆詞和應答不要刪。
 - 不要合併、拆開或搬動字幕。每一筆的內容仍然對應原本那一段聲音。
 - 不要只為了統一寫法而改（例如分寫（띄어쓰기）、標點符號、數字和韓文的
   互換）。
 
-corrections 只列出需要修改的字幕：id 是字幕的 id，ko 是修正後的整句韓文。
+corrections 只列出需要修改的字幕：id 是字幕的 id，ko 是修正後的整句韓文，
+空字串代表刪除。
 沒有錯誤就回傳空陣列。
 """
 
@@ -58,20 +76,23 @@ SCHEMA = {
 }
 
 
-def proofread(title, segments, runner, cache_dir, on_progress=None,
-              workers=4):
+def proofread(title, segments, runner, cache_dir, captions=None,
+              on_progress=None, workers=4):
     """Return the segments with their recognition errors corrected.
 
     :param segments: Cleaned transcript segments.
     :param runner: ``runner(prompt, system, schema)`` returning a dict
         that matches ``SCHEMA``.
     :param cache_dir: Directory for finished chunk results.
+    :param captions: Segments of the YouTube tracks, under ``auto`` (Korean
+        speech recognition) and ``reference`` (another language).
     :param on_progress: Called with ``(done, total)`` after each chunk.
     """
     payloads = analysis.build_chunks(
         title, segments, [[] for _ in segments])
     for payload in payloads:
         del payload["words"]
+        _add_captions(payload, segments, captions or {})
     try:
         results = chunks_module.run(
             payloads, runner, cache_dir, SYSTEM, SCHEMA,
@@ -83,11 +104,56 @@ def proofread(title, segments, runner, cache_dir, on_progress=None,
     for payload, result in zip(payloads, results):
         ids = {segment["id"] for segment in payload["segments"]}
         for item in result["corrections"]:
+            if item["id"] not in ids:
+                continue
             text = item["ko"].strip()
-            if item["id"] in ids and _is_small_change(
-                    segments[item["id"]]["text"], text):
+            old = segments[item["id"]]
+            heard = _heard(payload, old)
+            if text:
+                accepted = (_is_small_change(old["text"], text)
+                            or _covered(text, heard) >= MIN_SUPPORT)
+            else:
+                # Without captions nothing shows that a line is invented.
+                accepted = (bool(payload.get("auto"))
+                            and _covered(old["text"], heard) < MIN_SUPPORT)
+            if accepted:
                 corrected[item["id"]]["text"] = text
-    return corrected
+    return [segment for segment in corrected if segment["text"]]
+
+
+def _add_captions(payload, segments, captions):
+    """Add the captions of the time that the lines of a chunk cover."""
+    lines = payload["segments"]
+    for line in lines:
+        line["t"] = segments[line["id"]]["start"]
+    start = lines[0]["t"] - CAPTION_MARGIN
+    end = segments[lines[-1]["id"]]["end"] + CAPTION_MARGIN
+    for name, track in captions.items():
+        payload[name] = [
+            {"t": cue["start"], "text": cue["text"]} for cue in track
+            if cue["end"] > start and cue["start"] < end]
+
+
+def _heard(payload, segment):
+    """Return what YouTube recognized around the time of a line."""
+    cues = payload.get("auto", [])
+    # A cue has no end here, so the one before the line may reach into it.
+    start = segment["start"] - 2 * CAPTION_MARGIN
+    end = segment["end"] + CAPTION_MARGIN
+    return " ".join(cue["text"] for cue in cues if start <= cue["t"] <= end)
+
+
+def _covered(text, heard):
+    """Return the share of ``text`` that ``heard`` contains, in order."""
+    text = _NOT_LETTER_RE.sub("", text)
+    heard = _NOT_LETTER_RE.sub("", heard)
+    if not text:
+        return 0
+    matcher = difflib.SequenceMatcher(None, text, heard, autojunk=False)
+    # A lone syllable matches almost anywhere.
+    matched = sum(block.size for block in matcher.get_matching_blocks()
+                  if block.size > 1)
+    return matched / len(text)
 
 
 def _check_corrections(chunk, result):

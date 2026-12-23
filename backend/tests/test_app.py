@@ -1,3 +1,4 @@
+import json
 import threading
 import time
 
@@ -93,6 +94,27 @@ def test_whisper_transcript_is_proofread_before_analysis(tmp_path):
     # heard.
     words = [entry["word"] for entry in video["vocabulary"]]
     assert "고양이" in words and "개" not in words
+
+
+def test_captions_that_cannot_be_fetched_do_not_stop_a_video(tmp_path):
+    prompts = []
+    answer = fakes.FakeRunner()
+
+    def runner(prompt, system, schema):
+        if "corrections" in schema["properties"]:
+            prompts.append(json.loads(prompt))
+        return answer(prompt, system, schema)
+
+    source = fakes.FakeSource(
+        subtitle_lang=None, captions={"ko-orig": None, "en": "I like dogs"})
+    client = make_client(tmp_path, source=source, runner=runner)
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    assert video["status"] == "ready"
+    assert "auto" not in prompts[0]
+    assert prompts[0]["reference"] == [{"t": 0.0, "text": "I like dogs"}]
 
 
 def test_uploaded_subtitles_are_not_proofread(tmp_path):

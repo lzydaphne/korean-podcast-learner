@@ -60,6 +60,8 @@ def _transcribe_mlx(audio_path, model):
         # Feeding earlier output back in can lock Whisper into repeating one
         # line for the rest of a long recording.
         condition_on_previous_text=False,
+        # Without them a line after a pause can start ten seconds early.
+        word_timestamps=True,
     )
     return [
         {"start": seg["start"], "end": seg["end"], "text": seg["text"]}
@@ -117,7 +119,7 @@ def _run_faster(faster_whisper, audio_path, model, device):
         compute_type="int8" if device == "cpu" else "default")
     segments, _ = whisper.transcribe(
         str(audio_path), language="ko", vad_filter=True,
-        condition_on_previous_text=False)
+        condition_on_previous_text=False, word_timestamps=True)
     return [
         {"start": seg.start, "end": seg.end, "text": seg.text}
         for seg in segments
