@@ -1,0 +1,5629 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 3120,
+    "dDurationMs": 2006,
+    "segs": [ {
+      "utf8": "Ha!"
+    } ]
+  }, {
+    "tStartMs": 7577,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Wait, how did you do it?"
+    } ]
+  }, {
+    "tStartMs": 10408,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Do you see this?"
+    } ]
+  }, {
+    "tStartMs": 15662,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Hey, how did you do that?"
+    } ]
+  }, {
+    "tStartMs": 17687,
+    "dDurationMs": 2723,
+    "segs": [ {
+      "utf8": "- This all comes from the experience\n- Oh, it's crazy"
+    } ]
+  }, {
+    "tStartMs": 20434,
+    "dDurationMs": 2158,
+    "segs": [ {
+      "utf8": "- You'll not know this yet, baby\n- Oh"
+    } ]
+  }, {
+    "tStartMs": 22616,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "[Not Much Prepared]"
+    } ]
+  }, {
+    "tStartMs": 26440,
+    "dDurationMs": 2364,
+    "segs": [ {
+      "utf8": "[Start filming 19th episode]\nOne, two, three"
+    } ]
+  }, {
+    "tStartMs": 29439,
+    "dDurationMs": 2314,
+    "segs": [ {
+      "utf8": "(Get Ready with Me to be Karina's type)\nOh my god"
+    } ]
+  }, {
+    "tStartMs": 31781,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "(Get Ready with Me to be Karina's type)\nNice to meet you all"
+    } ]
+  }, {
+    "tStartMs": 33811,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "Wait, I'll start talking after I draw my eyebrows"
+    } ]
+  }, {
+    "tStartMs": 36895,
+    "dDurationMs": 1415,
+    "segs": [ {
+      "utf8": "(*How to become Karina's type STEP 1*)"
+    } ]
+  }, {
+    "tStartMs": 38334,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "(*How to become Karina's type STEP 1*)\nWait a minute"
+    } ]
+  }, {
+    "tStartMs": 40687,
+    "dDurationMs": 2784,
+    "segs": [ {
+      "utf8": "- She's drawing them well\n- Wooooow"
+    } ]
+  }, {
+    "tStartMs": 43495,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- It's like \"Get It Beauty\"\n- Is she drawing Shinchan eyebrows?"
+    } ]
+  }, {
+    "tStartMs": 45918,
+    "dDurationMs": 1804,
+    "segs": [ {
+      "utf8": "(*Bingo*)"
+    } ]
+  }, {
+    "tStartMs": 47747,
+    "dDurationMs": 2971,
+    "segs": [ {
+      "utf8": "The guest for today likes me even though I look like this"
+    } ]
+  }, {
+    "tStartMs": 50742,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "I heard she really likes Shinchan"
+    } ]
+  }, {
+    "tStartMs": 52660,
+    "dDurationMs": 2563,
+    "segs": [ {
+      "utf8": "I can somehow concentrate well"
+    } ]
+  }, {
+    "tStartMs": 55642,
+    "dDurationMs": 1773,
+    "segs": [ {
+      "utf8": "We are going to have a serious talk today"
+    } ]
+  }, {
+    "tStartMs": 58785,
+    "dDurationMs": 791,
+    "segs": [ {
+      "utf8": "She's become Shinchan"
+    } ]
+  }, {
+    "tStartMs": 59600,
+    "dDurationMs": 2161,
+    "segs": [ {
+      "utf8": "(*How to become Karina's type STEP 2*)"
+    } ]
+  }, {
+    "tStartMs": 61785,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "(Perfume)"
+    } ]
+  }, {
+    "tStartMs": 65689,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "(Perfume shower)"
+    } ]
+  }, {
+    "tStartMs": 69813,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "(Human perfume)"
+    } ]
+  }, {
+    "tStartMs": 72337,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "(Human perfume)"
+    } ]
+  }, {
+    "tStartMs": 74061,
+    "dDurationMs": 994,
+    "segs": [ {
+      "utf8": "Oh my god"
+    } ]
+  }, {
+    "tStartMs": 75079,
+    "dDurationMs": 584,
+    "segs": [ {
+      "utf8": "Oh"
+    } ]
+  }, {
+    "tStartMs": 75687,
+    "dDurationMs": 1874,
+    "segs": [ {
+      "utf8": "Ahhh"
+    } ]
+  }, {
+    "tStartMs": 77631,
+    "dDurationMs": 3946,
+    "segs": [ {
+      "utf8": "The guest for today likes someone smells good"
+    } ]
+  }, {
+    "tStartMs": 81602,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "That's why I sprayed perfume"
+    } ]
+  }, {
+    "tStartMs": 83636,
+    "dDurationMs": 1621,
+    "segs": [ {
+      "utf8": "But it's not the important thing right now"
+    } ]
+  }, {
+    "tStartMs": 85281,
+    "dDurationMs": 1225,
+    "segs": [ {
+      "utf8": "The one who sponsoring us is important"
+    } ]
+  }, {
+    "tStartMs": 86531,
+    "dDurationMs": 2162,
+    "segs": [ {
+      "utf8": "Here we've got Go Pizza"
+    } ]
+  }, {
+    "tStartMs": 88717,
+    "dDurationMs": 1743,
+    "segs": [ {
+      "utf8": "(What an effort)\nThey even brought their truck here"
+    } ]
+  }, {
+    "tStartMs": 90484,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "They made a pizza inside the truck"
+    } ]
+  }, {
+    "tStartMs": 92508,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "Telling that we should eat before it gets hardened"
+    } ]
+  }, {
+    "tStartMs": 94266,
+    "dDurationMs": 2097,
+    "segs": [ {
+      "utf8": "Let me try tasting their effort"
+    } ]
+  }, {
+    "tStartMs": 96388,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "Wow I look so plentiful"
+    } ]
+  }, {
+    "tStartMs": 98726,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "They look so delicious\nI'm really starving right now"
+    } ]
+  }, {
+    "tStartMs": 101250,
+    "dDurationMs": 3571,
+    "segs": [ {
+      "utf8": "(Go Pizza - Half pepperoni and half Potato pizza)\nOh, I almost drooled"
+    } ]
+  }, {
+    "tStartMs": 104846,
+    "dDurationMs": 794,
+    "segs": [ {
+      "utf8": "(Go Pizza - Half pepperoni and half Potato pizza)\nOh, wait"
+    } ]
+  }, {
+    "tStartMs": 105664,
+    "dDurationMs": 1536,
+    "segs": [ {
+      "utf8": "It feels like I'm cheating"
+    } ]
+  }, {
+    "tStartMs": 107225,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "Because I like pizza too much"
+    } ]
+  }, {
+    "tStartMs": 108716,
+    "dDurationMs": 854,
+    "segs": [ {
+      "utf8": "Seriously"
+    } ]
+  }, {
+    "tStartMs": 113933,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Yum"
+    } ]
+  }, {
+    "tStartMs": 117603,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "Wow"
+    } ]
+  }, {
+    "tStartMs": 119181,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "Woooow"
+    } ]
+  }, {
+    "tStartMs": 120500,
+    "dDurationMs": 2297,
+    "segs": [ {
+      "utf8": "(Full of garlic dipping sauce)"
+    } ]
+  }, {
+    "tStartMs": 128269,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "Wow, it's so delicious"
+    } ]
+  }, {
+    "tStartMs": 130439,
+    "dDurationMs": 3148,
+    "segs": [ {
+      "utf8": "(You can enjoy two flavors *half and half pizza*)\nTwo flavors in one pizza. So good"
+    } ]
+  }, {
+    "tStartMs": 137106,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Yum"
+    } ]
+  }, {
+    "tStartMs": 138391,
+    "dDurationMs": 1257,
+    "segs": [ {
+      "utf8": "Umm"
+    } ]
+  }, {
+    "tStartMs": 139673,
+    "dDurationMs": 2353,
+    "segs": [ {
+      "utf8": "Yum"
+    } ]
+  }, {
+    "tStartMs": 142051,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "You're a human\nYou can talk"
+    } ]
+  }, {
+    "tStartMs": 143575,
+    "dDurationMs": 2319,
+    "segs": [ {
+      "utf8": "Because she's Shinchan right now"
+    } ]
+  }, {
+    "tStartMs": 145919,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "Just do it well"
+    } ]
+  }, {
+    "tStartMs": 147185,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "(Go ahead for one more bite of pizza rather than talk)"
+    } ]
+  }, {
+    "tStartMs": 149909,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "(*How to become Karina's type STEP 3*)\nLet's prepare food she likes"
+    } ]
+  }, {
+    "tStartMs": 151633,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I know how to exactly pour 430 mL"
+    } ]
+  }, {
+    "tStartMs": 153557,
+    "dDurationMs": 1652,
+    "segs": [ {
+      "utf8": "Look at this X3"
+    } ]
+  }, {
+    "tStartMs": 155233,
+    "dDurationMs": 1424,
+    "segs": [ {
+      "utf8": "20, 30"
+    } ]
+  }, {
+    "tStartMs": 156681,
+    "dDurationMs": 2452,
+    "segs": [ {
+      "utf8": "40, 50, 60, 70, 80, 90, 100"
+    } ]
+  }, {
+    "tStartMs": 159157,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's 100 mL"
+    } ]
+  }, {
+    "tStartMs": 161181,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "10, 20, 10 10, 30, ship ship ship"
+    } ]
+  }, {
+    "tStartMs": 164658,
+    "dDurationMs": 838,
+    "segs": [ {
+      "utf8": "It's 200 mL"
+    } ]
+  }, {
+    "tStartMs": 165520,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "10, 20, 30 shu\nWhoo whoo whoo"
+    } ]
+  }, {
+    "tStartMs": 167944,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "It's 450 mL"
+    } ]
+  }, {
+    "tStartMs": 169668,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "Look at this exact amount"
+    } ]
+  }, {
+    "tStartMs": 176077,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "I guess it's about 600 mL ^^"
+    } ]
+  }, {
+    "tStartMs": 179301,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- They will evaporate anyway\n- Let's fully boil this"
+    } ]
+  }, {
+    "tStartMs": 181858,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "[*How to be Karina's type STEP 4*: Get a classy item]\nLook at my Miss. Korea"
+    } ]
+  }, {
+    "tStartMs": 183988,
+    "dDurationMs": 1724,
+    "segs": [ {
+      "utf8": "- My princess\n- My daughter"
+    } ]
+  }, {
+    "tStartMs": 185737,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "Princess ~"
+    } ]
+  }, {
+    "tStartMs": 186625,
+    "dDurationMs": 2758,
+    "segs": [ {
+      "utf8": "[*How to be Karina's type STEP 5*: Prepare her type of glass]\nHere I've got a glass from somewhere"
+    } ]
+  }, {
+    "tStartMs": 189407,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "Here, today's glass"
+    } ]
+  }, {
+    "tStartMs": 190372,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Oh my, it's so cute"
+    } ]
+  }, {
+    "tStartMs": 191944,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "Oh my my, awww\nThe cat is cheering"
+    } ]
+  }, {
+    "tStartMs": 195268,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "The glass with a hooray-cat inside"
+    } ]
+  }, {
+    "tStartMs": 197465,
+    "dDurationMs": 1248,
+    "segs": [ {
+      "utf8": "[All are set to attract Karina...]\nIt's a glass for my girlfriend"
+    } ]
+  }, {
+    "tStartMs": 200464,
+    "dDurationMs": 862,
+    "segs": [ {
+      "utf8": "What?"
+    } ]
+  }, {
+    "tStartMs": 204669,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "H-E-L-L-O-"
+    } ]
+  }, {
+    "tStartMs": 206064,
+    "dDurationMs": 681,
+    "segs": [ {
+      "utf8": "Hello~"
+    } ]
+  }, {
+    "tStartMs": 206769,
+    "dDurationMs": 1295,
+    "segs": [ {
+      "utf8": "(Heartattacking)"
+    } ]
+  }, {
+    "tStartMs": 208088,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "It.. It's right"
+    } ]
+  }, {
+    "tStartMs": 209552,
+    "dDurationMs": 1083,
+    "segs": [ {
+      "utf8": "Is it right?"
+    } ]
+  }, {
+    "tStartMs": 211044,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "Actually, when I see someone pretty these days"
+    } ]
+  }, {
+    "tStartMs": 215595,
+    "dDurationMs": 475,
+    "segs": [ {
+      "utf8": "It's just"
+    } ]
+  }, {
+    "tStartMs": 216070,
+    "dDurationMs": 2425,
+    "segs": [ {
+      "utf8": "It makes me pee in my pants"
+    } ]
+  }, {
+    "tStartMs": 218519,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "These days, I don't really get upset"
+    } ]
+  }, {
+    "tStartMs": 222343,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "But I almost pee"
+    } ]
+  }, {
+    "tStartMs": 224567,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "(Hello)"
+    } ]
+  }, {
+    "tStartMs": 225410,
+    "dDurationMs": 1557,
+    "segs": [ {
+      "utf8": "Oh my god"
+    } ]
+  }, {
+    "tStartMs": 226991,
+    "dDurationMs": 1888,
+    "segs": [ {
+      "utf8": "Oh my gosh"
+    } ]
+  }, {
+    "tStartMs": 230142,
+    "dDurationMs": 2511,
+    "segs": [ {
+      "utf8": "Like a gentleman"
+    } ]
+  }, {
+    "tStartMs": 232677,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "Hi, what's your name?"
+    } ]
+  }, {
+    "tStartMs": 234610,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "I'm Karina"
+    } ]
+  }, {
+    "tStartMs": 236334,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "- And your real name is?\n- It's Jimin Yoo"
+    } ]
+  }, {
+    "tStartMs": 238658,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "(Taking a deep breath)"
+    } ]
+  }, {
+    "tStartMs": 240682,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "Wait a second"
+    } ]
+  }, {
+    "tStartMs": 241515,
+    "dDurationMs": 2424,
+    "segs": [ {
+      "utf8": "Putting more fragrance"
+    } ]
+  }, {
+    "tStartMs": 244902,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "I'll open the door for you"
+    } ]
+  }, {
+    "tStartMs": 248039,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "- Woooow\n- Oh my god"
+    } ]
+  }, {
+    "tStartMs": 249563,
+    "dDurationMs": 1376,
+    "segs": [ {
+      "utf8": "- Hi\n- Hi"
+    } ]
+  }, {
+    "tStartMs": 250963,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Woooooooooooooooow"
+    } ]
+  }, {
+    "tStartMs": 255207,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "Hi everyone"
+    } ]
+  }, {
+    "tStartMs": 256032,
+    "dDurationMs": 1339,
+    "segs": [ {
+      "utf8": "Wooooow"
+    } ]
+  }, {
+    "tStartMs": 257395,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "(Keeping a distance)"
+    } ]
+  }, {
+    "tStartMs": 258779,
+    "dDurationMs": 628,
+    "segs": [ {
+      "utf8": "Hi ~"
+    } ]
+  }, {
+    "tStartMs": 259431,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "[Everyone lost words]"
+    } ]
+  }, {
+    "tStartMs": 261755,
+    "dDurationMs": 1116,
+    "segs": [ {
+      "utf8": "Wow, it's a house (?)"
+    } ]
+  }, {
+    "tStartMs": 264233,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "(It's crazy)"
+    } ]
+  }, {
+    "tStartMs": 267297,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "\u003c\"Nothing Much Prepared\" 19th guest\u003e\n('Too good to be true' Aespa Karina)"
+    } ]
+  }, {
+    "tStartMs": 269722,
+    "dDurationMs": 4152,
+    "segs": [ {
+      "utf8": "(We don't need a thing like AI)"
+    } ]
+  }, {
+    "tStartMs": 273899,
+    "dDurationMs": 3947,
+    "segs": [ {
+      "utf8": "(We can't distinguish it from real Karina anyway)"
+    } ]
+  }, {
+    "tStartMs": 278348,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Hi"
+    } ]
+  }, {
+    "tStartMs": 280572,
+    "dDurationMs": 1546,
+    "segs": [ {
+      "utf8": "- Nice to meet you\n- Give me your bag"
+    } ]
+  }, {
+    "tStartMs": 282142,
+    "dDurationMs": 1623,
+    "segs": [ {
+      "utf8": "Why is your face so red?"
+    } ]
+  }, {
+    "tStartMs": 283789,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "(It's... Because of you..)"
+    } ]
+  }, {
+    "tStartMs": 285913,
+    "dDurationMs": 1786,
+    "segs": [ {
+      "utf8": "- Oh, it's cute\n- It's will-o'-the-wisp"
+    } ]
+  }, {
+    "tStartMs": 287724,
+    "dDurationMs": 1919,
+    "segs": [ {
+      "utf8": "- Is that like Shinchan's?\n- It's Shinchan"
+    } ]
+  }, {
+    "tStartMs": 289667,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- I heard you like Shinchan\n- So cute"
+    } ]
+  }, {
+    "tStartMs": 292091,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- Should I sit inside?\n- Oh, you already know"
+    } ]
+  }, {
+    "tStartMs": 294515,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- Of course\n- Why don't you hand me your bag?"
+    } ]
+  }, {
+    "tStartMs": 296939,
+    "dDurationMs": 2699,
+    "segs": [ {
+      "utf8": "You're holding a bag bigger than you"
+    } ]
+  }, {
+    "tStartMs": 299666,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "There's a present for you"
+    } ]
+  }, {
+    "tStartMs": 301289,
+    "dDurationMs": 1477,
+    "segs": [ {
+      "utf8": "- Oh, really?\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 303266,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Wait wait, how come she looks like that?"
+    } ]
+  }, {
+    "tStartMs": 305090,
+    "dDurationMs": 2692,
+    "segs": [ {
+      "utf8": "(For real. Not exaggerating)"
+    } ]
+  }, {
+    "tStartMs": 307807,
+    "dDurationMs": 1063,
+    "segs": [ {
+      "utf8": "(For real. Not exaggerating)\nYou're so pretty"
+    } ]
+  }, {
+    "tStartMs": 308894,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "- It's crazy\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 310204,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "There's one thing I want to tell you"
+    } ]
+  }, {
+    "tStartMs": 312228,
+    "dDurationMs": 2718,
+    "segs": [ {
+      "utf8": "I look like this even from the beginning"
+    } ]
+  }, {
+    "tStartMs": 314971,
+    "dDurationMs": 1392,
+    "segs": [ {
+      "utf8": "I'm sorry for telling this"
+    } ]
+  }, {
+    "tStartMs": 316387,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "But we have the same makeup artist"
+    } ]
+  }, {
+    "tStartMs": 317911,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- You're right\n- Right X2"
+    } ]
+  }, {
+    "tStartMs": 320335,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- She's right\n- And today.."
+    } ]
+  }, {
+    "tStartMs": 325192,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- I wore a makeup by myself\n- It's pretty"
+    } ]
+  }, {
+    "tStartMs": 327416,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "Nice to meet you"
+    } ]
+  }, {
+    "tStartMs": 328312,
+    "dDurationMs": 2004,
+    "segs": [ {
+      "utf8": "Please have a seat"
+    } ]
+  }, {
+    "tStartMs": 330340,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "What's that?"
+    } ]
+  }, {
+    "tStartMs": 331364,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's not really a special gift"
+    } ]
+  }, {
+    "tStartMs": 333388,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "I bought this because I thought it was a camera"
+    } ]
+  }, {
+    "tStartMs": 335712,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "But it's for making bubbles"
+    } ]
+  }, {
+    "tStartMs": 338941,
+    "dDurationMs": 1912,
+    "segs": [ {
+      "utf8": "- I don't use a camera\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 340878,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "- I thought you'd like it\n- It's so cute"
+    } ]
+  }, {
+    "tStartMs": 343583,
+    "dDurationMs": 2206,
+    "segs": [ {
+      "utf8": "- It's called animal camera bubble\n- Yeah"
+    } ]
+  }, {
+    "tStartMs": 345813,
+    "dDurationMs": 1645,
+    "segs": [ {
+      "utf8": "And they're for the staff"
+    } ]
+  }, {
+    "tStartMs": 347483,
+    "dDurationMs": 1346,
+    "segs": [ {
+      "utf8": "What?"
+    } ]
+  }, {
+    "tStartMs": 348853,
+    "dDurationMs": 1984,
+    "segs": [ {
+      "utf8": "She's going to take my position away"
+    } ]
+  }, {
+    "tStartMs": 350861,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Nice to meet you all ^^"
+    } ]
+  }, {
+    "tStartMs": 352431,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "It's so adorable\nWhat's that?"
+    } ]
+  }, {
+    "tStartMs": 354255,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "They are cuticle removers"
+    } ]
+  }, {
+    "tStartMs": 356879,
+    "dDurationMs": 2045,
+    "segs": [ {
+      "utf8": "- I also use this\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 358948,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "Hope I've brought the right amount"
+    } ]
+  }, {
+    "tStartMs": 360803,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "How can you be this sweet?"
+    } ]
+  }, {
+    "tStartMs": 363027,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- Nice to meet you\n- Nice to meet you, too"
+    } ]
+  }, {
+    "tStartMs": 365251,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "You're wearing only this"
+    } ]
+  }, {
+    "tStartMs": 367075,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "- It's a bit cold today, you know\n- I know right"
+    } ]
+  }, {
+    "tStartMs": 368699,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- Weren't you cold?\n- But I feel hot when I drink"
+    } ]
+  }, {
+    "tStartMs": 371123,
+    "dDurationMs": 1307,
+    "segs": [ {
+      "utf8": "Okay, you must be ready today"
+    } ]
+  }, {
+    "tStartMs": 372455,
+    "dDurationMs": 1692,
+    "segs": [ {
+      "utf8": "But for me"
+    } ]
+  }, {
+    "tStartMs": 374171,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "- I'm fully ready to drink a lot today\n- Okay okay"
+    } ]
+  }, {
+    "tStartMs": 376428,
+    "dDurationMs": 1588,
+    "segs": [ {
+      "utf8": "We're drinking for real"
+    } ]
+  }, {
+    "tStartMs": 378041,
+    "dDurationMs": 1486,
+    "segs": [ {
+      "utf8": "- Ok, I understand\n- I mean a lot"
+    } ]
+  }, {
+    "tStartMs": 379552,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "- I'm feeling nervous right now\n- Are you?"
+    } ]
+  }, {
+    "tStartMs": 380976,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "It's been a while since I haven't drunk"
+    } ]
+  }, {
+    "tStartMs": 389432,
+    "dDurationMs": 1904,
+    "segs": [ {
+      "utf8": "- She's acting cute\n-Wait"
+    } ]
+  }, {
+    "tStartMs": 391360,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- She's so cute\n- Do you see this glass I prepared for you?"
+    } ]
+  }, {
+    "tStartMs": 393884,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "- Wow it's so adorable\n- It's a cute glass"
+    } ]
+  }, {
+    "tStartMs": 395550,
+    "dDurationMs": 2637,
+    "segs": [ {
+      "utf8": "- I really like cats\n- Our staff prepared this for you"
+    } ]
+  }, {
+    "tStartMs": 398211,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "Thank you so much"
+    } ]
+  }, {
+    "tStartMs": 398924,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "There are fanatics only"
+    } ]
+  }, {
+    "tStartMs": 401048,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "They are so much into Karina"
+    } ]
+  }, {
+    "tStartMs": 403472,
+    "dDurationMs": 1527,
+    "segs": [ {
+      "utf8": "Let's start with Jinro"
+    } ]
+  }, {
+    "tStartMs": 405023,
+    "dDurationMs": 1276,
+    "segs": [ {
+      "utf8": "- Let's start drinking first\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 406323,
+    "dDurationMs": 1363,
+    "segs": [ {
+      "utf8": "- I'll fill the glass for oyu\n- Aww"
+    } ]
+  }, {
+    "tStartMs": 411322,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "Thank you"
+    } ]
+  }, {
+    "tStartMs": 412366,
+    "dDurationMs": 956,
+    "segs": [ {
+      "utf8": "Wooow"
+    } ]
+  }, {
+    "tStartMs": 414137,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "Drinking at the first meet"
+    } ]
+  }, {
+    "tStartMs": 419051,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "It's so sweet"
+    } ]
+  }, {
+    "tStartMs": 420575,
+    "dDurationMs": 933,
+    "segs": [ {
+      "utf8": "It tastes so good"
+    } ]
+  }, {
+    "tStartMs": 421533,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "- Why is it so sweet today?\n- Why?"
+    } ]
+  }, {
+    "tStartMs": 422558,
+    "dDurationMs": 1297,
+    "segs": [ {
+      "utf8": "This is too sweet"
+    } ]
+  }, {
+    "tStartMs": 423879,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "- It's super delicious\n- It's so crazy"
+    } ]
+  }, {
+    "tStartMs": 426629,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "- I think you're definitely going to be a special guest for today\n- Why?"
+    } ]
+  }, {
+    "tStartMs": 430853,
+    "dDurationMs": 1053,
+    "segs": [ {
+      "utf8": "It's not only about your beauty"
+    } ]
+  }, {
+    "tStartMs": 431930,
+    "dDurationMs": 1523,
+    "segs": [ {
+      "utf8": "But also you're a dopamine addcit"
+    } ]
+  }, {
+    "tStartMs": 434208,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "You know all the memes in the world"
+    } ]
+  }, {
+    "tStartMs": 436832,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "- We share the same makeup aristst whom you have a secret connection with\n- Right"
+    } ]
+  }, {
+    "tStartMs": 439919,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "- I already knew your existence  because, that artist always talked about you\n- True X3"
+    } ]
+  }, {
+    "tStartMs": 443280,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "What did the artist talk about me?"
+    } ]
+  }, {
+    "tStartMs": 444354,
+    "dDurationMs": 2214,
+    "segs": [ {
+      "utf8": "I was really worried about Youngji"
+    } ]
+  }, {
+    "tStartMs": 446593,
+    "dDurationMs": 2511,
+    "segs": [ {
+      "utf8": "- Because I'm an introvert\n- Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 449128,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "And I've heard Youngji's also shy"
+    } ]
+  }, {
+    "tStartMs": 451152,
+    "dDurationMs": 1696,
+    "segs": [ {
+      "utf8": "Oh, I do mind about how I  look"
+    } ]
+  }, {
+    "tStartMs": 452872,
+    "dDurationMs": 908,
+    "segs": [ {
+      "utf8": "Seriously"
+    } ]
+  }, {
+    "tStartMs": 453804,
+    "dDurationMs": 2768,
+    "segs": [ {
+      "utf8": "(Refer to Youngji Lee in namu.wiki)"
+    } ]
+  }, {
+    "tStartMs": 456596,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I really do care about how I look"
+    } ]
+  }, {
+    "tStartMs": 459020,
+    "dDurationMs": 1674,
+    "segs": [ {
+      "utf8": "I feel like I already drunk"
+    } ]
+  }, {
+    "tStartMs": 461097,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "I'm really.."
+    } ]
+  }, {
+    "tStartMs": 461886,
+    "dDurationMs": 2711,
+    "segs": [ {
+      "utf8": "The artist also told me to be careful because you're very vocal"
+    } ]
+  }, {
+    "tStartMs": 466953,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "So I'll be very surprised"
+    } ]
+  }, {
+    "tStartMs": 468012,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "HAHAHAHAHAHA"
+    } ]
+  }, {
+    "tStartMs": 470236,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "(Dear future guests, please notice this beforehand)"
+    } ]
+  }, {
+    "tStartMs": 473160,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I can't really concentrate right now"
+    } ]
+  }, {
+    "tStartMs": 475584,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Why?\n- I can't focus on our conversation right now"
+    } ]
+  }, {
+    "tStartMs": 477921,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "I don't want to make content about how other's look"
+    } ]
+  }, {
+    "tStartMs": 482645,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "You're beeeeautiful"
+    } ]
+  }, {
+    "tStartMs": 485469,
+    "dDurationMs": 2752,
+    "segs": [ {
+      "utf8": "How did you get this beautiful blonde hair?"
+    } ]
+  }, {
+    "tStartMs": 488246,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Compared to you in the video"
+    } ]
+  }, {
+    "tStartMs": 490970,
+    "dDurationMs": 1504,
+    "segs": [ {
+      "utf8": "- Your hair looks brighter\n- You're right"
+    } ]
+  }, {
+    "tStartMs": 492498,
+    "dDurationMs": 1972,
+    "segs": [ {
+      "utf8": "- Did you get your hair bleached again?\n- I always use a special shampoo"
+    } ]
+  }, {
+    "tStartMs": 494494,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "The brighter the color, the prettier you look"
+    } ]
+  }, {
+    "tStartMs": 497018,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Should I bleach one more time?"
+    } ]
+  }, {
+    "tStartMs": 498642,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "Oh, it's a hard question"
+    } ]
+  }, {
+    "tStartMs": 499286,
+    "dDurationMs": 1315,
+    "segs": [ {
+      "utf8": "How does her hair look?"
+    } ]
+  }, {
+    "tStartMs": 500625,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "How does her hair look?"
+    } ]
+  }, {
+    "tStartMs": 502649,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "I'm sorry, but don't look at us straight"
+    } ]
+  }, {
+    "tStartMs": 506134,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "- What?\n- She's really... I've got goose bumps"
+    } ]
+  }, {
+    "tStartMs": 509998,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I'm sorry, but seems like you're exaggerating too much"
+    } ]
+  }, {
+    "tStartMs": 513022,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "- I love you\n- Aye thank you"
+    } ]
+  }, {
+    "tStartMs": 514993,
+    "dDurationMs": 1116,
+    "segs": [ {
+      "utf8": "Everything's alright as you love me"
+    } ]
+  }, {
+    "tStartMs": 517639,
+    "dDurationMs": 1556,
+    "segs": [ {
+      "utf8": "When I see you in face"
+    } ]
+  }, {
+    "tStartMs": 519219,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "It doesn't mean that I praise you for your beauty because I want to"
+    } ]
+  }, {
+    "tStartMs": 522363,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "- You're just so pretty\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 523514,
+    "dDurationMs": 1649,
+    "segs": [ {
+      "utf8": "But when you hear you're pretty"
+    } ]
+  }, {
+    "tStartMs": 525187,
+    "dDurationMs": 2882,
+    "segs": [ {
+      "utf8": "I always ask this question to someone beautiful"
+    } ]
+  }, {
+    "tStartMs": 528438,
+    "dDurationMs": 1649,
+    "segs": [ {
+      "utf8": "When someone says pretty or handsome"
+    } ]
+  }, {
+    "tStartMs": 530111,
+    "dDurationMs": 3332,
+    "segs": [ {
+      "utf8": "- You might feel shy or don't know how to react\n- I know"
+    } ]
+  }, {
+    "tStartMs": 533467,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "How do react to such compliments?"
+    } ]
+  }, {
+    "tStartMs": 534431,
+    "dDurationMs": 3639,
+    "segs": [ {
+      "utf8": "- Teach me the professional attitude\n- I just make an awkward smile"
+    } ]
+  }, {
+    "tStartMs": 538095,
+    "dDurationMs": 2094,
+    "segs": [ {
+      "utf8": "- Oh, awkward\n- Just like this, \"hahahaha\""
+    } ]
+  }, {
+    "tStartMs": 540213,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "- HAHAHAHA\n- Just say thank you"
+    } ]
+  }, {
+    "tStartMs": 543537,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "- And you scratch your hair a little\n- Yeah"
+    } ]
+  }, {
+    "tStartMs": 545661,
+    "dDurationMs": 1623,
+    "segs": [ {
+      "utf8": "Can I ask you a favor?"
+    } ]
+  }, {
+    "tStartMs": 547308,
+    "dDurationMs": 790,
+    "segs": [ {
+      "utf8": "Youngji, you're so pretty"
+    } ]
+  }, {
+    "tStartMs": 548122,
+    "dDurationMs": 2686,
+    "segs": [ {
+      "utf8": "HAHAHAHAHAHA"
+    } ]
+  }, {
+    "tStartMs": 550832,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Wait"
+    } ]
+  }, {
+    "tStartMs": 554456,
+    "dDurationMs": 3208,
+    "segs": [ {
+      "utf8": "- Why are you flipping your eyes?\n- Sorry"
+    } ]
+  }, {
+    "tStartMs": 557689,
+    "dDurationMs": 1731,
+    "segs": [ {
+      "utf8": "- I was so surprised\n- I'm sorry"
+    } ]
+  }, {
+    "tStartMs": 559444,
+    "dDurationMs": 2147,
+    "segs": [ {
+      "utf8": "I was really surprised"
+    } ]
+  }, {
+    "tStartMs": 562108,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Oh, I need to try this"
+    } ]
+  }, {
+    "tStartMs": 563232,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I make this one"
+    } ]
+  }, {
+    "tStartMs": 566087,
+    "dDurationMs": 1046,
+    "segs": [ {
+      "utf8": "What's this?"
+    } ]
+  }, {
+    "tStartMs": 567158,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "That's the face"
+    } ]
+  }, {
+    "tStartMs": 568317,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "It's her face size"
+    } ]
+  }, {
+    "tStartMs": 569441,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "If I make a trangle with my fingers, then it's your face size"
+    } ]
+  }, {
+    "tStartMs": 573665,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "- Who said that?\n- People from the internet"
+    } ]
+  }, {
+    "tStartMs": 577202,
+    "dDurationMs": 1505,
+    "segs": [ {
+      "utf8": "The internet was right"
+    } ]
+  }, {
+    "tStartMs": 578731,
+    "dDurationMs": 2671,
+    "segs": [ {
+      "utf8": "Were you born with the small head?"
+    } ]
+  }, {
+    "tStartMs": 582005,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "My sister also has a small face"
+    } ]
+  }, {
+    "tStartMs": 584429,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So it's genetics"
+    } ]
+  }, {
+    "tStartMs": 586453,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "It was kind of complex for my whole family"
+    } ]
+  }, {
+    "tStartMs": 588764,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "- I got teased because I looked like a giraffe at an elementary school\n- Oh really?"
+    } ]
+  }, {
+    "tStartMs": 591788,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "I can't understand why they teased like that"
+    } ]
+  }, {
+    "tStartMs": 594002,
+    "dDurationMs": 952,
+    "segs": [ {
+      "utf8": "If I were your classmate"
+    } ]
+  }, {
+    "tStartMs": 594978,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "Hey, ay, ay, ah"
+    } ]
+  }, {
+    "tStartMs": 596518,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Your neck is going to drop off if you get hit"
+    } ]
+  }, {
+    "tStartMs": 598110,
+    "dDurationMs": 1237,
+    "segs": [ {
+      "utf8": "And then I look at the mirror at home"
+    } ]
+  }, {
+    "tStartMs": 599371,
+    "dDurationMs": 1447,
+    "segs": [ {
+      "utf8": "(sigh...)"
+    } ]
+  }, {
+    "tStartMs": 605415,
+    "dDurationMs": 1957,
+    "segs": [ {
+      "utf8": "I'd do like that"
+    } ]
+  }, {
+    "tStartMs": 607396,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "I'd be like hey ay ay ay ay\nIt's not my type"
+    } ]
+  }, {
+    "tStartMs": 612176,
+    "dDurationMs": 905,
+    "segs": [ {
+      "utf8": "I'd be like that"
+    } ]
+  }, {
+    "tStartMs": 613105,
+    "dDurationMs": 2371,
+    "segs": [ {
+      "utf8": "Her attitude is so annoying"
+    } ]
+  }, {
+    "tStartMs": 615504,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "- It's annoying\n- Seriously, I'd do exactly like that"
+    } ]
+  }, {
+    "tStartMs": 617389,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I think people who criticize you in that way"
+    } ]
+  }, {
+    "tStartMs": 620266,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "They don't have mirrors at home"
+    } ]
+  }, {
+    "tStartMs": 621759,
+    "dDurationMs": 846,
+    "segs": [ {
+      "utf8": "I mean"
+    } ]
+  }, {
+    "tStartMs": 622629,
+    "dDurationMs": 1537,
+    "segs": [ {
+      "utf8": "- There could be a house without mirrors\n- Right X3"
+    } ]
+  }, {
+    "tStartMs": 624190,
+    "dDurationMs": 4524,
+    "segs": [ {
+      "utf8": "It's ike me who teases you\nAnd get frustrated"
+    } ]
+  }, {
+    "tStartMs": 628937,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "- So I hope you don't care too much about it anymore\n- It doesn't hurt me so much"
+    } ]
+  }, {
+    "tStartMs": 632262,
+    "dDurationMs": 971,
+    "segs": [ {
+      "utf8": "Of course, it doesn't hurt you"
+    } ]
+  }, {
+    "tStartMs": 633257,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "Because you have a mirror at home"
+    } ]
+  }, {
+    "tStartMs": 634711,
+    "dDurationMs": 951,
+    "segs": [ {
+      "utf8": "Do you have a mirror?"
+    } ]
+  }, {
+    "tStartMs": 635686,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- I heard you really like Shinchan\n- Yeah, right"
+    } ]
+  }, {
+    "tStartMs": 638110,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "So I became Shinchan for today"
+    } ]
+  }, {
+    "tStartMs": 639962,
+    "dDurationMs": 748,
+    "segs": [ {
+      "utf8": "Oh, I really like him"
+    } ]
+  }, {
+    "tStartMs": 640734,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Your fans talked about it so much\n- Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 642758,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "Yeah, so I went to watch Shinchan movie at the theatre because of you"
+    } ]
+  }, {
+    "tStartMs": 645682,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "What?"
+    } ]
+  }, {
+    "tStartMs": 646142,
+    "dDurationMs": 2571,
+    "segs": [ {
+      "utf8": "- It's about youth in Shinchan movie\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 648737,
+    "dDurationMs": 1672,
+    "segs": [ {
+      "utf8": "- Really?\n- I saw your fans uploading posts about it"
+    } ]
+  }, {
+    "tStartMs": 650703,
+    "dDurationMs": 858,
+    "segs": [ {
+      "utf8": "I cried while watching it"
+    } ]
+  }, {
+    "tStartMs": 651585,
+    "dDurationMs": 774,
+    "segs": [ {
+      "utf8": "- It was fun right?\n- Did you cry?"
+    } ]
+  }, {
+    "tStartMs": 652383,
+    "dDurationMs": 853,
+    "segs": [ {
+      "utf8": "I did cry"
+    } ]
+  }, {
+    "tStartMs": 653260,
+    "dDurationMs": 2185,
+    "segs": [ {
+      "utf8": "It was really fun\nI think Shinchan movie is the funniest"
+    } ]
+  }, {
+    "tStartMs": 655469,
+    "dDurationMs": 3734,
+    "segs": [ {
+      "utf8": "Shinchan movie will be released on 4th May"
+    } ]
+  }, {
+    "tStartMs": 659360,
+    "dDurationMs": 1546,
+    "segs": [ {
+      "utf8": "Hold on"
+    } ]
+  }, {
+    "tStartMs": 660931,
+    "dDurationMs": 1675,
+    "segs": [ {
+      "utf8": "You're not even talking about your new album"
+    } ]
+  }, {
+    "tStartMs": 662630,
+    "dDurationMs": 3001,
+    "segs": [ {
+      "utf8": "Why are you talking about new Shinchan movie?"
+    } ]
+  }, {
+    "tStartMs": 666008,
+    "dDurationMs": 2264,
+    "segs": [ {
+      "utf8": "You're like a real version of Nanako"
+    } ]
+  }, {
+    "tStartMs": 668297,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I'm the real version of Shinchan"
+    } ]
+  }, {
+    "tStartMs": 670221,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "The way I do and the way I look is like Shinchan"
+    } ]
+  }, {
+    "tStartMs": 672065,
+    "dDurationMs": 2835,
+    "segs": [ {
+      "utf8": "I'm just exactly like Shinchan"
+    } ]
+  }, {
+    "tStartMs": 674925,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "So I heard you really like me"
+    } ]
+  }, {
+    "tStartMs": 678069,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "Yeah, I really like you"
+    } ]
+  }, {
+    "tStartMs": 678932,
+    "dDurationMs": 1993,
+    "segs": [ {
+      "utf8": "- I also heard about it a lot from your fans\n- Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 680949,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "You know you sent bubbles"
+    } ]
+  }, {
+    "tStartMs": 683273,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "You played my song on your Bubble"
+    } ]
+  }, {
+    "tStartMs": 685597,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "And it's a secret"
+    } ]
+  }, {
+    "tStartMs": 688227,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "- I\n- Oh my god"
+    } ]
+  }, {
+    "tStartMs": 689678,
+    "dDurationMs": 2374,
+    "segs": [ {
+      "utf8": "I think you're my girlfriend"
+    } ]
+  }, {
+    "tStartMs": 692077,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "I'm so sorry telling you this\nI almost dated you in my imagination"
+    } ]
+  }, {
+    "tStartMs": 696127,
+    "dDurationMs": 1374,
+    "segs": [ {
+      "utf8": "- It's a ring\n- It's so cute"
+    } ]
+  }, {
+    "tStartMs": 697525,
+    "dDurationMs": 1407,
+    "segs": [ {
+      "utf8": "- It's for proposing\n- Is it a jelly?"
+    } ]
+  }, {
+    "tStartMs": 699949,
+    "dDurationMs": 1249,
+    "segs": [ {
+      "utf8": "Don't you have to put it on my finger?"
+    } ]
+  }, {
+    "tStartMs": 703075,
+    "dDurationMs": 1316,
+    "segs": [ {
+      "utf8": "How are I"
+    } ]
+  }, {
+    "tStartMs": 708449,
+    "dDurationMs": 638,
+    "segs": [ {
+      "utf8": "Thank you"
+    } ]
+  }, {
+    "tStartMs": 709111,
+    "dDurationMs": 3038,
+    "segs": [ {
+      "utf8": "Shinchan could be as big as your face if it were a little bigger"
+    } ]
+  }, {
+    "tStartMs": 712174,
+    "dDurationMs": 1465,
+    "segs": [ {
+      "utf8": "- It's crazy\n- Oh, it's so adorable"
+    } ]
+  }, {
+    "tStartMs": 713663,
+    "dDurationMs": 3011,
+    "segs": [ {
+      "utf8": "- It will be so thankful if you put it on for this entire day\n- Okay"
+    } ]
+  }, {
+    "tStartMs": 716698,
+    "dDurationMs": 1837,
+    "segs": [ {
+      "utf8": "- It's the first time having this kind of present\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 718559,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "But no wonder it's the first time getting that"
+    } ]
+  }, {
+    "tStartMs": 720591,
+    "dDurationMs": 2174,
+    "segs": [ {
+      "utf8": "It's not common to get this kind of ring"
+    } ]
+  }, {
+    "tStartMs": 722790,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "- I can tell\n- So cute"
+    } ]
+  }, {
+    "tStartMs": 724913,
+    "dDurationMs": 2444,
+    "segs": [ {
+      "utf8": "What point of Shinchan do you like?"
+    } ]
+  }, {
+    "tStartMs": 727381,
+    "dDurationMs": 1017,
+    "segs": [ {
+      "utf8": "Why do you like Shinchan?"
+    } ]
+  }, {
+    "tStartMs": 728422,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "I like the Shinchan animation itself"
+    } ]
+  }, {
+    "tStartMs": 731346,
+    "dDurationMs": 1737,
+    "segs": [ {
+      "utf8": "- Shinchan isn't my favorite character\n- Then who's that?"
+    } ]
+  }, {
+    "tStartMs": 733107,
+    "dDurationMs": 1139,
+    "segs": [ {
+      "utf8": "I like Boo"
+    } ]
+  }, {
+    "tStartMs": 735557,
+    "dDurationMs": 1791,
+    "segs": [ {
+      "utf8": "Somehow Boo's really attractive"
+    } ]
+  }, {
+    "tStartMs": 740152,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I'll guess the character whom you hate"
+    } ]
+  }, {
+    "tStartMs": 742576,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "But this character's already famous"
+    } ]
+  }, {
+    "tStartMs": 744090,
+    "dDurationMs": 1797,
+    "segs": [ {
+      "utf8": "- I also think Maso..\n- I can't resist him"
+    } ]
+  }, {
+    "tStartMs": 745911,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "That guy"
+    } ]
+  }, {
+    "tStartMs": 746745,
+    "dDurationMs": 2755,
+    "segs": [ {
+      "utf8": "- In the movie he betrayed several times\n- I know"
+    } ]
+  }, {
+    "tStartMs": 749524,
+    "dDurationMs": 2187,
+    "segs": [ {
+      "utf8": "Yeah he did betray"
+    } ]
+  }, {
+    "tStartMs": 751735,
+    "dDurationMs": 852,
+    "segs": [ {
+      "utf8": "He betrayed this and that person"
+    } ]
+  }, {
+    "tStartMs": 752611,
+    "dDurationMs": 723,
+    "segs": [ {
+      "utf8": "Oh my"
+    } ]
+  }, {
+    "tStartMs": 753358,
+    "dDurationMs": 1377,
+    "segs": [ {
+      "utf8": "Were you that mad?"
+    } ]
+  }, {
+    "tStartMs": 754759,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "(Everyone's enegy, Maso)"
+    } ]
+  }, {
+    "tStartMs": 758323,
+    "dDurationMs": 3383,
+    "segs": [ {
+      "utf8": "Is there any kind of person you like Maso get to avoid"
+    } ]
+  }, {
+    "tStartMs": 761731,
+    "dDurationMs": 1392,
+    "segs": [ {
+      "utf8": "I don't like the person having two faces"
+    } ]
+  }, {
+    "tStartMs": 763147,
+    "dDurationMs": 1436,
+    "segs": [ {
+      "utf8": "People with two faces..."
+    } ]
+  }, {
+    "tStartMs": 764607,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "Then choose one among two"
+    } ]
+  }, {
+    "tStartMs": 765965,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "\u003cWould You Rather game\u003e"
+    } ]
+  }, {
+    "tStartMs": 768289,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "One person is a hardworker but is so rude"
+    } ]
+  }, {
+    "tStartMs": 770813,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "The other person's so kind but not a good worker"
+    } ]
+  }, {
+    "tStartMs": 776035,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "(A bad good-worker vs. A kind bad-worker)\nWhat kind of person do you want to work with?"
+    } ]
+  }, {
+    "tStartMs": 778125,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "(A bad good-worker vs. A kind bad-worker)\nI'd rather choose a good worker"
+    } ]
+  }, {
+    "tStartMs": 779259,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "(A bad good-worker vs. A kind bad-worker)\nSo, it must be a good worker"
+    } ]
+  }, {
+    "tStartMs": 780672,
+    "dDurationMs": 796,
+    "segs": [ {
+      "utf8": "But here's the thing"
+    } ]
+  }, {
+    "tStartMs": 781492,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "That person works so well"
+    } ]
+  }, {
+    "tStartMs": 782948,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "This person's hair make up skill's so good"
+    } ]
+  }, {
+    "tStartMs": 784251,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "But when you pass by"
+    } ]
+  }, {
+    "tStartMs": 785076,
+    "dDurationMs": 672,
+    "segs": [ {
+      "utf8": "They make you trip over"
+    } ]
+  }, {
+    "tStartMs": 788471,
+    "dDurationMs": 603,
+    "segs": [ {
+      "utf8": "What would you do?"
+    } ]
+  }, {
+    "tStartMs": 789098,
+    "dDurationMs": 1473,
+    "segs": [ {
+      "utf8": "- That's crazy\n- But they work so well"
+    } ]
+  }, {
+    "tStartMs": 792814,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "- But works so well, so pretty\n- It's crazy"
+    } ]
+  }, {
+    "tStartMs": 794738,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Whenever you work with them"
+    } ]
+  }, {
+    "tStartMs": 797062,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "- Everyone compliments you every time\n- It's like \"it was lit today\""
+    } ]
+  }, {
+    "tStartMs": 800045,
+    "dDurationMs": 2417,
+    "segs": [ {
+      "utf8": "- \"It was like a legend\"\n- \"Your hair and fashion were legendary\""
+    } ]
+  }, {
+    "tStartMs": 802486,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "- But\n- Tripping me over?"
+    } ]
+  }, {
+    "tStartMs": 803270,
+    "dDurationMs": 1216,
+    "segs": [ {
+      "utf8": "They keep tripping you"
+    } ]
+  }, {
+    "tStartMs": 805009,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "What would you do?"
+    } ]
+  }, {
+    "tStartMs": 807033,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "- But it will rather be better to work with them\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 810457,
+    "dDurationMs": 1564,
+    "segs": [ {
+      "utf8": "Even if they trip you over?"
+    } ]
+  }, {
+    "tStartMs": 812045,
+    "dDurationMs": 2312,
+    "segs": [ {
+      "utf8": "Then I'd wear something strong"
+    } ]
+  }, {
+    "tStartMs": 815147,
+    "dDurationMs": 1229,
+    "segs": [ {
+      "utf8": "So you'll wear protection"
+    } ]
+  }, {
+    "tStartMs": 816400,
+    "dDurationMs": 3047,
+    "segs": [ {
+      "utf8": "- I'll wear something metal\n- Oh, metal"
+    } ]
+  }, {
+    "tStartMs": 819471,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Here you go"
+    } ]
+  }, {
+    "tStartMs": 822667,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "While you're wearing a protection"
+    } ]
+  }, {
+    "tStartMs": 823901,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "When somebody tries tripping you over\nOh, are you okay?"
+    } ]
+  }, {
+    "tStartMs": 826111,
+    "dDurationMs": 2838,
+    "segs": [ {
+      "utf8": "I'm okay, but are you?"
+    } ]
+  }, {
+    "tStartMs": 828974,
+    "dDurationMs": 2062,
+    "segs": [ {
+      "utf8": "- So they must be a good worker\n- Absolutely"
+    } ]
+  }, {
+    "tStartMs": 831060,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- Even if they are like demons?\n- I can do well for them, anyway"
+    } ]
+  }, {
+    "tStartMs": 833584,
+    "dDurationMs": 1607,
+    "segs": [ {
+      "utf8": "Oh, you're right"
+    } ]
+  }, {
+    "tStartMs": 835215,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "- Embracing them\n- Yeah"
+    } ]
+  }, {
+    "tStartMs": 836708,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "You're really a catholic"
+    } ]
+  }, {
+    "tStartMs": 838478,
+    "dDurationMs": 398,
+    "segs": [ {
+      "utf8": "Amen"
+    } ]
+  }, {
+    "tStartMs": 838876,
+    "dDurationMs": 1562,
+    "segs": [ {
+      "utf8": "- You're catholic\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 840462,
+    "dDurationMs": 1108,
+    "segs": [ {
+      "utf8": "- I am catholic, too\n- Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 841594,
+    "dDurationMs": 804,
+    "segs": [ {
+      "utf8": "I'm a catholic"
+    } ]
+  }, {
+    "tStartMs": 842422,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "- What's baptismal name?\n- I'm Maria"
+    } ]
+  }, {
+    "tStartMs": 843686,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Oh really? My granda's also Maria"
+    } ]
+  }, {
+    "tStartMs": 846210,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Really? But what's the point of that?"
+    } ]
+  }, {
+    "tStartMs": 850034,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Oh, sister, sister"
+    } ]
+  }, {
+    "tStartMs": 852358,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "- So glad to meet another Maria\n- Then, is your baptismal name Gabirel?"
+    } ]
+  }, {
+    "tStartMs": 856182,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "- I'm Catharina, so I'm Karina\n- Catharina!"
+    } ]
+  }, {
+    "tStartMs": 858006,
+    "dDurationMs": 1383,
+    "segs": [ {
+      "utf8": "- So I'm Karina\n- What?"
+    } ]
+  }, {
+    "tStartMs": 859413,
+    "dDurationMs": 1193,
+    "segs": [ {
+      "utf8": "- What?\n- So I'm Karina"
+    } ]
+  }, {
+    "tStartMs": 860630,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Bump"
+    } ]
+  }, {
+    "tStartMs": 863266,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Oh, Shinchan ..."
+    } ]
+  }, {
+    "tStartMs": 865190,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Are you okay?\nI'm okay"
+    } ]
+  }, {
+    "tStartMs": 868380,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- You're Karina, because you're Catharina\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 870804,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "So did you tell your baptismal name to your company"
+    } ]
+  }, {
+    "tStartMs": 874028,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- Is that how you became Karina?\n- Originally, my parents"
+    } ]
+  }, {
+    "tStartMs": 876552,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "They told me to be Karina because I'm Catharina"
+    } ]
+  }, {
+    "tStartMs": 879376,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I thought the name Karina was nice"
+    } ]
+  }, {
+    "tStartMs": 881400,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Sign of cross... Wait, I'm sorry, but"
+    } ]
+  }, {
+    "tStartMs": 884230,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I see the word sign of cross"
+    } ]
+  }, {
+    "tStartMs": 886154,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I can do it, so let's do it together"
+    } ]
+  }, {
+    "tStartMs": 888178,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Let's do it together"
+    } ]
+  }, {
+    "tStartMs": 890202,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Look at one-shot camera of each other's"
+    } ]
+  }, {
+    "tStartMs": 893653,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "In the name of the Father, and of the Son, and of the Holy spirit, Amen"
+    } ]
+  }, {
+    "tStartMs": 896809,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "In the name of the Father, and of the Son, and of the Holy spirit, Amen"
+    } ]
+  }, {
+    "tStartMs": 900899,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "Bless our food and our drink, through Christ our Lord\nAmen"
+    } ]
+  }, {
+    "tStartMs": 904924,
+    "dDurationMs": 1487,
+    "segs": [ {
+      "utf8": "In the name of the Father, and of the Son, and of the Holy spirit, Amen"
+    } ]
+  }, {
+    "tStartMs": 906435,
+    "dDurationMs": 2389,
+    "segs": [ {
+      "utf8": "It's a prayer before we eat"
+    } ]
+  }, {
+    "tStartMs": 909292,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "- But you've already started eating\n- Our Father who are in Heaven"
+    } ]
+  }, {
+    "tStartMs": 912716,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "Bless us, O God. Bless our food and our drink. Since you redeemed us so dearly and delivered us from evil, as you gave us a share in this food so may you give us a share in eternal life"
+    } ]
+  }, {
+    "tStartMs": 920740,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "In the name of the Father, and of the Son, and of the Holy spirit"
+    } ]
+  }, {
+    "tStartMs": 922264,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "She's a real sister"
+    } ]
+  }, {
+    "tStartMs": 923888,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- You're a sister\n- You're really a rapper"
+    } ]
+  }, {
+    "tStartMs": 926312,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "(What a \"talent\" you've got)"
+    } ]
+  }, {
+    "tStartMs": 928736,
+    "dDurationMs": 1252,
+    "segs": [ {
+      "utf8": "Oh, I cooked this for you"
+    } ]
+  }, {
+    "tStartMs": 930012,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "- Hey, it's ...\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 931356,
+    "dDurationMs": 2204,
+    "segs": [ {
+      "utf8": "The thought that comes up in my mind"
+    } ]
+  }, {
+    "tStartMs": 933584,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "You're really cool, but also jolly"
+    } ]
+  }, {
+    "tStartMs": 936008,
+    "dDurationMs": 1189,
+    "segs": [ {
+      "utf8": "Yeah, I am"
+    } ]
+  }, {
+    "tStartMs": 937221,
+    "dDurationMs": 1187,
+    "segs": [ {
+      "utf8": "So it's like"
+    } ]
+  }, {
+    "tStartMs": 938432,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "You could feel frustrated"
+    } ]
+  }, {
+    "tStartMs": 939756,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "Especially about the behavior or language you shouldn't use"
+    } ]
+  }, {
+    "tStartMs": 942280,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "You're not a human"
+    } ]
+  }, {
+    "tStartMs": 944144,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "You're AI"
+    } ]
+  }, {
+    "tStartMs": 945868,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "You're ae- Karina ae"
+    } ]
+  }, {
+    "tStartMs": 949692,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Because you're ae-Karina"
+    } ]
+  }, {
+    "tStartMs": 951416,
+    "dDurationMs": 605,
+    "segs": [ {
+      "utf8": "Because of the concept"
+    } ]
+  }, {
+    "tStartMs": 952045,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Yum ~"
+    } ]
+  }, {
+    "tStartMs": 953369,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "- Is it delicious?\n- Yummy"
+    } ]
+  }, {
+    "tStartMs": 954393,
+    "dDurationMs": 1326,
+    "segs": [ {
+      "utf8": "Not bad?"
+    } ]
+  }, {
+    "tStartMs": 955743,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "You're more like Shinchan than Nanako"
+    } ]
+  }, {
+    "tStartMs": 958124,
+    "dDurationMs": 1026,
+    "segs": [ {
+      "utf8": "I get to hear than often"
+    } ]
+  }, {
+    "tStartMs": 959174,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "- You're more like Shincan type, right?\n- Yeah"
+    } ]
+  }, {
+    "tStartMs": 960848,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "My fans call me Ha-Zzang-Earl-Seul"
+    } ]
+  }, {
+    "tStartMs": 963504,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "The way you do is like Shinchan, but you look like Nananko"
+    } ]
+  }, {
+    "tStartMs": 966328,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Yeah, you look like Nanako"
+    } ]
+  }, {
+    "tStartMs": 968052,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- But it makes you more charming\n- Do you think so?"
+    } ]
+  }, {
+    "tStartMs": 970876,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "There's something people wouldn't expect from you"
+    } ]
+  }, {
+    "tStartMs": 972700,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "What should I do to be like you?"
+    } ]
+  }, {
+    "tStartMs": 975224,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "I'll practice to become Karina from today"
+    } ]
+  }, {
+    "tStartMs": 976788,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "- I know about holding my breath\n- It's like this"
+    } ]
+  }, {
+    "tStartMs": 978648,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Karina's punch"
+    } ]
+  }, {
+    "tStartMs": 980172,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Frist day of practicing Karina's punch"
+    } ]
+  }, {
+    "tStartMs": 981596,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Second day of practicing Karina's punch"
+    } ]
+  }, {
+    "tStartMs": 983020,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "What do you think about the best way to become Karina?"
+    } ]
+  }, {
+    "tStartMs": 987044,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "Can you tell me 5 ways?"
+    } ]
+  }, {
+    "tStartMs": 988514,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "- 5 ways?\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 989568,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "(*How to become Karina by Karina*)"
+    } ]
+  }, {
+    "tStartMs": 991870,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "First, you need to live your day without regret"
+    } ]
+  }, {
+    "tStartMs": 994513,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "It sounds super cool fromt beginning"
+    } ]
+  }, {
+    "tStartMs": 996808,
+    "dDurationMs": 1505,
+    "segs": [ {
+      "utf8": "And my question quality was really terrible"
+    } ]
+  }, {
+    "tStartMs": 999004,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- Please tell me more\n- I try to spend a day without regret"
+    } ]
+  }, {
+    "tStartMs": 1001828,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "When I wake up next morning"
+    } ]
+  }, {
+    "tStartMs": 1003352,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- I'd think that yesterday was fun\n- Yesterday was so productive"
+    } ]
+  }, {
+    "tStartMs": 1005622,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Second, you should be nice to people around you"
+    } ]
+  }, {
+    "tStartMs": 1007846,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "Third, you should live immaturely"
+    } ]
+  }, {
+    "tStartMs": 1011770,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Living immaturely without any regret at the same time"
+    } ]
+  }, {
+    "tStartMs": 1014194,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "- And I should be nice to others\n- You also have to be polite"
+    } ]
+  }, {
+    "tStartMs": 1015518,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "I should be polite as well"
+    } ]
+  }, {
+    "tStartMs": 1016842,
+    "dDurationMs": 2495,
+    "segs": [ {
+      "utf8": "- It's like hot cold-tub\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 1019361,
+    "dDurationMs": 5465,
+    "segs": [ {
+      "utf8": "- Try your best\n- It's like I should be good at two opposite things"
+    } ]
+  }, {
+    "tStartMs": 1024850,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- What's the last one?\n- And"
+    } ]
+  }, {
+    "tStartMs": 1027147,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "You shouldn't make a spectacle of yourself"
+    } ]
+  }, {
+    "tStartMs": 1029671,
+    "dDurationMs": 786,
+    "segs": [ {
+      "utf8": "Can you tell me in detail?"
+    } ]
+  }, {
+    "tStartMs": 1030481,
+    "dDurationMs": 2514,
+    "segs": [ {
+      "utf8": "It's like the showing too much real of you"
+    } ]
+  }, {
+    "tStartMs": 1033339,
+    "dDurationMs": 4364,
+    "segs": [ {
+      "utf8": "(Real me)"
+    } ]
+  }, {
+    "tStartMs": 1037727,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Wait, no"
+    } ]
+  }, {
+    "tStartMs": 1039804,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "The real you I meant was... Oh my god"
+    } ]
+  }, {
+    "tStartMs": 1043740,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "OH MY GOD"
+    } ]
+  }, {
+    "tStartMs": 1046310,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Penalty drink"
+    } ]
+  }, {
+    "tStartMs": 1048214,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "My mouth's loose"
+    } ]
+  }, {
+    "tStartMs": 1051205,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I didn't mean like that"
+    } ]
+  }, {
+    "tStartMs": 1056121,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "You're so pretty and cute"
+    } ]
+  }, {
+    "tStartMs": 1058645,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I don't usually say empty words"
+    } ]
+  }, {
+    "tStartMs": 1061135,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "I even tell my members that their hair style don't look good"
+    } ]
+  }, {
+    "tStartMs": 1064459,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- And what about me?\n- But"
+    } ]
+  }, {
+    "tStartMs": 1066483,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "But she looks so great"
+    } ]
+  }, {
+    "tStartMs": 1069027,
+    "dDurationMs": 2205,
+    "segs": [ {
+      "utf8": "- Isn't it?\n- Hey"
+    } ]
+  }, {
+    "tStartMs": 1071257,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "Drink one more shot"
+    } ]
+  }, {
+    "tStartMs": 1073781,
+    "dDurationMs": 2016,
+    "segs": [ {
+      "utf8": "Okay, don't show too much of real me"
+    } ]
+  }, {
+    "tStartMs": 1075821,
+    "dDurationMs": 627,
+    "segs": [ {
+      "utf8": "Let's listen more"
+    } ]
+  }, {
+    "tStartMs": 1076473,
+    "dDurationMs": 808,
+    "segs": [ {
+      "utf8": "Don't laugh"
+    } ]
+  }, {
+    "tStartMs": 1077305,
+    "dDurationMs": 1309,
+    "segs": [ {
+      "utf8": "It's all your fault"
+    } ]
+  }, {
+    "tStartMs": 1078639,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "(Right, right, everything's our fault)"
+    } ]
+  }, {
+    "tStartMs": 1080729,
+    "dDurationMs": 1495,
+    "segs": [ {
+      "utf8": "- Okay, I shouldn't show too much of real me\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 1082248,
+    "dDurationMs": 1781,
+    "segs": [ {
+      "utf8": "It's your philosophy"
+    } ]
+  }, {
+    "tStartMs": 1085718,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "There's a thing about keeping my body in a good shape"
+    } ]
+  }, {
+    "tStartMs": 1088610,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "This is the point\nDo you know where we're at?"
+    } ]
+  }, {
+    "tStartMs": 1091434,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "It's where the video hits the most views"
+    } ]
+  }, {
+    "tStartMs": 1094217,
+    "dDurationMs": 1387,
+    "segs": [ {
+      "utf8": "It's where people watch the most"
+    } ]
+  }, {
+    "tStartMs": 1095629,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "I set the right body weight of me"
+    } ]
+  }, {
+    "tStartMs": 1097954,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I measure my body weight every day"
+    } ]
+  }, {
+    "tStartMs": 1100631,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "If I exceed the certain number"
+    } ]
+  }, {
+    "tStartMs": 1102855,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "I should lose my weight"
+    } ]
+  }, {
+    "tStartMs": 1104859,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "- When I'm eating\n- These pants is a bit loose"
+    } ]
+  }, {
+    "tStartMs": 1108383,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "But if I put strength on my core"
+    } ]
+  }, {
+    "tStartMs": 1111119,
+    "dDurationMs": 1479,
+    "segs": [ {
+      "utf8": "- If I feel my pants are tight\nThen I should stop eating"
+    } ]
+  }, {
+    "tStartMs": 1112622,
+    "dDurationMs": 1397,
+    "segs": [ {
+      "utf8": "So you stop eating"
+    } ]
+  }, {
+    "tStartMs": 1114044,
+    "dDurationMs": 2793,
+    "segs": [ {
+      "utf8": "So I just wear bigger pants"
+    } ]
+  }, {
+    "tStartMs": 1117165,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "- Aren't you going to wear baggy pants in the end?\n- I know right"
+    } ]
+  }, {
+    "tStartMs": 1120389,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So that I can't judge myself"
+    } ]
+  }, {
+    "tStartMs": 1122706,
+    "dDurationMs": 2363,
+    "segs": [ {
+      "utf8": "Don't you eat a lot?"
+    } ]
+  }, {
+    "tStartMs": 1125094,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "- I eat a lot\n- The makeup artist also told me that you eat the most among the idols"
+    } ]
+  }, {
+    "tStartMs": 1128700,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Really? Oh, I feel sad"
+    } ]
+  }, {
+    "tStartMs": 1131444,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "- I feel sad\n- You eat your meal a lot"
+    } ]
+  }, {
+    "tStartMs": 1134468,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "- I think you eat as much as I do\n- Yeah, I'm a big eater"
+    } ]
+  }, {
+    "tStartMs": 1138292,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "How much do you eat?"
+    } ]
+  }, {
+    "tStartMs": 1139597,
+    "dDurationMs": 2195,
+    "segs": [ {
+      "utf8": "The most sensitive thing here is"
+    } ]
+  }, {
+    "tStartMs": 1141816,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "In fact, it is more sensitive than revealing political colors"
+    } ]
+  }, {
+    "tStartMs": 1145011,
+    "dDurationMs": 1326,
+    "segs": [ {
+      "utf8": "It's about meals"
+    } ]
+  }, {
+    "tStartMs": 1146361,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "- Because the issue is about eating a few or very much\n- Is that because of Pringles?"
+    } ]
+  }, {
+    "tStartMs": 1149236,
+    "dDurationMs": 1105,
+    "segs": [ {
+      "utf8": "It's really a sensitive issue"
+    } ]
+  }, {
+    "tStartMs": 1150365,
+    "dDurationMs": 3471,
+    "segs": [ {
+      "utf8": "- So you should be careful when talking about it\n- There's nothing we should worry about"
+    } ]
+  }, {
+    "tStartMs": 1153860,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Can you tell me about it?"
+    } ]
+  }, {
+    "tStartMs": 1155184,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "- A pack of Pringles is just easy for me\n- Easy"
+    } ]
+  }, {
+    "tStartMs": 1159354,
+    "dDurationMs": 2724,
+    "segs": [ {
+      "utf8": "I've finished a whole pizza before"
+    } ]
+  }, {
+    "tStartMs": 1162102,
+    "dDurationMs": 1952,
+    "segs": [ {
+      "utf8": "- Oh, a large one?\n- It's just a regular pizza"
+    } ]
+  }, {
+    "tStartMs": 1164079,
+    "dDurationMs": 644,
+    "segs": [ {
+      "utf8": "- M?\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 1164748,
+    "dDurationMs": 1631,
+    "segs": [ {
+      "utf8": "- I order half and half pizza, because I get bored of the taste\n- Half and half!"
+    } ]
+  }, {
+    "tStartMs": 1166948,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Okay"
+    } ]
+  }, {
+    "tStartMs": 1167463,
+    "dDurationMs": 3485,
+    "segs": [ {
+      "utf8": "How about a set of hamburger"
+    } ]
+  }, {
+    "tStartMs": 1171118,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "- I can finish all\n- Okay"
+    } ]
+  }, {
+    "tStartMs": 1172742,
+    "dDurationMs": 2145,
+    "segs": [ {
+      "utf8": "- Jajangmyeon (Black soybean sauce noodle)\n- I eat it all"
+    } ]
+  }, {
+    "tStartMs": 1175037,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "But can finish a bowl"
+    } ]
+  }, {
+    "tStartMs": 1175929,
+    "dDurationMs": 1508,
+    "segs": [ {
+      "utf8": "But you're out"
+    } ]
+  }, {
+    "tStartMs": 1177461,
+    "dDurationMs": 626,
+    "segs": [ {
+      "utf8": "Why?"
+    } ]
+  }, {
+    "tStartMs": 1180416,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "For me"
+    } ]
+  }, {
+    "tStartMs": 1183005,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "First, pizza?\nI can eat it all"
+    } ]
+  }, {
+    "tStartMs": 1185415,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "Hamburger? A set?\nI can finish it all"
+    } ]
+  }, {
+    "tStartMs": 1188453,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Feels like I'm at Amazone"
+    } ]
+  }, {
+    "tStartMs": 1190489,
+    "dDurationMs": 1641,
+    "segs": [ {
+      "utf8": "Pizza ~ I eat it ~"
+    } ]
+  }, {
+    "tStartMs": 1192155,
+    "dDurationMs": 1458,
+    "segs": [ {
+      "utf8": "Hamgurger ~ I eat it ~"
+    } ]
+  }, {
+    "tStartMs": 1193637,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "From the head to toe ~ All of them ~ I eat it ~"
+    } ]
+  }, {
+    "tStartMs": 1197347,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I eat it, but"
+    } ]
+  }, {
+    "tStartMs": 1200510,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- We're not the same\n- What's same?"
+    } ]
+  }, {
+    "tStartMs": 1202614,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "I mean the visual"
+    } ]
+  }, {
+    "tStartMs": 1205175,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "What I think"
+    } ]
+  }, {
+    "tStartMs": 1206499,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Even if you eat a huge bowl of noodle"
+    } ]
+  }, {
+    "tStartMs": 1208423,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "You're out anyway"
+    } ]
+  }, {
+    "tStartMs": 1209447,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "- It's a meaningless challenge\n- So there is no probability of passing"
+    } ]
+  }, {
+    "tStartMs": 1211170,
+    "dDurationMs": 1577,
+    "segs": [ {
+      "utf8": "Absolutely no\nYou're just out"
+    } ]
+  }, {
+    "tStartMs": 1212771,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "You can't do it"
+    } ]
+  }, {
+    "tStartMs": 1213995,
+    "dDurationMs": 2725,
+    "segs": [ {
+      "utf8": "(Health is the priority)"
+    } ]
+  }, {
+    "tStartMs": 1216745,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "When I see a magnifying  glass on Instagram"
+    } ]
+  }, {
+    "tStartMs": 1219269,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "There are so many compliments on Karina in particular"
+    } ]
+  }, {
+    "tStartMs": 1221293,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I even saw it two days ago"
+    } ]
+  }, {
+    "tStartMs": 1223217,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "It says why Karina doesn't date me"
+    } ]
+  }, {
+    "tStartMs": 1224441,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "- When is Karina going to date me\n- I saw that a lot"
+    } ]
+  }, {
+    "tStartMs": 1226565,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's like \"oh, should I date her?\""
+    } ]
+  }, {
+    "tStartMs": 1228589,
+    "dDurationMs": 1198,
+    "segs": [ {
+      "utf8": "Why"
+    } ]
+  }, {
+    "tStartMs": 1229811,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "Why only on Jimin Yoo's article comments"
+    } ]
+  }, {
+    "tStartMs": 1232113,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "There are so many comments about dating you"
+    } ]
+  }, {
+    "tStartMs": 1236537,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "- I' just knew it today\n- What's that?"
+    } ]
+  }, {
+    "tStartMs": 1238261,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- I want to date her\n- What do you even mean?"
+    } ]
+  }, {
+    "tStartMs": 1240285,
+    "dDurationMs": 1226,
+    "segs": [ {
+      "utf8": "I'm empathizing"
+    } ]
+  }, {
+    "tStartMs": 1241535,
+    "dDurationMs": 741,
+    "segs": [ {
+      "utf8": "Oh, no director"
+    } ]
+  }, {
+    "tStartMs": 1242301,
+    "dDurationMs": 1908,
+    "segs": [ {
+      "utf8": "- I also want to date her\n- She's mine"
+    } ]
+  }, {
+    "tStartMs": 1244233,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "I think you're a great person"
+    } ]
+  }, {
+    "tStartMs": 1245870,
+    "dDurationMs": 525,
+    "segs": [ {
+      "utf8": "How come?"
+    } ]
+  }, {
+    "tStartMs": 1246419,
+    "dDurationMs": 5275,
+    "segs": [ {
+      "utf8": "It's up to you to appeal to the public"
+    } ]
+  }, {
+    "tStartMs": 1251805,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "How did you find your charming point?"
+    } ]
+  }, {
+    "tStartMs": 1253929,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "You know, I don't look like a good person"
+    } ]
+  }, {
+    "tStartMs": 1256253,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "- I know, you're a cat person\n- Yeah"
+    } ]
+  }, {
+    "tStartMs": 1258177,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "I don't look very gentle"
+    } ]
+  }, {
+    "tStartMs": 1259914,
+    "dDurationMs": 4324,
+    "segs": [ {
+      "utf8": "I tried to make that my charming point since my debut"
+    } ]
+  }, {
+    "tStartMs": 1264262,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "When I was a student, there was so many misunderstanding about me"
+    } ]
+  }, {
+    "tStartMs": 1266486,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "What kind of misunderstanding?"
+    } ]
+  }, {
+    "tStartMs": 1267610,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "It's like the way I see someone or something"
+    } ]
+  }, {
+    "tStartMs": 1269934,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "Every girl in high school must have experienced things like this"
+    } ]
+  }, {
+    "tStartMs": 1273358,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "- I never experienced\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1274782,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "I've never ever experienced that"
+    } ]
+  }, {
+    "tStartMs": 1276006,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Hey, unnie X3"
+    } ]
+  }, {
+    "tStartMs": 1277330,
+    "dDurationMs": 1102,
+    "segs": [ {
+      "utf8": "Unnie"
+    } ]
+  }, {
+    "tStartMs": 1278456,
+    "dDurationMs": 1474,
+    "segs": [ {
+      "utf8": "(*Real surprise*)"
+    } ]
+  }, {
+    "tStartMs": 1279954,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "In my world"
+    } ]
+  }, {
+    "tStartMs": 1281978,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "People just told me to be quiet because I was so noisy"
+    } ]
+  }, {
+    "tStartMs": 1286980,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "- The way you see in your eyes is actually more like a cliche from an internet fiction\n- Right X3"
+    } ]
+  }, {
+    "tStartMs": 1291204,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- But you've experienced it anyway\n- Yeah X2"
+    } ]
+  }, {
+    "tStartMs": 1293228,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Do the same thing to me"
+    } ]
+  }, {
+    "tStartMs": 1294937,
+    "dDurationMs": 2615,
+    "segs": [ {
+      "utf8": "(How to deal with \"Why are you opening your eyes like that?\")"
+    } ]
+  }, {
+    "tStartMs": 1297576,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Oh, am I a bad unnie?"
+    } ]
+  }, {
+    "tStartMs": 1299200,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Youngji, what are you thinking?"
+    } ]
+  }, {
+    "tStartMs": 1301824,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "I'm thinking about yeopgi tteokbokki"
+    } ]
+  }, {
+    "tStartMs": 1304048,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "[You can deal with the situation like this ^^]"
+    } ]
+  }, {
+    "tStartMs": 1307518,
+    "dDurationMs": 1428,
+    "segs": [ {
+      "utf8": "- What should I say?\n- Wait"
+    } ]
+  }, {
+    "tStartMs": 1308970,
+    "dDurationMs": 1548,
+    "segs": [ {
+      "utf8": "Why are you opening your eyes like that ..."
+    } ]
+  }, {
+    "tStartMs": 1310542,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "It's just like an internet fiction"
+    } ]
+  }, {
+    "tStartMs": 1312166,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "What's your favorite food?"
+    } ]
+  }, {
+    "tStartMs": 1314183,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "I like samgyeopsal (pork belly)"
+    } ]
+  }, {
+    "tStartMs": 1315699,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "- Who do you eat with?\n- Ningning"
+    } ]
+  }, {
+    "tStartMs": 1318030,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "- You are close to Ningning\n- We're in same age even"
+    } ]
+  }, {
+    "tStartMs": 1321500,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- Oh, then unnie...\n- I heard you barely text her back"
+    } ]
+  }, {
+    "tStartMs": 1324810,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "- I don't reply back often\n- That's why Ningning was feeling so sad about it"
+    } ]
+  }, {
+    "tStartMs": 1327534,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Again?"
+    } ]
+  }, {
+    "tStartMs": 1330470,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "Why are you opening your eyes like that?"
+    } ]
+  }, {
+    "tStartMs": 1333948,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Shut your eyes"
+    } ]
+  }, {
+    "tStartMs": 1335498,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "She's so annoying"
+    } ]
+  }, {
+    "tStartMs": 1337222,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Hey"
+    } ]
+  }, {
+    "tStartMs": 1338746,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Ningning"
+    } ]
+  }, {
+    "tStartMs": 1340470,
+    "dDurationMs": 1905,
+    "segs": [ {
+      "utf8": "She's my precious friend"
+    } ]
+  }, {
+    "tStartMs": 1342400,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "You're the first one saying that I'm annoying to me"
+    } ]
+  }, {
+    "tStartMs": 1348202,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "But I know this"
+    } ]
+  }, {
+    "tStartMs": 1349559,
+    "dDurationMs": 3243,
+    "segs": [ {
+      "utf8": "- Annoying has the same meaning as love\n- That's right"
+    } ]
+  }, {
+    "tStartMs": 1352859,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "\"Annoying\" in my dictionary means \"cute\""
+    } ]
+  }, {
+    "tStartMs": 1355783,
+    "dDurationMs": 1492,
+    "segs": [ {
+      "utf8": "I love you so much"
+    } ]
+  }, {
+    "tStartMs": 1357300,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "No, you can't\nOtherwise, you have to date me"
+    } ]
+  }, {
+    "tStartMs": 1362063,
+    "dDurationMs": 2481,
+    "segs": [ {
+      "utf8": "Something comes up in my mind"
+    } ]
+  }, {
+    "tStartMs": 1364598,
+    "dDurationMs": 1489,
+    "segs": [ {
+      "utf8": "We didn't talk about your new album yet"
+    } ]
+  }, {
+    "tStartMs": 1366111,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "You even changed your hair style because of it"
+    } ]
+  }, {
+    "tStartMs": 1368536,
+    "dDurationMs": 897,
+    "segs": [ {
+      "utf8": "We prepared so much"
+    } ]
+  }, {
+    "tStartMs": 1369457,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Really? What is that?"
+    } ]
+  }, {
+    "tStartMs": 1371481,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- We used to talk about KWANGYA\n- Right X2"
+    } ]
+  }, {
+    "tStartMs": 1374005,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "We aren't going to talk about KWANGYA anymore"
+    } ]
+  }, {
+    "tStartMs": 1376329,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's about us coming into a real world"
+    } ]
+  }, {
+    "tStartMs": 1378354,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "It feels joyful like summer"
+    } ]
+  }, {
+    "tStartMs": 1381478,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Can we listen to it for short?"
+    } ]
+  }, {
+    "tStartMs": 1383080,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "Oh right, it's Shinchan Bluetooth speaker"
+    } ]
+  }, {
+    "tStartMs": 1386105,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "- It's so cute\n- It can dance"
+    } ]
+  }, {
+    "tStartMs": 1387929,
+    "dDurationMs": 837,
+    "segs": [ {
+      "utf8": "Dance?"
+    } ]
+  }, {
+    "tStartMs": 1388790,
+    "dDurationMs": 2649,
+    "segs": [ {
+      "utf8": "- It even dances?\n- Where did you get it?"
+    } ]
+  }, {
+    "tStartMs": 1391464,
+    "dDurationMs": 1115,
+    "segs": [ {
+      "utf8": "- I'll give it to you\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1392603,
+    "dDurationMs": 1150,
+    "segs": [ {
+      "utf8": "Yeah, just take it home"
+    } ]
+  }, {
+    "tStartMs": 1393777,
+    "dDurationMs": 2199,
+    "segs": [ {
+      "utf8": "We've bought it for you"
+    } ]
+  }, {
+    "tStartMs": 1396001,
+    "dDurationMs": 2868,
+    "segs": [ {
+      "utf8": "Oh, I'm nervous"
+    } ]
+  }, {
+    "tStartMs": 1401037,
+    "dDurationMs": 1929,
+    "segs": [ {
+      "utf8": "([New song] Aespa - SPICY)"
+    } ]
+  }, {
+    "tStartMs": 1403981,
+    "dDurationMs": 685,
+    "segs": [ {
+      "utf8": "So cute"
+    } ]
+  }, {
+    "tStartMs": 1406483,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "Too Spicy"
+    } ]
+  }, {
+    "tStartMs": 1407507,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "This is it!"
+    } ]
+  }, {
+    "tStartMs": 1408490,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "- But you won't, no way\n- Nice!"
+    } ]
+  }, {
+    "tStartMs": 1411900,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "She's like a figure in a car"
+    } ]
+  }, {
+    "tStartMs": 1415486,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "So cute"
+    } ]
+  }, {
+    "tStartMs": 1422158,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "You dig into my heart"
+    } ]
+  }, {
+    "tStartMs": 1426406,
+    "dDurationMs": 2584,
+    "segs": [ {
+      "utf8": "Finding another me"
+    } ]
+  }, {
+    "tStartMs": 1431348,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "That childish hip"
+    } ]
+  }, {
+    "tStartMs": 1434571,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "(Straightforward interpretation)"
+    } ]
+  }, {
+    "tStartMs": 1440527,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Oh it's so annoying"
+    } ]
+  }, {
+    "tStartMs": 1446775,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Isn't that spicy?"
+    } ]
+  }, {
+    "tStartMs": 1447899,
+    "dDurationMs": 1139,
+    "segs": [ {
+      "utf8": "It is"
+    } ]
+  }, {
+    "tStartMs": 1450841,
+    "dDurationMs": 1564,
+    "segs": [ {
+      "utf8": "Oh, it's too spicy"
+    } ]
+  }, {
+    "tStartMs": 1452429,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "Wow"
+    } ]
+  }, {
+    "tStartMs": 1455572,
+    "dDurationMs": 555,
+    "segs": [ {
+      "utf8": "Wow"
+    } ]
+  }, {
+    "tStartMs": 1456151,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "Ha!"
+    } ]
+  }, {
+    "tStartMs": 1458068,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Woooow"
+    } ]
+  }, {
+    "tStartMs": 1460092,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Wait, how did you do it?"
+    } ]
+  }, {
+    "tStartMs": 1462789,
+    "dDurationMs": 1237,
+    "segs": [ {
+      "utf8": "See?"
+    } ]
+  }, {
+    "tStartMs": 1468263,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Hey X2"
+    } ]
+  }, {
+    "tStartMs": 1470287,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "- Do you like the song?\n- It's just great"
+    } ]
+  }, {
+    "tStartMs": 1473311,
+    "dDurationMs": 537,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 1473872,
+    "dDurationMs": 989,
+    "segs": [ {
+      "utf8": "How did you do that?"
+    } ]
+  }, {
+    "tStartMs": 1474885,
+    "dDurationMs": 1526,
+    "segs": [ {
+      "utf8": "- What?\n- 3'o clock, 6'o clock, and 9'o clock"
+    } ]
+  }, {
+    "tStartMs": 1476435,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's all from the experience"
+    } ]
+  }, {
+    "tStartMs": 1478459,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "You won't know because you're still a baby"
+    } ]
+  }, {
+    "tStartMs": 1481483,
+    "dDurationMs": 2351,
+    "segs": [ {
+      "utf8": "6'o clock, 1'o clock, and then 12'o clock"
+    } ]
+  }, {
+    "tStartMs": 1483858,
+    "dDurationMs": 1625,
+    "segs": [ {
+      "utf8": "You need to snap at 12'o clock direction"
+    } ]
+  }, {
+    "tStartMs": 1486866,
+    "dDurationMs": 1086,
+    "segs": [ {
+      "utf8": "I can't!"
+    } ]
+  }, {
+    "tStartMs": 1487977,
+    "dDurationMs": 2217,
+    "segs": [ {
+      "utf8": "6'o clock, 1'o clock, and then you need to snap at 12'o clock direction"
+    } ]
+  }, {
+    "tStartMs": 1490218,
+    "dDurationMs": 1256,
+    "segs": [ {
+      "utf8": "- 6'o clock\n- 1'o clock"
+    } ]
+  }, {
+    "tStartMs": 1491498,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Yaaaaaaaaaaaaa"
+    } ]
+  }, {
+    "tStartMs": 1492690,
+    "dDurationMs": 1086,
+    "segs": [ {
+      "utf8": "I can't do it"
+    } ]
+  }, {
+    "tStartMs": 1494579,
+    "dDurationMs": 389,
+    "segs": [ {
+      "utf8": "So annoying"
+    } ]
+  }, {
+    "tStartMs": 1494968,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "- How did you do it?\n- You need to do it fast"
+    } ]
+  }, {
+    "tStartMs": 1496035,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "How did you do it?"
+    } ]
+  }, {
+    "tStartMs": 1499578,
+    "dDurationMs": 972,
+    "segs": [ {
+      "utf8": "Wait"
+    } ]
+  }, {
+    "tStartMs": 1500574,
+    "dDurationMs": 1604,
+    "segs": [ {
+      "utf8": "Oh, it's annoying"
+    } ]
+  }, {
+    "tStartMs": 1502895,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "(Jimin's also a baby who can't do it ^^~)"
+    } ]
+  }, {
+    "tStartMs": 1505619,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "- You leave soju a little bit on the bottom of the glass\n- Oh, sorry"
+    } ]
+  }, {
+    "tStartMs": 1507543,
+    "dDurationMs": 1229,
+    "segs": [ {
+      "utf8": "- She's drunk\n- Nope"
+    } ]
+  }, {
+    "tStartMs": 1508796,
+    "dDurationMs": 3747,
+    "segs": [ {
+      "utf8": "- You are feeling a little tipsy, right?\n- No, my pride hurts when I hear that"
+    } ]
+  }, {
+    "tStartMs": 1513367,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "You are feeling tipsy, right?"
+    } ]
+  }, {
+    "tStartMs": 1514491,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "No, I was so nervous at the first time\nBut I'm still okay"
+    } ]
+  }, {
+    "tStartMs": 1517215,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Really? What's your threshold for drinking?"
+    } ]
+  }, {
+    "tStartMs": 1519525,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "- I usually say it's one and a half bottle\n- It can't be"
+    } ]
+  }, {
+    "tStartMs": 1523562,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "- What do you know?\n- Nope, your threshold isn't one and a half bottle"
+    } ]
+  }, {
+    "tStartMs": 1525886,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "We opened the third bottle by the way"
+    } ]
+  }, {
+    "tStartMs": 1527510,
+    "dDurationMs": 1931,
+    "segs": [ {
+      "utf8": "- What's your habit when you're drunk?\n- I don't have that"
+    } ]
+  }, {
+    "tStartMs": 1529465,
+    "dDurationMs": 945,
+    "segs": [ {
+      "utf8": "Not at all?"
+    } ]
+  }, {
+    "tStartMs": 1530434,
+    "dDurationMs": 4324,
+    "segs": [ {
+      "utf8": "No matter how much I drink I go home safe"
+    } ]
+  }, {
+    "tStartMs": 1534782,
+    "dDurationMs": 2445,
+    "segs": [ {
+      "utf8": "But I get to like people more"
+    } ]
+  }, {
+    "tStartMs": 1537252,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's not like I like someone"
+    } ]
+  }, {
+    "tStartMs": 1539276,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- Love people\n- You feel more glad to see people"
+    } ]
+  }, {
+    "tStartMs": 1541500,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "More than usual"
+    } ]
+  }, {
+    "tStartMs": 1542924,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Then do you feel more glad to see me than before"
+    } ]
+  }, {
+    "tStartMs": 1545148,
+    "dDurationMs": 2114,
+    "segs": [ {
+      "utf8": "- Yes\n- (Sigh)"
+    } ]
+  }, {
+    "tStartMs": 1547287,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "Then I need to make you drink every time we meet"
+    } ]
+  }, {
+    "tStartMs": 1550311,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "Oh that's really annoying"
+    } ]
+  }, {
+    "tStartMs": 1553435,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Why is she keep talking about dating?"
+    } ]
+  }, {
+    "tStartMs": 1558258,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You're as much cute as Ningning"
+    } ]
+  }, {
+    "tStartMs": 1567628,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Hey"
+    } ]
+  }, {
+    "tStartMs": 1568952,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Ningning isn't just cute"
+    } ]
+  }, {
+    "tStartMs": 1570976,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "You're cute, too"
+    } ]
+  }, {
+    "tStartMs": 1575383,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Where did you get your bag from?"
+    } ]
+  }, {
+    "tStartMs": 1576607,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "I also want to buy one"
+    } ]
+  }, {
+    "tStartMs": 1577631,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I like to have a big bag"
+    } ]
+  }, {
+    "tStartMs": 1579655,
+    "dDurationMs": 1423,
+    "segs": [ {
+      "utf8": "I really like a big bag, too"
+    } ]
+  }, {
+    "tStartMs": 1581102,
+    "dDurationMs": 1053,
+    "segs": [ {
+      "utf8": "- Me, too\n- It's very useful"
+    } ]
+  }, {
+    "tStartMs": 1582179,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Let me show you what's in here"
+    } ]
+  }, {
+    "tStartMs": 1583803,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Hat"
+    } ]
+  }, {
+    "tStartMs": 1585727,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "I haven't told anybody yet, but I'm actually a charger addict"
+    } ]
+  }, {
+    "tStartMs": 1591251,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "- What? Why is it so cute?\n- It's my charger case"
+    } ]
+  }, {
+    "tStartMs": 1594921,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "-Tada\n- Is it a transformer?"
+    } ]
+  }, {
+    "tStartMs": 1596545,
+    "dDurationMs": 2063,
+    "segs": [ {
+      "utf8": "- I'm really into chargers\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1598633,
+    "dDurationMs": 2212,
+    "segs": [ {
+      "utf8": "I have hairbands and so on"
+    } ]
+  }, {
+    "tStartMs": 1602195,
+    "dDurationMs": 2437,
+    "segs": [ {
+      "utf8": "- It's an Apple pencil\n- Why do you have that in there?"
+    } ]
+  }, {
+    "tStartMs": 1604657,
+    "dDurationMs": 1562,
+    "segs": [ {
+      "utf8": "I thought I'd lost it"
+    } ]
+  }, {
+    "tStartMs": 1606243,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "She's found it here"
+    } ]
+  }, {
+    "tStartMs": 1608287,
+    "dDurationMs": 612,
+    "segs": [ {
+      "utf8": "I found it"
+    } ]
+  }, {
+    "tStartMs": 1609716,
+    "dDurationMs": 1564,
+    "segs": [ {
+      "utf8": "- Thank you\n- Did you just find it here?"
+    } ]
+  }, {
+    "tStartMs": 1611304,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "Thank you"
+    } ]
+  }, {
+    "tStartMs": 1612061,
+    "dDurationMs": 2186,
+    "segs": [ {
+      "utf8": "When you hold this huge bag"
+    } ]
+  }, {
+    "tStartMs": 1614272,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "- You don't really look into your bag, right?\n- I just do like this"
+    } ]
+  }, {
+    "tStartMs": 1617081,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "- Yeah, you don't really look into it\n- I just can feel that I'm touching my wallet"
+    } ]
+  }, {
+    "tStartMs": 1619985,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "And this one is really"
+    } ]
+  }, {
+    "tStartMs": 1622677,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "Key-ring"
+    } ]
+  }, {
+    "tStartMs": 1623900,
+    "dDurationMs": 1587,
+    "segs": [ {
+      "utf8": "I go crazy when I see key rings"
+    } ]
+  }, {
+    "tStartMs": 1625511,
+    "dDurationMs": 1289,
+    "segs": [ {
+      "utf8": "- Do you go crazy?\n- Where did you get that?"
+    } ]
+  }, {
+    "tStartMs": 1626824,
+    "dDurationMs": 788,
+    "segs": [ {
+      "utf8": "- Yes\n- I'll buy it for you"
+    } ]
+  }, {
+    "tStartMs": 1627636,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- No, I'm really curious\n- I'll get one for you"
+    } ]
+  }, {
+    "tStartMs": 1629660,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "What's wrong with me?"
+    } ]
+  }, {
+    "tStartMs": 1630984,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Why all the girls are doing that to me?"
+    } ]
+  }, {
+    "tStartMs": 1632708,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Oh, it's really annoying"
+    } ]
+  }, {
+    "tStartMs": 1634232,
+    "dDurationMs": 3099,
+    "segs": [ {
+      "utf8": "I really like to give presents to others"
+    } ]
+  }, {
+    "tStartMs": 1637355,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "Me, too"
+    } ]
+  }, {
+    "tStartMs": 1638256,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "- Really?\n- Yes"
+    } ]
+  }, {
+    "tStartMs": 1639380,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "People added something to their wishlist when you look into their Kakaotalk, you know"
+    } ]
+  }, {
+    "tStartMs": 1642904,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "If you want something, then add it to a wishlist\nI'll buy that for you"
+    } ]
+  }, {
+    "tStartMs": 1646728,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I'll never do that in case someone would give me"
+    } ]
+  }, {
+    "tStartMs": 1648552,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "Me too me too"
+    } ]
+  }, {
+    "tStartMs": 1649564,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Also for my wishlist...\n- I feel sorry when someone gives me a present"
+    } ]
+  }, {
+    "tStartMs": 1651588,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "- Me too\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1652812,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "- Don't try to find common things between us\n- It's not like that"
+    } ]
+  }, {
+    "tStartMs": 1656436,
+    "dDurationMs": 1725,
+    "segs": [ {
+      "utf8": "We're just similar"
+    } ]
+  }, {
+    "tStartMs": 1658185,
+    "dDurationMs": 3775,
+    "segs": [ {
+      "utf8": "- Hey, you've been kept talking about dating\n- No no"
+    } ]
+  }, {
+    "tStartMs": 1661985,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "Don't try to find something in common"
+    } ]
+  }, {
+    "tStartMs": 1663942,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "I feel happier when I give presents to others rather than getting it"
+    } ]
+  }, {
+    "tStartMs": 1668998,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "You know everything"
+    } ]
+  }, {
+    "tStartMs": 1670522,
+    "dDurationMs": 1739,
+    "segs": [ {
+      "utf8": "- Ayyy\n- Why did we meet just now?"
+    } ]
+  }, {
+    "tStartMs": 1672285,
+    "dDurationMs": 798,
+    "segs": [ {
+      "utf8": "- You're spicy\n- You said it's spicy"
+    } ]
+  }, {
+    "tStartMs": 1673108,
+    "dDurationMs": 1838,
+    "segs": [ {
+      "utf8": "Yeah, it's too spicy"
+    } ]
+  }, {
+    "tStartMs": 1674970,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "Did you just say SPICY?"
+    } ]
+  }, {
+    "tStartMs": 1676427,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "You're so nice"
+    } ]
+  }, {
+    "tStartMs": 1677833,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "One more time while looking at your main camera"
+    } ]
+  }, {
+    "tStartMs": 1681296,
+    "dDurationMs": 1106,
+    "segs": [ {
+      "utf8": "SPICY"
+    } ]
+  }, {
+    "tStartMs": 1682427,
+    "dDurationMs": 1288,
+    "segs": [ {
+      "utf8": "Ptui"
+    } ]
+  }, {
+    "tStartMs": 1683852,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "So annoying"
+    } ]
+  }, {
+    "tStartMs": 1686176,
+    "dDurationMs": 1793,
+    "segs": [ {
+      "utf8": "- Hey\n-  What's this food?"
+    } ]
+  }, {
+    "tStartMs": 1687993,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Try eating this one\n- It's so fun to drink with you"
+    } ]
+  }, {
+    "tStartMs": 1690108,
+    "dDurationMs": 1384,
+    "segs": [ {
+      "utf8": "(Sweet)"
+    } ]
+  }, {
+    "tStartMs": 1692728,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "- You might still feel the spiciness\n- Hey"
+    } ]
+  }, {
+    "tStartMs": 1695590,
+    "dDurationMs": 1438,
+    "segs": [ {
+      "utf8": "We should have a meal together someday"
+    } ]
+  }, {
+    "tStartMs": 1697052,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "- I really want to\n- It's so amazing that we have lots of common points"
+    } ]
+  }, {
+    "tStartMs": 1699856,
+    "dDurationMs": 2563,
+    "segs": [ {
+      "utf8": "She's eating well\nDo you like a hotpot?"
+    } ]
+  }, {
+    "tStartMs": 1702443,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "I've never tried that before"
+    } ]
+  }, {
+    "tStartMs": 1703900,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Never?"
+    } ]
+  }, {
+    "tStartMs": 1705224,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Why didn't you eat?"
+    } ]
+  }, {
+    "tStartMs": 1706848,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "When do you finish your schedule?"
+    } ]
+  }, {
+    "tStartMs": 1708572,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "- I'm really curious\n- I can eat while I'm on a schedule"
+    } ]
+  }, {
+    "tStartMs": 1711351,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "Wait, but, why?"
+    } ]
+  }, {
+    "tStartMs": 1713320,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "No X3, I'm just really curious"
+    } ]
+  }, {
+    "tStartMs": 1715044,
+    "dDurationMs": 2725,
+    "segs": [ {
+      "utf8": "I think you eat as much as I do"
+    } ]
+  }, {
+    "tStartMs": 1717794,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "But why? She's eating so well"
+    } ]
+  }, {
+    "tStartMs": 1720718,
+    "dDurationMs": 4224,
+    "segs": [ {
+      "utf8": "People could say she's pretending to eat a lot"
+    } ]
+  }, {
+    "tStartMs": 1724966,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Not at all\nShe's been eating this fish cake soup a lot"
+    } ]
+  }, {
+    "tStartMs": 1727290,
+    "dDurationMs": 2299,
+    "segs": [ {
+      "utf8": "She's almost finished it"
+    } ]
+  }, {
+    "tStartMs": 1729614,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "She could have had dinner before coming"
+    } ]
+  }, {
+    "tStartMs": 1731538,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "She's eating so much when I see her"
+    } ]
+  }, {
+    "tStartMs": 1733562,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "You eat a lot"
+    } ]
+  }, {
+    "tStartMs": 1735186,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "But you don't easily gain weight afterall"
+    } ]
+  }, {
+    "tStartMs": 1737610,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- Isn't it?\n- Not at all, I gain weight easily"
+    } ]
+  }, {
+    "tStartMs": 1740034,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I've gained 4 kg and lost 4 kg in a day"
+    } ]
+  }, {
+    "tStartMs": 1742858,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Really? What do you do for losing weight?"
+    } ]
+  }, {
+    "tStartMs": 1745082,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I wear a padded jacket"
+    } ]
+  }, {
+    "tStartMs": 1747106,
+    "dDurationMs": 1697,
+    "segs": [ {
+      "utf8": "- I wear a tight t-shirt\n- It's like a sweatsuit"
+    } ]
+  }, {
+    "tStartMs": 1748828,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "I wear a sweatsuit and run for 4 hours"
+    } ]
+  }, {
+    "tStartMs": 1751554,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "(Respect)"
+    } ]
+  }, {
+    "tStartMs": 1752578,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I just play an idol music"
+    } ]
+  }, {
+    "tStartMs": 1754602,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "I run and dance"
+    } ]
+  }, {
+    "tStartMs": 1756126,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I run while saying \"Jimin, you're so cool\""
+    } ]
+  }, {
+    "tStartMs": 1758550,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Oh, I just realized it now"
+    } ]
+  }, {
+    "tStartMs": 1759774,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I understood after listening to you"
+    } ]
+  }, {
+    "tStartMs": 1761698,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "You eat this much"
+    } ]
+  }, {
+    "tStartMs": 1763622,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "But people could say it's impossible to keep in that shape"
+    } ]
+  }, {
+    "tStartMs": 1766046,
+    "dDurationMs": 2148,
+    "segs": [ {
+      "utf8": "You move a lot and put so much effort"
+    } ]
+  }, {
+    "tStartMs": 1768218,
+    "dDurationMs": 1728,
+    "segs": [ {
+      "utf8": "People just don't know"
+    } ]
+  }, {
+    "tStartMs": 1769970,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Because you never talked about it with them\n- Right X3"
+    } ]
+  }, {
+    "tStartMs": 1772746,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Everyone, GET OUT"
+    } ]
+  }, {
+    "tStartMs": 1773970,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Wow"
+    } ]
+  }, {
+    "tStartMs": 1775994,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Everyone, GET OUT"
+    } ]
+  }, {
+    "tStartMs": 1777118,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "I eat and don't move\nI admit that"
+    } ]
+  }, {
+    "tStartMs": 1780842,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I eat and lay down"
+    } ]
+  }, {
+    "tStartMs": 1782866,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "But she moves"
+    } ]
+  }, {
+    "tStartMs": 1784190,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Don't criticize"
+    } ]
+  }, {
+    "tStartMs": 1785886,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- Let's drink\n- Why is she angry..?"
+    } ]
+  }, {
+    "tStartMs": 1788110,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Hey"
+    } ]
+  }, {
+    "tStartMs": 1789634,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "Can I go to the restroom?"
+    } ]
+  }, {
+    "tStartMs": 1791758,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Just go on X2"
+    } ]
+  }, {
+    "tStartMs": 1793582,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- Go now\n- Honestly, I've been wondering about the restroom"
+    } ]
+  }, {
+    "tStartMs": 1796106,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "- You can go\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1797830,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Go ahead\nQuickly"
+    } ]
+  }, {
+    "tStartMs": 1800054,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I'll be back soon"
+    } ]
+  }, {
+    "tStartMs": 1801978,
+    "dDurationMs": 759,
+    "segs": [ {
+      "utf8": "And the song?"
+    } ]
+  }, {
+    "tStartMs": 1802761,
+    "dDurationMs": 2517,
+    "segs": [ {
+      "utf8": "I walk to KWANGYA"
+    } ]
+  }, {
+    "tStartMs": 1806888,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I know your home ground"
+    } ]
+  }, {
+    "tStartMs": 1809712,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Confront the threat"
+    } ]
+  }, {
+    "tStartMs": 1811636,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Beat it, beat it, beat it"
+    } ]
+  }, {
+    "tStartMs": 1814560,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Oh yeah ohhhh"
+    } ]
+  }, {
+    "tStartMs": 1816584,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "Oooooooooh"
+    } ]
+  }, {
+    "tStartMs": 1821232,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Wheeee"
+    } ]
+  }, {
+    "tStartMs": 1822656,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "An unexpected black out"
+    } ]
+  }, {
+    "tStartMs": 1825480,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "The temptation is deep and strong"
+    } ]
+  }, {
+    "tStartMs": 1828104,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Get up\nGet up"
+    } ]
+  }, {
+    "tStartMs": 1829628,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Gimme gimme now"
+    } ]
+  }, {
+    "tStartMs": 1832352,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1833476,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Gimme gimme now"
+    } ]
+  }, {
+    "tStartMs": 1835800,
+    "dDurationMs": 778,
+    "segs": [ {
+      "utf8": "Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1838626,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1839650,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1841774,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Ayyyy Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1843498,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Ayyyy Tzu, tzu, tzu, tzu"
+    } ]
+  }, {
+    "tStartMs": 1845522,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Ayyyying,, Oh my X2\nWhat should I do?"
+    } ]
+  }, {
+    "tStartMs": 1849346,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "(Why don't you take some rest, Youngji?)\nStop"
+    } ]
+  }, {
+    "tStartMs": 1851970,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "What are you doing tomorrow?"
+    } ]
+  }, {
+    "tStartMs": 1852994,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "I'm leaving Korea tomorrow"
+    } ]
+  }, {
+    "tStartMs": 1854218,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "To where? Japan?"
+    } ]
+  }, {
+    "tStartMs": 1856242,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "When is the flight?"
+    } ]
+  }, {
+    "tStartMs": 1858066,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Is it early in the morning or late at night?"
+    } ]
+  }, {
+    "tStartMs": 1859290,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "It's 12 pm"
+    } ]
+  }, {
+    "tStartMs": 1860914,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "12 pm?"
+    } ]
+  }, {
+    "tStartMs": 1862238,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- Um?\n- What's this?"
+    } ]
+  }, {
+    "tStartMs": 1864762,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "It's your poem for a chapter test"
+    } ]
+  }, {
+    "tStartMs": 1868086,
+    "dDurationMs": 3462,
+    "segs": [ {
+      "utf8": "- It's your poem for a chapter test\n- Ahhhhh"
+    } ]
+  }, {
+    "tStartMs": 1871923,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Chapter test\nThis one came out hard again"
+    } ]
+  }, {
+    "tStartMs": 1874547,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "- Chapter test, this one came out complicated again\n- Hey, stop"
+    } ]
+  }, {
+    "tStartMs": 1876971,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "Chapter test, this one came out with free response again"
+    } ]
+  }, {
+    "tStartMs": 1879095,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "- Why did you write that?\n- Stop school-bullying"
+    } ]
+  }, {
+    "tStartMs": 1882819,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Why did you write this?"
+    } ]
+  }, {
+    "tStartMs": 1884443,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "- What's this?\n- It's your poem for the chapter test"
+    } ]
+  }, {
+    "tStartMs": 1887750,
+    "dDurationMs": 2717,
+    "segs": [ {
+      "utf8": "Ay"
+    } ]
+  }, {
+    "tStartMs": 1890491,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "How dare"
+    } ]
+  }, {
+    "tStartMs": 1892021,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "It was when I was in 5th grade"
+    } ]
+  }, {
+    "tStartMs": 1894547,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- I wrote this poem when I was in 5th grade\n- Yeah it says your homeroom was no. 5"
+    } ]
+  }, {
+    "tStartMs": 1897371,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Haven't you done it before?"
+    } ]
+  }, {
+    "tStartMs": 1898795,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "Why are you doing that only to me?"
+    } ]
+  }, {
+    "tStartMs": 1902661,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Did you have the chapter test?"
+    } ]
+  }, {
+    "tStartMs": 1904185,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "Of course, yes"
+    } ]
+  }, {
+    "tStartMs": 1906309,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "I always got 0 marks on the dictation test"
+    } ]
+  }, {
+    "tStartMs": 1909733,
+    "dDurationMs": 765,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 1910522,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "So now I'm pretty sensitive about grammar"
+    } ]
+  }, {
+    "tStartMs": 1913446,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "- So you used to get zero so many times\n- Yes X2"
+    } ]
+  }, {
+    "tStartMs": 1916170,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "My parents said nothing, but I cared about it too much"
+    } ]
+  }, {
+    "tStartMs": 1918994,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I felt something while I was talking with you"
+    } ]
+  }, {
+    "tStartMs": 1922018,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "- You're full of self-esteem and pride\n- Right X2"
+    } ]
+  }, {
+    "tStartMs": 1926442,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "- When your pride hurts, then you put more effort into it\n- Right"
+    } ]
+  }, {
+    "tStartMs": 1930366,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "You're so much more attractive than you in the screen"
+    } ]
+  }, {
+    "tStartMs": 1933790,
+    "dDurationMs": 886,
+    "segs": [ {
+      "utf8": "- Isn't it?\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1934700,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "- Isn't it?\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1935724,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "Even though you have an AI concept"
+    } ]
+  }, {
+    "tStartMs": 1940348,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- But you are human Jimin Yoo, anyway\n- I'm a real human"
+    } ]
+  }, {
+    "tStartMs": 1942572,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Human Jimin Yoo is so charming"
+    } ]
+  }, {
+    "tStartMs": 1944596,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That's so sweet"
+    } ]
+  }, {
+    "tStartMs": 1946620,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "It's because you've put so much effort"
+    } ]
+  }, {
+    "tStartMs": 1948944,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "Or you're just born with innate charm"
+    } ]
+  }, {
+    "tStartMs": 1953370,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Without lying"
+    } ]
+  }, {
+    "tStartMs": 1955094,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "You're so attractive"
+    } ]
+  }, {
+    "tStartMs": 1956818,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Jimin Yoo"
+    } ]
+  }, {
+    "tStartMs": 1958042,
+    "dDurationMs": 3029,
+    "segs": [ {
+      "utf8": "I'm proposing to you"
+    } ]
+  }, {
+    "tStartMs": 1962471,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "- Because you're my girl\n- There isn't background music yet"
+    } ]
+  }, {
+    "tStartMs": 1966095,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "Because you're my girl\n(I don't need music)"
+    } ]
+  }, {
+    "tStartMs": 1970100,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "I'll call you by neo(you)"
+    } ]
+  }, {
+    "tStartMs": 1973993,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "Jimin Yoo is mine"
+    } ]
+  }, {
+    "tStartMs": 1977917,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Jimin Yoo is my girl"
+    } ]
+  }, {
+    "tStartMs": 1981850,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Oh, it's really annoying"
+    } ]
+  }, {
+    "tStartMs": 1983074,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Jimin Yoo"
+    } ]
+  }, {
+    "tStartMs": 1984798,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Come to me"
+    } ]
+  }, {
+    "tStartMs": 1986822,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's super annoying"
+    } ]
+  }, {
+    "tStartMs": 1988846,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Youngji, you actually sing well"
+    } ]
+  }, {
+    "tStartMs": 1990670,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "- I really like Jimin Yoo\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1992394,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- I also like how you look\n- Huh?"
+    } ]
+  }, {
+    "tStartMs": 1994918,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "- I like everything about Jimin Yoo\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 1997042,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Yeah, I'm a pure macho"
+    } ]
+  }, {
+    "tStartMs": 1998866,
+    "dDurationMs": 956,
+    "segs": [ {
+      "utf8": "Don't lie"
+    } ]
+  }, {
+    "tStartMs": 1999846,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "You'll say the same thing to the other female idols"
+    } ]
+  }, {
+    "tStartMs": 2002900,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "I... This flirting... Active flirting..."
+    } ]
+  }, {
+    "tStartMs": 2005624,
+    "dDurationMs": 1925,
+    "segs": [ {
+      "utf8": "Arg"
+    } ]
+  }, {
+    "tStartMs": 2009270,
+    "dDurationMs": 1911,
+    "segs": [ {
+      "utf8": "I don't show this kind of performance to anyone"
+    } ]
+  }, {
+    "tStartMs": 2011181,
+    "dDurationMs": 1743,
+    "segs": [ {
+      "utf8": "- Like this shaking performance\n- Really?"
+    } ]
+  }, {
+    "tStartMs": 2012924,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "It's so sweet of you"
+    } ]
+  }, {
+    "tStartMs": 2015058,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You did it when Chaewon was here"
+    } ]
+  }, {
+    "tStartMs": 2017058,
+    "dDurationMs": 2453,
+    "segs": [ {
+      "utf8": "\u003cHabitual flirting\u003e"
+    } ]
+  }, {
+    "tStartMs": 2020493,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "Why are you flirting with me?"
+    } ]
+  }, {
+    "tStartMs": 2024963,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "So annoying"
+    } ]
+  }, {
+    "tStartMs": 2025963,
+    "dDurationMs": 878,
+    "segs": [ {
+      "utf8": "Hey X2"
+    } ]
+  }, {
+    "tStartMs": 2028120,
+    "dDurationMs": 2207,
+    "segs": [ {
+      "utf8": "Hey, I really like you"
+    } ]
+  }, {
+    "tStartMs": 2030327,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "- No X2 Hey X3\n- Don't talk to me"
+    } ]
+  }, {
+    "tStartMs": 2033327,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "- Hey\n- Hey"
+    } ]
+  }, {
+    "tStartMs": 2034927,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "- What are you doing?\n- No no"
+    } ]
+  }, {
+    "tStartMs": 2037623,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "I was making a heart with it, and what are you doing?"
+    } ]
+  }, {
+    "tStartMs": 2040823,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "I'm so sad"
+    } ]
+  }, {
+    "tStartMs": 2041945,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "(I love you and break up by myself)\nWhy she's doing that? She isn't going to date me at all anyway"
+    } ]
+  }, {
+    "tStartMs": 2045287,
+    "dDurationMs": 3043,
+    "segs": [ {
+      "utf8": "(*Time to go home*)\nI remember you should take the flight at 12 pm tomorrow"
+    } ]
+  }, {
+    "tStartMs": 2048330,
+    "dDurationMs": 2345,
+    "segs": [ {
+      "utf8": "It's so sad\nI can't let you go"
+    } ]
+  }, {
+    "tStartMs": 2050675,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "It's the last shot X2"
+    } ]
+  }, {
+    "tStartMs": 2053069,
+    "dDurationMs": 3614,
+    "segs": [ {
+      "utf8": "I'm still sober\nNot yet to feel tipsy"
+    } ]
+  }, {
+    "tStartMs": 2056683,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "- She really drinks so well\n- I know"
+    } ]
+  }, {
+    "tStartMs": 2058583,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "- Really? Do I look okay?\n- You're the best drinker"
+    } ]
+  }, {
+    "tStartMs": 2061283,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "Ayyyee"
+    } ]
+  }, {
+    "tStartMs": 2062183,
+    "dDurationMs": 3518,
+    "segs": [ {
+      "utf8": "I think you're a little drunk, but I can't tell when I just see you"
+    } ]
+  }, {
+    "tStartMs": 2065701,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "- Yeah, I don't look drunk usually\n- I know right"
+    } ]
+  }, {
+    "tStartMs": 2067593,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "I'll marry Jimin Yoo"
+    } ]
+  }, {
+    "tStartMs": 2068984,
+    "dDurationMs": 2952,
+    "segs": [ {
+      "utf8": "- Don't lie\n- There are so many people I should fight with"
+    } ]
+  }, {
+    "tStartMs": 2072253,
+    "dDurationMs": 1705,
+    "segs": [ {
+      "utf8": "Punch"
+    } ]
+  }, {
+    "tStartMs": 2074138,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "- Come here\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 2075538,
+    "dDurationMs": 1346,
+    "segs": [ {
+      "utf8": "Are you going to Nagoya?"
+    } ]
+  }, {
+    "tStartMs": 2076884,
+    "dDurationMs": 1453,
+    "segs": [ {
+      "utf8": "- It's far away\n- Yup, Nagoya"
+    } ]
+  }, {
+    "tStartMs": 2078337,
+    "dDurationMs": 2132,
+    "segs": [ {
+      "utf8": "Oh right, your lips"
+    } ]
+  }, {
+    "tStartMs": 2080469,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "Do you know this?"
+    } ]
+  }, {
+    "tStartMs": 2081769,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "- I've seen it before\n- Really? you should do it, too"
+    } ]
+  }, {
+    "tStartMs": 2083869,
+    "dDurationMs": 1563,
+    "segs": [ {
+      "utf8": "Did you bring your lipstick?"
+    } ]
+  }, {
+    "tStartMs": 2090194,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Here we go"
+    } ]
+  }, {
+    "tStartMs": 2092194,
+    "dDurationMs": 1824,
+    "segs": [ {
+      "utf8": "I didn't get much close to Youngji yet"
+    } ]
+  }, {
+    "tStartMs": 2094018,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Honestly, I think we've got closer"
+    } ]
+  }, {
+    "tStartMs": 2096718,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "- No, we're not yet close\n- I'll buy the same thing as yours"
+    } ]
+  }, {
+    "tStartMs": 2099418,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "I'll buy one for you as a gift"
+    } ]
+  }, {
+    "tStartMs": 2101018,
+    "dDurationMs": 2075,
+    "segs": [ {
+      "utf8": "- No, you don't have to\n- Seriously, I'll give you as a gift"
+    } ]
+  }, {
+    "tStartMs": 2103093,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "- Take care\n- Your hand is so dry"
+    } ]
+  }, {
+    "tStartMs": 2105593,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "- Yeah, I didn't put on a hand cream\n- I'll give you one as a present"
+    } ]
+  }, {
+    "tStartMs": 2108693,
+    "dDurationMs": 896,
+    "segs": [ {
+      "utf8": "Why present all the time?"
+    } ]
+  }, {
+    "tStartMs": 2109589,
+    "dDurationMs": 1387,
+    "segs": [ {
+      "utf8": "- Bye bye\n- Thank you to all"
+    } ]
+  }, {
+    "tStartMs": 2110976,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "- Goodbye\n- Bye bye"
+    } ]
+  }, {
+    "tStartMs": 2112976,
+    "dDurationMs": 1783,
+    "segs": [ {
+      "utf8": "It was so happy to see you"
+    } ]
+  }, {
+    "tStartMs": 2114759,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- I was happy, too\n- I'm sorry? Happy?"
+    } ]
+  }, {
+    "tStartMs": 2117559,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "- Don't go\n- I don't want to go"
+    } ]
+  }, {
+    "tStartMs": 2120359,
+    "dDurationMs": 2192,
+    "segs": [ {
+      "utf8": "- Bye bye\n- By the way, her outfit is legendary"
+    } ]
+  }, {
+    "tStartMs": 2122551,
+    "dDurationMs": 631,
+    "segs": [ {
+      "utf8": "- To be honest\n- Is it pretty?"
+    } ]
+  }, {
+    "tStartMs": 2123182,
+    "dDurationMs": 1424,
+    "segs": [ {
+      "utf8": "- Yeah, real pretty\n- Thank you"
+    } ]
+  }, {
+    "tStartMs": 2124606,
+    "dDurationMs": 2248,
+    "segs": [ {
+      "utf8": "Don't go to Japan"
+    } ]
+  }, {
+    "tStartMs": 2126854,
+    "dDurationMs": 1511,
+    "segs": [ {
+      "utf8": "Hey, pull a little and then push"
+    } ]
+  }, {
+    "tStartMs": 2128365,
+    "dDurationMs": 813,
+    "segs": [ {
+      "utf8": "Pull and push"
+    } ]
+  }, {
+    "tStartMs": 2129178,
+    "dDurationMs": 623,
+    "segs": [ {
+      "utf8": "Okay X3"
+    } ]
+  }, {
+    "tStartMs": 2129801,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Don't go"
+    } ]
+  }, {
+    "tStartMs": 2134235,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "Oh no, my Karina"
+    } ]
+  }, {
+    "tStartMs": 2136981,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "Give my Jimin Yoo back"
+    } ]
+  }, {
+    "tStartMs": 2138216,
+    "dDurationMs": 2661,
+    "segs": [ {
+      "utf8": "It's my Jimin, take her back"
+    } ]
+  }, {
+    "tStartMs": 2140877,
+    "dDurationMs": 2813,
+    "segs": [ {
+      "utf8": "Don't come back, but bring her back to my home"
+    } ]
+  }, {
+    "tStartMs": 2143690,
+    "dDurationMs": 14129,
+    "segs": [ {
+      "utf8": "Producer : Jeon Suyoung, An Nayoung, Kim Harim, Kim Seoyoung\nWriter : Lee Chearin, Cheon Sohee\n(* 20th blessing will be released on 26th May *)\nCaution: Too much drinking could harm your health"
+    } ]
+  } ]
+}
