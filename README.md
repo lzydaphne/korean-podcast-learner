@@ -58,6 +58,9 @@ You can then learn in two ways:
   **先聽再看** hides each sentence, in the subtitles and beside the video,
   and pauses at its end. **揭曉這一句** (or the W key) shows it. The
   transcript tab still shows everything.
+  The star beside a sentence (or the F key) adds it to **難句**, the list
+  of sentences that are hard to hear. **只聽難句** plays only those, one
+  after another. The browser keeps them for each video.
   A menu sets the playback speed, from 0.5 to 1.25 times. It is remembered.
 
 If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button

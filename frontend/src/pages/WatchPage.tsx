@@ -5,6 +5,7 @@ import { GrammarDetail, VocabDetail } from '../components/Details'
 import HaruButton from '../components/HaruButton'
 import Icon from '../components/Icon'
 import KoText from '../components/KoText'
+import StarButton from '../components/StarButton'
 import SubtitleOverlay from '../components/SubtitleOverlay'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
@@ -24,6 +25,13 @@ import { grammarCard, sentenceCard, vocabCard } from '../lib/haru'
 import { loopAction } from '../lib/loop'
 import { loadPosition, savePosition } from '../lib/position'
 import { loadSpeed, saveSpeed, SPEEDS } from '../lib/speed'
+import {
+  hasReached,
+  starId,
+  starredIndices,
+  starsKey,
+  stepStarred,
+} from '../lib/stars'
 import { segmentIndexAt } from '../lib/subtitles'
 import type {
   GrammarEntry,
@@ -33,7 +41,10 @@ import type {
   VocabEntry,
 } from '../types/video'
 
-type PanelTab = 'sentence' | 'transcript'
+type PanelTab = 'sentence' | 'transcript' | 'stars'
+
+/** How long to wait for the player to arrive after a jump, in ms. */
+const JUMP_MS = 2000
 
 // An iPhone cannot put anything but a video element in fullscreen.
 const CAN_FULLSCREEN = document.fullscreenEnabled
@@ -122,6 +133,20 @@ export default function WatchPage() {
   const stopEach = pauseEach || listenFirst
   const [speed, setSpeed] = useState(loadSpeed)
   const [known] = useStoredSet(KNOWN_WORDS)
+  const [stars, setStar] = useStoredSet(starsKey(video.id))
+  const starred = useMemo(
+    () => starredIndices(segments, stars),
+    [segments, stars],
+  )
+  const starredSegments = useMemo(
+    () => starred.map((index) => segments[index]),
+    [segments, starred],
+  )
+  // Play only the hard sentences. Without any left it does nothing.
+  const [starsWanted, setStarsWanted] = useState(false)
+  const starsOnly = starsWanted && starred.length > 0
+  const starsRef = useRef<number[] | null>(null)
+  const jumpRef = useRef<{ index: number; until: number } | null>(null)
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
   const [videoWidth, setVideoWidth] = useState(loadVideoWidth)
@@ -166,6 +191,21 @@ export default function WatchPage() {
         }
       }
 
+      // A jump takes a moment. Until then the player reports old positions.
+      const jump = jumpRef.current
+      if (jump) {
+        if (hasReached(segments[jump.index], time)) {
+          index = jump.index
+          if (time >= segments[jump.index].start) {
+            jumpRef.current = null
+          }
+        } else if (Date.now() < jump.until) {
+          return
+        } else {
+          jumpRef.current = null
+        }
+      }
+
       const paused = pausedRef.current
       if (paused >= 0 && time < segments[paused].end - 0.5) {
         // Back inside the sentence: it may pause again at its end.
@@ -191,6 +231,20 @@ export default function WatchPage() {
           'leave'
       ) {
         index = playing
+      }
+      const only = starsRef.current
+      if (only && looped === null && !holdRef.current && !jumpRef.current) {
+        const ended =
+          index < 0 ||
+          loopAction(segments[index], time, segments[index + 1]?.start) !==
+            'stay'
+        if (ended || !only.includes(index)) {
+          const next = stepStarred(only, index, ended ? 1 : 0)
+          // The seek reports its own time first, so the jump is set after it.
+          seekRef.current(segments[next].start)
+          jumpRef.current = { index: next, until: Date.now() + JUMP_MS }
+          return
+        }
       }
       playingRef.current = index
 
@@ -226,6 +280,9 @@ export default function WatchPage() {
     seekRef.current = seek
     pauseRef.current = pause
   }, [seek, pause])
+  useEffect(() => {
+    starsRef.current = starsOnly ? starred : null
+  }, [starsOnly, starred])
   useEffect(() => {
     pauseEachRef.current = stopEach
   }, [stopEach])
@@ -266,6 +323,7 @@ export default function WatchPage() {
   )
   const seekTo = useCallback(
     (segment: Segment) => {
+      jumpRef.current = null
       if (loopRef.current !== null) {
         setLoop(segments.indexOf(segment))
       }
@@ -274,8 +332,12 @@ export default function WatchPage() {
     [segments, seek, setLoop],
   )
   const step = useCallback(
-    (offset: number) => {
-      const index = segments[currentIndex + offset] ? currentIndex + offset : 0
+    (offset: -1 | 0 | 1) => {
+      let index = segments[currentIndex + offset] ? currentIndex + offset : 0
+      if (starsOnly) {
+        index = stepStarred(starred, currentIndex, offset)
+      }
+      jumpRef.current = null
       if (!segments[index]) {
         return
       }
@@ -284,8 +346,13 @@ export default function WatchPage() {
       }
       seek(segments[index].start)
     },
-    [segments, currentIndex, seek, setLoop],
+    [segments, currentIndex, seek, setLoop, starsOnly, starred],
   )
+  const toggleStar = useCallback(() => {
+    if (current) {
+      setStar(starId(current), !stars.has(starId(current)))
+    }
+  }, [current, stars, setStar])
   const toggleLoop = useCallback(() => {
     setLoop(loopRef.current === null ? Math.max(currentIndex, 0) : null)
   }, [currentIndex, setLoop])
@@ -313,6 +380,8 @@ export default function WatchPage() {
         toggleLoop()
       } else if (key === 'p') {
         setPauseEach(!pauseEach)
+      } else if (key === 'f') {
+        toggleStar()
       } else if (key === 'w' && hidden) {
         reveal()
       } else if (key === 'escape') {
@@ -325,7 +394,16 @@ export default function WatchPage() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [toggle, step, toggleLoop, pauseEach, setPauseEach, hidden, reveal])
+  }, [
+    toggle,
+    step,
+    toggleLoop,
+    toggleStar,
+    pauseEach,
+    setPauseEach,
+    hidden,
+    reveal,
+  ])
 
   useEffect(() => {
     const onChange = () =>
@@ -527,6 +605,13 @@ export default function WatchPage() {
             checked={listenFirst}
             onChange={changeListenFirst}
           />
+          {starred.length > 0 && (
+            <Toggle
+              label={`只聽難句 ${starred.length}`}
+              checked={starsOnly}
+              onChange={setStarsWanted}
+            />
+          )}
           <select
             aria-label="播放速度"
             value={speed}
@@ -575,7 +660,7 @@ export default function WatchPage() {
           <span className="hidden lg:inline">
             拖曳影片右邊的直條可以調整影片大小。快捷鍵：空白鍵
             播放／暫停，A 上一句，S 重聽這句，D 下一句（← R →
-            也可以），L 循環這句，P 每句暫停，W 揭曉這一句，Esc 關閉解說。
+            也可以），L 循環這句，P 每句暫停，W 揭曉這一句，F 加入難句，Esc 關閉解說。
           </span>
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&
@@ -614,6 +699,7 @@ export default function WatchPage() {
               [
                 ['sentence', '這一句'],
                 ['transcript', '逐字稿'],
+                ['stars', starred.length ? `難句 ${starred.length}` : '難句'],
               ] as const
             ).map(([value, label]) => (
               <button
@@ -648,6 +734,20 @@ export default function WatchPage() {
               >
                 揭曉這一句
               </button>
+              <button
+                type="button"
+                aria-pressed={stars.has(starId(current))}
+                title="快捷鍵：F"
+                className={`mt-3 inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-sm font-semibold ${
+                  stars.has(starId(current))
+                    ? 'bg-accent-soft text-accent [&_path]:fill-current'
+                    : 'bg-paper text-muted hover:text-accent'
+                }`}
+                onClick={toggleStar}
+              >
+                <Icon name="star" />
+                {stars.has(starId(current)) ? '已加入難句' : '聽不出來，加入難句'}
+              </button>
             </div>
           )}
           {panelTab === 'sentence' && current && !hidden && (
@@ -660,6 +760,10 @@ export default function WatchPage() {
                     onWord={selectWord}
                   />
                 </p>
+                <StarButton
+                  starred={stars.has(starId(current))}
+                  onChange={toggleStar}
+                />
                 <span className="mt-1.5">
                   <HaruButton
                     label="收藏句子到 Haru"
@@ -746,6 +850,22 @@ export default function WatchPage() {
             </div>
           )}
 
+          {panelTab === 'stars' && starred.length === 0 && (
+            <p className="px-4 py-8 text-center text-sm text-muted">
+              還沒有難句。聽不出來的句子按星號，就會收在這裡，之後可以只聽這些句子。
+            </p>
+          )}
+          {panelTab === 'stars' && starred.length > 0 && (
+            <TranscriptList
+              segments={starredSegments}
+              activeIndex={starred.indexOf(currentIndex)}
+              follow={playing}
+              selectedWord={selectedVocab?.id}
+              onSeek={seekTo}
+              onWord={selectWord}
+              className="max-h-[50dvh] overflow-y-auto p-2 lg:max-h-[60vh]"
+            />
+          )}
           {panelTab === 'transcript' && (
             <TranscriptList
               segments={segments}

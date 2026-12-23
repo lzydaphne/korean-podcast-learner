@@ -154,6 +154,8 @@ data/videos/<video id>/
   a word or a grammar tag pauses the video and shows the entry. The side
   panel shows the current sentence and the transcript. 先聽再看 hides the
   current sentence until it is revealed and implies 每句暫停.
+- Hard sentences (難句) are stored for each video by start time, not by
+  index, because a new analysis can shift the indices (`lib/stars.ts`).
 - Words marked 已會 are a set of vocabulary ids in `localStorage`
   (`lib/storedSet.ts`). An id is a dictionary form, so it holds in every
   video.

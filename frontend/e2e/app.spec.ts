@@ -395,6 +395,85 @@ test('listen first hides each sentence until it is revealed', async ({
   await expect(panel.locator('[data-word]').first()).toBeVisible()
 })
 
+test('only the hard sentences play', async ({ page }) => {
+  await page.route('https://www.youtube.com/iframe_api', (route) =>
+    route.fulfill({
+      contentType: 'text/javascript',
+      body: `
+        window.time = 0
+        window.seeks = []
+        class Player {
+          constructor(element, options) {
+            this.events = options.events
+            this.state = 2
+            setTimeout(() => {
+              options.events.onReady()
+              window.playerReady = true
+            })
+          }
+          set(state) { this.state = state; this.events.onStateChange({ data: state }) }
+          getCurrentTime() { return window.time }
+          getPlayerState() { return this.state }
+          // Like YouTube: it arrives later, and a little early.
+          seekTo(seconds) {
+            window.seeks.push(seconds)
+            setTimeout(() => { window.time = seconds - 0.2 }, 300)
+          }
+          playVideo() { this.set(1) }
+          pauseVideo() { this.set(2) }
+          setPlaybackRate() {}
+          destroy() {}
+        }
+        window.YT = { Player }
+        window.onYouTubeIframeAPIReady()
+      `,
+    }),
+  )
+  await page.goto('/v/abcdefghijk/watch')
+  await page.waitForFunction('window.playerReady')
+  const panel = page.locator('aside')
+  await expect(page.getByRole('switch', { name: /只聽難句/ })).toBeHidden()
+
+  // Star the second sentence, then play from the first.
+  await page.keyboard.press('d')
+  await page.waitForFunction('window.time > 2')
+  await page.evaluate('window.time = 3.5')
+  await expect(panel.getByText('我喜歡貓。')).toBeVisible()
+  await panel.getByRole('button', { name: '加入難句' }).click()
+  await panel.getByRole('button', { name: '難句 1' }).click()
+  await expect(panel.getByText('我喜歡貓。')).toBeVisible()
+  await expect(panel.getByText('不小心看到貓了。')).toBeHidden()
+
+  await page.evaluate('window.time = 1; window.seeks = []')
+  await page.getByRole('switch', { name: '只聽難句 1' }).click()
+  await expect.poll(() => page.evaluate('window.seeks')).toEqual([3])
+  // It stays in the sentence, also when the player lands early.
+  await page.waitForTimeout(700)
+  expect(await page.evaluate('window.seeks')).toEqual([3])
+  await page.evaluate('window.time = 4')
+  await page.waitForTimeout(300)
+  expect(await page.evaluate('window.seeks')).toEqual([3])
+  // At its end the list starts over.
+  await page.evaluate('window.time = 6.4')
+  await expect.poll(() => page.evaluate('window.seeks')).toEqual([3, 3])
+
+  // With a pause after each sentence it jumps only when playback resumes.
+  await page.waitForFunction('window.time < 3')
+  await page.keyboard.press('p')
+  await page.evaluate('window.time = 4')
+  await page.waitForTimeout(300)
+  await page.evaluate('window.time = 6.4')
+  const play = page.getByRole('button', { name: '播放', exact: true })
+  await expect(play).toBeVisible()
+  await page.waitForTimeout(300)
+  expect(await page.evaluate('window.seeks')).toEqual([3, 3])
+  await play.click()
+  await expect.poll(() => page.evaluate('window.seeks')).toEqual([3, 3, 3])
+
+  await page.reload()
+  await expect(page.getByRole('switch', { name: '只聽難句 1' })).toBeVisible()
+})
+
 test('a reload resumes the video where it stopped', async ({ page }) => {
   await page.route('https://www.youtube.com/iframe_api', (route) =>
     route.fulfill({ contentType: 'text/javascript', body: FAKE_YOUTUBE_API }),
