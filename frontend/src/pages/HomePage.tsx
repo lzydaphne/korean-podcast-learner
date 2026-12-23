@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
-import { useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import ContinueCard from '../components/ContinueCard'
 import FolderBar from '../components/FolderBar'
 import HaruLink from '../components/HaruLink'
@@ -220,12 +220,18 @@ export default function HomePage() {
       <section className="mt-7">
         <div className="flex min-h-11 flex-wrap items-center gap-x-3">
           <h2 className="text-lg font-bold">我的影片</h2>
+          <Link
+            to="/words"
+            className="ml-auto inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft"
+          >
+            常見單字 →
+          </Link>
           {!READ_ONLY && (
             <button
               type="button"
               disabled={syncing}
               title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
-              className="ml-auto min-h-11 rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft disabled:opacity-45"
+              className="min-h-11 rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft disabled:opacity-45"
               onClick={() => void handleSync()}
             >
               {syncing ? '同步中…' : '⇅ 同步'}

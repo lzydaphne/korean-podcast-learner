@@ -37,6 +37,9 @@ pushed and synced with them. The hosted copy can filter by folder but not
 change one. The top of the page offers to go on with the last video played
 in that browser.
 
+**常見單字**, at the top of the list, shows the words that appear in two or
+more videos, those of the most videos first, with links to each place.
+
 You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by

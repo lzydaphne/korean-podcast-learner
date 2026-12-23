@@ -152,6 +152,32 @@ test('a known word leaves the list and can come back', async ({ page }) => {
   await expect(page.getByRole('switch', { name: /隱藏已會/ })).toBeHidden()
 })
 
+test('common words lists what several videos share', async ({ page }) => {
+  const second = { ...META, id: 'bbbbbbbbbbb', title: '여행 이야기' }
+  await page.route('**/api/videos', (route) =>
+    route.fulfill({ json: [META, second] }),
+  )
+  await page.route('**/api/videos/bbbbbbbbbbb', (route) =>
+    route.fulfill({
+      json: { ...VIDEO, ...second, vocabulary: [VIDEO.vocabulary[0]] },
+    }),
+  )
+  await page.goto('/')
+  await page.getByRole('link', { name: '常見單字' }).click()
+
+  await expect(page.getByText('貓', { exact: true })).toBeVisible()
+  await expect(page.getByText('보다', { exact: true })).toBeHidden()
+  await page.getByText('出現在 2 部影片，共 4 次').click()
+  await expect(page.getByRole('link', { name: /여행 이야기/ })).toHaveAttribute(
+    'href',
+    '/v/bbbbbbbbbbb/watch?t=0',
+  )
+
+  await page.getByRole('button', { name: '我會了' }).click()
+  await expect(page.getByText('已會 1／1 個')).toBeVisible()
+  await expect(page.getByText('貓', { exact: true })).toBeHidden()
+})
+
 test('videos are sorted into folders', async ({ page }) => {
   const videos = [
     { ...META, folder: '' },

@@ -3,12 +3,14 @@ import HomePage from './pages/HomePage'
 import StudyPage from './pages/StudyPage'
 import VideoLayout from './pages/VideoLayout'
 import WatchPage from './pages/WatchPage'
+import WordsPage from './pages/WordsPage'
 
 export default function App() {
   return (
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<HomePage />} />
+        <Route path="/words" element={<WordsPage />} />
         <Route path="/v/:id" element={<VideoLayout />}>
           <Route index element={<Navigate to="study" replace />} />
           <Route path="study" element={<StudyPage />} />

@@ -1,6 +1,8 @@
-import type { Video, VideoMeta } from '../types/video'
+import type { ReadyVideo, Video, VideoMeta } from '../types/video'
 import { READ_ONLY } from './site'
 import type { SyncResult } from './sync'
+import { collectWords } from './words'
+import type { CommonWord } from './words'
 
 /** An error answer of the backend. `code` names the kind of failure. */
 export class ApiError extends Error {
@@ -58,6 +60,20 @@ export function getVideo(id: string): Promise<Video> {
   const name = encodeURIComponent(id)
   return request(
     READ_ONLY ? dataUrl(`videos/${name}.json`) : `/api/videos/${name}`,
+  )
+}
+
+/** The words that several videos share. The hosted copy has them ready. */
+export async function listWords(videos: VideoMeta[]): Promise<CommonWord[]> {
+  if (READ_ONLY) {
+    return request(dataUrl('words.json'))
+  }
+  const ready = videos.filter((video) => video.status === 'ready')
+  const loaded = await Promise.all(ready.map((video) => getVideo(video.id)))
+  return collectWords(
+    loaded.filter(
+      (video): video is ReadyVideo => !!video.vocabulary && !!video.segments,
+    ),
   )
 }
 
