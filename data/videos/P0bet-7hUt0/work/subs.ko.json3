@@ -1,0 +1,4081 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "안녕하세요 한국어로 다양한 한국 문화에 대해 이야기하는 \u003cDidi의 한국문화 팟캐스트\u003e에 오신 여러분 반갑습니다"
+    } ]
+  }, {
+    "tStartMs": 6110,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "여러분 저번 한 주도 다들 잘 지내셨나요?"
+    } ]
+  }, {
+    "tStartMs": 9410,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "오늘의 주제는 한국에 오면 꼭 먹어야 할 프랜차이즈 10군데를"
+    } ]
+  }, {
+    "tStartMs": 14470,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "소개해보려고 생각을 하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 17110,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "요즘 구독자분들 중에서 '한국에 유학 왔다' 하시는 분들도 있고"
+    } ]
+  }, {
+    "tStartMs": 21820,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "'워킹홀리데이로 일하러 왔다',"
+    } ]
+  }, {
+    "tStartMs": 24370,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "'9월부터 학기가 시작된다' 하시는 분들"
+    } ]
+  }, {
+    "tStartMs": 26920,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "그런 이야기를 많이 들었거든요"
+    } ]
+  }, {
+    "tStartMs": 28640,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "그래서 그런 분들을 위해서"
+    } ]
+  }, {
+    "tStartMs": 30820,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "어떤 음식점 추천, 음식 추천 이런 거 해볼까 하다가"
+    } ]
+  }, {
+    "tStartMs": 34990,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "이제 혼자 오시는 분들이 좀 대부분인 것 같고"
+    } ]
+  }, {
+    "tStartMs": 38310,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "혼자 맛집 찾아가는 것도 좋지만"
+    } ]
+  }, {
+    "tStartMs": 40960,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "가끔은 그냥 편하게 프랜차이즈 같은 곳 가서"
+    } ]
+  }, {
+    "tStartMs": 46370,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "편하게 식사하고 싶을 때 있지 않나요?"
+    } ]
+  }, {
+    "tStartMs": 48670,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "그냥 '주문 틀리면 어떡하지?'"
+    } ]
+  }, {
+    "tStartMs": 51270,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "'여기 메뉴판을 내가 못 읽으면 어떡하지?'"
+    } ]
+  }, {
+    "tStartMs": 54400,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "이런 걱정 없이 그냥 편안하게 주문하고 싶을 때 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 59490,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "그래서 그런 분들을 위해서 프랜차이즈,"
+    } ]
+  }, {
+    "tStartMs": 62260,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "그냥 어디에나 있는 그리고 보통은 번역도 다 되어 있고"
+    } ]
+  }, {
+    "tStartMs": 67430,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "시스템이 잘 되어 있는 그런 프랜차이즈 소개를"
+    } ]
+  }, {
+    "tStartMs": 70690,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "해드려 보면 좋을 것 같다고 생각이 들었고요"
+    } ]
+  }, {
+    "tStartMs": 73630,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "저 같은 경우는 다른 나라에 여행을 갔을 때"
+    } ]
+  }, {
+    "tStartMs": 78390,
+    "dDurationMs": 6830,
+    "segs": [ {
+      "utf8": "그 나라의 맥도날드를 먹어보는 게 약간의 취미입니다"
+    } ]
+  }, {
+    "tStartMs": 85220,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "완전히 그거를 집중해서 하진 않는데"
+    } ]
+  }, {
+    "tStartMs": 88630,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "할 수 있으면 '이 나라 맥도날드는 어떤 메뉴가 유명하지?'"
+    } ]
+  }, {
+    "tStartMs": 92820,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "'어떤 메뉴가 조금씩 다를까?'"
+    } ]
+  }, {
+    "tStartMs": 94930,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "같은 것들이 은근히 궁금하더라고요"
+    } ]
+  }, {
+    "tStartMs": 97130,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "그래서 그런 것들을 먹어보면 또 재밌기도 하고 해서"
+    } ]
+  }, {
+    "tStartMs": 101990,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "이게 왜 그런가 생각을 해봤더니"
+    } ]
+  }, {
+    "tStartMs": 104490,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "그 프랜차이즈마다 약간의 특유의 맛이 있다고 해야 될까요?"
+    } ]
+  }, {
+    "tStartMs": 109320,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "예를 들면 유명한 프랜차이즈가 뭐, 햄버거를 생각하면"
+    } ]
+  }, {
+    "tStartMs": 113380,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "맥도날드 아니면 뭐 버거킹 같은 곳이 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 118140,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그런 곳이 맛이 그... 특징이 있어요"
+    } ]
+  }, {
+    "tStartMs": 121630,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "맥도날드는 맥도날드만의 그 버거 맛이 있고요"
+    } ]
+  }, {
+    "tStartMs": 125680,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "약간 뭐랄까 소고기 맛이 좀 더 진하다고 해야 되나"
+    } ]
+  }, {
+    "tStartMs": 128550,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "그리고 또 특별한 소스가 있죠"
+    } ]
+  }, {
+    "tStartMs": 131090,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "그런 맛도 느껴지고 하니까 음 그런 프랜차이즈 맛이 생각나서"
+    } ]
+  }, {
+    "tStartMs": 137030,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "그런 가게를 가게 될 때도 있단 말이죠"
+    } ]
+  }, {
+    "tStartMs": 139810,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "그래서 저도 오늘은 이런 프랜차이즈 맛이 생각나서 갈 만큼"
+    } ]
+  }, {
+    "tStartMs": 144710,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "그만큼 인기 있고"
+    } ]
+  }, {
+    "tStartMs": 147530,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "그리고 제가 개인적으로 좋아하는 프랜차이즈들을"
+    } ]
+  }, {
+    "tStartMs": 150810,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "10군데 소개해보려고 하고요"
+    } ]
+  }, {
+    "tStartMs": 153100,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "그러면 할 게 많으니까 바로 소개를 해볼까요?"
+    } ]
+  }, {
+    "tStartMs": 156990,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "먼저 첫 번째 한국에서 추천하고 싶은 프랜차이즈는"
+    } ]
+  }, {
+    "tStartMs": 160820,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "동대문 엽기떡볶이입니다"
+    } ]
+  }, {
+    "tStartMs": 163330,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "떡볶이 프랜차이즈예요"
+    } ]
+  }, {
+    "tStartMs": 165520,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "동대문 엽기떡볶이"
+    } ]
+  }, {
+    "tStartMs": 167030,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "이름이 좀 긴데 이거를 한국인들은 줄여서"
+    } ]
+  }, {
+    "tStartMs": 169620,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "엽떡, 이렇게 부르기도 해요"
+    } ]
+  }, {
+    "tStartMs": 172520,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "엽떡"
+    } ]
+  }, {
+    "tStartMs": 173380,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "그래서 엽떡을 왜 추천하고 싶은지 이야기해보면"
+    } ]
+  }, {
+    "tStartMs": 178340,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "여러분들이 아시는 떡볶이는"
+    } ]
+  }, {
+    "tStartMs": 181110,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "보통 이런 모양일 거예요"
+    } ]
+  }, {
+    "tStartMs": 183930,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "한 접시, 1인분에 한 접시 한 이 정도"
+    } ]
+  }, {
+    "tStartMs": 186940,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "손바닥 두 개 정도 크기의 접시에 떡볶이 담겨 있고"
+    } ]
+  }, {
+    "tStartMs": 191460,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "조금은 저렴하게 먹을 수 있는"
+    } ]
+  }, {
+    "tStartMs": 193550,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "포장마차나 아니면 분식집, 작은 분식집에서 먹을 수 있는"
+    } ]
+  }, {
+    "tStartMs": 197640,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "그런 게 떡볶이다라고 그 이미지가 있을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 201640,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "원래 한국인들 머릿속에도 떡볶이 하면은 그런 이미지 밖에 없었어요"
+    } ]
+  }, {
+    "tStartMs": 206260,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "근데 그런 떡볶이 시장에서 완전히 센세이셔널한"
+    } ]
+  }, {
+    "tStartMs": 211390,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "새로운 형태의 떡볶이를 만든 곳들이 몇 군데가 있는데"
+    } ]
+  }, {
+    "tStartMs": 216310,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "그 중에서 대표적인 곳이 여기 동대문 엽기떡볶이, 엽떡입니다"
+    } ]
+  }, {
+    "tStartMs": 221280,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "그래서 이게 어떻게 다르냐면 우선은 굉장히 커요"
+    } ]
+  }, {
+    "tStartMs": 225380,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "거의 한 4명이 같이 먹을 수 있을 만큼 이렇게 큰 사이즈"
+    } ]
+  }, {
+    "tStartMs": 229360,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "4명은 너무 많은가? 학생들이라면 한 3, 4명"
+    } ]
+  }, {
+    "tStartMs": 232420,
+    "dDurationMs": 7090,
+    "segs": [ {
+      "utf8": "모여서 같이 먹을 수 있을 만큼 이렇게 커다란 그릇에 나오고"
+    } ]
+  }, {
+    "tStartMs": 239510,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "엽떡의 특별한 점은 배달 떡볶이 시장을"
+    } ]
+  }, {
+    "tStartMs": 244890,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "활성화시켰다라는 거에도 있거든요"
+    } ]
+  }, {
+    "tStartMs": 247220,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "보통 떡볶이는 그냥 지하철 밖에 나와서 먹는 음식 이런 거였는데"
+    } ]
+  }, {
+    "tStartMs": 251820,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "엽떡은 햄버거나 피자, 짜장면처럼 집에 배달해서 먹는"
+    } ]
+  }, {
+    "tStartMs": 256710,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "그런 떡볶이의 시초 같은 거예요"
+    } ]
+  }, {
+    "tStartMs": 260080,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "그리고 또 특이한 점은"
+    } ]
+  }, {
+    "tStartMs": 261780,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "이게 굉장히 맵습니다"
+    } ]
+  }, {
+    "tStartMs": 263100,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "매운 떡볶이로 유명했던 떡볶이에요"
+    } ]
+  }, {
+    "tStartMs": 266270,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "이게 아마 제가 학생 때쯤 나왔던 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 269920,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "처음 나왔을 때는 정말 모든 친구들이 다 \"엽떡 먹어봤어?\""
+    } ]
+  }, {
+    "tStartMs": 275050,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "\"우리 같이 놀면 엽떡 먹자\" 할 정도로 그만큼 인기가 있었고"
+    } ]
+  }, {
+    "tStartMs": 279070,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "저는 매운 거를 그렇게 즐기는 편은 아니라서"
+    } ]
+  }, {
+    "tStartMs": 283360,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "'너무 매운 거 아니야?' 하고 안 먹고 있었는데"
+    } ]
+  }, {
+    "tStartMs": 285890,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "다행히 이 엽떡은 단계가 있어요"
+    } ]
+  }, {
+    "tStartMs": 288150,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "5단계까지 있어서"
+    } ]
+  }, {
+    "tStartMs": 290110,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "첫 번째 단계가 '착한맛'이라는 단계가 있거든요"
+    } ]
+  }, {
+    "tStartMs": 293690,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "그래서 이 첫 번째 단계가 신라면 정도의 맵기예요"
+    } ]
+  }, {
+    "tStartMs": 297510,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "그래서 이것도 은근히 매운 편이에요"
+    } ]
+  }, {
+    "tStartMs": 300040,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "아이들, 완전 아이들은 먹을 수 없는 매운 편인데"
+    } ]
+  }, {
+    "tStartMs": 304770,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "1단계 정도면 한번 먹어볼 만합니다"
+    } ]
+  }, {
+    "tStartMs": 307810,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "외국분들도 매운거 어느정도 먹는다 하시는 분들은"
+    } ]
+  }, {
+    "tStartMs": 311370,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "엽떡 착한맛 한번 드셔보세요"
+    } ]
+  }, {
+    "tStartMs": 314140,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "그리고 2단계까지도 저는 먹어봤는데 뭐 먹을만 하더라구요"
+    } ]
+  }, {
+    "tStartMs": 318860,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "이게 오히려 좀 더 스트레스 풀리는 맛이에요 확실히 조금 더 매워지니까"
+    } ]
+  }, {
+    "tStartMs": 323660,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "2단계가 '초보맛'이라는 그 맛이 있는데"
+    } ]
+  }, {
+    "tStartMs": 327310,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "요것도 한번 도전해 볼만 하고"
+    } ]
+  }, {
+    "tStartMs": 329470,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "그 이후는 저는 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 331370,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "그래서 엽떡 정말 한번 다들 먹어보셨으면 좋겠고"
+    } ]
+  }, {
+    "tStartMs": 335580,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "이것도 그 특유의 엽떡만의 떡볶이 맛이 있어서"
+    } ]
+  }, {
+    "tStartMs": 338940,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "그 떡도 뭔가 투명하고 쫄깃쫄깃한 그런 게 좋고"
+    } ]
+  }, {
+    "tStartMs": 343810,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "또 엽떡 하면은 같이 오는 세트 메뉴가 기억에 남는데"
+    } ]
+  }, {
+    "tStartMs": 348770,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "주먹밥이 같이 나와요"
+    } ]
+  }, {
+    "tStartMs": 350750,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "김가루 이렇게 뿌린 밥에다가 참기름 이렇게 뿌려서"
+    } ]
+  }, {
+    "tStartMs": 354280,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "손으로 이렇게 만들어서 동글동글 주먹 모양으로 만들어서 먹는"
+    } ]
+  }, {
+    "tStartMs": 359570,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "그 주먹밥이 같이 세트로 나오는데"
+    } ]
+  }, {
+    "tStartMs": 362150,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "이 주먹밥을... 아 맛있겠다..."
+    } ]
+  }, {
+    "tStartMs": 364950,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "그냥 이렇게 떡볶이 먹다가 매울 때 한 번씩 먹는 것도 좋은데"
+    } ]
+  }, {
+    "tStartMs": 369990,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "숟가락에 주먹밥 하나 올리고"
+    } ]
+  }, {
+    "tStartMs": 372580,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "떡볶이 국물 이렇게 적셔 가지고 먹으면..."
+    } ]
+  }, {
+    "tStartMs": 376930,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "너무 맛있죠"
+    } ]
+  }, {
+    "tStartMs": 378400,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "그런 기억이 많이 남아있는 떡볶이입니다"
+    } ]
+  }, {
+    "tStartMs": 381760,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "그래서 엽떡은 맛이 다양하게 있어요"
+    } ]
+  }, {
+    "tStartMs": 384810,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "근데 그 중에서 처음 드시는 분들이라면 아무래도 기본"
+    } ]
+  }, {
+    "tStartMs": 388620,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "그냥 엽기 떡볶이"
+    } ]
+  }, {
+    "tStartMs": 390780,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "초보맛이나 착한맛 드시는 거 추천하고"
+    } ]
+  }, {
+    "tStartMs": 394050,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "그리고 그 이후에 또 유행이 됐던 게"
+    } ]
+  }, {
+    "tStartMs": 396290,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "로제떡볶이 라는 게 또 유행을 했었죠"
+    } ]
+  }, {
+    "tStartMs": 398870,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "살짝 크림이 섞여서 덜 매운 부드러운 느낌이 나는 로제도 괜찮고"
+    } ]
+  }, {
+    "tStartMs": 404890,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "저는 개인적으로 좋아하는 게 마라떡볶이입니다"
+    } ]
+  }, {
+    "tStartMs": 408080,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "제가 마라 좀 환장하거든요 좋아하거든요"
+    } ]
+  }, {
+    "tStartMs": 411510,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "그래서 그 마라떡볶이도 가끔 정말 자극적인 거 먹고 싶을 때"
+    } ]
+  }, {
+    "tStartMs": 416340,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "이렇게 한 번씩 시켜 먹으면 너무 좋아요"
+    } ]
+  }, {
+    "tStartMs": 419140,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "근데 이게 양이 많아서 '혼자 먹기 괜찮을까?'"
+    } ]
+  }, {
+    "tStartMs": 423320,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "이렇게 생각하실 수도 있는데"
+    } ]
+  }, {
+    "tStartMs": 425450,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "이거를 딱 배달 오면 소분용기가 있어요 소분용기"
+    } ]
+  }, {
+    "tStartMs": 430980,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "냉동실에 넣어놓을 수 있는 그런 용기에 미리 덜어놓고"
+    } ]
+  }, {
+    "tStartMs": 435440,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "냉동실에 넣어놓으면"
+    } ]
+  }, {
+    "tStartMs": 437280,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "이거 그냥 전자레인지 돌려서 며칠 뒤에 먹어도 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 441410,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "그래서 혼자도 충분히 즐길 수 있기 때문에"
+    } ]
+  }, {
+    "tStartMs": 444370,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "엽기 떡볶이 첫 번째로 추천해드리고 싶었습니다"
+    } ]
+  }, {
+    "tStartMs": 448190,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "네 처음부터 너무 맛있는 거 추천해 드렸고"
+    } ]
+  }, {
+    "tStartMs": 451810,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "이제 두 번째 프랜차이즈는"
+    } ]
+  }, {
+    "tStartMs": 454130,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "이삭토스트"
+    } ]
+  }, {
+    "tStartMs": 455900,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "많이들 알고 계시죠 토스트 프랜차이즈 집입니다"
+    } ]
+  }, {
+    "tStartMs": 460190,
+    "dDurationMs": 6700,
+    "segs": [ {
+      "utf8": "한국에서는 토스트나 샌드위치로 유명한 프랜차이즈가 딱히 없거든요"
+    } ]
+  }, {
+    "tStartMs": 466890,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "서브웨이 샌드위치는 유명한데"
+    } ]
+  }, {
+    "tStartMs": 469320,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "토스트가 옛날에는 어떻게 먹었나 생각을 해보면"
+    } ]
+  }, {
+    "tStartMs": 473990,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "보통 지하철 기다리다 보면"
+    } ]
+  }, {
+    "tStartMs": 476590,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "거기에 토스트 가게가 이렇게 작게 있었어요 역 안에"
+    } ]
+  }, {
+    "tStartMs": 480680,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "그러면 이제 출근하거나 퇴근할 때 그게 굉장히 맛있어 보이거든요"
+    } ]
+  }, {
+    "tStartMs": 486260,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "보통 밥 못 먹고 출근하시는 분들 많으니까"
+    } ]
+  }, {
+    "tStartMs": 490040,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "그때 저는 학교 가는 길에"
+    } ]
+  }, {
+    "tStartMs": 491720,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "이렇게 좀 종종 사먹고 했던 그런 기억이 많이 있는데"
+    } ]
+  }, {
+    "tStartMs": 496160,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "토스트, 그냥 뭐 빵 사이에 양배추랑 계란"
+    } ]
+  }, {
+    "tStartMs": 499600,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "뭐 햄 치즈 이렇게 해서 먹는 거잖아요"
+    } ]
+  }, {
+    "tStartMs": 503490,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "근데 그게 이제 프랜차이즈화된 게 이삭토스트고"
+    } ]
+  }, {
+    "tStartMs": 507270,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "여기는 좀 달달한 토스트라는 게 특징이에요"
+    } ]
+  }, {
+    "tStartMs": 512870,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "소스가 키위 마요네즈 소스인가? 뭐 그런 거를 사용하신대요"
+    } ]
+  }, {
+    "tStartMs": 517620,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "키위잼 소스? 그래서 되게 달달해서 맛있고"
+    } ]
+  }, {
+    "tStartMs": 522680,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "제가 좋아했던 포인트는"
+    } ]
+  }, {
+    "tStartMs": 524500,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "이게 여기서 추천하고 싶은 메뉴가 '햄치즈 토스트'라고"
+    } ]
+  }, {
+    "tStartMs": 528990,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "이게 가장 기본 토스트예요"
+    } ]
+  }, {
+    "tStartMs": 531200,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "거기에 야채가 하나도 들어가지 않아요"
+    } ]
+  }, {
+    "tStartMs": 533750,
+    "dDurationMs": 6590,
+    "segs": [ {
+      "utf8": "그래서 저는 어렸을 때 야채가 없다는 거에 너무 행복해하면서 먹었던 거고"
+    } ]
+  }, {
+    "tStartMs": 540340,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "혹시나 야채 좋아하시는 분들은 '햄 스페셜 토스트'라고 있거든요"
+    } ]
+  }, {
+    "tStartMs": 545100,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "그거는 양배추가 이렇게 두껍게 들어간 토스트라서"
+    } ]
+  }, {
+    "tStartMs": 548870,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "그게 좀 더 식사, 영양에도 좋고 좀 더 만족감이 있죠"
+    } ]
+  }, {
+    "tStartMs": 555270,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "그런데 저는 햄치즈 더 좋아합니다"
+    } ]
+  }, {
+    "tStartMs": 557530,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "그리고 이삭토스트 프랜차이즈는"
+    } ]
+  }, {
+    "tStartMs": 560770,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "한국에서 착한 기업으로 많이 알려져 있어요"
+    } ]
+  }, {
+    "tStartMs": 564090,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "이거는 여러분들 아실지 모르겠는데"
+    } ]
+  }, {
+    "tStartMs": 567410,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "대표 분께서 직원들한테도 굉장히 잘해주고"
+    } ]
+  }, {
+    "tStartMs": 571550,
+    "dDurationMs": 6940,
+    "segs": [ {
+      "utf8": "손님들을 위해서도 가격을 너무 올리지 않고 하는 것들이 유명해서"
+    } ]
+  }, {
+    "tStartMs": 578490,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "착한 기업으로 알려져 있는 곳이기도 하니까"
+    } ]
+  }, {
+    "tStartMs": 581380,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "토스트, 간단하게 아침 먹고 싶다,"
+    } ]
+  }, {
+    "tStartMs": 584100,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "간단하게 브런치 먹고 싶다 하시는 분들은"
+    } ]
+  }, {
+    "tStartMs": 586790,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "이삭토스트도 괜찮습니다"
+    } ]
+  }, {
+    "tStartMs": 589250,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "이렇게 추천해봤고 이제 세 번째 프랜차이즈인데요"
+    } ]
+  }, {
+    "tStartMs": 593060,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "세 번째 프랜차이즈는 BHC, 치킨집입니다"
+    } ]
+  }, {
+    "tStartMs": 598230,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "치킨 프랜차이즈가 너무 많아서"
+    } ]
+  }, {
+    "tStartMs": 600390,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "정말 어디를 추천할까 굉장히 고민을 했는데요"
+    } ]
+  }, {
+    "tStartMs": 603870,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "그래도 한국에 오면은 좀 먹어봐야 될 치킨 한 가지를 꼽자면"
+    } ]
+  }, {
+    "tStartMs": 607930,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "BHC의 뿌링클 치킨을 꼽아볼까 해요"
+    } ]
+  }, {
+    "tStartMs": 613320,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "이 치킨이..."
+    } ]
+  }, {
+    "tStartMs": 614690,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "좀 특이한 치킨이에요"
+    } ]
+  }, {
+    "tStartMs": 616130,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "다른 나라에서 많이 먹는 그냥 후라이드 치킨,"
+    } ]
+  }, {
+    "tStartMs": 618950,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "양념 치킨 같은 게 아니라 치즈 파우더 치킨이에요"
+    } ]
+  }, {
+    "tStartMs": 623910,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "치즈 파우더 치킨"
+    } ]
+  }, {
+    "tStartMs": 625070,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "이 말을 들었을 때 어떤 느낌이 들까요?"
+    } ]
+  }, {
+    "tStartMs": 628470,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "좀 짤 것 같다?"
+    } ]
+  }, {
+    "tStartMs": 629890,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "이런 느낌이 들려나? 아니면 느끼한 거 아니야?"
+    } ]
+  }, {
+    "tStartMs": 632120,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "이런 생각이 들 수 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 633580,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "근데 이 뿌링클은 오히려 좀 달달한 치즈 파우더 치킨이에요"
+    } ]
+  }, {
+    "tStartMs": 639540,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "그래서 이게 중독성이 미쳤습니다"
+    } ]
+  }, {
+    "tStartMs": 643300,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "이것도 그래서 한 번씩 생각이 나요"
+    } ]
+  }, {
+    "tStartMs": 646290,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "한 3, 4달 안 먹으면 '아 뿌링클 이제 좀 먹을 때 됐는데'"
+    } ]
+  }, {
+    "tStartMs": 649920,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "하면서 한 번씩 시켜 먹고 저는 굉장히 좋아하는 치킨인데"
+    } ]
+  }, {
+    "tStartMs": 654430,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "살짝 달기 때문에 호불호가 나뉠 수는 있다"
+    } ]
+  }, {
+    "tStartMs": 658750,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "하지만 혹시나 제 외국인 친구가 한국에 놀러 왔다"
+    } ]
+  }, {
+    "tStartMs": 662900,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "오늘 밤에 파티를 벌여야 한다 하면"
+    } ]
+  }, {
+    "tStartMs": 664790,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "저는 단연코 뿌링클 치킨을 시킬 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 669680,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "그리고 한 가지 팁을 드리자면"
+    } ]
+  }, {
+    "tStartMs": 671780,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "뿌링클 치킨을 먹을 수 있는 방법이 다양하게 있어요"
+    } ]
+  }, {
+    "tStartMs": 675530,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "그냥 기본, 일반 치킨도 있고 아니면 순살,"
+    } ]
+  }, {
+    "tStartMs": 679300,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "순살은 뼈가 없는 치킨이라는 거거든요 순살 치킨도 있는데"
+    } ]
+  }, {
+    "tStartMs": 683660,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "저는 콤보 치킨을 추천드립니다 콤보"
+    } ]
+  }, {
+    "tStartMs": 686980,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "콤보는 맛있는 부분만 모아져 있는 치킨이에요"
+    } ]
+  }, {
+    "tStartMs": 690930,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "닭다리, 닭날개 이것만 모아져 있는 치킨이고"
+    } ]
+  }, {
+    "tStartMs": 696820,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "뿌링클 콤보"
+    } ]
+  }, {
+    "tStartMs": 699230,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "그거 시켜서 맛있게 드시면 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 701950,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "거기에 무료로 소스도 하나 같이 오거든요"
+    } ]
+  }, {
+    "tStartMs": 706310,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "요거트 소스"
+    } ]
+  }, {
+    "tStartMs": 707550,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "그것도 정말... 일단은 그냥 치킨 먹다가"
+    } ]
+  }, {
+    "tStartMs": 711550,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "조금 맛에 변주를 주고 싶다 맛에 좀 변화를 주고 싶다 하면"
+    } ]
+  }, {
+    "tStartMs": 716960,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "요거트 소스에 찍어서 먹고"
+    } ]
+  }, {
+    "tStartMs": 718820,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "다시 리프레쉬 리셋돼서"
+    } ]
+  }, {
+    "tStartMs": 721340,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "다시 또 치킨 먹고, 찍어 먹고..."
+    } ]
+  }, {
+    "tStartMs": 723590,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "그러면 진짜 행복한 파티가 될 수 있다"
+    } ]
+  }, {
+    "tStartMs": 726960,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "그래서 저는 BHC의 뿌링클 너무 추천하고 싶었고"
+    } ]
+  }, {
+    "tStartMs": 731130,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "네 번째 프랜차이즈도 치킨인데요"
+    } ]
+  }, {
+    "tStartMs": 734510,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "치킨은 도저히 하나만 추천할 수는 없었어요"
+    } ]
+  }, {
+    "tStartMs": 737510,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "또 한 가지 가져왔는데"
+    } ]
+  }, {
+    "tStartMs": 738600,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "네 번째 프랜차이즈는 교촌치킨"
+    } ]
+  }, {
+    "tStartMs": 742160,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "교촌치킨의 허니콤보입니다"
+    } ]
+  }, {
+    "tStartMs": 744900,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "이 두 가지는 한국 치킨에서 빼놓을 수가 없어요"
+    } ]
+  }, {
+    "tStartMs": 748790,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "그래서 어쩔 수 없이 두 가지를 가져온 점 이해 부탁드리고요"
+    } ]
+  }, {
+    "tStartMs": 754110,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "허니콤보의 특징은 치킨이 작습니다"
+    } ]
+  }, {
+    "tStartMs": 757500,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "닭이 작은 건 아니고"
+    } ]
+  }, {
+    "tStartMs": 758840,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "치킨의 윙, 윙 부분 있죠 날개랑 아니면 봉이라고 부르는데"
+    } ]
+  }, {
+    "tStartMs": 765740,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "날개 밑에 붙어있는 다리 같은 작은 다리 같은 부위가 있어요"
+    } ]
+  }, {
+    "tStartMs": 770630,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "거기만 담겨있는 거예요"
+    } ]
+  }, {
+    "tStartMs": 773320,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "그래서 허니'콤보',"
+    } ]
+  }, {
+    "tStartMs": 774760,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "콤보가 맛있는 것만 모아져 있는 치킨이라는 겁니다"
+    } ]
+  }, {
+    "tStartMs": 778800,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "그래서 허니콤보 소스가 굉장히 말만 들어도 알 수 있듯이"
+    } ]
+  }, {
+    "tStartMs": 783790,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "달달한 간장 소스인데 이것도 중독성이 되게 있어요"
+    } ]
+  }, {
+    "tStartMs": 789270,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "그래서 이거는 저는 어떤 기억이 있냐면"
+    } ]
+  }, {
+    "tStartMs": 794010,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "파티보다는 약간 피크닉?"
+    } ]
+  }, {
+    "tStartMs": 796400,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "어디 소풍 가서 먹는 느낌이 좀 있어요"
+    } ]
+  }, {
+    "tStartMs": 800290,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "양념치킨이나 아까 뿌링클처럼"
+    } ]
+  }, {
+    "tStartMs": 803090,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "손에 많이 묻는 치킨이 아니에요"
+    } ]
+  }, {
+    "tStartMs": 805450,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "조금 깔끔하게 먹을 수 있고"
+    } ]
+  }, {
+    "tStartMs": 807700,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "그리고 작으니까 가볍게 피크닉 가서"
+    } ]
+  }, {
+    "tStartMs": 811120,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "야외에서 많이 먹었던 기억이 나고"
+    } ]
+  }, {
+    "tStartMs": 813990,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "짭짤하고 달콤하니까 맥주 안주로 너무 좋죠"
+    } ]
+  }, {
+    "tStartMs": 818430,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "그리고 왠지 헤비하지 않은 느낌"
+    } ]
+  }, {
+    "tStartMs": 821370,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "이게 좀 작은 치킨이라서 가볍게 먹을 수 있는 그런 느낌인데"
+    } ]
+  }, {
+    "tStartMs": 826300,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "사실 저는 이 허니콤보를 그렇게 좋아하진 않아요"
+    } ]
+  }, {
+    "tStartMs": 829690,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "왜냐하면 저는 음... 뭐랄까 이게 조금 빨리 물리는 느낌이에요"
+    } ]
+  }, {
+    "tStartMs": 835470,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "물리는 거는 빨리 질린다는 거거든요"
+    } ]
+  }, {
+    "tStartMs": 838620,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "달아서 그런지 아니면 약간은 기름진 맛 때문에 그런지"
+    } ]
+  }, {
+    "tStartMs": 843960,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "전 빨리 물리는 편이었는데"
+    } ]
+  }, {
+    "tStartMs": 846070,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "그거를 해결해 줄 방법을 저희 오빠가 찾았습니다"
+    } ]
+  }, {
+    "tStartMs": 850050,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "이 교촌치킨에서 파는 다양한 소스 중에"
+    } ]
+  }, {
+    "tStartMs": 854010,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "레드 소스? 레드 양념 소스인가?"
+    } ]
+  }, {
+    "tStartMs": 856760,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "그런 게 있어요 그거를 같이 주문을 하는 거예요"
+    } ]
+  }, {
+    "tStartMs": 859880,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "한 500원이면... 1,000원인가 500원인가"
+    } ]
+  }, {
+    "tStartMs": 862320,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "그 정도 하면 추가할 수 있거든요"
+    } ]
+  }, {
+    "tStartMs": 864110,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "그래서 허니콤보 먼저 먹다가 레드콤보,"
+    } ]
+  }, {
+    "tStartMs": 867620,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "아 원래 허니콤보, 레드콤보라고 좀 더 매운 버전 치킨이 있는데"
+    } ]
+  }, {
+    "tStartMs": 872100,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "그 치킨의 소스예요"
+    } ]
+  }, {
+    "tStartMs": 873760,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "그 소스, 레드소스를 사서 찍어 먹으면"
+    } ]
+  }, {
+    "tStartMs": 877060,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "느끼함이 싹 사라지면서"
+    } ]
+  }, {
+    "tStartMs": 879390,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "무한으로 먹을 수 있게 된다고 해서 따라해보니까"
+    } ]
+  }, {
+    "tStartMs": 883550,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "진짜 확실히 너무 좋아요"
+    } ]
+  }, {
+    "tStartMs": 886910,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "교촌치킨 먹고 싶다, 갑자기!"
+    } ]
+  }, {
+    "tStartMs": 888930,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "제가 안 먹은지 좀 오래됐는데"
+    } ]
+  }, {
+    "tStartMs": 892280,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "교촌치킨도 너무너무 추천드립니다"
+    } ]
+  }, {
+    "tStartMs": 894940,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "네, 이렇게 네 가지 프랜차이즈 추천했고"
+    } ]
+  }, {
+    "tStartMs": 897930,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "이제 다섯 번째 프랜차이즈는요"
+    } ]
+  }, {
+    "tStartMs": 900760,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "롯데리아입니다 롯데리아"
+    } ]
+  }, {
+    "tStartMs": 902830,
+    "dDurationMs": 6070,
+    "segs": [ {
+      "utf8": "여러분들 한국의 햄버거 많이 드셔보셨나요 한국에서?"
+    } ]
+  }, {
+    "tStartMs": 908900,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "한국에서도 맥도날드 있고요 버거킹 있고요"
+    } ]
+  }, {
+    "tStartMs": 912580,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "맘스터치라고 치킨 버거 가게도 있고 한데"
+    } ]
+  }, {
+    "tStartMs": 917500,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "저는 한 가지 추천하자면 롯데리아를 한번 드셔보셔라 라고 하고 싶고"
+    } ]
+  }, {
+    "tStartMs": 922630,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "인천공항에서도 볼 수 있잖아요"
+    } ]
+  }, {
+    "tStartMs": 924820,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "어딜 가나 이렇게 볼 수 있어서 롯데리아를 추천해주고 싶은데"
+    } ]
+  }, {
+    "tStartMs": 929780,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "롯데리아가 한국의 최초 햄버거 프랜차이즈예요"
+    } ]
+  }, {
+    "tStartMs": 934230,
+    "dDurationMs": 6940,
+    "segs": [ {
+      "utf8": "그래서 저도 어렸을 때부터 엄청, 가장 많이 먹었던 버거가 롯데리아가 아닐까 생각하고"
+    } ]
+  }, {
+    "tStartMs": 941170,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "롯데리아 버거의 특징이라고 하면"
+    } ]
+  }, {
+    "tStartMs": 943490,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "고기가 좀 많이 갈려있는 느낌이에요"
+    } ]
+  }, {
+    "tStartMs": 947620,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "되게 부드러운 느낌"
+    } ]
+  }, {
+    "tStartMs": 949230,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "고기의 식감보다는 살짝 정말 패티?"
+    } ]
+  }, {
+    "tStartMs": 952300,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "되게 부드러운 패티를 먹는 느낌이고"
+    } ]
+  }, {
+    "tStartMs": 955380,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "맛 자체도 그렇게 강하지 않습니다"
+    } ]
+  }, {
+    "tStartMs": 957820,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "그래서 뭐 이거를 좋아하시는 분도 있고 싫어하시는 분도 있어요"
+    } ]
+  }, {
+    "tStartMs": 963130,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "그냥 좀 자극적인 거 좋아하시는 분들은 안 좋아하실 수 있는데"
+    } ]
+  }, {
+    "tStartMs": 967870,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "어른들도 먹을 수 있고 아이들도 먹을 수 있는 그런 맛입니다"
+    } ]
+  }, {
+    "tStartMs": 972240,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "그래서 추천하고 싶은 버거가 또 있죠"
+    } ]
+  }, {
+    "tStartMs": 976840,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "롯데리아의 가장 유명한 버거라고 하면"
+    } ]
+  }, {
+    "tStartMs": 979680,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "불고기 버거 한국의 버거죠"
+    } ]
+  }, {
+    "tStartMs": 982600,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "한국 불고기 소스를 사용해서 패티를 만들어서"
+    } ]
+  }, {
+    "tStartMs": 987350,
+    "dDurationMs": 6440,
+    "segs": [ {
+      "utf8": "먹는 달콤 짭짤한 그런 간장 소스 패티 버거인데요"
+    } ]
+  }, {
+    "tStartMs": 993790,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "이것도 맛있긴 해요 저렴하고 그래서 좋은데"
+    } ]
+  }, {
+    "tStartMs": 997880,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "이거보다 더 맛있는 게 저는"
+    } ]
+  }, {
+    "tStartMs": 999870,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "'한우 불고기 버거'라고 있습니다"
+    } ]
+  }, {
+    "tStartMs": 1002200,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "한우 불고기"
+    } ]
+  }, {
+    "tStartMs": 1004380,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "Korean Cow(?) Bulgogi Burger예요"
+    } ]
+  }, {
+    "tStartMs": 1008200,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "그래서 좀 더 하이 퀄리티 느낌이 나잖아요"
+    } ]
+  }, {
+    "tStartMs": 1011670,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "그래서 확실히 패티의 식감이 더 좋아요"
+    } ]
+  }, {
+    "tStartMs": 1016160,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "갈려져 있는 그런 고기의 느낌이 아니라"
+    } ]
+  }, {
+    "tStartMs": 1019320,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "미트볼 같은 느낌이 아니라"
+    } ]
+  }, {
+    "tStartMs": 1020900,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "정말 고기를 먹는 느낌이 조금 더 나서 더 맛있고"
+    } ]
+  }, {
+    "tStartMs": 1025800,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "소스도 더 맛있고 빵도 더 맛있습니다"
+    } ]
+  }, {
+    "tStartMs": 1028510,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "그래서 저는 롯데리아 가면 항상 한우불고기버거 먹고 있거든요"
+    } ]
+  }, {
+    "tStartMs": 1032920,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "그래서 여러분들도 고민된다 하면 그거 추천드리고"
+    } ]
+  }, {
+    "tStartMs": 1036770,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "사실 롯데리아는 버거보다 더 기대가 되는 게 있어요"
+    } ]
+  }, {
+    "tStartMs": 1041500,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "그것은 바로 감자튀김입니다 감튀, 감자튀김"
+    } ]
+  }, {
+    "tStartMs": 1046350,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "감자튀김이 롯데리아가 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 1049000,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "근데 일반 감자튀김이 아니라"
+    } ]
+  }, {
+    "tStartMs": 1051490,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "양념감자라는 것이 있습니다 양념감자, 들어보셨나요?"
+    } ]
+  }, {
+    "tStartMs": 1055490,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "이게 세트 주문할 때 햄버거 고르고 세트해서"
+    } ]
+  }, {
+    "tStartMs": 1059550,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "'감자를 양념감자로 변경하겠습니다' 그 옵션이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1063560,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "이걸로 하면 몇백원 추가하면 아마 됐던 걸로 기억을 하는데"
+    } ]
+  }, {
+    "tStartMs": 1068680,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "그걸로 꼭 바꿔드셔야 돼요 여러분 이거 잘하고 있나 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 1071890,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "롯데리아 가시면 양념감자로 바꿔먹어야 되고"
+    } ]
+  }, {
+    "tStartMs": 1075420,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "양념감자는 감자를 케첩에 찍어먹고"
+    } ]
+  }, {
+    "tStartMs": 1079340,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "그냥 소금에 드시는 분이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1081610,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "이거는 시즈닝, 스프를 뿌려서 먹는 감자입니다"
+    } ]
+  }, {
+    "tStartMs": 1086000,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "그래서 이렇게 쉐킷쉐킷 흔들어서 먹는 감자인데"
+    } ]
+  }, {
+    "tStartMs": 1090100,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "맛이 세 가지가 있어요"
+    } ]
+  }, {
+    "tStartMs": 1091720,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "어니언, 칠리, 치즈 이렇게 세 가지가 있는데"
+    } ]
+  }, {
+    "tStartMs": 1094910,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "그 중에서도 저는 칠리 제일 많이 먹는 것 같고"
+    } ]
+  }, {
+    "tStartMs": 1099910,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "그냥 좀 오늘은 느끼한 거 먹고 싶다 하면 치즈도 좋아요"
+    } ]
+  }, {
+    "tStartMs": 1104630,
+    "dDurationMs": 5980,
+    "segs": [ {
+      "utf8": "그건 그때그때 바뀌는데 두 가지 다 추천하고"
+    } ]
+  }, {
+    "tStartMs": 1110610,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "여러분들 양념감자를 잊지 말아주세요"
+    } ]
+  }, {
+    "tStartMs": 1112650,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "롯데리아의 양념감자"
+    } ]
+  }, {
+    "tStartMs": 1114150,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "그것만 먹으러 가도 될 정도로 저는"
+    } ]
+  }, {
+    "tStartMs": 1116420,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "양념감자 먹으러 롯데리아 자주 갑니다"
+    } ]
+  }, {
+    "tStartMs": 1119100,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "그래서 다섯 번째 롯데리아까지 추천을 해봤습니다"
+    } ]
+  }, {
+    "tStartMs": 1123670,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "이제 햄버거 치킨 다 했으니까 피자 추천해볼까요?"
+    } ]
+  }, {
+    "tStartMs": 1127290,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "한국의 피자 프랜차이즈 이것도 상당히 많았는데"
+    } ]
+  }, {
+    "tStartMs": 1131240,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "제가 추천하고 싶은 피자 프랜차이즈는"
+    } ]
+  }, {
+    "tStartMs": 1135020,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "피자스쿨입니다 들어보셨을까요? 피자스쿨?"
+    } ]
+  }, {
+    "tStartMs": 1139120,
+    "dDurationMs": 7310,
+    "segs": [ {
+      "utf8": "정말 한국에 맛있는 피자집 많은데 피자스쿨을 고른 이유가"
+    } ]
+  }, {
+    "tStartMs": 1146430,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "피자스쿨 딱 들으면 어떤 이미지예요?"
+    } ]
+  }, {
+    "tStartMs": 1148840,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "피자 + 스쿨"
+    } ]
+  }, {
+    "tStartMs": 1150350,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "그러니까 학생들을 위한 피자, 저도 학생때 많이 먹었던 피자예요"
+    } ]
+  }, {
+    "tStartMs": 1155990,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "그러니까 가격이 저렴합니다"
+    } ]
+  }, {
+    "tStartMs": 1158990,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "그래서 피자스쿨 학생때 많이 먹었는데"
+    } ]
+  }, {
+    "tStartMs": 1163540,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "그렇다고 해서 퀄리티가 안 좋지 않아요"
+    } ]
+  }, {
+    "tStartMs": 1166370,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "상당히 퀄리티가 좋고"
+    } ]
+  }, {
+    "tStartMs": 1168230,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "근데 가성비가 좋다 라고 하죠"
+    } ]
+  }, {
+    "tStartMs": 1170550,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "가격은 싼데 맛도 있고 그래서 좋아요"
+    } ]
+  }, {
+    "tStartMs": 1174600,
+    "dDurationMs": 6030,
+    "segs": [ {
+      "utf8": "물론 어디 시카고 피자 아니면 화덕 피자,"
+    } ]
+  }, {
+    "tStartMs": 1180630,
+    "dDurationMs": 6980,
+    "segs": [ {
+      "utf8": "성수나 서울 가서 먹는 피자 전문점보다는"
+    } ]
+  }, {
+    "tStartMs": 1187610,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "고급스러운 맛이 안 날 수도 있겠지만"
+    } ]
+  }, {
+    "tStartMs": 1190440,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "피자스쿨만의 감성이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1192690,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "저는 피자스쿨을 생각하면 어떤 게 떠오르냐면"
+    } ]
+  }, {
+    "tStartMs": 1196500,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "시험기간이 떠올라요"
+    } ]
+  }, {
+    "tStartMs": 1198180,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "학원에 가서 학교 끝나고 학원에서 열심히 공부하고"
+    } ]
+  }, {
+    "tStartMs": 1202900,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "집에 갈 때쯤에 너무 배고프거든요 그때"
+    } ]
+  }, {
+    "tStartMs": 1205760,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "한창 자라나는 성장기기도 하고"
+    } ]
+  }, {
+    "tStartMs": 1208540,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "배고플 때 선생님들이 피자스쿨 피자를 이렇게 막 들고 오세요"
+    } ]
+  }, {
+    "tStartMs": 1213760,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "시험 준비 때문에 고생하는 저희들을 위해서"
+    } ]
+  }, {
+    "tStartMs": 1216940,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "가끔씩 이렇게 시험기간에"
+    } ]
+  }, {
+    "tStartMs": 1218790,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "피자를 사주시는 선생님들이 계셨어요"
+    } ]
+  }, {
+    "tStartMs": 1222100,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "그래서 그때 친구들이랑 피자 나눠먹으면서 너무 행복했던"
+    } ]
+  }, {
+    "tStartMs": 1226690,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "그런 추억이 떠오르는 피자거든요"
+    } ]
+  }, {
+    "tStartMs": 1229610,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "그래서 어떤 피자를 추천하냐면"
+    } ]
+  }, {
+    "tStartMs": 1231830,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "여기 피자 진짜 그냥 거의 다 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 1233960,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "거의 다 먹어봤고 맛있는데"
+    } ]
+  }, {
+    "tStartMs": 1236320,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "무난한 피자는 불고기 피자"
+    } ]
+  }, {
+    "tStartMs": 1238750,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "불고기가 많네! 몰랐는데!"
+    } ]
+  }, {
+    "tStartMs": 1241050,
+    "dDurationMs": 5900,
+    "segs": [ {
+      "utf8": "불고기 피자가 한국식 고기 피자니까 먹어볼 만할 것 같고"
+    } ]
+  }, {
+    "tStartMs": 1246950,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "근데 또 도전해볼 만한 거가"
+    } ]
+  }, {
+    "tStartMs": 1250400,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "포테이토 피자"
+    } ]
+  }, {
+    "tStartMs": 1251280,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "이게 한국 사람들한테는 너무나도 익숙한 피자인데"
+    } ]
+  }, {
+    "tStartMs": 1255580,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "미국이나 유럽에서는"
+    } ]
+  }, {
+    "tStartMs": 1257300,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "탄수화물 위에 탄수화물을 먹는다는 게 좀 이상하다,"
+    } ]
+  }, {
+    "tStartMs": 1262350,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "낯설다라고 생각하시는 분들도 있더라고요"
+    } ]
+  }, {
+    "tStartMs": 1264670,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "근데 포테이토 피자 정말 맛있습니다"
+    } ]
+  }, {
+    "tStartMs": 1267150,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "이게 피자 한 조각에"
+    } ]
+  }, {
+    "tStartMs": 1269230,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "감자 한 조각, 그리고 거기 위에 베이컨 한 조각,"
+    } ]
+  }, {
+    "tStartMs": 1272670,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "그리고 그 위에 마요네즈,"
+    } ]
+  }, {
+    "tStartMs": 1273900,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "메요네즈 소스가 쫙 뿌려져 있어요"
+    } ]
+  }, {
+    "tStartMs": 1277280,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "정말 맛있거든요 그래서 피자스쿨 포테이토 피자도"
+    } ]
+  }, {
+    "tStartMs": 1282060,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "한국식 피자, 아시안식 피자? 그런 느낌으로 한번 드셔보시면"
+    } ]
+  }, {
+    "tStartMs": 1286660,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "왜 먹는지 한번..."
+    } ]
+  }, {
+    "tStartMs": 1289710,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "이게 스테디셀러이기 때문에 한번 드셔보시는 거 추천이고"
+    } ]
+  }, {
+    "tStartMs": 1294310,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "저는 피자스쿨에서 호불호가 갈릴 수 있는 건데"
+    } ]
+  }, {
+    "tStartMs": 1300160,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "고구마 피자 좋아해요 고구마 피자"
+    } ]
+  }, {
+    "tStartMs": 1302810,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "고구마 좋아하시는 분들은 한번 드셔보셨으면 좋겠어요"
+    } ]
+  }, {
+    "tStartMs": 1306820,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "이게 좀 상상이 안 될 수도 있거든요"
+    } ]
+  }, {
+    "tStartMs": 1308510,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "피자 위에 고구마? 음?"
+    } ]
+  }, {
+    "tStartMs": 1310500,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "이렇게 될 수 있는데 이거는 어떤 맛이냐면"
+    } ]
+  }, {
+    "tStartMs": 1313840,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "달달한 고구마랑 위에 허니 머스타드 소스가 이렇게 쫙 올라가 있어요"
+    } ]
+  }, {
+    "tStartMs": 1319120,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "그래서 노란색 비주얼의 피자인데"
+    } ]
+  }, {
+    "tStartMs": 1323450,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "이거는 디저트를 먹는 느낌도 나고"
+    } ]
+  }, {
+    "tStartMs": 1326500,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "근데 은근히 또 짭짤해요 그래서 식사가 되고 해서"
+    } ]
+  }, {
+    "tStartMs": 1331620,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "사실 고구마 피자만 먹으면 조금 질릴 수 있는데"
+    } ]
+  }, {
+    "tStartMs": 1335740,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "아까 얘기했던 뭐 불고기 피자"
+    } ]
+  }, {
+    "tStartMs": 1338530,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "아니면 좀 매운 핫치킨 피자 이런 거 있어요"
+    } ]
+  }, {
+    "tStartMs": 1340870,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "이런 거랑 같이 두 개 시켜가지고"
+    } ]
+  }, {
+    "tStartMs": 1343460,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "친구들이랑 나눠 먹으면"
+    } ]
+  }, {
+    "tStartMs": 1345670,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "아 정말 조합이 참 좋습니다"
+    } ]
+  }, {
+    "tStartMs": 1348040,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "최고의 조합이기 때문에"
+    } ]
+  }, {
+    "tStartMs": 1350940,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "저는 이 세 가지 피자 추천해 볼 수 있을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1353890,
+    "dDurationMs": 5950,
+    "segs": [ {
+      "utf8": "그래서 저렴하게 많이 먹었던 피자라는 거 추천해 봤고요"
+    } ]
+  }, {
+    "tStartMs": 1359840,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "이제 일곱 번째 프랜차이즈 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 1362190,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "일곱 번째는 빵집인데요"
+    } ]
+  }, {
+    "tStartMs": 1364990,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "파리바게트 입니다"
+    } ]
+  }, {
+    "tStartMs": 1366700,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "한국 빵집이 뭐 많아요 그냥 개인 베이커리도 있고"
+    } ]
+  }, {
+    "tStartMs": 1371000,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "카페 맛있는 디저트집 너무 많죠"
+    } ]
+  }, {
+    "tStartMs": 1373930,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "근데 그 중에서도 저는 파리바게트를 추천하고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 1377710,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "제가 아르바이트를 했던 곳이기도 하고"
+    } ]
+  }, {
+    "tStartMs": 1380460,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "뭐 그냥 한국에서 제일 많이 볼 수 있는 빵집일 거예요 베이커리"
+    } ]
+  }, {
+    "tStartMs": 1385280,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "어... 여기는 언제 추천하고 싶냐 보통 한국 여행 오셔서"
+    } ]
+  }, {
+    "tStartMs": 1391390,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "아침을 어디서 먹냐 이런 거 물어보시는 분들이 계셨거든요"
+    } ]
+  }, {
+    "tStartMs": 1395490,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "호텔 조식도 괜찮지만 밖에 나가서 먹고 싶은데"
+    } ]
+  }, {
+    "tStartMs": 1399710,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "문을 보통 한 10시쯤부터 여니까 가게들이"
+    } ]
+  }, {
+    "tStartMs": 1403510,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "'아침 식사를 어디서 하지?' 하셨던 분들이 있을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 1406610,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "저는 그럴 때마다 '파리바게트를 가라'라고 말씀을 드리고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 1411070,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "여기는 오전 7시부터 문을 엽니다"
+    } ]
+  }, {
+    "tStartMs": 1414400,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "조금 늦으면 한 8시부터 여는 지점들도 있는데"
+    } ]
+  }, {
+    "tStartMs": 1418980,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "보통 7시에 여니까 그때 일어나서 딱 가서"
+    } ]
+  }, {
+    "tStartMs": 1422440,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "빵, 방금 나온 따끈따끈한 빵"
+    } ]
+  }, {
+    "tStartMs": 1425570,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "정말 상상만 해도 침이 나오는데"
+    } ]
+  }, {
+    "tStartMs": 1430090,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "아 너무 냄새도 좋고"
+    } ]
+  }, {
+    "tStartMs": 1432490,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "그냥 그 분위기가 너무 좋죠"
+    } ]
+  }, {
+    "tStartMs": 1434330,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "아침 새벽에 빵 냄새 나고"
+    } ]
+  }, {
+    "tStartMs": 1437090,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "거기 커피도 주문할 수 있거든요"
+    } ]
+  }, {
+    "tStartMs": 1439410,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "커피랑 같이 주문해서"
+    } ]
+  }, {
+    "tStartMs": 1440960,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "거기 테이블도 보통 다 있어요 거기 앉아서 먹으면"
+    } ]
+  }, {
+    "tStartMs": 1444740,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "너무나도 완벽한 아침 식사가 될 수 있을 것 같아서"
+    } ]
+  }, {
+    "tStartMs": 1447860,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "아침 식사로 추천을 드리고요"
+    } ]
+  }, {
+    "tStartMs": 1450300,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "빵 종류가 워낙 많아요"
+    } ]
+  }, {
+    "tStartMs": 1451960,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "근데 그 중에서 디디 Pick 빵을 골라보자면"
+    } ]
+  }, {
+    "tStartMs": 1455620,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "저는 파리바게트에 토스트랑 소세지 빵 존이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1461860,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "거기 소세지 빵 존에서 먹는 것들을 좋아하는데"
+    } ]
+  }, {
+    "tStartMs": 1466120,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "그 중에서도 제가 알바할 때부터 많이 먹었던 게"
+    } ]
+  }, {
+    "tStartMs": 1469240,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "뽀드득 소세지 빵이라고 하는 게 있어요"
+    } ]
+  }, {
+    "tStartMs": 1472610,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "빵이 되게 쫀득쫀득한 빵에"
+    } ]
+  }, {
+    "tStartMs": 1474960,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "소세지가 커다란 게 하나 들어가 있고"
+    } ]
+  }, {
+    "tStartMs": 1477110,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "그리고 거기 위에 뭔가 야채,"
+    } ]
+  }, {
+    "tStartMs": 1479540,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "제가 알기로는 그게 아마 무일 거예요"
+    } ]
+  }, {
+    "tStartMs": 1482110,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "되게 얇게 썬 무가 뽀드득 뽀드득 식감이 있는 무가 딱 올라가 있어요"
+    } ]
+  }, {
+    "tStartMs": 1489150,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "'뽀드득' 식감은 아마 소세지 식감일 거예요, 그래도 아무튼"
+    } ]
+  }, {
+    "tStartMs": 1492590,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "그 조화가 너무 좋아요"
+    } ]
+  }, {
+    "tStartMs": 1495190,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "그래서 뽀드득 소세지 빵을 저는 추천드리고요"
+    } ]
+  }, {
+    "tStartMs": 1499140,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "그 옆에 있는 '쫄깃한 피자빵'"
+    } ]
+  }, {
+    "tStartMs": 1502020,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "납작한 동그란 피자빵이 있거든요"
+    } ]
+  }, {
+    "tStartMs": 1504130,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "그것도 굉장히 좋아합니다"
+    } ]
+  }, {
+    "tStartMs": 1507420,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "그리고 여기도 그냥 샌드위치 토스트 다 잘하거든요"
+    } ]
+  }, {
+    "tStartMs": 1510630,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "그래서 이삭 토스트 못 찾으신 분들"
+    } ]
+  }, {
+    "tStartMs": 1513390,
+    "dDurationMs": 5900,
+    "segs": [ {
+      "utf8": "그냥 다양한 빵이랑 같이 드시고 싶은 분들은 파리바게트도 괜찮고 그래요"
+    } ]
+  }, {
+    "tStartMs": 1519290,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "아 이런 피자빵류도 맛있고..."
+    } ]
+  }, {
+    "tStartMs": 1521610,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "조금만 더 추천해드려도 돼요?"
+    } ]
+  }, {
+    "tStartMs": 1523440,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "파리바게트에 맛있는 거 많거든요"
+    } ]
+  }, {
+    "tStartMs": 1525840,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "저는 최근에 진짜 많이 사 먹은 게"
+    } ]
+  }, {
+    "tStartMs": 1528260,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "'뜯어먹는 롤치즈브레드'라는 게 있거든요"
+    } ]
+  }, {
+    "tStartMs": 1531410,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "그게 이렇게 동그란 롤치즈브레드가 한 6개인가? 8개인가?"
+    } ]
+  }, {
+    "tStartMs": 1536050,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "들어있는 그게 있어요"
+    } ]
+  }, {
+    "tStartMs": 1538640,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "이게 왜 이렇게 맛있는지 몰라요"
+    } ]
+  }, {
+    "tStartMs": 1541150,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "이게 탄수화물 폭탄이거든요"
+    } ]
+  }, {
+    "tStartMs": 1544790,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "그래서 밤에 이렇게 일하다가 에너지를 너무 많이 써서"
+    } ]
+  }, {
+    "tStartMs": 1548130,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "'오늘 탄수화물 폭탄을 한번 맞아보고 싶다' 할 때"
+    } ]
+  }, {
+    "tStartMs": 1552160,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "저는 파리바게트으로 이렇게 걸어가서 뜯어먹는 롤치즈브레드를 사요"
+    } ]
+  }, {
+    "tStartMs": 1556610,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "그래서 한 3개를 그 자리에서 막 먹는데"
+    } ]
+  }, {
+    "tStartMs": 1559100,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "이거 그냥 먹어도 맛있지만 더 맛있게 먹는 방법은요"
+    } ]
+  }, {
+    "tStartMs": 1562970,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "잼 같은 거 한 겹 발라서 먹거나"
+    } ]
+  }, {
+    "tStartMs": 1565560,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "아니면 땅콩잼, 버터,"
+    } ]
+  }, {
+    "tStartMs": 1568860,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "아니면 크림치즈 같은 거 발라 먹는 게"
+    } ]
+  }, {
+    "tStartMs": 1572070,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "훨씬 더 맛있게 먹을 수 있습니다"
+    } ]
+  }, {
+    "tStartMs": 1574180,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "빵이 정말 쫄깃쫄깃하고 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 1577410,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "입에 들어가면 행복한 맛이니까"
+    } ]
+  }, {
+    "tStartMs": 1580200,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "이것도 집에 두고 드실 분들은 괜찮고"
+    } ]
+  }, {
+    "tStartMs": 1585060,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "사실 저는 파리바게트를 정말 어렸을 때부터"
+    } ]
+  }, {
+    "tStartMs": 1588710,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "어머니가 이렇게 많이 사주셔서 많이 먹었는데"
+    } ]
+  }, {
+    "tStartMs": 1592330,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "제일 많이 먹은 거는 포장되어 있는 빵 중에"
+    } ]
+  }, {
+    "tStartMs": 1597850,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "'촉촉한 치즈케이크'라는 빵이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1601450,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "이거는 카스테라? 치즈 카스테라 같은 건데요"
+    } ]
+  }, {
+    "tStartMs": 1605700,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "이거를 아마 제일 많이 먹었던 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1608340,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "뭔가 그냥 입맛 없을 때 그냥 부드럽게 우유랑"
+    } ]
+  }, {
+    "tStartMs": 1611610,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "편하게 먹을려고 많이 먹었던 거고"
+    } ]
+  }, {
+    "tStartMs": 1615340,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "음... 그냥 간식으로도 너무 좋아요 디저트로도 좋고"
+    } ]
+  }, {
+    "tStartMs": 1620730,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "그래서 촉촉한 치즈케이크도 참 괜찮습니다"
+    } ]
+  }, {
+    "tStartMs": 1624030,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "있다면 그 옆에 촉촉한 고구마 케이크도 맛있고요 (*현재 단종*)"
+    } ]
+  }, {
+    "tStartMs": 1627380,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "그 촉촉한 시리즈 참 좋아했습니다"
+    } ]
+  }, {
+    "tStartMs": 1630320,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그래서 파리바게트는 한번 가셔서"
+    } ]
+  }, {
+    "tStartMs": 1633810,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "맛있는 거 드셔보시면 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1637230,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "그리고 이제 여덟 번째 프랜차이즈 추천해보겠습니다"
+    } ]
+  }, {
+    "tStartMs": 1640140,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "여덟 번째는,"
+    } ]
+  }, {
+    "tStartMs": 1641630,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "메가커피입니다 메가커피"
+    } ]
+  }, {
+    "tStartMs": 1644860,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "와~ 이 카페의 나라 한국에서"
+    } ]
+  }, {
+    "tStartMs": 1646730,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "제가 메가커피를 추천하게 될 줄은 몰랐는데"
+    } ]
+  }, {
+    "tStartMs": 1650230,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "왜 그러냐면"
+    } ]
+  }, {
+    "tStartMs": 1651620,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "정말 요즘은 하이퀄리티, 뭐 너무너무 좋은 원두를 사용한"
+    } ]
+  }, {
+    "tStartMs": 1656640,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "복잡한 맛이 나는 그런 커피 전문점들이 많아요"
+    } ]
+  }, {
+    "tStartMs": 1661390,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "그리고 저도 그런 곳 가는 거 너무 좋아하는데"
+    } ]
+  }, {
+    "tStartMs": 1664730,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "근데 한국에 딱 한번 왔다 그래서"
+    } ]
+  }, {
+    "tStartMs": 1668100,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "정말 한국인들이 많이 먹는 그런 커피를 먹어보고 싶다 하면"
+    } ]
+  }, {
+    "tStartMs": 1671680,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "아무래도 메가 커피이지 않을까 하는 생각이 들더라고요"
+    } ]
+  }, {
+    "tStartMs": 1676570,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "왜냐하면 한국하면 떠오르는 커피가 아이스 아메리카노 아아잖아요"
+    } ]
+  }, {
+    "tStartMs": 1681830,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "이 아아의 완벽한 이미지,"
+    } ]
+  }, {
+    "tStartMs": 1686110,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "정해진 이미지가 조금 커다란 사이즈의 아메리카노를"
+    } ]
+  }, {
+    "tStartMs": 1691150,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "사람들이 이렇게 출근길에 들고 다니는 모습"
+    } ]
+  }, {
+    "tStartMs": 1694430,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "드라마나 유튜브에서 많이 보셨을 것 같은데요 딱 그겁니다"
+    } ]
+  }, {
+    "tStartMs": 1698150,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "그런 경험을 여러분들이 해보셨으면 좋겠어서"
+    } ]
+  }, {
+    "tStartMs": 1700760,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "메가 커피를 추천해요"
+    } ]
+  }, {
+    "tStartMs": 1702920,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "커다란 사이즈 파는 카페 많은데 그중에서도"
+    } ]
+  }, {
+    "tStartMs": 1706740,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "이제 확실히 자리를 잡은 게 메가 커피인 것 같고"
+    } ]
+  }, {
+    "tStartMs": 1710680,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "저도 이런 큰 사이즈 커피 먹을 때는"
+    } ]
+  }, {
+    "tStartMs": 1713160,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "메가 커피 자주 가요"
+    } ]
+  }, {
+    "tStartMs": 1714550,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "그냥 무난하게 언제든지 큰 고민하지 않고"
+    } ]
+  }, {
+    "tStartMs": 1718610,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "'오늘 커피 먹을까? 그럼 그냥 메가 커피 해서 먹을까?'"
+    } ]
+  }, {
+    "tStartMs": 1721740,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "이렇게... 생각이 흘러가는 느낌입니다"
+    } ]
+  }, {
+    "tStartMs": 1726400,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "아이스 아메리카노를 정말 즐겨보고 싶다면"
+    } ]
+  }, {
+    "tStartMs": 1729380,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "개인 카페에 가서 먹는 요만한 사이즈에 주는"
+    } ]
+  }, {
+    "tStartMs": 1732960,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "맛있는 드립 커피도 괜찮지만"
+    } ]
+  }, {
+    "tStartMs": 1736180,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "커다란 한국인의 에너지 드링크,"
+    } ]
+  }, {
+    "tStartMs": 1739870,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "아이스 아메리카노도 한번 드셔보셨으면 좋겠어서"
+    } ]
+  }, {
+    "tStartMs": 1742870,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "메가 커피를 추천해봤습니다"
+    } ]
+  }, {
+    "tStartMs": 1745290,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "그리고 이제 아홉 번째 인데요"
+    } ]
+  }, {
+    "tStartMs": 1747940,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "아홉 번째 프랜차이즈는 '본죽'"
+    } ]
+  }, {
+    "tStartMs": 1752060,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "죽 프랜차이즈예요"
+    } ]
+  }, {
+    "tStartMs": 1753160,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "본죽이라는 프랜차이즈입니다"
+    } ]
+  }, {
+    "tStartMs": 1755360,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "여기는 많이 아실까 모르겠어요"
+    } ]
+  }, {
+    "tStartMs": 1758030,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "애초에 '죽'이라는 요리를 여러분들이 많이 안 드셔보셨을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 1763820,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "사실 죽은 한국인들이 좀 아플 때 컨디션 안 좋을 때"
+    } ]
+  }, {
+    "tStartMs": 1768440,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "그럴 때 먹는 음식이에요"
+    } ]
+  }, {
+    "tStartMs": 1770350,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "그래서 감기 걸린 친구 있으면 죽 사주기도 하고"
+    } ]
+  }, {
+    "tStartMs": 1774290,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "그런 기억이 있는 음식인데"
+    } ]
+  }, {
+    "tStartMs": 1776960,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "죽이 뭐 그냥... 아플 때 먹는 거니까"
+    } ]
+  }, {
+    "tStartMs": 1780240,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "편안한 음식이에요"
+    } ]
+  }, {
+    "tStartMs": 1782060,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "언제든지 먹어도 되고 맛이 그렇게 자극적이지도 않고"
+    } ]
+  }, {
+    "tStartMs": 1786360,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "뭐 누구든지 먹을 수 있는 그런 음식이거든요"
+    } ]
+  }, {
+    "tStartMs": 1790070,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "그래서 여러분들도 뭔가 좀 여행 와서 컨디션이 약간 안 좋다"
+    } ]
+  }, {
+    "tStartMs": 1794710,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "그럴 때 한번 먹어보는 거"
+    } ]
+  }, {
+    "tStartMs": 1797040,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "너무 좋을 것 같다는 생각에 추천해드리고 싶었고"
+    } ]
+  }, {
+    "tStartMs": 1801320,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "그러지 않았으면 좋겠지만 컨디션이 안 좋다면"
+    } ]
+  }, {
+    "tStartMs": 1804420,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "본죽 가셔서 드셔보시는 거를 추천해드려요"
+    } ]
+  }, {
+    "tStartMs": 1808210,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "그래서 여기서는 맛있는 메뉴도 많은데"
+    } ]
+  }, {
+    "tStartMs": 1811190,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "그 중에서 저의 원픽, 저는 항상 이것만 먹어요"
+    } ]
+  }, {
+    "tStartMs": 1815300,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "'불고기 낙지죽'이라는 게 있습니다 불고기 낙지죽"
+    } ]
+  }, {
+    "tStartMs": 1818930,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "불고기 참 많다 불고기를 정말 좋아하네?"
+    } ]
+  }, {
+    "tStartMs": 1823050,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "줄여서 불낙죽 이라고 부르는 죽이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1826610,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "저는 이것만 먹어요"
+    } ]
+  }, {
+    "tStartMs": 1828080,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "이게 해산물 안 좋아하시는 분은 그냥"
+    } ]
+  }, {
+    "tStartMs": 1832340,
+    "dDurationMs": 5860,
+    "segs": [ {
+      "utf8": "'소고기 야채죽' 같은 고기만 조금 들어있는 그런 죽도 있어요"
+    } ]
+  }, {
+    "tStartMs": 1838200,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "근데 그거는 뭐랄까 너무 맛이"
+    } ]
+  }, {
+    "tStartMs": 1841720,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "살짝은 마일드한 느낌이에요"
+    } ]
+  }, {
+    "tStartMs": 1843630,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "좀 맹밍한, 너무 아플 때 먹는 느낌?"
+    } ]
+  }, {
+    "tStartMs": 1846750,
+    "dDurationMs": 7360,
+    "segs": [ {
+      "utf8": "그래서 조금은 자극적이고 맛있는 게 이 불고기 낙지죽이라서 좋아하고요"
+    } ]
+  }, {
+    "tStartMs": 1854110,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "또 추천하고 싶은 거는 '전복죽'"
+    } ]
+  }, {
+    "tStartMs": 1856800,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "전복 괜찮으신 분들은 '전복 내장죽'"
+    } ]
+  }, {
+    "tStartMs": 1859790,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "아니면 '전복죽' 이런 거 드셔보시는 것도 좋을 거예요"
+    } ]
+  }, {
+    "tStartMs": 1863700,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "이게 아마 잘 팔리는 죽일 것 같고요"
+    } ]
+  }, {
+    "tStartMs": 1868290,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "죽에 대해서 제가 또 얘기를 하고 싶을 만큼"
+    } ]
+  }, {
+    "tStartMs": 1871270,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "다양한 죽이 맛있는 죽이 많은데 한 가지만 더 추천하자면"
+    } ]
+  }, {
+    "tStartMs": 1876540,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "호박죽이 있어요 단호박죽"
+    } ]
+  }, {
+    "tStartMs": 1878810,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "저는 어렸을 때 호박을 안 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 1882010,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "이거 입에도 안 됐거든요"
+    } ]
+  }, {
+    "tStartMs": 1883800,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "근데 호박 스프 이런 거 좋아하시는 분들은 한번 드셔보세요"
+    } ]
+  }, {
+    "tStartMs": 1888690,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "저도 최근에 이 단호박의 맛을 알게 돼서 먹게 된 건데"
+    } ]
+  }, {
+    "tStartMs": 1893240,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "되게 달달한 모찌 스프 같은 느낌이에요"
+    } ]
+  }, {
+    "tStartMs": 1899150,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "그래서 이거는 한번씩 디저트로 먹는 것도 괜찮고"
+    } ]
+  }, {
+    "tStartMs": 1903740,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "아니면 그냥 뭐랄까"
+    } ]
+  }, {
+    "tStartMs": 1905850,
+    "dDurationMs": 6010,
+    "segs": [ {
+      "utf8": "좀 가볍게 달달한 걸로 한 끼 때우고 싶다 하면은 먹는 거 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 1911860,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "근데 본죽에서 가장 중요한 거는 포장 팁일 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 1916060,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "포장 팁"
+    } ]
+  }, {
+    "tStartMs": 1918420,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "포장을... 하는 게 굉장히 잘 되어 있는 프랜차이즈예요"
+    } ]
+  }, {
+    "tStartMs": 1924150,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "왜냐면 아플 때 집에 가서 먹으려고 하시는 분들이 많아서"
+    } ]
+  }, {
+    "tStartMs": 1928080,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "포장 시스템이 되게 잘 되어 있는데"
+    } ]
+  }, {
+    "tStartMs": 1930960,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "기억하시면 좋을 게"
+    } ]
+  }, {
+    "tStartMs": 1932510,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "이 1인분 사이즈가 조금은 많을 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 1936690,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "성인 남자가 정말 배부르게 먹을 수 있을 만큼 되어 있는 그 사이즈라서"
+    } ]
+  }, {
+    "tStartMs": 1942530,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "보통은 두 번에 나눠 먹으면 딱 좋거든요"
+    } ]
+  }, {
+    "tStartMs": 1946170,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "그래서 이거를 내가 가서"
+    } ]
+  }, {
+    "tStartMs": 1947680,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "이렇게 따로 아픈 데 덜고 하면은 힘드니까"
+    } ]
+  }, {
+    "tStartMs": 1951430,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "거기 처음에 포장할 때부터"
+    } ]
+  }, {
+    "tStartMs": 1953670,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "\"아 이거 불고기 낙지죽 하나 할 건데요"
+    } ]
+  }, {
+    "tStartMs": 1956980,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "포장 두 개로 나눠주세요\" 이렇게 말을 하면"
+    } ]
+  }, {
+    "tStartMs": 1960640,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "두 개로 이렇게 따로 담아줍니다"
+    } ]
+  }, {
+    "tStartMs": 1962860,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "그리고 최대 세 개까지 가능하거든요"
+    } ]
+  }, {
+    "tStartMs": 1965030,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "그래서 진짜 조금만 먹고 싶다 하면은"
+    } ]
+  }, {
+    "tStartMs": 1967340,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "\"불고기 낙지죽 하나 할 건데..."
+    } ]
+  }, {
+    "tStartMs": 1969280,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "세 개로 나눠서 포장해 주세요\" 하면은"
+    } ]
+  }, {
+    "tStartMs": 1971990,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "거기서 이렇게 딱 포장 다 해 주시니까 그거 기억해 주세요"
+    } ]
+  }, {
+    "tStartMs": 1976720,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "그리고 여기다 죽을 시키면 항상 같이 오는 반찬이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1981680,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "이것도 또 별미입니다 별미"
+    } ]
+  }, {
+    "tStartMs": 1984470,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "별미는 딱 여기에서만 먹을 수 있는"
+    } ]
+  }, {
+    "tStartMs": 1987140,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "딱 그 특이한 맛이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1990100,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "특별한 맛이 있어요"
+    } ]
+  }, {
+    "tStartMs": 1991740,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "거기서 주는 게 김치, 뭐 전 김치 안 먹으니까... 김치도 있고"
+    } ]
+  }, {
+    "tStartMs": 1996890,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "장조림을 주는데 이것도 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 1999620,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "장조림은 고기를 간장에 이렇게 절여서"
+    } ]
+  }, {
+    "tStartMs": 2003240,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "죽이랑, 살짝은 이렇게 싱거운 죽이랑 같이 먹는 건데"
+    } ]
+  }, {
+    "tStartMs": 2008480,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "이것도 너무 맛있고"
+    } ]
+  }, {
+    "tStartMs": 2009830,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "동치미 국, 시원한 국이 같이 와요"
+    } ]
+  }, {
+    "tStartMs": 2013280,
+    "dDurationMs": 5450,
+    "segs": [ {
+      "utf8": "그 국은 소화가 잘 되게 도와주는 국이거든요"
+    } ]
+  }, {
+    "tStartMs": 2018730,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "그래서 이것도 같이 먹고 하면 참 좋습니다"
+    } ]
+  }, {
+    "tStartMs": 2022450,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "그래서 본죽 한번 드셔보시는 거 추천드려요"
+    } ]
+  }, {
+    "tStartMs": 2026180,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "이렇게 9개까지 했고 마지막! 10가지 추천해볼게요"
+    } ]
+  }, {
+    "tStartMs": 2030630,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "10번째 프랜차이즈는요"
+    } ]
+  }, {
+    "tStartMs": 2033920,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "설빙입니다 설빙"
+    } ]
+  }, {
+    "tStartMs": 2036390,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "요즘 계절에 먹기 너무너무 좋은 프랜차이즈잖아요"
+    } ]
+  }, {
+    "tStartMs": 2039740,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "빙수를 파는 곳이고"
+    } ]
+  }, {
+    "tStartMs": 2041450,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "설빙은 워낙 코리안 디저트, K디저트"
+    } ]
+  }, {
+    "tStartMs": 2045390,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "이런 이름으로 해외에 많이 나간 걸로 알고 있어요"
+    } ]
+  }, {
+    "tStartMs": 2048960,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "그래서 여러분들이 살고 계신 곳에도 쉽게 찾아볼 수 있을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 2054280,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "음... 빙수 뭐 맛있죠"
+    } ]
+  }, {
+    "tStartMs": 2056480,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "어느 카페나 가도 빙수를 여름에는 많이 팔고 있는데"
+    } ]
+  }, {
+    "tStartMs": 2060840,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "그 중에서도 빙수 정말 유명한 프랜차이즈는 설빙이고"
+    } ]
+  }, {
+    "tStartMs": 2066300,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "여기서는... 언제 가기가 좋냐면"
+    } ]
+  }, {
+    "tStartMs": 2070530,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "친구들이랑 보통 저녁을 저녁 약속을 잡고 저녁을 먹고"
+    } ]
+  }, {
+    "tStartMs": 2076030,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "하면 바로 밥 먹고 헤어지기가 좀 아쉬울 때가 가끔 있습니다"
+    } ]
+  }, {
+    "tStartMs": 2080720,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "근데 제 친구들은 그렇게 술을 막 엄청 좋아하는 친구들이 많이 없어요"
+    } ]
+  }, {
+    "tStartMs": 2086420,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "그래서 딱 1차 밥 먹고 이제 2차로 어디 가고 싶은데"
+    } ]
+  }, {
+    "tStartMs": 2091570,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "술은 별로 안 좋아 근데 밤이라서 커피도 좀 그래"
+    } ]
+  }, {
+    "tStartMs": 2095490,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "그래서 어디 가지? 할 때"
+    } ]
+  }, {
+    "tStartMs": 2097440,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "설빙 이런 같이 디저트 나눠 먹는 디저트 가게 가면"
+    } ]
+  }, {
+    "tStartMs": 2102820,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "얘기도 하기 좋고 같이 가볍게 먹을 수 있는 거니까"
+    } ]
+  }, {
+    "tStartMs": 2107330,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "그런 때에 많이 갑니다 설빙을"
+    } ]
+  }, {
+    "tStartMs": 2111360,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그래서 저는 설빙에서 어떤 빙수 좋아하냐면"
+    } ]
+  }, {
+    "tStartMs": 2114850,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "제일 유명한 게 인절미 빙수거든요"
+    } ]
+  }, {
+    "tStartMs": 2117420,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "근데 그 인절미 가루가 콩가루인데 그게 저는..."
+    } ]
+  }, {
+    "tStartMs": 2122270,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "약간 기침 난다 해야 되나?"
+    } ]
+  }, {
+    "tStartMs": 2123870,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "목에 잘못 삼키면 좀 힘들어요 가루도 날리고"
+    } ]
+  }, {
+    "tStartMs": 2127830,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그래서 저는 그거보다는 과일 빙수를 좀 더 좋아합니다"
+    } ]
+  }, {
+    "tStartMs": 2131320,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "과일을 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 2132850,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "제가 제일 좋아하는 건 딸기 빙수인데"
+    } ]
+  }, {
+    "tStartMs": 2136130,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "딸기 빙수에 토핑 추가할 때"
+    } ]
+  }, {
+    "tStartMs": 2139420,
+    "dDurationMs": 5610,
+    "segs": [ {
+      "utf8": "치즈 큐브, 그거 추가해서 먹으면... 너무 맛있고"
+    } ]
+  }, {
+    "tStartMs": 2145030,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "이게 딸기는 겨울에만 아마 먹을 수 있는 걸로 알고 있어서"
+    } ]
+  }, {
+    "tStartMs": 2148800,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "여름에는 메론빙수, 메론빙수도 참 좋아합니다"
+    } ]
+  }, {
+    "tStartMs": 2154300,
+    "dDurationMs": 5590,
+    "segs": [ {
+      "utf8": "근데 이 치즈큐브 맛있으니까 토핑 추가해서 먹는 거 좋아합니다"
+    } ]
+  }, {
+    "tStartMs": 2159890,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "이렇게 설빙까지 디저트로 이렇게 싹 먹으면"
+    } ]
+  }, {
+    "tStartMs": 2163750,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "너무너무 맛있을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 2165880,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "제가 오늘 소개해드린 프랜차이즈는 정말 이 맛이 생각나서,"
+    } ]
+  }, {
+    "tStartMs": 2170560,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "이삭토스트면 이삭토스트, 엽떡이면 엽떡 딱"
+    } ]
+  }, {
+    "tStartMs": 2173940,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "그 맛이 생각나서 가는 곳이기 때문에"
+    } ]
+  }, {
+    "tStartMs": 2176880,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "여러분들도 잘 메모해두셨다가 한 번쯤 다 먹어봤으면 좋겠고"
+    } ]
+  }, {
+    "tStartMs": 2182720,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "정리해보자면 꼭 가봐야 할 한국 프랜차이즈 탑10"
+    } ]
+  }, {
+    "tStartMs": 2186280,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "첫 번째는 동대문 엽기떡볶이"
+    } ]
+  }, {
+    "tStartMs": 2188990,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "두 번째는 이삭토스트"
+    } ]
+  }, {
+    "tStartMs": 2191190,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "세 번째는 BHC의 뿌링클"
+    } ]
+  }, {
+    "tStartMs": 2194080,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "네 번째는 교촌치킨의 허니콤보"
+    } ]
+  }, {
+    "tStartMs": 2196860,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "다섯 번째는 롯데리아의 한우 불고기 버거"
+    } ]
+  }, {
+    "tStartMs": 2200400,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "여섯번째는 피자스쿨의 뭐 포테이토, 불고기, 고구마 피자"
+    } ]
+  }, {
+    "tStartMs": 2204390,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "그리고 일곱번째는 파리바게트의 다양한 빵들"
+    } ]
+  }, {
+    "tStartMs": 2208480,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "그리고 여덟번째는 메가커피"
+    } ]
+  }, {
+    "tStartMs": 2210850,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "아홉번째는 본죽"
+    } ]
+  }, {
+    "tStartMs": 2213000,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "그리고 열번째는 설빙이었습니다"
+    } ]
+  }, {
+    "tStartMs": 2217900,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "오늘 이렇게 10가지를 소개해 드리다 보니까 좀 오래 걸렸는데요"
+    } ]
+  }, {
+    "tStartMs": 2223360,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "여러분들이 좋아하시는 또 다른 한국의 프랜차이즈 음식점 있으면 남겨주시고요"
+    } ]
+  }, {
+    "tStartMs": 2228570,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "또 궁금한 한국의 추천 같은 거 있으시면 댓글로 알려주시면 감사하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2233790,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "그러면 여기까지 한국에서 꼭 먹어봐야 할 프랜차이즈 TOP 10이었습니다"
+    } ]
+  }, {
+    "tStartMs": 2243119,
+    "dDurationMs": 3781,
+    "segs": [ {
+      "utf8": "네, 오늘 이렇게 여러분들에게 제가 좋아하는 프랜차이즈들"
+    } ]
+  }, {
+    "tStartMs": 2246900,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "그리고 메뉴와 함께 소개해드릴 수 있어서"
+    } ]
+  }, {
+    "tStartMs": 2249920,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "저도 너무 신나서 설명을 해드렸던 것 같고요"
+    } ]
+  }, {
+    "tStartMs": 2253440,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "여러분들 프랜차이즈는 그냥 혼자 가서 먹어도 되고"
+    } ]
+  }, {
+    "tStartMs": 2257470,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "편하게 식사할 수 있는 곳이니까"
+    } ]
+  }, {
+    "tStartMs": 2260530,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "맛있는 식사하시길 바라겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2263140,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "마지막으로 제가 공지사항 드리고 싶은 게 두 가지가 있는데요"
+    } ]
+  }, {
+    "tStartMs": 2267140,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "먼저 첫 번째는 제가 밋업을 9월에 하게 되었습니다"
+    } ]
+  }, {
+    "tStartMs": 2272150,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "이게 확정이 됐고요 신청이 오픈되었어요"
+    } ]
+  }, {
+    "tStartMs": 2275920,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "저랑 같이 밋업, 만나서 얘기하고 싶고"
+    } ]
+  }, {
+    "tStartMs": 2279190,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "프로그램 같이 하고 싶다"
+    } ]
+  }, {
+    "tStartMs": 2280790,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "하루동안 하는 건데 이게 뭐 한 3시간 정도 하는 프로그램이고요"
+    } ]
+  }, {
+    "tStartMs": 2285760,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "무료입니다"
+    } ]
+  }, {
+    "tStartMs": 2287140,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "완전히 무료로 여러분들 참여하실 수 있고"
+    } ]
+  }, {
+    "tStartMs": 2289860,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "제가 뭐 여러가지 선물이나"
+    } ]
+  }, {
+    "tStartMs": 2291640,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "그리고 할 수 있는 콘텐츠 아주 열심히 준비하고 있거든요"
+    } ]
+  }, {
+    "tStartMs": 2296320,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "추석이 이제 다가와요 다음 달이면 추석인데"
+    } ]
+  }, {
+    "tStartMs": 2299640,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "그거에 맞춰서 재밌는 프로그램들 많이 하려고 하고 있고"
+    } ]
+  }, {
+    "tStartMs": 2304060,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "신청 링크가 오픈이 돼서 아래에서 신청을 하실 수가 있습니다"
+    } ]
+  }, {
+    "tStartMs": 2308770,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "근데 신청하시는 분들이 다 올 수 있는 건 아니고요"
+    } ]
+  }, {
+    "tStartMs": 2311780,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "아쉽게도 24분만 추첨해서 올 수 있는 그런 행사가 됐어요"
+    } ]
+  }, {
+    "tStartMs": 2318860,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "근데 제가 이거를 이번에 서울글로벌센터, 제가 함께 일하고 있는 곳이랑 하게 되어서"
+    } ]
+  }, {
+    "tStartMs": 2324480,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "추첨은 서울글로벌센터에서 담당자분들께서 뽑아주실 거고"
+    } ]
+  }, {
+    "tStartMs": 2330200,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "저는 여러분들, 저를 봐주고 계시는 여러분들이 당첨이 되길 기도를 하고 있겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2335870,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "그러니까 여러분들 링크 폼 눌러가지고 많이 많이 신청해 주시고"
+    } ]
+  }, {
+    "tStartMs": 2340270,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "혹시 모르니까 올 수 있는 분들은 와주세요"
+    } ]
+  }, {
+    "tStartMs": 2344000,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "신촌에서 서울 신촌에서 하게 될 것 같습니다"
+    } ]
+  }, {
+    "tStartMs": 2348170,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "여러분들 기다리고 있겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2350310,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "그리고 이제 두 번째 공지는요"
+    } ]
+  }, {
+    "tStartMs": 2351900,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "디디의 한국문화 팟캐스트 멤버십 하고 있다는 공지입니다"
+    } ]
+  }, {
+    "tStartMs": 2356290,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "제 팟캐스트는요 페이트리온 그리고 유튜브 멤버십이 있어요"
+    } ]
+  }, {
+    "tStartMs": 2360120,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "이 멤버십 구독하신 분들은"
+    } ]
+  }, {
+    "tStartMs": 2362500,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "저에게 응원의 메시지 보내주실 수가 있고"
+    } ]
+  }, {
+    "tStartMs": 2366110,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "멤버십 분들만 볼 수 있는 번역으로 제공이 되는"
+    } ]
+  }, {
+    "tStartMs": 2370230,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "멤버십 온리 팟캐스트가 있습니다"
+    } ]
+  }, {
+    "tStartMs": 2372800,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "최근에 이거를 스포티파이에는 올렸는데 번역 과정 중에 (있어서)"
+    } ]
+  }, {
+    "tStartMs": 2377320,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "아마 이번 주 주말에 하나 더 올라갈 것 같고요"
+    } ]
+  }, {
+    "tStartMs": 2380610,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "이렇게 멤버십 분들만 들을 수 있는 팟캐스트도 듣고 싶다"
+    } ]
+  }, {
+    "tStartMs": 2384960,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "그러면서 디디도 응원하고 싶다 하시는 분들은"
+    } ]
+  }, {
+    "tStartMs": 2387600,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "멤버십 가입 잘 부탁드리겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2390000,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "언제나 보내주시는 마음 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 2393300,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "네 그러면 여러분 오늘도 팟캐스트 끝까지 듣느라"
+    } ]
+  }, {
+    "tStartMs": 2396420,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "고생 너무 너무 많으셨고요"
+    } ]
+  }, {
+    "tStartMs": 2398020,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "저는 다음 에피소드로 또 돌아오도록 하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 2400770,
+    "dDurationMs": 5450,
+    "segs": [ {
+      "utf8": "여러분 모두 좋은 하루 좋은 밤 보내세요 안녕!"
+    } ]
+  } ]
+}
