@@ -91,6 +91,27 @@ export function videoFileUrl(id: string): string {
   return `/api/videos/${encodeURIComponent(id)}/file`
 }
 
+/** Put a video in a folder, or in none with an empty name. */
+export function moveVideo(id: string, folder: string): Promise<VideoMeta> {
+  return request(`/api/videos/${encodeURIComponent(id)}/folder`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ folder }),
+  })
+}
+
+/** Rename a folder. An empty name takes its videos out of it. */
+export function renameFolder(
+  folder: string,
+  name: string,
+): Promise<{ moved: number }> {
+  return request('/api/folders/rename', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ folder, name }),
+  })
+}
+
 /** Exchange the finished videos with GitHub: commit, pull, and push. */
 export function syncVideos(): Promise<SyncResult> {
   return request('/api/sync', { method: 'POST' })

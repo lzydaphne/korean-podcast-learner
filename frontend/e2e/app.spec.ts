@@ -129,6 +129,66 @@ test('the library opens a video in study mode', async ({ page }) => {
   await expect(page.getByText('用眼睛看的最基本說法。')).toBeVisible()
 })
 
+test('videos are sorted into folders', async ({ page }) => {
+  const videos = [
+    { ...META, folder: '' },
+    { ...META, id: 'bbbbbbbbbbb', title: '여행 이야기', folder: '旅遊' },
+  ]
+  await page.route('**/api/videos', (route) => route.fulfill({ json: videos }))
+  await page.route('**/api/videos/*/folder', (route) => {
+    videos[0].folder = route.request().postDataJSON().folder
+    return route.fulfill({ json: videos[0] })
+  })
+  await page.route('**/api/folders/rename', (route) => {
+    const { folder, name } = route.request().postDataJSON()
+    for (const video of videos) {
+      video.folder = video.folder === folder ? name : video.folder
+    }
+    return route.fulfill({ json: { moved: 1 } })
+  })
+  await page.goto('/')
+  const bar = page.getByRole('group', { name: '資料夾' })
+
+  await bar.getByRole('button', { name: '旅遊 1' }).click()
+  await expect(page.getByText('여행 이야기')).toBeVisible()
+  await expect(page.getByText('테스트 팟캐스트')).toBeHidden()
+
+  // The filter survives a visit to a video.
+  await page.getByRole('link', { name: '先學習' }).click()
+  await page.goBack()
+  await expect(page.getByText('테스트 팟캐스트')).toBeHidden()
+
+  await bar.getByRole('button', { name: /^全部/ }).click()
+  page.once('dialog', (dialog) => dialog.accept('Vlog'))
+  await page
+    .getByRole('listitem')
+    .filter({ hasText: '테스트 팟캐스트' })
+    .getByLabel('資料夾')
+    .selectOption({ label: '＋ 新資料夾…' })
+  await bar.getByRole('button', { name: 'Vlog 1' }).click()
+
+  page.once('dialog', (dialog) => dialog.accept('日常'))
+  await page.getByRole('button', { name: '重新命名資料夾' }).click()
+  await expect(bar.getByRole('button', { name: '日常 1' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  )
+  page.once('dialog', (dialog) => dialog.accept())
+  await page.getByRole('button', { name: '移除資料夾' }).click()
+  await expect(bar.getByRole('button', { name: '未分類 1' })).toBeVisible()
+})
+
+test('the library offers to go on with the last video', async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem('last-video', 'abcdefghijk')
+    localStorage.setItem('position:abcdefghijk', '30')
+  })
+  await page.goto('/')
+  await expect(page.getByText('接續上次')).toBeVisible()
+  await page.getByRole('link', { name: /繼續看/ }).click()
+  await expect(page).toHaveURL(/\/v\/abcdefghijk\/watch$/)
+})
+
 test('the sync button exchanges videos and reports what came', async ({
   page,
 }) => {
@@ -363,11 +423,11 @@ test('a downloaded video plays from the local file', async ({ page }) => {
     await player.evaluate((v: HTMLVideoElement) => v.currentTime),
   ).toBeGreaterThanOrEqual(3)
 
-  await page.getByRole('button', { name: '⏸ 暫停' }).click()
-  await expect(page.getByRole('button', { name: '▶ 播放' })).toBeVisible()
+  await page.getByRole('button', { name: '暫停', exact: true }).click()
+  await expect(page.getByRole('button', { name: '播放', exact: true })).toBeVisible()
   expect(await player.evaluate((v: HTMLVideoElement) => v.paused)).toBe(true)
-  await page.getByRole('button', { name: '▶ 播放' }).click()
-  await expect(page.getByRole('button', { name: '⏸ 暫停' })).toBeVisible()
+  await page.getByRole('button', { name: '播放', exact: true }).click()
+  await expect(page.getByRole('button', { name: '暫停', exact: true })).toBeVisible()
 })
 
 const BLOCKED_YOUTUBE_API = `
@@ -477,6 +537,18 @@ test.describe('on a phone', () => {
 
     await sheet.getByRole('button', { name: '關閉' }).click()
     await expect(sheet).toBeHidden()
+  })
+
+  test('the player controls stay under the thumb', async ({ page }) => {
+    await page.goto('/v/abcdefghijk/watch')
+    await page.mouse.wheel(0, 400)
+    const controls = page.getByRole('group', { name: '播放控制' })
+    for (const button of await controls.getByRole('button').all()) {
+      const box = (await button.boundingBox())!
+      expect(box.height).toBeGreaterThanOrEqual(44)
+      expect(box.y + box.height).toBeLessThanOrEqual(664)
+      expect(box.x + box.width).toBeLessThanOrEqual(390)
+    }
   })
 
   test('the video stays in view while the page scrolls', async ({ page }) => {

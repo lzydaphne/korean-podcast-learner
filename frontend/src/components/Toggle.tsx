@@ -10,10 +10,10 @@ export default function Toggle({ label, checked, onChange }: Props) {
       type="button"
       role="switch"
       aria-checked={checked}
-      className={`rounded-full border px-3 py-1 text-sm transition-colors ${
+      className={`min-h-10 shrink-0 rounded-full px-3.5 text-sm whitespace-nowrap transition-colors ${
         checked
-          ? 'border-ink bg-ink text-paper'
-          : 'border-line bg-card text-muted hover:border-muted'
+          ? 'bg-fill font-semibold text-white'
+          : 'bg-card text-muted hover:text-ink'
       }`}
       onClick={() => onChange(!checked)}
     >

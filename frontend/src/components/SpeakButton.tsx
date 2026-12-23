@@ -17,7 +17,7 @@ export default function SpeakButton({ text, label }: Props) {
       type="button"
       aria-label={label}
       title={label}
-      className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-muted transition-colors hover:bg-accent-soft hover:text-accent"
+      className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent transition-colors hover:bg-line"
       onClick={(event) => {
         event.stopPropagation()
         void speakKorean(text)

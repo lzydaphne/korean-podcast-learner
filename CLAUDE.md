@@ -95,6 +95,10 @@ frontend/
   the network, Whisper, or Claude.
 - `publish.py` commits and pushes each finished video, and `sync` behind
   `POST /api/sync` also pulls, so a Mac and a Windows PC share videos.
+- A folder of videos is only the `folder` name in their `meta.json`. There is
+  no list of folders, so there is nothing to merge between computers.
+- Colors come from the tokens in `frontend/src/index.css`, which match the
+  Haru site in light and dark. Words are green (`leaf`), grammar is `plum`.
 - The app runs on macOS and Windows. Every subprocess talks UTF-8
   explicitly: the locale of a Chinese Windows is cp950, which has no
   Hangul.

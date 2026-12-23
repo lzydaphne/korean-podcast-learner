@@ -29,6 +29,14 @@ button when the YouTube player reports an error. A downloaded file stays in
 `data/videos/<id>/video.mp4` until you delete the video in the app. Download
 only videos that you are allowed to keep a copy of.
 
+Videos can be sorted into **folders** (資料夾). Pick one, or make a new one,
+in the menu under a video; the chips above the list show one folder at a
+time, and the open folder can be renamed or removed. Removing a folder keeps
+its videos. A folder is a name in the `meta.json` of its videos, so it is
+pushed and synced with them. The hosted copy can filter by folder but not
+change one. The top of the page offers to go on with the last video played
+in that browser.
+
 You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by
@@ -39,10 +47,10 @@ You can then learn in two ways:
 - **邊看邊學 (learn while watching):** the video plays with Korean and
   Chinese subtitles drawn over it. Click a word or a grammar tag in the
   subtitle and the video pauses and shows the explanation.
-  **🔁 循環這句** (or the L key) repeats the current sentence until you
+  **循環這句** (or the L key) repeats the current sentence until you
   press it again. The previous and next buttons, a click in the
   transcript, or a jump in the player move the loop to that sentence.
-  **⏯ 每句暫停** (or the P key) pauses at the end of every sentence; press
+  **每句暫停** (or the P key) pauses at the end of every sentence; press
   play for the next one. The setting is remembered.
 
 If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button

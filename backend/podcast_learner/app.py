@@ -15,6 +15,15 @@ class SubmitRequest(pydantic.BaseModel):
     download: bool = False
 
 
+class FolderRequest(pydantic.BaseModel):
+    folder: str
+
+
+class RenameRequest(pydantic.BaseModel):
+    folder: str
+    name: str
+
+
 def _refusal(exc):
     return responses.JSONResponse(
         status_code=400, content={"detail": str(exc), "code": exc.code})
@@ -73,6 +82,22 @@ def create_app(pipeline=None):
             if content is not None:
                 meta.update(content)
         return meta
+
+    @router.put("/videos/{video_id}/folder")
+    def move_video(video_id: str, request: FolderRequest):
+        require_meta(video_id)
+        try:
+            return pipeline.move(video_id, request.folder)
+        except errors.PipelineError as exc:
+            return _refusal(exc)
+
+    @router.post("/folders/rename")
+    def rename_folder(request: RenameRequest):
+        try:
+            return {"moved": pipeline.rename_folder(
+                request.folder, request.name)}
+        except errors.PipelineError as exc:
+            return _refusal(exc)
 
     @router.post("/videos/{video_id}/download")
     def download_video(video_id: str):

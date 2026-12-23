@@ -1,23 +1,57 @@
 @import "tailwindcss";
 
-/* Class-based dark mode: toggle .dark on <html> */
-@variant dark (&:where(.dark, .dark *));
-
+/* The palette of Haru, so that the two sites look like one. Colors come
+   from these tokens only; the dark values are below. */
 @theme {
-  --color-paper: #f6f1e7;
-  --color-card: #fffdf8;
-  --color-ink: #23201b;
-  --color-muted: #776f62;
-  --color-line: #e3dacb;
-  --color-accent: #b93a26;
-  --color-accent-soft: #f7e2da;
-  --color-indigo: #2f4b7c;
-  --color-indigo-soft: #e1e8f4;
+  --color-paper: #eef1f7;
+  --color-card: #ffffff;
+  --color-ink: #1a2042;
+  --color-muted: #596080;
+  --color-line: #d9deeb;
+  --color-accent: #3d45a8;
+  --color-accent-soft: #e6e9f6;
+  /* Behind white text. */
+  --color-fill: #2b3170;
+  --color-sun: #f26b3a;
+  /* Words are green and grammar is plum, as on the cards of Haru. */
+  --color-leaf: #1f6b58;
+  --color-leaf-soft: #def0ea;
+  --color-plum: #7c2f63;
+  --color-plum-soft: #f7e6f0;
+  --color-warm: #a8431d;
+  --color-warm-soft: #fdebe2;
+  --color-danger: #b23a33;
 
-  --font-sans: "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
-    system-ui, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang TC", "Segoe UI",
+    "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   --font-ko: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
     sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-paper: #11142a;
+    --color-card: #1b1f3d;
+    --color-ink: #eceefb;
+    --color-muted: #a7aecf;
+    --color-line: #323866;
+    --color-accent: #b0b7ff;
+    --color-accent-soft: #272c54;
+    --color-fill: #4c55c4;
+    --color-sun: #ff8f5f;
+    --color-leaf: #84d6bd;
+    --color-leaf-soft: #1b3d3d;
+    --color-plum: #f0a5d3;
+    --color-plum-soft: #40254a;
+    --color-warm: #ffab87;
+    --color-warm-soft: #46282b;
+    --color-danger: #ff9a92;
+  }
 }
 
 body {
@@ -31,7 +65,43 @@ body {
     env(safe-area-inset-bottom) env(safe-area-inset-left);
 }
 
+button,
+select {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sun);
+  outline-offset: 2px;
+}
+
 /* Hangul looks best in a Korean font, not the Hangul of a Chinese one. */
 :lang(ko) {
   font-family: var(--font-ko);
+  /* Break between words, not inside one, unless it cannot fit. */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* The sky of Haru's home page: the color follows the time of day. */
+.sky {
+  color: #fff;
+  background: linear-gradient(115deg, #24539f 20%, #3f86cf 75%, #8cc4ee);
+}
+.sky[data-sky="dawn"] {
+  background: linear-gradient(115deg, #3a4694 20%, #c0628c 72%, #ffb27a);
+}
+.sky[data-sky="dusk"] {
+  background: linear-gradient(115deg, #2d2f6e 20%, #a4476a 72%, #f58a4b);
+}
+.sky[data-sky="night"] {
+  background: linear-gradient(115deg, #161a3c 20%, #2b3170 80%, #454c9e);
+}
+
+/* A row of filters that scrolls sideways on a phone. */
+.scroll-row {
+  scrollbar-width: none;
+}
+.scroll-row::-webkit-scrollbar {
+  display: none;
 }

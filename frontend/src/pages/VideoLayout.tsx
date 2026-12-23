@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useParams } from 'react-router-dom'
 import HaruLink from '../components/HaruLink'
+import Icon from '../components/Icon'
 import { getVideo, pullVideo, submitVideo } from '../lib/api'
 import { READ_ONLY } from '../lib/site'
 import { hasProgress, isActive, stageLabel } from '../lib/stages'
@@ -53,7 +54,7 @@ function PullButton({ id, onUpdated }: { id: string; onUpdated: () => void }) {
         type="button"
         disabled={busy}
         title="從 GitHub 取得這部影片最新的分析"
-        className="rounded-full border border-line px-3 py-1.5 text-sm text-muted transition-colors hover:border-accent hover:text-accent disabled:opacity-60"
+        className="min-h-11 rounded-xl px-3 text-sm font-semibold text-accent transition-colors hover:bg-accent-soft disabled:opacity-60"
         onClick={() => void pull()}
       >
         {busy ? '更新中…' : '⟳ 從 GitHub 更新'}
@@ -62,7 +63,7 @@ function PullButton({ id, onUpdated }: { id: string; onUpdated: () => void }) {
         <span
           role="status"
           className={`absolute top-full right-0 z-20 mt-1 w-max max-w-64 rounded-lg px-2 py-1 text-xs shadow-lg ${
-            note.failed ? 'bg-red-600 text-white' : 'bg-ink text-paper'
+            note.failed ? 'bg-red-700 text-white' : 'bg-ink text-paper'
           }`}
         >
           {note.text}
@@ -80,7 +81,7 @@ function Progress({ video }: { video: Video }) {
       <p className="mt-2 text-muted">{stageLabel(video)}</p>
       <div className="mt-4 h-2 overflow-hidden rounded-full bg-line">
         <div
-          className={`h-full rounded-full bg-accent transition-all duration-500 ${
+          className={`h-full rounded-full bg-sun transition-all duration-500 ${
             known ? '' : 'w-1/3 animate-pulse'
           }`}
           style={known ? { width: `${video.progress * 100}%` } : undefined}
@@ -95,8 +96,8 @@ function Progress({ video }: { video: Video }) {
 }
 
 const TAB_CLASS = ({ isActive: active }: { isActive: boolean }) =>
-  `rounded-full px-4 py-1.5 text-sm font-semibold transition-colors ${
-    active ? 'bg-ink text-paper' : 'text-muted hover:text-ink'
+  `inline-flex min-h-10 items-center rounded-lg px-3 text-sm font-semibold transition-colors sm:px-4 ${
+    active ? 'bg-fill text-white' : 'text-muted hover:text-ink'
   }`
 
 export default function VideoLayout() {
@@ -148,15 +149,19 @@ export default function VideoLayout() {
 
   return (
     <div className="mx-auto max-w-[160rem] px-4 py-3 sm:py-4">
-      <header className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-line pb-3">
-        <Link to="/" className="shrink-0 text-sm text-muted hover:text-accent">
-          ← 我的影片
+      <header className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:gap-x-3">
+        <Link
+          to="/"
+          aria-label="我的影片"
+          className="-ml-2 grid h-11 w-11 shrink-0 place-items-center rounded-xl text-accent hover:bg-accent-soft"
+        >
+          <Icon name="back" className="h-6 w-6" />
         </Link>
         <HaruLink compact />
         {/* On a phone the title takes its own row under the navigation. */}
         <h1
           lang="ko"
-          className="order-last min-w-0 basis-full truncate font-semibold sm:order-none sm:flex-1 sm:basis-0"
+          className="order-last min-w-0 basis-full truncate text-lg font-bold sm:order-none sm:flex-1 sm:basis-0"
         >
           {video?.title}
         </h1>
@@ -167,7 +172,7 @@ export default function VideoLayout() {
           />
         )}
         {video && isReady(video) && (
-          <nav className="ml-auto flex gap-1 rounded-full border border-line bg-card p-1 sm:ml-0">
+          <nav className="ml-auto flex gap-1 rounded-xl bg-card p-1 sm:ml-0">
             <NavLink to="study" className={TAB_CLASS}>
               先學習
             </NavLink>
@@ -179,7 +184,7 @@ export default function VideoLayout() {
       </header>
 
       {error && (
-        <p role="alert" className="mt-8 text-center text-accent">
+        <p role="alert" className="mt-8 text-center text-danger">
           {error}
         </p>
       )}
@@ -193,7 +198,7 @@ export default function VideoLayout() {
           <p className="mt-2 text-sm break-words text-muted">{video.error}</p>
           <button
             type="button"
-            className="mt-4 rounded-full bg-accent px-5 py-2 font-semibold text-white"
+            className="mt-4 min-h-12 rounded-xl bg-fill px-6 font-semibold text-white"
             onClick={retry}
           >
             重試

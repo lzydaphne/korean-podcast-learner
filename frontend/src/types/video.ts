@@ -74,6 +74,8 @@ export interface VideoMeta {
   error: string
   transcript_source?: 'youtube' | 'whisper'
   counts?: { segments: number; vocabulary: number; grammar: number }
+  /** The name of its folder. Missing or '' is no folder. */
+  folder?: string
   /** A copy of the video is on this computer and is the one to play. */
   local_video?: boolean
   /** A download asked for after the analysis: its state and progress. */

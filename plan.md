@@ -108,7 +108,7 @@ that it uses the Claude Code login.
 ```
 data/videos/<video id>/
   meta.json       id, url, title, status, stage, progress, error, counts,
-                  local_video, video_download
+                  local_video, video_download, folder
   content.json    segments, vocabulary, grammar
   video.mp4       the downloaded video, only when the viewer asked for it
   work/           transcript.json, proofread/ and chunks/ (cached Claude results)
@@ -141,7 +141,12 @@ data/videos/<video id>/
 
 ## Frontend
 
-- `/` lists the videos and accepts a new link.
+- `/` lists the videos and accepts a new link. It offers the last video
+  played in this browser, and filters by folder (`?folder=`).
+- A folder is only the `folder` name in the metadata of its videos, set
+  with `PUT /api/videos/{id}/folder` and `POST /api/folders/rename`. An
+  empty folder does not exist. The hosted copy shows folders but cannot
+  change them.
 - `/v/:id/study` (先學習): vocabulary and grammar lists with level filter,
   search, and sort, and the full transcript. A sentence links to its moment
   in watch mode.

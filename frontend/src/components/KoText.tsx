@@ -15,8 +15,8 @@ export default function KoText({
   tokens,
   onWord,
   selectedWord,
-  wordClass = 'hover:bg-accent-soft',
-  selectedClass = 'bg-accent-soft text-accent',
+  wordClass = 'hover:bg-leaf-soft',
+  selectedClass = 'bg-leaf-soft text-leaf',
 }: Props) {
   return (
     <span lang="ko">

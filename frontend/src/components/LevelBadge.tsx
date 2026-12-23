@@ -1,20 +1,24 @@
 import type { Level } from '../types/video'
 
+const EASY = 'bg-leaf-soft text-leaf'
+const MIDDLE = 'bg-accent-soft text-accent'
+const HARD = 'bg-warm-soft text-warm'
+
 const STYLES: Record<Level, string> = {
-  '1級': 'bg-emerald-100 text-emerald-800',
-  '2級': 'bg-teal-100 text-teal-800',
-  '3級': 'bg-sky-100 text-sky-800',
-  '4級': 'bg-amber-100 text-amber-800',
-  '5級': 'bg-orange-100 text-orange-800',
-  '6級': 'bg-rose-100 text-rose-800',
+  '1級': EASY,
+  '2級': EASY,
+  '3級': MIDDLE,
+  '4級': MIDDLE,
+  '5級': HARD,
+  '6級': HARD,
 }
 
 export default function LevelBadge({ level }: { level: Level }) {
   return (
     <span
       title={`TOPIK ${level}`}
-      className={`rounded px-1.5 py-0.5 text-xs font-semibold ${
-        STYLES[level] ?? 'bg-stone-100 text-stone-700'
+      className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
+        STYLES[level] ?? MIDDLE
       }`}
     >
       {level}

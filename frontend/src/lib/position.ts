@@ -1,6 +1,8 @@
 /** Do not resume this close to the end: start the video over instead. */
 const END_MARGIN = 5
 
+const LAST_KEY = 'last-video'
+
 const key = (videoId: string) => `position:${videoId}`
 
 /**
@@ -23,7 +25,17 @@ export function loadPosition(videoId: string, duration: number): number {
 export function savePosition(videoId: string, seconds: number) {
   try {
     localStorage.setItem(key(videoId), String(Math.floor(seconds)))
+    localStorage.setItem(LAST_KEY, videoId)
   } catch {
     // Private browsing can refuse storage. Playback still works.
+  }
+}
+
+/** The id of the video that played last in this browser, or null. */
+export function loadLastVideo(): string | null {
+  try {
+    return localStorage.getItem(LAST_KEY)
+  } catch {
+    return null
   }
 }

@@ -44,13 +44,13 @@ function TranscriptList({
       {segments.map((segment, index) => (
         <li
           key={segment.id}
-          className={`flex gap-3 rounded-lg px-2 py-2 ${
+          className={`flex gap-3 rounded-xl px-3 py-2.5 ${
             index === activeIndex ? 'bg-accent-soft' : ''
           }`}
         >
           <button
             type="button"
-            className="mt-1 shrink-0 self-start font-mono text-xs text-accent hover:underline"
+            className="mt-1 shrink-0 self-start text-xs font-semibold tabular-nums text-accent hover:underline"
             title="從這一句開始播放"
             onClick={() => onSeek(segment)}
           >
@@ -65,7 +65,7 @@ function TranscriptList({
                 onWord={onWord}
               />
             </p>
-            <p className="text-sm text-muted">{segment.zh}</p>
+            <p className="mt-0.5 text-sm text-muted">{segment.zh}</p>
           </div>
           <div className="mt-0.5 self-start">
             <HaruButton

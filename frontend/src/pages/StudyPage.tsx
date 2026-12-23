@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useNavigate, useOutletContext } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
+import Icon from '../components/Icon'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
 import { countByLevel, filterGrammar, filterVocabulary } from '../lib/study'
@@ -67,16 +68,16 @@ export default function StudyPage() {
   }
 
   return (
-    <div className="mx-auto max-w-7xl py-4">
-      <div className="flex flex-wrap items-center gap-2">
+    <div className="mx-auto max-w-7xl py-3">
+      <div className="flex rounded-xl bg-line/60 p-1 sm:w-fit">
         {tabs.map(({ value, label }) => (
           <button
             key={value}
             type="button"
-            className={`border-b-2 px-3 py-2 font-semibold transition-colors ${
+            className={`min-h-11 flex-1 rounded-lg px-3 text-sm font-semibold whitespace-nowrap transition-colors sm:min-w-32 ${
               tab === value
-                ? 'border-accent text-accent'
-                : 'border-transparent text-muted hover:text-ink'
+                ? 'bg-card text-ink'
+                : 'text-muted hover:text-ink'
             }`}
             onClick={() => {
               setTab(value)
@@ -89,7 +90,7 @@ export default function StudyPage() {
       </div>
 
       {tab !== 'transcript' && (
-        <div className="mt-4 flex flex-wrap items-center gap-2">
+        <div className="mt-3 flex flex-wrap items-center gap-2">
           <input
             type="search"
             value={query}
@@ -97,24 +98,16 @@ export default function StudyPage() {
               setQuery(event.target.value)
               setLimit(PAGE_SIZE)
             }}
-            placeholder="搜尋韓文、發音、漢字或中文"
+            placeholder="搜尋韓文或中文"
             aria-label="搜尋"
-            className={`w-full rounded-full border border-line bg-card px-4 py-1.5 outline-none focus:border-accent sm:w-56 ${FIELD_TEXT}`}
+            className={`min-h-11 min-w-0 flex-1 rounded-xl bg-card px-4 sm:max-w-72 ${FIELD_TEXT}`}
           />
-          {LEVELS.map((level) => (
-            <Toggle
-              key={level}
-              label={`${level}（${levelCounts[level]}）`}
-              checked={levels.has(level)}
-              onChange={() => toggleLevel(level)}
-            />
-          ))}
           {tab === 'vocabulary' && (
             <select
               value={sort}
               onChange={(event) => setSort(event.target.value as VocabSort)}
               aria-label="排序"
-              className={`ml-auto rounded-full border border-line bg-card px-3 py-1.5 ${FIELD_TEXT}`}
+              className={`min-h-11 shrink-0 rounded-xl bg-card px-2 sm:order-last sm:ml-auto ${FIELD_TEXT}`}
             >
               {SORTS.map(({ value, label }) => (
                 <option key={value} value={value}>
@@ -123,6 +116,20 @@ export default function StudyPage() {
               ))}
             </select>
           )}
+          <div
+            role="group"
+            aria-label="TOPIK 級數"
+            className="scroll-row -mx-4 flex basis-[calc(100%+2rem)] gap-2 overflow-x-auto px-4 sm:mx-0 sm:basis-auto sm:px-0"
+          >
+            {LEVELS.map((level) => (
+              <Toggle
+                key={level}
+                label={`${level} ${levelCounts[level]}`}
+                checked={levels.has(level)}
+                onChange={() => toggleLevel(level)}
+              />
+            ))}
+          </div>
         </div>
       )}
 
@@ -132,7 +139,7 @@ export default function StudyPage() {
             {vocabulary.slice(0, limit).map((entry) => (
               <li
                 key={entry.id}
-                className="min-w-0 rounded-xl border border-line bg-card p-4"
+                className="min-w-0 rounded-2xl bg-card p-4 sm:p-5"
               >
                 <VocabDetail
                   entry={entry}
@@ -146,7 +153,7 @@ export default function StudyPage() {
           {vocabulary.length > limit && (
             <button
               type="button"
-              className="mx-auto mt-6 block rounded-full border border-ink px-5 py-2 hover:border-accent hover:text-accent"
+              className="mx-auto mt-6 block min-h-12 rounded-xl bg-accent-soft px-6 font-semibold text-accent hover:bg-line"
               onClick={() => setLimit(limit + PAGE_SIZE)}
             >
               顯示更多（還有 {vocabulary.length - limit} 個）
@@ -161,7 +168,7 @@ export default function StudyPage() {
             {grammar.map((entry) => (
               <li
                 key={entry.id}
-                className="min-w-0 rounded-xl border border-line bg-card p-4"
+                className="min-w-0 rounded-2xl bg-card p-4 sm:p-5"
               >
                 <GrammarDetail
                   entry={entry}
@@ -181,7 +188,7 @@ export default function StudyPage() {
             lookedUp ? 'max-lg:pb-[55dvh]' : ''
           }`}
         >
-          <div className="rounded-xl border border-line bg-card p-2">
+          <div className="rounded-2xl bg-card p-2">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1 px-2 py-1">
               <span className="text-xs text-muted">
                 點單字看解說，點時間從那一句開始看影片。
@@ -197,7 +204,7 @@ export default function StudyPage() {
           </div>
           {/* Below lg the explanation is a sheet over the bottom edge. */}
           <aside
-            className={`relative rounded-xl border border-line bg-card lg:sticky lg:top-4 ${
+            className={`relative rounded-2xl bg-card lg:sticky lg:top-4 ${
               lookedUp
                 ? 'max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-20 max-lg:flex max-lg:max-h-[55dvh] max-lg:flex-col max-lg:rounded-b-none max-lg:pr-[env(safe-area-inset-right)] max-lg:pb-[env(safe-area-inset-bottom)] max-lg:pl-[env(safe-area-inset-left)] max-lg:shadow-[0_-8px_24px_rgb(0_0_0/0.18)]'
                 : 'max-lg:hidden'
@@ -212,7 +219,7 @@ export default function StudyPage() {
                   className="absolute top-2 right-[calc(0.5rem+env(safe-area-inset-right))] z-10 rounded-full bg-card p-2 leading-none text-muted hover:text-accent"
                   onClick={() => setLookup(null)}
                 >
-                  ✕
+                  <Icon name="close" />
                 </button>
                 {/* The key starts each word at the top of the sheet. */}
                 <div

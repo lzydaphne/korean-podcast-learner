@@ -388,6 +388,60 @@ def test_finished_and_deleted_videos_are_published(tmp_path):
     ]
 
 
+def test_folder_is_kept_and_published(tmp_path):
+    published = []
+    client = make_client(
+        tmp_path, publisher=lambda folder, message: published.append(
+            json.loads((folder / "meta.json").read_text("utf-8"))["folder"]))
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+
+    moved = client.put(
+        f"/api/videos/{fakes.VIDEO_ID}/folder", json={"folder": " 旅遊  韓語 "})
+    assert moved.json()["folder"] == "旅遊 韓語"
+    renamed = client.post(
+        "/api/folders/rename", json={"folder": "旅遊 韓語", "name": "旅遊"})
+    assert renamed.json() == {"moved": 1}
+    assert client.get("/api/videos").json()[0]["folder"] == "旅遊"
+    client.post("/api/folders/rename", json={"folder": "旅遊", "name": ""})
+
+    deadline = time.monotonic() + 10
+    while len(published) < 4 and time.monotonic() < deadline:
+        time.sleep(0.02)
+    assert published[-1] == ""
+    assert client.get("/api/videos").json()[0]["folder"] == ""
+
+
+def test_folder_requests_that_cannot_work(tmp_path):
+    client = make_client(tmp_path)
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+
+    path = f"/api/videos/{fakes.VIDEO_ID}/folder"
+    assert client.put(path, json={"folder": "가" * 41}).status_code == 400
+    assert client.put(
+        "/api/videos/aaaaaaaaaaa/folder",
+        json={"folder": "A"}).status_code == 404
+    # No name is not a folder: its videos stay where they are.
+    assert client.post(
+        "/api/folders/rename",
+        json={"folder": "", "name": "A"}).json() == {"moved": 0}
+
+
+def test_retry_keeps_the_folder(tmp_path):
+    client = make_client(tmp_path)
+    client.post("/api/videos", json={"url": URL})
+    wait_until_done(client)
+    client.put(
+        f"/api/videos/{fakes.VIDEO_ID}/folder", json={"folder": "旅遊"})
+    store_module.Store(tmp_path).update_meta(
+        fakes.VIDEO_ID, status="failed")
+
+    client.post("/api/videos", json={"url": URL})
+
+    assert wait_until_done(client)["folder"] == "旅遊"
+
+
 def test_pull_updates_a_video_from_github(tmp_path):
     pulled = []
 

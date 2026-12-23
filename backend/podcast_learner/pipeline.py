@@ -18,6 +18,7 @@ from podcast_learner import transcript
 from podcast_learner import youtube
 
 _LOG = logging.getLogger(__name__)
+_FOLDER_LENGTH = 40
 
 
 class Pipeline:
@@ -129,6 +130,38 @@ class Pipeline:
         self.store.delete(video_id)
         return self.publish(video_id, f"Remove the analysis of {title}")
 
+    def move(self, video_id, folder):
+        """Put a video in a folder, or in none with an empty name.
+
+        A folder is only a name in the metadata of its videos, so it
+        travels with them through git and is gone with its last video.
+
+        :returns: The metadata of the video.
+        """
+        folder = " ".join(folder.split())
+        if len(folder) > _FOLDER_LENGTH:
+            raise errors.PipelineError(
+                f"資料夾名稱最多 {_FOLDER_LENGTH} 個字。")
+        meta = self.store.get_meta(video_id)
+        if meta is None or meta.get("folder", "") == folder:
+            return meta
+        meta = self.store.update_meta(video_id, folder=folder)
+        # An unfinished video is published when its analysis is done.
+        if meta["status"] == "ready":
+            self.publish(video_id, f"Move {meta['title']} to a folder")
+        return meta
+
+    def rename_folder(self, folder, name):
+        """Rename a folder. An empty name takes its videos out of it.
+
+        :returns: How many videos moved.
+        """
+        ids = [meta["id"] for meta in self.store.list_meta()
+               if folder and meta.get("folder", "") == folder]
+        for video_id in ids:
+            self.move(video_id, name)
+        return len(ids)
+
     def is_active(self, video_id):
         with self._lock:
             return video_id in self._active
@@ -170,6 +203,7 @@ class Pipeline:
                 "url": self._source.watch_url(video_id),
                 **info,
                 "created_at": previous.get("created_at", time.time()),
+                "folder": previous.get("folder", ""),
                 "local_video": self.store.video_path(video_id).is_file(),
                 "video_download": "",
                 "video_error": "",

@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import type { CSSProperties, PointerEvent } from 'react'
+import type { ComponentProps, CSSProperties, PointerEvent } from 'react'
 import { useOutletContext, useSearchParams } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
 import HaruButton from '../components/HaruButton'
+import Icon from '../components/Icon'
 import KoText from '../components/KoText'
 import SubtitleOverlay from '../components/SubtitleOverlay'
 import Toggle from '../components/Toggle'
@@ -35,8 +36,33 @@ type PanelTab = 'sentence' | 'transcript'
 // An iPhone cannot put anything but a video element in fullscreen.
 const CAN_FULLSCREEN = document.fullscreenEnabled
 
-const CONTROL_CLASS =
-  'rounded-full border border-line bg-card px-3 py-1 text-sm hover:border-accent hover:text-accent'
+interface ControlProps {
+  icon: ComponentProps<typeof Icon>['name']
+  label: string
+  shortcut: string
+  /** Set for a control that stays on until it is pressed again. */
+  pressed?: boolean
+  onClick: () => void
+}
+
+function Control({ icon, label, shortcut, pressed, onClick }: ControlProps) {
+  return (
+    <button
+      type="button"
+      aria-pressed={pressed}
+      title={`快捷鍵：${shortcut}`}
+      className={`flex min-h-14 min-w-15 flex-col items-center justify-center gap-0.5 rounded-xl px-1 text-xs transition-colors sm:min-w-20 ${
+        pressed
+          ? 'bg-accent-soft font-semibold text-accent'
+          : 'text-muted hover:bg-accent-soft hover:text-accent'
+      }`}
+      onClick={onClick}
+    >
+      <Icon name={icon} className="h-6 w-6" />
+      {label}
+    </button>
+  )
+}
 
 function isTyping(target: EventTarget | null) {
   return (
@@ -323,10 +349,10 @@ export default function WatchPage() {
       <button
         type="button"
         aria-label="關閉"
-        className="absolute top-0 right-0 p-1 text-muted hover:text-accent"
+        className="absolute -top-1 -right-1 rounded-full bg-card p-2 text-muted hover:text-accent"
         onClick={() => setSelection(null)}
       >
-        ✕
+        <Icon name="close" />
       </button>
       {selectedVocab && (
         <VocabDetail
@@ -348,7 +374,7 @@ export default function WatchPage() {
   return (
     <div
       ref={layoutRef}
-      className="items-start gap-4 py-4 lg:flex lg:flex-wrap"
+      className="items-start gap-4 py-3 max-lg:portrait:pb-24 lg:flex lg:flex-wrap"
     >
       <div
         data-testid="video-column"
@@ -365,7 +391,7 @@ export default function WatchPage() {
       >
         <div
           ref={stageRef}
-          className="@container relative aspect-video overflow-hidden rounded-xl bg-black max-lg:z-10 max-lg:mx-auto max-lg:portrait:sticky max-lg:portrait:top-[env(safe-area-inset-top)] max-lg:landscape:w-[min(100%,calc((100dvh-1rem)*16/9))]"
+          className="@container relative aspect-video overflow-hidden rounded-2xl bg-black max-lg:z-10 max-lg:mx-auto max-lg:portrait:sticky max-lg:portrait:top-[env(safe-area-inset-top)] max-lg:landscape:w-[min(100%,calc((100dvh-1rem)*16/9))]"
         >
           <div
             ref={playerRef}
@@ -387,7 +413,7 @@ export default function WatchPage() {
               {!READ_ONLY && !download.local && !download.running && (
                 <button
                   type="button"
-                  className="rounded-full bg-accent px-4 py-2 font-semibold"
+                  className="min-h-11 rounded-xl bg-white px-5 font-semibold text-[#1a2042]"
                   onClick={download.start}
                 >
                   下載影片到本機
@@ -416,76 +442,65 @@ export default function WatchPage() {
           )}
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-2">
-          <Toggle label="韓文字幕" checked={showKo} onChange={setShowKo} />
-          <Toggle label="中文字幕" checked={showZh} onChange={setShowZh} />
-          <Toggle label="字幕置頂" checked={atTop} onChange={setAtTop} />
-          <span className="mx-1 hidden h-5 w-px bg-line sm:block" />
-          <button
-            type="button"
-            className={CONTROL_CLASS}
-            title="快捷鍵：A 或 ←"
+        {/* On an upright phone the player controls stay under the thumb. */}
+        <div
+          role="group"
+          aria-label="播放控制"
+          className="mt-3 flex items-center justify-center gap-1 rounded-2xl bg-card p-1.5 sm:gap-2 max-lg:portrait:fixed max-lg:portrait:inset-x-0 max-lg:portrait:bottom-0 max-lg:portrait:z-20 max-lg:portrait:mt-0 max-lg:portrait:justify-around max-lg:portrait:rounded-none max-lg:portrait:border-t max-lg:portrait:border-line max-lg:portrait:pb-[calc(0.375rem+env(safe-area-inset-bottom))]"
+        >
+          <Control
+            icon="replay"
+            label="重聽這句"
+            shortcut="S 或 R"
+            onClick={() => step(0)}
+          />
+          <Control
+            icon="previous"
+            label="上一句"
+            shortcut="A 或 ←"
             onClick={() => step(-1)}
-          >
-            ⏮ 上一句
-          </button>
+          />
           <button
             type="button"
-            className={CONTROL_CLASS}
+            aria-label={playing ? '暫停' : '播放'}
             title="快捷鍵：空白鍵"
+            className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-fill text-white transition-opacity hover:opacity-90"
             onClick={toggle}
           >
-            {playing ? '⏸ 暫停' : '▶ 播放'}
+            <Icon name={playing ? 'pause' : 'play'} className="h-7 w-7" />
           </button>
-          <button
-            type="button"
-            className={CONTROL_CLASS}
-            title="快捷鍵：S 或 R"
-            onClick={() => step(0)}
-          >
-            ↻ 重聽這句
-          </button>
-          <button
-            type="button"
-            aria-pressed={loopIndex !== null}
-            className={
-              loopIndex !== null
-                ? `${CONTROL_CLASS} border-accent bg-accent-soft text-accent`
-                : CONTROL_CLASS
-            }
-            title="一直重複這一句，再按一次停止。快捷鍵：L"
-            onClick={toggleLoop}
-          >
-            🔁 循環這句
-          </button>
-          <button
-            type="button"
-            aria-pressed={pauseEach}
-            className={
-              pauseEach
-                ? `${CONTROL_CLASS} border-accent bg-accent-soft text-accent`
-                : CONTROL_CLASS
-            }
-            title="每播完一句就暫停，按播放聽下一句。快捷鍵：P"
-            onClick={() => setPauseEach(!pauseEach)}
-          >
-            ⏯ 每句暫停
-          </button>
-          <button
-            type="button"
-            className={CONTROL_CLASS}
-            title="快捷鍵：D 或 →"
+          <Control
+            icon="next"
+            label="下一句"
+            shortcut="D 或 →"
             onClick={() => step(1)}
-          >
-            下一句 ⏭
-          </button>
+          />
+          <Control
+            icon="loop"
+            label="循環這句"
+            shortcut="L"
+            pressed={loopIndex !== null}
+            onClick={toggleLoop}
+          />
+        </div>
+
+        <div className="scroll-row -mx-4 mt-3 flex items-center gap-2 overflow-x-auto px-4 lg:mx-0 lg:flex-wrap lg:px-0">
+          <Toggle label="韓文字幕" checked={showKo} onChange={setShowKo} />
+          <Toggle label="中文字幕" checked={showZh} onChange={setShowZh} />
+          <Toggle
+            label="每句暫停"
+            checked={pauseEach}
+            onChange={setPauseEach}
+          />
+          <Toggle label="字幕置頂" checked={atTop} onChange={setAtTop} />
           {CAN_FULLSCREEN && (
             <button
               type="button"
-              className={`${CONTROL_CLASS} ml-auto`}
+              className="ml-auto inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full bg-card px-3.5 text-sm whitespace-nowrap text-muted hover:text-ink"
               onClick={toggleFullscreen}
             >
-              ⛶ 全螢幕
+              <Icon name="expand" className="h-4 w-4" />
+              全螢幕
             </button>
           )}
         </div>
@@ -522,13 +537,13 @@ export default function WatchPage() {
         }`}
       >
         {detail && !fullscreen && (
-          <div className="rounded-xl border-2 border-accent/40 bg-card p-4">
+          <div className="rounded-2xl bg-card p-4 ring-2 ring-accent/40 sm:p-5">
             {detail}
           </div>
         )}
 
-        <div className="rounded-xl border border-line bg-card">
-          <div className="flex border-b border-line">
+        <div className="rounded-2xl bg-card p-2">
+          <div className="flex rounded-xl bg-paper p-1">
             {(
               [
                 ['sentence', '這一句'],
@@ -538,10 +553,10 @@ export default function WatchPage() {
               <button
                 key={value}
                 type="button"
-                className={`flex-1 border-b-2 py-2 text-sm font-semibold ${
+                className={`min-h-10 flex-1 rounded-lg text-sm font-semibold ${
                   panelTab === value
-                    ? 'border-accent text-accent'
-                    : 'border-transparent text-muted hover:text-ink'
+                    ? 'bg-card text-ink'
+                    : 'text-muted hover:text-ink'
                 }`}
                 onClick={() => setPanelTab(value)}
               >
@@ -551,9 +566,9 @@ export default function WatchPage() {
           </div>
 
           {panelTab === 'sentence' && current && (
-            <div className="p-4">
+            <div className="px-2 pt-4 pb-2 sm:px-3">
               <div className="flex items-start gap-2">
-                <p className="min-w-0 flex-1 text-xl leading-relaxed">
+                <p className="min-w-0 flex-1 text-[1.35rem] leading-relaxed font-semibold">
                   <KoText
                     tokens={current.tokens}
                     selectedWord={selectedVocab?.id}
@@ -571,7 +586,7 @@ export default function WatchPage() {
 
               {currentWords.length > 0 && (
                 <>
-                  <h3 className="mt-4 mb-1 text-xs font-semibold tracking-wider text-muted">
+                  <h3 className="mt-5 mb-1 text-xs font-semibold text-muted">
                     單字
                   </h3>
                   <ul>
@@ -579,13 +594,16 @@ export default function WatchPage() {
                       <li key={entry.id} className="flex items-center gap-1">
                         <button
                           type="button"
-                          className="flex min-w-0 flex-1 items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
+                          className="flex min-w-0 flex-1 min-h-11 items-center gap-2 rounded-lg px-1.5 text-left hover:bg-paper"
                           onClick={() => selectWord(entry.id)}
                         >
-                          <span lang="ko" className="font-semibold">
+                          <span
+                            lang="ko"
+                            className="shrink-0 font-semibold text-leaf"
+                          >
                             {entry.word}
                           </span>
-                          <span lang="ko" className="text-xs text-accent">
+                          <span lang="ko" className="text-xs text-muted">
                             {entry.reading}
                           </span>
                           <span className="truncate text-sm text-muted">
@@ -604,7 +622,7 @@ export default function WatchPage() {
 
               {currentGrammar.length > 0 && (
                 <>
-                  <h3 className="mt-4 mb-1 text-xs font-semibold tracking-wider text-muted">
+                  <h3 className="mt-5 mb-1 text-xs font-semibold text-muted">
                     文法
                   </h3>
                   <ul>
@@ -612,14 +630,14 @@ export default function WatchPage() {
                       <li key={entry.id} className="flex items-center gap-1">
                         <button
                           type="button"
-                          className="flex min-w-0 flex-1 items-baseline gap-2 rounded px-1 py-1 text-left hover:bg-paper"
+                          className="flex min-w-0 flex-1 min-h-11 items-center gap-2 rounded-lg px-1.5 text-left hover:bg-paper"
                           onClick={() =>
                             select({ kind: 'grammar', id: entry.id })
                           }
                         >
                           <span
                             lang="ko"
-                            className="shrink-0 font-semibold text-indigo"
+                            className="shrink-0 font-semibold text-plum"
                           >
                             {entry.pattern}
                           </span>

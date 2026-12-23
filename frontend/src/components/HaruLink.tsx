@@ -5,10 +5,10 @@ export default function HaruLink({ compact = false }: { compact?: boolean }) {
     <a
       href={HARU_URL}
       aria-label="Haru 複習"
-      className={`shrink-0 text-sm text-muted transition-colors hover:text-accent ${
+      className={`inline-flex min-h-11 shrink-0 items-center text-sm font-semibold text-accent ${
         compact
-          ? ''
-          : 'rounded-full border border-line px-3 py-1.5 hover:border-accent'
+          ? 'px-1 hover:underline'
+          : 'rounded-xl bg-accent-soft px-4 hover:bg-line'
       }`}
     >
       {compact ? 'Haru →' : 'Haru 複習 →'}
