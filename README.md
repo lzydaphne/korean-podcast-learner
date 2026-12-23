@@ -42,6 +42,9 @@ You can then learn in two ways:
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by
   TOPIK level, search, and read the transcript. Each entry links to the
   sentences in the video that use it.
+  **我會了** marks a word as known in every video and hides it from the
+  list; **隱藏已會** shows it again. The browser keeps the marks, so a phone
+  and a computer do not share them.
   A speaker button reads a word or an example sentence aloud with the
   Korean voice of your system (Web Speech API).
 - **邊看邊學 (learn while watching):** the video plays with Korean and

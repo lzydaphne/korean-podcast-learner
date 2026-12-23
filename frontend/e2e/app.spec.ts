@@ -129,6 +129,29 @@ test('the library opens a video in study mode', async ({ page }) => {
   await expect(page.getByText('用眼睛看的最基本說法。')).toBeVisible()
 })
 
+test('a known word leaves the list and can come back', async ({ page }) => {
+  await page.goto('/v/abcdefghijk/study')
+  const cat = page.getByText('指家貓，也可以泛指貓科動物。')
+  const see = page.getByText('用眼睛看的最基本說法。')
+  const known = page.getByRole('button', { name: /^(我會了|已會)$/ })
+
+  await known.first().click()
+  await expect(cat).toBeHidden()
+  await page.getByRole('button', { name: '復原' }).click()
+  await expect(cat).toBeVisible()
+
+  await known.first().click()
+  await page.reload()
+  await expect(see).toBeVisible()
+  await expect(cat).toBeHidden()
+
+  await page.getByRole('switch', { name: '隱藏已會 1' }).click()
+  await expect(cat).toBeVisible()
+  await expect(known.first()).toHaveAttribute('aria-pressed', 'true')
+  await known.first().click()
+  await expect(page.getByRole('switch', { name: /隱藏已會/ })).toBeHidden()
+})
+
 test('videos are sorted into folders', async ({ page }) => {
   const videos = [
     { ...META, folder: '' },

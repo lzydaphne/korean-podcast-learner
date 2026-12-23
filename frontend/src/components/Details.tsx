@@ -12,6 +12,7 @@ import {
   vocabCard,
 } from '../lib/haru'
 import HaruButton from './HaruButton'
+import KnownButton from './KnownButton'
 import LevelBadge from './LevelBadge'
 import SpeakButton from './SpeakButton'
 
@@ -127,9 +128,15 @@ interface VocabProps {
   entry: VocabEntry
   segments: Segment[]
   onSeek: (segment: Segment) => void
+  onKnown?: (known: boolean) => void
 }
 
-export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
+export function VocabDetail({
+  entry,
+  segments,
+  onSeek,
+  onKnown,
+}: VocabProps) {
   return (
     <div>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -154,6 +161,9 @@ export function VocabDetail({ entry, segments, onSeek }: VocabProps) {
             label="收藏單字到 Haru"
             card={(video) => vocabCard(entry, video.url)}
           />
+        </span>
+        <span className="self-center">
+          <KnownButton id={entry.id} onChange={onKnown} />
         </span>
       </div>
       <p className="mt-2 text-[1.05rem] font-semibold">{entry.meaning}</p>

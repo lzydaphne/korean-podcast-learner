@@ -4,10 +4,17 @@ import { GrammarDetail, VocabDetail } from '../components/Details'
 import Icon from '../components/Icon'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
+import { useStoredFlag } from '../hooks/useStoredFlag'
+import { KNOWN_WORDS, useStoredSet } from '../hooks/useStoredSet'
 import { countByLevel, filterGrammar, filterVocabulary } from '../lib/study'
 import type { VocabSort } from '../lib/study'
 import { LEVELS } from '../types/video'
-import type { Level, ReadyVideo, Segment } from '../types/video'
+import type {
+  Level,
+  ReadyVideo,
+  Segment,
+  VocabEntry,
+} from '../types/video'
 
 type Tab = 'vocabulary' | 'grammar' | 'transcript'
 
@@ -31,18 +38,33 @@ export default function StudyPage() {
   const [limit, setLimit] = useState(PAGE_SIZE)
   const [lookup, setLookup] = useState<string | null>(null)
 
+  const [known, setKnown] = useStoredSet(KNOWN_WORDS)
+  const [hideKnown, setHideKnown] = useStoredFlag('hide-known', true)
+  // The word that was marked last. Its card is gone, so offer it back.
+  const [marked, setMarked] = useState<VocabEntry | null>(null)
+
+  const knownCount = useMemo(
+    () => video.vocabulary.filter((entry) => known.has(entry.id)).length,
+    [video.vocabulary, known],
+  )
+  const words = useMemo(
+    () =>
+      hideKnown
+        ? video.vocabulary.filter((entry) => !known.has(entry.id))
+        : video.vocabulary,
+    [video.vocabulary, known, hideKnown],
+  )
   const vocabulary = useMemo(
-    () => filterVocabulary(video.vocabulary, { levels, query }, sort),
-    [video.vocabulary, levels, query, sort],
+    () => filterVocabulary(words, { levels, query }, sort),
+    [words, levels, query, sort],
   )
   const grammar = useMemo(
     () => filterGrammar(video.grammar, { levels, query }),
     [video.grammar, levels, query],
   )
   const levelCounts = useMemo(
-    () =>
-      countByLevel(tab === 'grammar' ? video.grammar : video.vocabulary),
-    [tab, video.grammar, video.vocabulary],
+    () => countByLevel(tab === 'grammar' ? video.grammar : words),
+    [tab, video.grammar, words],
   )
   const lookedUp = lookup
     ? video.vocabulary.find((entry) => entry.id === lookup)
@@ -121,6 +143,13 @@ export default function StudyPage() {
             aria-label="TOPIK 級數"
             className="scroll-row -mx-4 flex basis-[calc(100%+2rem)] gap-2 overflow-x-auto px-4 sm:mx-0 sm:basis-auto sm:px-0"
           >
+            {tab === 'vocabulary' && knownCount > 0 && (
+              <Toggle
+                label={`隱藏已會 ${knownCount}`}
+                checked={hideKnown}
+                onChange={setHideKnown}
+              />
+            )}
             {LEVELS.map((level) => (
               <Toggle
                 key={level}
@@ -145,11 +174,37 @@ export default function StudyPage() {
                   entry={entry}
                   segments={video.segments}
                   onSeek={watchFrom}
+                  onKnown={(on) => setMarked(on ? entry : null)}
                 />
               </li>
             ))}
           </ul>
           {vocabulary.length === 0 && <Empty />}
+          {hideKnown && marked && known.has(marked.id) && (
+            <div
+              role="status"
+              className="fixed inset-x-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-20 mx-auto flex max-w-sm items-center gap-2 rounded-xl bg-fill py-1 pr-1 pl-4 text-sm text-white shadow-lg"
+            >
+              <span className="min-w-0 flex-1 truncate">
+                <span lang="ko">{marked.word}</span> 已標為已會
+              </span>
+              <button
+                type="button"
+                className="min-h-11 rounded-lg px-3 font-semibold hover:bg-white/15"
+                onClick={() => setKnown(marked.id, false)}
+              >
+                復原
+              </button>
+              <button
+                type="button"
+                aria-label="關閉提示"
+                className="grid min-h-11 w-11 place-items-center rounded-lg hover:bg-white/15"
+                onClick={() => setMarked(null)}
+              >
+                <Icon name="close" className="h-4 w-4" />
+              </button>
+            </div>
+          )}
           {vocabulary.length > limit && (
             <button
               type="button"

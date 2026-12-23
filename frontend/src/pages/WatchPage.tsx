@@ -10,6 +10,7 @@ import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
 import { useLocalPlayer } from '../hooks/useLocalPlayer'
 import { useStoredFlag } from '../hooks/useStoredFlag'
+import { KNOWN_WORDS, useStoredSet } from '../hooks/useStoredSet'
 import { useVideoDownload } from '../hooks/useVideoDownload'
 import { useYouTubePlayer } from '../hooks/useYouTubePlayer'
 import { videoFileUrl } from '../lib/api'
@@ -118,6 +119,7 @@ export default function WatchPage() {
   const [revealed, setRevealed] = useState<number | null>(null)
   // Without the pause the next sentence would start before the answer.
   const stopEach = pauseEach || listenFirst
+  const [known] = useStoredSet(KNOWN_WORDS)
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
   const [videoWidth, setVideoWidth] = useState(loadVideoWidth)
@@ -658,7 +660,11 @@ export default function WatchPage() {
                         >
                           <span
                             lang="ko"
-                            className="shrink-0 font-semibold text-leaf"
+                            className={`shrink-0 ${
+                              known.has(entry.id)
+                                ? 'text-muted'
+                                : 'font-semibold text-leaf'
+                            }`}
                           >
                             {entry.word}
                           </span>
