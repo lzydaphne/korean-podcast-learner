@@ -1,0 +1,853 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 14266,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "안녕하세요 여러분, 재림이에요"
+    } ]
+  }, {
+    "tStartMs": 18400,
+    "dDurationMs": 6266,
+    "segs": [ {
+      "utf8": "저는 오늘 경주, 경주로 여행을 가요"
+    } ]
+  }, {
+    "tStartMs": 26200,
+    "dDurationMs": 4966,
+    "segs": [ {
+      "utf8": "경주는 역사가 깊은 도시예요"
+    } ]
+  }, {
+    "tStartMs": 32866,
+    "dDurationMs": 7267,
+    "segs": [ {
+      "utf8": "약 1000년 동안 신라의 수도, 수도였어요"
+    } ]
+  }, {
+    "tStartMs": 41933,
+    "dDurationMs": 12800,
+    "segs": [ {
+      "utf8": "경주에 가서 맛있는 음식도 먹고 유적지, 유적지도 구경할 거예요"
+    } ]
+  }, {
+    "tStartMs": 56000,
+    "dDurationMs": 3566,
+    "segs": [ {
+      "utf8": "그럼 같이 가 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 61866,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "여기는 서울역이에요"
+    } ]
+  }, {
+    "tStartMs": 66033,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "서울역"
+    } ]
+  }, {
+    "tStartMs": 67554,
+    "dDurationMs": 7012,
+    "segs": [ {
+      "utf8": "여기에서 경주로 가는 기차를 타요"
+    } ]
+  }, {
+    "tStartMs": 76866,
+    "dDurationMs": 2934,
+    "segs": [ {
+      "utf8": "설레요"
+    } ]
+  }, {
+    "tStartMs": 81933,
+    "dDurationMs": 7400,
+    "segs": [ {
+      "utf8": "기차를 타고 자리를 찾아서 앉아요"
+    } ]
+  }, {
+    "tStartMs": 91000,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "앉아요"
+    } ]
+  }, {
+    "tStartMs": 93800,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "기차가 출발해요"
+    } ]
+  }, {
+    "tStartMs": 100333,
+    "dDurationMs": 6346,
+    "segs": [ {
+      "utf8": "서울을 떠나요. 떠나요  "
+    } ]
+  }, {
+    "tStartMs": 108346,
+    "dDurationMs": 10998,
+    "segs": [ {
+      "utf8": "기차타고 가면서 커피도 마시고 샌드위치도 먹어요"
+    } ]
+  }, {
+    "tStartMs": 132700,
+    "dDurationMs": 4333,
+    "segs": [ {
+      "utf8": "경주역에 곧 도착해요. 도착해요"
+    } ]
+  }, {
+    "tStartMs": 139133,
+    "dDurationMs": 5167,
+    "segs": [ {
+      "utf8": "기차에서 내려요. 내려요"
+    } ]
+  }, {
+    "tStartMs": 145338,
+    "dDurationMs": 5695,
+    "segs": [ {
+      "utf8": "경주역에 도착했어요"
+    } ]
+  }, {
+    "tStartMs": 152466,
+    "dDurationMs": 1771,
+    "segs": [ {
+      "utf8": "와~ 경주다!"
+    } ]
+  }, {
+    "tStartMs": 156233,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "여기는 경주역이에요"
+    } ]
+  }, {
+    "tStartMs": 161000,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "경주역"
+    } ]
+  }, {
+    "tStartMs": 164235,
+    "dDurationMs": 8665,
+    "segs": [ {
+      "utf8": "경주역 앞에서 버스를 타요"
+    } ]
+  }, {
+    "tStartMs": 175366,
+    "dDurationMs": 9034,
+    "segs": [ {
+      "utf8": "버스를 타고 경주 시내로 가요. 시내로 가요"
+    } ]
+  }, {
+    "tStartMs": 189866,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "여기는 황리단길이에요"
+    } ]
+  }, {
+    "tStartMs": 194633,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "사람이 많아요"
+    } ]
+  }, {
+    "tStartMs": 198133,
+    "dDurationMs": 4261,
+    "segs": [ {
+      "utf8": "붐벼요"
+    } ]
+  }, {
+    "tStartMs": 204400,
+    "dDurationMs": 8033,
+    "segs": [ {
+      "utf8": "십원빵이 먹고 싶어서 하나 사요. 사요"
+    } ]
+  }, {
+    "tStartMs": 215366,
+    "dDurationMs": 6067,
+    "segs": [ {
+      "utf8": "십원빵은 십 원짜리 동전 모양이에요"
+    } ]
+  }, {
+    "tStartMs": 225000,
+    "dDurationMs": 5566,
+    "segs": [ {
+      "utf8": "십원빵을 먹어 봐요.먹어 봐요"
+    } ]
+  }, {
+    "tStartMs": 232366,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "안에 치즈가 들어 있어요"
+    } ]
+  }, {
+    "tStartMs": 240133,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "이제 대릉원에 들어가요"
+    } ]
+  }, {
+    "tStartMs": 245600,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "여기는 대릉원이에요"
+    } ]
+  }, {
+    "tStartMs": 251451,
+    "dDurationMs": 6665,
+    "segs": [ {
+      "utf8": "대릉원에는 커다란 언덕들이 있어요"
+    } ]
+  }, {
+    "tStartMs": 258116,
+    "dDurationMs": 6466,
+    "segs": [ {
+      "utf8": "그런데 이건 그냥 언덕이 아니에요"
+    } ]
+  }, {
+    "tStartMs": 265681,
+    "dDurationMs": 5033,
+    "segs": [ {
+      "utf8": "무덤이에요. 무덤이에요."
+    } ]
+  }, {
+    "tStartMs": 272166,
+    "dDurationMs": 8367,
+    "segs": [ {
+      "utf8": "신라시대 왕과 왕족의 무덤이에요"
+    } ]
+  }, {
+    "tStartMs": 281533,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "무덤이 정말 커요. 커요"
+    } ]
+  }, {
+    "tStartMs": 288310,
+    "dDurationMs": 5899,
+    "segs": [ {
+      "utf8": "여기 사람들이 모여 있어요"
+    } ]
+  }, {
+    "tStartMs": 300266,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "공연을 해요. 공연을 해요"
+    } ]
+  }, {
+    "tStartMs": 307200,
+    "dDurationMs": 10266,
+    "segs": [ {
+      "utf8": "악기. 악기를 연주해요. 그리고 춤을 춰요."
+    } ]
+  }, {
+    "tStartMs": 318800,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "춤을 춰요"
+    } ]
+  }, {
+    "tStartMs": 322066,
+    "dDurationMs": 3934,
+    "segs": [ {
+      "utf8": "탈을 쓰고 춤을 춰요"
+    } ]
+  }, {
+    "tStartMs": 328366,
+    "dDurationMs": 10534,
+    "segs": [ {
+      "utf8": "신라 시대의 춤과 음악을 볼 수 있어요."
+    } ]
+  }, {
+    "tStartMs": 340066,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "흥이 나요. 흥이 나요"
+    } ]
+  }, {
+    "tStartMs": 346633,
+    "dDurationMs": 7467,
+    "segs": [ {
+      "utf8": "공연을 보고 이제 밥 먹으러 가요. 밥 먹으러 가요"
+    } ]
+  }, {
+    "tStartMs": 356133,
+    "dDurationMs": 7729,
+    "segs": [ {
+      "utf8": "황리단길에는 예쁜 식당이랑 카페가 많아요"
+    } ]
+  }, {
+    "tStartMs": 364633,
+    "dDurationMs": 5633,
+    "segs": [ {
+      "utf8": "골목을 한번 돌아 봐요. 돌아 봐요"
+    } ]
+  }, {
+    "tStartMs": 373127,
+    "dDurationMs": 7806,
+    "segs": [ {
+      "utf8": "골목을 돌아다니다가 마음에 드는 식당에 들어가요"
+    } ]
+  }, {
+    "tStartMs": 385300,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "자리에 앉아서 태블릿으로 메뉴를 봐요"
+    } ]
+  }, {
+    "tStartMs": 395989,
+    "dDurationMs": 6432,
+    "segs": [ {
+      "utf8": "소갈비찜을 맵게, 맵게 주문해요"
+    } ]
+  }, {
+    "tStartMs": 406300,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "음식이 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 410833,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "이거는 기본 반찬이고,"
+    } ]
+  }, {
+    "tStartMs": 416533,
+    "dDurationMs": 5133,
+    "segs": [ {
+      "utf8": "이거는 주문한 소갈비찜이에요"
+    } ]
+  }, {
+    "tStartMs": 421666,
+    "dDurationMs": 6317,
+    "segs": [ {
+      "utf8": "매워 보여요. 매워 보여요."
+    } ]
+  }, {
+    "tStartMs": 428633,
+    "dDurationMs": 9200,
+    "segs": [ {
+      "utf8": "고기도 먹고 밥도 먹고 콩나물도 먹어요"
+    } ]
+  }, {
+    "tStartMs": 444379,
+    "dDurationMs": 9087,
+    "segs": [ {
+      "utf8": "이제 택시를 타고 숙소에 가요"
+    } ]
+  }, {
+    "tStartMs": 453700,
+    "dDurationMs": 7066,
+    "segs": [ {
+      "utf8": "숙소에 도착했어요. 도착했어요. "
+    } ]
+  }, {
+    "tStartMs": 461833,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "여기는 오늘 제가 묵을 한옥 숙소예요"
+    } ]
+  }, {
+    "tStartMs": 468700,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "숙소에 들어가요"
+    } ]
+  }, {
+    "tStartMs": 473700,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "숙소가 깔끔하고 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 479733,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "마음에 들어요"
+    } ]
+  }, {
+    "tStartMs": 483966,
+    "dDurationMs": 8467,
+    "segs": [ {
+      "utf8": "여기는 주방이고 그 옆에는 화장실이 있어요"
+    } ]
+  }, {
+    "tStartMs": 494666,
+    "dDurationMs": 6300,
+    "segs": [ {
+      "utf8": "그리고 그 옆에는 침대가 있어요"
+    } ]
+  }, {
+    "tStartMs": 502833,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "아늑해요"
+    } ]
+  }, {
+    "tStartMs": 506066,
+    "dDurationMs": 4234,
+    "segs": [ {
+      "utf8": "여기로 나가면 테라스가 있어요"
+    } ]
+  }, {
+    "tStartMs": 511766,
+    "dDurationMs": 7734,
+    "segs": [ {
+      "utf8": "그리고 숙소 앞으로 나가면 넓은 마당이 있어요"
+    } ]
+  }, {
+    "tStartMs": 522133,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "조용하고 평화로워요"
+    } ]
+  }, {
+    "tStartMs": 531166,
+    "dDurationMs": 3334,
+    "segs": [ {
+      "utf8": "이거는 생활 한복이에요"
+    } ]
+  }, {
+    "tStartMs": 536166,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "한번 입어 봤어요"
+    } ]
+  }, {
+    "tStartMs": 538900,
+    "dDurationMs": 4833,
+    "segs": [ {
+      "utf8": "편하고 마음에 들어요"
+    } ]
+  }, {
+    "tStartMs": 546100,
+    "dDurationMs": 5833,
+    "segs": [ {
+      "utf8": "이제 짐을 풀어요. 짐을 풀어요"
+    } ]
+  }, {
+    "tStartMs": 558800,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "잠깐 낮잠을 잤더니 날이 어두워졌어요"
+    } ]
+  }, {
+    "tStartMs": 566266,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "어두워졌어요"
+    } ]
+  }, {
+    "tStartMs": 570633,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "이제 야경을 보러 가요"
+    } ]
+  }, {
+    "tStartMs": 579037,
+    "dDurationMs": 4981,
+    "segs": [ {
+      "utf8": "버스를 타고 야경을 보러 가요"
+    } ]
+  }, {
+    "tStartMs": 586133,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "먼저 첨성대에 왔어요"
+    } ]
+  }, {
+    "tStartMs": 591066,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "첨성대"
+    } ]
+  }, {
+    "tStartMs": 595407,
+    "dDurationMs": 10440,
+    "segs": [ {
+      "utf8": "이거는 약 1400년 전에 만들어졌어요."
+    } ]
+  }, {
+    "tStartMs": 605866,
+    "dDurationMs": 9034,
+    "segs": [ {
+      "utf8": "옛날 사람들은 여기에서 별을 관찰했다고 해요"
+    } ]
+  }, {
+    "tStartMs": 624000,
+    "dDurationMs": 9133,
+    "segs": [ {
+      "utf8": "첨성대를 구경하고 월정교로 걸어가요. 걸어가요"
+    } ]
+  }, {
+    "tStartMs": 636341,
+    "dDurationMs": 4966,
+    "segs": [ {
+      "utf8": "여기는 월정교예요"
+    } ]
+  }, {
+    "tStartMs": 641307,
+    "dDurationMs": 5332,
+    "segs": [ {
+      "utf8": "신라 시대에 만들어진 다리예요"
+    } ]
+  }, {
+    "tStartMs": 648366,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "다리를 건너요. 다리를 건너요."
+    } ]
+  }, {
+    "tStartMs": 657466,
+    "dDurationMs": 10734,
+    "segs": [ {
+      "utf8": "다리가 정말 아름다워요. 아름다워요"
+    } ]
+  }, {
+    "tStartMs": 673800,
+    "dDurationMs": 6481,
+    "segs": [ {
+      "utf8": "다리 앞에서 사진을 찍어요. 사진을 찍어요"
+    } ]
+  }, {
+    "tStartMs": 681600,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "다음날 아침이에요"
+    } ]
+  }, {
+    "tStartMs": 685433,
+    "dDurationMs": 9167,
+    "segs": [ {
+      "utf8": "일어나서 창문, 창문을 열어요. 열어요"
+    } ]
+  }, {
+    "tStartMs": 701133,
+    "dDurationMs": 7767,
+    "segs": [ {
+      "utf8": "조용하고 평화로워요. 평화로워요"
+    } ]
+  }, {
+    "tStartMs": 709800,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "아침으로 간단하게 커피랑 빵을 먹어요"
+    } ]
+  }, {
+    "tStartMs": 721033,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "새소리를 들으면서 먹어요"
+    } ]
+  }, {
+    "tStartMs": 737933,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "이제 체크아웃 할 시간이에요"
+    } ]
+  }, {
+    "tStartMs": 743200,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "짐을 싸요. 짐을 싸요"
+    } ]
+  }, {
+    "tStartMs": 747966,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "그리고 여기 방명록이 있어요. 방명록"
+    } ]
+  }, {
+    "tStartMs": 753466,
+    "dDurationMs": 8956,
+    "segs": [ {
+      "utf8": "저도 방명록을 써요. 써요"
+    } ]
+  }, {
+    "tStartMs": 763833,
+    "dDurationMs": 9767,
+    "segs": [ {
+      "utf8": "그리고 숙소 앞에서 엄마랑 사진도 찍었어요"
+    } ]
+  }, {
+    "tStartMs": 774833,
+    "dDurationMs": 5333,
+    "segs": [ {
+      "utf8": "이제 숙소를 떠나요. 떠나요"
+    } ]
+  }, {
+    "tStartMs": 786700,
+    "dDurationMs": 7800,
+    "segs": [ {
+      "utf8": "버스를 타고 불국사로 가요. 불국사로 가요"
+    } ]
+  }, {
+    "tStartMs": 801400,
+    "dDurationMs": 6133,
+    "segs": [ {
+      "utf8": "여기는 불국사 앞에 있는 식당이에요"
+    } ]
+  }, {
+    "tStartMs": 808780,
+    "dDurationMs": 6886,
+    "segs": [ {
+      "utf8": "불국사에 가기 전에 점심을 먹어요"
+    } ]
+  }, {
+    "tStartMs": 820566,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "정식을 시키면 반찬이 많이 나와요"
+    } ]
+  }, {
+    "tStartMs": 827500,
+    "dDurationMs": 8233,
+    "segs": [ {
+      "utf8": "찌개, 고기, 나물, 생선까지"
+    } ]
+  }, {
+    "tStartMs": 836600,
+    "dDurationMs": 7600,
+    "segs": [ {
+      "utf8": "먹을 게 많아서 너무 행복해요. 행복해요"
+    } ]
+  }, {
+    "tStartMs": 845000,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "맛있게 먹어요"
+    } ]
+  }, {
+    "tStartMs": 849766,
+    "dDurationMs": 6194,
+    "segs": [ {
+      "utf8": "밥을 다 먹고 한옥 카페에 왔어요"
+    } ]
+  }, {
+    "tStartMs": 858466,
+    "dDurationMs": 6897,
+    "segs": [ {
+      "utf8": "커피를 마시면서 엄마랑 수다를 떨어요"
+    } ]
+  }, {
+    "tStartMs": 866800,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "수다를 떨어요"
+    } ]
+  }, {
+    "tStartMs": 873000,
+    "dDurationMs": 6733,
+    "segs": [ {
+      "utf8": "여기는 제가 제일 기대했던 불국사예요"
+    } ]
+  }, {
+    "tStartMs": 879900,
+    "dDurationMs": 8433,
+    "segs": [ {
+      "utf8": "불국사는 신라 시대에 지어진 절이에요"
+    } ]
+  }, {
+    "tStartMs": 888666,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "절"
+    } ]
+  }, {
+    "tStartMs": 891900,
+    "dDurationMs": 10266,
+    "segs": [ {
+      "utf8": "불국사 입구에는 절을 지키는 신들이 있어요"
+    } ]
+  }, {
+    "tStartMs": 903366,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "정말 무섭게 생겼어요. 무서워요"
+    } ]
+  }, {
+    "tStartMs": 915600,
+    "dDurationMs": 5766,
+    "segs": [ {
+      "utf8": "불국사를 구경해요"
+    } ]
+  }, {
+    "tStartMs": 924666,
+    "dDurationMs": 7900,
+    "segs": [ {
+      "utf8": "불국사에는 아주 유명한 탑이 있어요"
+    } ]
+  }, {
+    "tStartMs": 932700,
+    "dDurationMs": 6266,
+    "segs": [ {
+      "utf8": "어렸을 때 역사책에서 많이 봤어요"
+    } ]
+  }, {
+    "tStartMs": 939900,
+    "dDurationMs": 6500,
+    "segs": [ {
+      "utf8": "두 탑의 모양이 달라요. 달라요"
+    } ]
+  }, {
+    "tStartMs": 949200,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "이거는 석가탑이에요"
+    } ]
+  }, {
+    "tStartMs": 954233,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "모양이 단순해요. 단순해요"
+    } ]
+  }, {
+    "tStartMs": 960466,
+    "dDurationMs": 3567,
+    "segs": [ {
+      "utf8": "이거는 다보탑이에요"
+    } ]
+  }, {
+    "tStartMs": 965566,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "모양이 화려해요. 화려해요"
+    } ]
+  }, {
+    "tStartMs": 975633,
+    "dDurationMs": 5567,
+    "segs": [ {
+      "utf8": "버스를 타고 다시 시내로 가요"
+    } ]
+  }, {
+    "tStartMs": 983500,
+    "dDurationMs": 7266,
+    "segs": [ {
+      "utf8": "여기는 경주에서 아주 유명한 빵집이에요"
+    } ]
+  }, {
+    "tStartMs": 997000,
+    "dDurationMs": 7566,
+    "segs": [ {
+      "utf8": "빵을 사서 바로 하나 먹어 봐요. 먹어 봐요"
+    } ]
+  }, {
+    "tStartMs": 1005801,
+    "dDurationMs": 8910,
+    "segs": [ {
+      "utf8": "팥이 달콤하고 부드러워요. 맛있어요."
+    } ]
+  }, {
+    "tStartMs": 1016233,
+    "dDurationMs": 6286,
+    "segs": [ {
+      "utf8": "저녁을 먹으러 식당에 왔어요"
+    } ]
+  }, {
+    "tStartMs": 1023100,
+    "dDurationMs": 5626,
+    "segs": [ {
+      "utf8": "맛집이라 대기가 있어요  "
+    } ]
+  }, {
+    "tStartMs": 1028966,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "조금 기다렸다가 식당에 들어가요"
+    } ]
+  }, {
+    "tStartMs": 1039266,
+    "dDurationMs": 4067,
+    "segs": [ {
+      "utf8": "이거는 육회 비빔밥이에요"
+    } ]
+  }, {
+    "tStartMs": 1046133,
+    "dDurationMs": 8933,
+    "segs": [ {
+      "utf8": "밥을 넣고 잘 비벼요. 비벼요"
+    } ]
+  }, {
+    "tStartMs": 1057400,
+    "dDurationMs": 966,
+    "segs": [ {
+      "utf8": "맛있어요"
+    } ]
+  }, {
+    "tStartMs": 1061733,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "마지막으로 책방에 왔어요"
+    } ]
+  }, {
+    "tStartMs": 1068933,
+    "dDurationMs": 8900,
+    "segs": [ {
+      "utf8": "책방을 둘러보고 마음에 드는 책을 한 권 사요"
+    } ]
+  }, {
+    "tStartMs": 1078600,
+    "dDurationMs": 7100,
+    "segs": [ {
+      "utf8": "이제 서울로 돌아갈 시간이에요"
+    } ]
+  }, {
+    "tStartMs": 1086533,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "여러분 경주 여행 어땠어요?"
+    } ]
+  }, {
+    "tStartMs": 1091133,
+    "dDurationMs": 2567,
+    "segs": [ {
+      "utf8": "저는 너무 좋았어요"
+    } ]
+  }, {
+    "tStartMs": 1095100,
+    "dDurationMs": 11033,
+    "segs": [ {
+      "utf8": "특히, 어.. 유적지도 많이 보고 맛있는 한식도 먹을 수 있어서 좋았어요"
+    } ]
+  }, {
+    "tStartMs": 1107900,
+    "dDurationMs": 9566,
+    "segs": [ {
+      "utf8": "여러분 나라에도 경주처럼 역사가 깊은 도시가 있어요? 어디예요?"
+    } ]
+  }, {
+    "tStartMs": 1118400,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "댓글로 알려주세요"
+    } ]
+  }, {
+    "tStartMs": 1120766,
+    "dDurationMs": 9534,
+    "segs": [ {
+      "utf8": "그리고 멤버십에 가입하면 학습 자료도 받아 보실 수 있어요!"
+    } ]
+  }, {
+    "tStartMs": 1135466,
+    "dDurationMs": 3034,
+    "segs": [ {
+      "utf8": "그럼 다음 영상에서 만나요"
+    } ]
+  }, {
+    "tStartMs": 1139266,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "안녕"
+    } ]
+  } ]
+}
