@@ -152,7 +152,8 @@ data/videos/<video id>/
   in watch mode.
 - `/v/:id/watch` (邊看邊學): the player with the subtitle overlay. A click on
   a word or a grammar tag pauses the video and shows the entry. The side
-  panel shows the current sentence and the transcript.
+  panel shows the current sentence and the transcript. 先聽再看 hides the
+  current sentence until it is revealed and implies 每句暫停.
 - `vite build --mode static` makes the hosted copy. `static-site.ts` writes
   `data/videos.json` and `data/videos/<id>.json` in the shape of the API,
   and `READ_ONLY` (`src/lib/site.ts`) hides what needs the backend. Analysis

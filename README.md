@@ -52,6 +52,9 @@ You can then learn in two ways:
   transcript, or a jump in the player move the loop to that sentence.
   **每句暫停** (or the P key) pauses at the end of every sentence; press
   play for the next one. The setting is remembered.
+  **先聽再看** hides each sentence, in the subtitles and beside the video,
+  and pauses at its end. **揭曉這一句** (or the W key) shows it. The
+  transcript tab still shows everything.
 
 If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button
 appears next to every sentence of the video, word, grammar pattern, and

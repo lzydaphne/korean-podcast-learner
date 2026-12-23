@@ -302,6 +302,71 @@ test('A, S and D move between sentences', async ({ page }) => {
   expect(await page.evaluate('window.seeks')).toEqual([3, 3, 0])
 })
 
+test('listen first hides each sentence until it is revealed', async ({
+  page,
+}) => {
+  await page.route('https://www.youtube.com/iframe_api', (route) =>
+    route.fulfill({
+      contentType: 'text/javascript',
+      body: `
+        window.time = 0
+        window.pauses = 0
+        window.reads = 0
+        class Player {
+          constructor(element, options) {
+            this.events = options.events
+            this.state = 2
+            setTimeout(() => {
+              options.events.onReady()
+              window.playerReady = true
+            })
+          }
+          set(state) { this.state = state; this.events.onStateChange({ data: state }) }
+          getCurrentTime() { window.reads += 1; return window.time }
+          getPlayerState() { return this.state }
+          seekTo(seconds) { window.time = seconds }
+          playVideo() { this.set(1) }
+          pauseVideo() { window.pauses += 1; this.set(2) }
+          destroy() {}
+        }
+        window.YT = { Player }
+        window.onYouTubeIframeAPIReady()
+      `,
+    }),
+  )
+  await page.goto('/v/abcdefghijk/watch')
+  await page.waitForFunction('window.playerReady')
+  const panel = page.locator('aside')
+
+  await page.getByRole('switch', { name: '先聽再看' }).click()
+  await expect(panel.getByText('不小心看到貓了。')).toBeHidden()
+  await expect(panel.locator('[data-word]')).toHaveCount(0)
+
+  await page.getByRole('button', { name: '播放', exact: true }).click()
+  await page.evaluate('window.time = 1; window.reads = 0')
+  await page.waitForFunction('window.reads > 0')
+  await expect(page.getByTestId('subtitle')).toBeHidden()
+  // It stops at the end of the sentence, still hidden.
+  await page.evaluate('window.time = 3.1')
+  await expect.poll(() => page.evaluate('window.pauses')).toBe(1)
+  await expect(panel.getByText('我喜歡貓。')).toBeHidden()
+
+  await panel.getByRole('button', { name: '揭曉這一句' }).click()
+  await expect(panel.getByText('不小心看到貓了。')).toBeVisible()
+  await expect(page.getByTestId('subtitle')).toContainText('不小心看到貓了。')
+
+  // The next sentence is hidden again, also after a reload.
+  await page.keyboard.press('d')
+  await expect(panel.getByRole('button', { name: '揭曉這一句' })).toBeVisible()
+  await page.keyboard.press('w')
+  await expect(panel.getByText('我喜歡貓。')).toBeVisible()
+  await page.reload()
+  await expect(panel.getByRole('button', { name: '揭曉這一句' })).toBeVisible()
+
+  await page.getByRole('switch', { name: '先聽再看' }).click()
+  await expect(panel.locator('[data-word]').first()).toBeVisible()
+})
+
 test('a reload resumes the video where it stopped', async ({ page }) => {
   await page.route('https://www.youtube.com/iframe_api', (route) =>
     route.fulfill({ contentType: 'text/javascript', body: FAKE_YOUTUBE_API }),

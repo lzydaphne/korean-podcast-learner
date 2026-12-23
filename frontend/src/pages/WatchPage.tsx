@@ -113,6 +113,11 @@ export default function WatchPage() {
   const [showZh, setShowZh] = useStoredFlag('subtitle-zh', true)
   const [atTop, setAtTop] = useStoredFlag('subtitle-top', false)
   const [pauseEach, setPauseEach] = useStoredFlag('pause-each', false)
+  // Hide each sentence until the viewer has heard it and asks for it.
+  const [listenFirst, setListenFirst] = useStoredFlag('listen-first', false)
+  const [revealed, setRevealed] = useState<number | null>(null)
+  // Without the pause the next sentence would start before the answer.
+  const stopEach = pauseEach || listenFirst
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
   const [videoWidth, setVideoWidth] = useState(loadVideoWidth)
@@ -124,7 +129,7 @@ export default function WatchPage() {
   const loopRef = useRef<number | null>(null)
   const seekRef = useRef<(seconds: number) => void>(() => {})
   const pauseRef = useRef<() => void>(() => {})
-  const pauseEachRef = useRef(pauseEach)
+  const pauseEachRef = useRef(stopEach)
   // The sentence of the last report, and the one that already paused.
   const playingRef = useRef(-1)
   const pausedRef = useRef(-1)
@@ -216,15 +221,18 @@ export default function WatchPage() {
     pauseRef.current = pause
   }, [seek, pause])
   useEffect(() => {
-    pauseEachRef.current = pauseEach
-  }, [pauseEach])
+    pauseEachRef.current = stopEach
+  }, [stopEach])
   useEffect(() => {
     if (playing) {
       holdRef.current = false
     }
   }, [playing])
 
-  const current: Segment | undefined = segments[Math.max(currentIndex, 0)]
+  const shownIndex = Math.max(currentIndex, 0)
+  const current: Segment | undefined = segments[shownIndex]
+  const hidden = listenFirst && revealed !== shownIndex
+  const reveal = useCallback(() => setRevealed(shownIndex), [shownIndex])
   const currentGrammar = useMemo(
     () =>
       (current?.grammar ?? [])
@@ -299,6 +307,8 @@ export default function WatchPage() {
         toggleLoop()
       } else if (key === 'p') {
         setPauseEach(!pauseEach)
+      } else if (key === 'w' && hidden) {
+        reveal()
       } else if (key === 'escape') {
         setSelection(null)
         return
@@ -309,7 +319,7 @@ export default function WatchPage() {
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [toggle, step, toggleLoop, pauseEach, setPauseEach])
+  }, [toggle, step, toggleLoop, pauseEach, setPauseEach, hidden, reveal])
 
   useEffect(() => {
     const onChange = () =>
@@ -330,6 +340,16 @@ export default function WatchPage() {
   function resetVideoWidth() {
     setVideoWidth(null)
     saveVideoWidth(null)
+  }
+
+  function changeListenFirst(on: boolean) {
+    setListenFirst(on)
+    setRevealed(null)
+    if (on) {
+      // Nothing on the page may give the sentence away.
+      setSelection(null)
+      setPanelTab('sentence')
+    }
   }
 
   function toggleFullscreen() {
@@ -424,7 +444,18 @@ export default function WatchPage() {
               )}
             </div>
           )}
-          {current && speaking && (
+          {current && hidden && fullscreen && (
+            <div className="pointer-events-none absolute inset-x-0 bottom-[14%] flex justify-center">
+              <button
+                type="button"
+                className="pointer-events-auto min-h-12 rounded-xl bg-black/75 px-6 font-semibold text-white"
+                onClick={reveal}
+              >
+                揭曉這一句
+              </button>
+            </div>
+          )}
+          {current && !hidden && (speaking || (listenFirst && !playing)) && (
             <SubtitleOverlay
               segment={current}
               grammar={currentGrammar}
@@ -485,13 +516,20 @@ export default function WatchPage() {
         </div>
 
         <div className="scroll-row -mx-4 mt-3 flex items-center gap-2 overflow-x-auto px-4 lg:mx-0 lg:flex-wrap lg:px-0">
+          <Toggle
+            label="先聽再看"
+            checked={listenFirst}
+            onChange={changeListenFirst}
+          />
           <Toggle label="韓文字幕" checked={showKo} onChange={setShowKo} />
           <Toggle label="中文字幕" checked={showZh} onChange={setShowZh} />
-          <Toggle
-            label="每句暫停"
-            checked={pauseEach}
-            onChange={setPauseEach}
-          />
+          {!listenFirst && (
+            <Toggle
+              label="每句暫停"
+              checked={pauseEach}
+              onChange={setPauseEach}
+            />
+          )}
           <Toggle label="字幕置頂" checked={atTop} onChange={setAtTop} />
           {CAN_FULLSCREEN && (
             <button
@@ -505,11 +543,13 @@ export default function WatchPage() {
           )}
         </div>
         <p className="mt-2 text-xs text-muted">
-          點字幕裡的單字或文法標籤，影片會暫停並顯示解說。
+          {listenFirst
+            ? '先聽再看：每句播完會暫停，聽完再揭曉文字，按播放聽下一句。'
+            : '點字幕裡的單字或文法標籤，影片會暫停並顯示解說。'}
           <span className="hidden lg:inline">
             拖曳影片右邊的直條可以調整影片大小。快捷鍵：空白鍵
             播放／暫停，A 上一句，S 重聽這句，D 下一句（← R →
-            也可以），L 循環這句，P 每句暫停，Esc 關閉解說。
+            也可以），L 循環這句，P 每句暫停，W 揭曉這一句，Esc 關閉解說。
           </span>
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&
@@ -565,7 +605,26 @@ export default function WatchPage() {
             ))}
           </div>
 
-          {panelTab === 'sentence' && current && (
+          {panelTab === 'sentence' && current && hidden && (
+            <div className="flex flex-col items-center px-3 pt-8 pb-3 text-center">
+              <span className="grid h-14 w-14 place-items-center rounded-full bg-accent-soft text-accent">
+                <Icon name="ear" className="h-7 w-7" />
+              </span>
+              <p className="mt-3 text-lg font-bold">先聽，猜猜看在說什麼</p>
+              <p className="mt-1 text-sm text-muted">
+                聽不清楚就按「重聽這句」。
+              </p>
+              <button
+                type="button"
+                title="快捷鍵：W"
+                className="mt-6 min-h-13 w-full rounded-xl bg-fill font-semibold text-white hover:opacity-90"
+                onClick={reveal}
+              >
+                揭曉這一句
+              </button>
+            </div>
+          )}
+          {panelTab === 'sentence' && current && !hidden && (
             <div className="px-2 pt-4 pb-2 sm:px-3">
               <div className="flex items-start gap-2">
                 <p className="min-w-0 flex-1 text-[1.35rem] leading-relaxed font-semibold">
