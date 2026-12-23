@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useParams } from 'react-router-dom'
+import HaruLink from '../components/HaruLink'
 import { getVideo, pullVideo, submitVideo } from '../lib/api'
 import { READ_ONLY } from '../lib/site'
 import { hasProgress, isActive, stageLabel } from '../lib/stages'
@@ -151,6 +152,7 @@ export default function VideoLayout() {
         <Link to="/" className="shrink-0 text-sm text-muted hover:text-accent">
           ← 我的影片
         </Link>
+        <HaruLink compact />
         {/* On a phone the title takes its own row under the navigation. */}
         <h1
           lang="ko"

@@ -217,6 +217,9 @@ The site is then at `https://<user>.github.io/korean-podcast-learner/`.
 Anyone with the link can open it. For another path, set `SITE_BASE`, for
 example `SITE_BASE=/podcast/ make site`.
 
+Every page has a **Haru** link to the flashcard site, and Haru's
+navigation links back here. The address is `HARU_URL` in `src/lib/site.ts`.
+
 ### Configuration
 
 The backend reads these environment variables:

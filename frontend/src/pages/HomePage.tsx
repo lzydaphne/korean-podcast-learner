@@ -8,6 +8,7 @@ import {
   submitVideo,
   syncVideos,
 } from '../lib/api'
+import HaruLink from '../components/HaruLink'
 import { READ_ONLY } from '../lib/site'
 import { isActive, stageLabel } from '../lib/stages'
 import { syncMessage } from '../lib/sync'
@@ -204,7 +205,12 @@ export default function HomePage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-6 sm:py-10">
       <header>
-        <p lang="ko" className="text-sm tracking-[0.3em] text-accent">한국어</p>
+        <div className="flex items-center justify-between gap-3">
+          <p lang="ko" className="text-sm tracking-[0.3em] text-accent">
+            한국어
+          </p>
+          <HaruLink />
+        </div>
         <h1 className="mt-1 text-3xl font-bold">韓語 Podcast 學習</h1>
         <p className="mt-2 text-muted">
           {READ_ONLY

@@ -107,6 +107,17 @@ test.beforeEach(async ({ page }) => {
   await mockBackend(page)
 })
 
+test('every page links to Haru', async ({ page }) => {
+  const haru = page.getByRole('link', { name: 'Haru 複習' })
+  for (const path of ['/', `/v/${META.id}/study`, `/v/${META.id}/watch`]) {
+    await page.goto(path)
+    await expect(haru).toHaveAttribute(
+      'href',
+      'https://haruharukorean.netlify.app/',
+    )
+  }
+})
+
 test('the library opens a video in study mode', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByText('테스트 팟캐스트')).toBeVisible()
