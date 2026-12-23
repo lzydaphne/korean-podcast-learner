@@ -38,7 +38,7 @@ default: help
 .PHONY: help
 help:
 	@echo "Backend:  pyinstall serve pytest flake8"
-	@echo "Frontend: npminstall dev build vitest e2e eslint tsc"
+	@echo "Frontend: npminstall dev build site vitest e2e eslint tsc"
 	@echo "Both:     install run test lint checktws"
 
 # Install
@@ -85,6 +85,11 @@ dev:
 .PHONY: build
 build:
 	cd $(FRONTEND) && $(NPM) run build
+
+# The read-only copy for a static host, with the analyses in data/videos/.
+.PHONY: site
+site:
+	cd $(FRONTEND) && $(NPM) run build -- --mode static --outDir dist-site
 
 # Test
 

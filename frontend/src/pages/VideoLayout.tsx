@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useParams } from 'react-router-dom'
 import { getVideo, pullVideo, submitVideo } from '../lib/api'
+import { READ_ONLY } from '../lib/site'
 import { hasProgress, isActive, stageLabel } from '../lib/stages'
 import type { ReadyVideo, Video } from '../types/video'
 
@@ -157,7 +158,7 @@ export default function VideoLayout() {
         >
           {video?.title}
         </h1>
-        {video && isReady(video) && (
+        {!READ_ONLY && video && isReady(video) && (
           <PullButton
             id={video.id}
             onUpdated={() => setAttempt((count) => count + 1)}

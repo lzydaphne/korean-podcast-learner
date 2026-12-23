@@ -196,6 +196,25 @@ To take the version on GitHub of one video only, without touching the
 rest, use the **⟳ 從 GitHub 更新** button at the top of that video. It
 refuses to overwrite an analysis of this computer that is not pushed yet.
 
+### Hosted Read-Only Copy
+
+`make site` builds a copy of the app that needs no backend: the pages and
+the finished analyses as plain files, in `frontend/dist-site/`. It is for
+studying on a phone or another computer. Adding, deleting, and syncing
+videos, downloading a video, and the Haru buttons are left out; new videos
+are still analyzed on your computer.
+
+`.github/workflows/site.yml` builds it on every push of `korean` that
+changes a video or the frontend, and replaces the `gh-pages` branch. Set it
+up once on GitHub:
+
+1. **Actions** tab: enable workflows (GitHub turns them off in a fork).
+2. **Settings > Pages**: deploy from the branch `gh-pages`, folder `/`.
+
+The site is then at `https://<user>.github.io/korean-podcast-learner/`.
+Anyone with the link can open it. For another path, set `SITE_BASE`, for
+example `SITE_BASE=/podcast/ make site`.
+
 ### Configuration
 
 The backend reads these environment variables:

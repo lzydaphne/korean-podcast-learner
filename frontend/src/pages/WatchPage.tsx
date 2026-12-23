@@ -12,6 +12,7 @@ import { useStoredFlag } from '../hooks/useStoredFlag'
 import { useVideoDownload } from '../hooks/useVideoDownload'
 import { useYouTubePlayer } from '../hooks/useYouTubePlayer'
 import { videoFileUrl } from '../lib/api'
+import { READ_ONLY } from '../lib/site'
 import {
   clampVideoWidth,
   loadVideoWidth,
@@ -383,7 +384,7 @@ export default function WatchPage() {
                   {Math.round(download.progress * 100)}%）
                 </p>
               )}
-              {!download.local && !download.running && (
+              {!READ_ONLY && !download.local && !download.running && (
                 <button
                   type="button"
                   className="rounded-full bg-accent px-4 py-2 font-semibold"

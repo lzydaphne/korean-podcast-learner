@@ -6,6 +6,7 @@ import {
   type CardVideo,
   type HaruCard,
 } from '../lib/haru'
+import { READ_ONLY } from '../lib/site'
 import type { ReadyVideo } from '../types/video'
 
 interface Props {
@@ -21,8 +22,15 @@ const MISSING =
   '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.9 以上），再重新整理這一頁。'
 const NOTE_MS = 5000
 
-/** Save to Haru, the flashcard extension. */
-export default function HaruButton({ card, label }: Props) {
+/**
+ * Save to Haru, the flashcard extension. The extension answers only pages
+ * on this computer or its network, so the hosted copy has no button.
+ */
+export default function HaruButton(props: Props) {
+  return READ_ONLY ? null : <SaveButton {...props} />
+}
+
+function SaveButton({ card, label }: Props) {
   const video = useOutletContext<ReadyVideo | undefined>()
   const [state, setState] = useState<State>('idle')
   const [message, setMessage] = useState('')

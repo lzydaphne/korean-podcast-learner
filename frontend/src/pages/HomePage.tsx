@@ -8,6 +8,7 @@ import {
   submitVideo,
   syncVideos,
 } from '../lib/api'
+import { READ_ONLY } from '../lib/site'
 import { isActive, stageLabel } from '../lib/stages'
 import { syncMessage } from '../lib/sync'
 import { formatTime } from '../lib/subtitles'
@@ -99,7 +100,7 @@ function VideoCard({
               </button>
             </>
           )}
-          {!isActive(video) && (
+          {!READ_ONLY && !isActive(video) && (
             <button
               type="button"
               className="ml-auto text-xs text-muted hover:text-accent"
@@ -135,6 +136,9 @@ export default function HomePage() {
 
   useEffect(() => {
     void refresh()
+    if (READ_ONLY) {
+      return
+    }
     const timer = window.setInterval(refresh, REFRESH_MS)
     return () => window.clearInterval(timer)
   }, [refresh])
@@ -203,32 +207,35 @@ export default function HomePage() {
         <p lang="ko" className="text-sm tracking-[0.3em] text-accent">한국어</p>
         <h1 className="mt-1 text-3xl font-bold">韓語 Podcast 學習</h1>
         <p className="mt-2 text-muted">
-          貼上韓語 YouTube
-          影片的連結，自動產生繁體中文字幕，並整理出單字和文法。
+          {READ_ONLY
+            ? '看韓語 YouTube 影片，搭配繁體中文字幕、單字和文法學習。'
+            : '貼上韓語 YouTube 影片的連結，自動產生繁體中文字幕，並整理出單字和文法。'}
         </p>
       </header>
 
-      <form onSubmit={handleSubmit} className="mt-6 flex gap-2">
-        <input
-          type="text"
-          inputMode="url"
-          value={url}
-          onChange={(event) => {
-            setUrl(event.target.value)
-            setBlocked(false)
-          }}
-          placeholder="https://www.youtube.com/watch?v=..."
-          aria-label="YouTube 影片連結"
-          className="min-w-0 flex-1 rounded-xl border border-line bg-card px-4 py-3 outline-none focus:border-accent"
-        />
-        <button
-          type="submit"
-          disabled={submitting || !url.trim()}
-          className="shrink-0 rounded-xl bg-accent px-4 py-3 font-semibold sm:px-5 text-white transition-opacity disabled:opacity-40"
-        >
-          {submitting ? '送出中…' : '開始分析'}
-        </button>
-      </form>
+      {!READ_ONLY && (
+        <form onSubmit={handleSubmit} className="mt-6 flex gap-2">
+          <input
+            type="text"
+            inputMode="url"
+            value={url}
+            onChange={(event) => {
+              setUrl(event.target.value)
+              setBlocked(false)
+            }}
+            placeholder="https://www.youtube.com/watch?v=..."
+            aria-label="YouTube 影片連結"
+            className="min-w-0 flex-1 rounded-xl border border-line bg-card px-4 py-3 outline-none focus:border-accent"
+          />
+          <button
+            type="submit"
+            disabled={submitting || !url.trim()}
+            className="shrink-0 rounded-xl bg-accent px-4 py-3 font-semibold sm:px-5 text-white transition-opacity disabled:opacity-40"
+          >
+            {submitting ? '送出中…' : '開始分析'}
+          </button>
+        </form>
+      )}
       {error && (
         <p role="alert" className="mt-2 text-sm text-accent">
           {error}
@@ -250,15 +257,17 @@ export default function HomePage() {
           <h2 className="text-sm font-semibold tracking-wider text-muted">
             我的影片
           </h2>
-          <button
-            type="button"
-            disabled={syncing}
-            title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
-            className="ml-auto rounded-full border border-ink px-3 py-1 text-sm hover:border-accent hover:text-accent disabled:opacity-40"
-            onClick={() => void handleSync()}
-          >
-            {syncing ? '同步中…' : '⇅ 同步'}
-          </button>
+          {!READ_ONLY && (
+            <button
+              type="button"
+              disabled={syncing}
+              title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
+              className="ml-auto rounded-full border border-ink px-3 py-1 text-sm hover:border-accent hover:text-accent disabled:opacity-40"
+              onClick={() => void handleSync()}
+            >
+              {syncing ? '同步中…' : '⇅ 同步'}
+            </button>
+          )}
           {syncNote && (
             <p role="status" className="w-full text-sm text-muted">
               {syncNote}
@@ -270,7 +279,9 @@ export default function HomePage() {
         )}
         {videos?.length === 0 && (
           <p className="mt-4 rounded-xl border border-dashed border-line p-8 text-center text-muted">
-            還沒有影片。貼上第一個連結開始學習吧！
+            {READ_ONLY
+              ? '還沒有影片。'
+              : '還沒有影片。貼上第一個連結開始學習吧！'}
           </p>
         )}
         <ul className="mt-3 space-y-3">

@@ -1,4 +1,5 @@
 import type { Video, VideoMeta } from '../types/video'
+import { READ_ONLY } from './site'
 import type { SyncResult } from './sync'
 
 /** An error answer of the backend. `code` names the kind of failure. */
@@ -21,7 +22,14 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   try {
     response = await fetch(path, init)
   } catch {
-    throw new Error('無法連線到後端服務，請確認已執行 make serve。')
+    throw new Error(
+      READ_ONLY
+        ? '無法載入，請確認網路連線後重新整理。'
+        : '無法連線到後端服務，請確認已執行 make serve。',
+    )
+  }
+  if (READ_ONLY && response.status === 404) {
+    throw new ApiError('找不到這部影片。')
   }
   if (!response.ok) {
     const body = await response.json().catch(() => null)
@@ -37,12 +45,20 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   return response.json() as Promise<T>
 }
 
+/** A file of the hosted copy, written by `static-site.ts`. */
+function dataUrl(path: string): string {
+  return `${import.meta.env.BASE_URL}data/${path}`
+}
+
 export function listVideos(): Promise<VideoMeta[]> {
-  return request('/api/videos')
+  return request(READ_ONLY ? dataUrl('videos.json') : '/api/videos')
 }
 
 export function getVideo(id: string): Promise<Video> {
-  return request(`/api/videos/${encodeURIComponent(id)}`)
+  const name = encodeURIComponent(id)
+  return request(
+    READ_ONLY ? dataUrl(`videos/${name}.json`) : `/api/videos/${name}`,
+  )
 }
 
 /** `download` keeps a copy of the video on this computer and plays that. */

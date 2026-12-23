@@ -1,0 +1,36 @@
+name: Site
+
+# Every push of an analysis rebuilds the read-only copy of the app. The
+# result replaces the gh-pages branch, which GitHub Pages serves.
+on:
+  push:
+    branches: [korean]
+    paths: ["data/videos/**", "frontend/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: cd frontend && npm ci
+
+      - run: make site
+
+      - name: Replace the gh-pages branch
+        run: bash scripts/publish-site.sh frontend/dist-site

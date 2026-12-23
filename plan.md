@@ -139,6 +139,11 @@ data/videos/<video id>/
 - `/v/:id/watch` (邊看邊學): the player with the subtitle overlay. A click on
   a word or a grammar tag pauses the video and shows the entry. The side
   panel shows the current sentence and the transcript.
+- `vite build --mode static` makes the hosted copy. `static-site.ts` writes
+  `data/videos.json` and `data/videos/<id>.json` in the shape of the API,
+  and `READ_ONLY` (`src/lib/site.ts`) hides what needs the backend. Analysis
+  stays on the user's computer: it needs the Claude Code login and Whisper,
+  and YouTube often refuses downloads from cloud hosts.
 - Logic that does not need rendering lives in `src/lib/` with Vitest tests.
 
 ## Open Decisions
@@ -150,6 +155,7 @@ data/videos/<video id>/
   flashcard datasets.
 - Storage: JSON files are enough for one user. Move to SQLite if the app
   needs queries across videos.
-- Deployment: how the backend and the built frontend are hosted together.
+- Haru: the hosted copy could be served under the address of the Haru site,
+  and then save cards to its library without the extension.
 
 <!-- vim: set ft=markdown ff=unix fenc=utf8 et sw=2 ts=2 sts=2 tw=79: -->
