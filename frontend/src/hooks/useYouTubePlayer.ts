@@ -19,16 +19,22 @@ export function useYouTubePlayer(
   videoId: string | null,
   startAt: number,
   autoplay: boolean,
+  speed: number,
   onTime: (seconds: number) => void,
 ) {
   const playerRef = useRef<YouTubePlayer | null>(null)
   const onTimeRef = useRef(onTime)
+  const speedRef = useRef(speed)
   const [playing, setPlaying] = useState(false)
   const [error, setError] = useState('')
 
   useEffect(() => {
     onTimeRef.current = onTime
   })
+  useEffect(() => {
+    speedRef.current = speed
+    playerRef.current?.setPlaybackRate(speed)
+  }, [speed])
 
   useEffect(() => {
     const container = containerRef.current
@@ -68,6 +74,9 @@ export function useYouTubePlayer(
                 return
               }
               playerRef.current = created
+              if (speedRef.current !== 1) {
+                created.setPlaybackRate(speedRef.current)
+              }
               timer = window.setInterval(() => {
                 if (started) {
                   onTimeRef.current(created.getCurrentTime())

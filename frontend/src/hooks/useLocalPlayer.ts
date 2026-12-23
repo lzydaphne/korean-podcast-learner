@@ -13,16 +13,24 @@ export function useLocalPlayer(
   src: string | null,
   startAt: number,
   autoplay: boolean,
+  speed: number,
   onTime: (seconds: number) => void,
 ) {
   const elementRef = useRef<HTMLVideoElement | null>(null)
   const onTimeRef = useRef(onTime)
+  const speedRef = useRef(speed)
   const [playing, setPlaying] = useState(false)
   const [error, setError] = useState('')
 
   useEffect(() => {
     onTimeRef.current = onTime
   })
+  useEffect(() => {
+    speedRef.current = speed
+    if (elementRef.current) {
+      elementRef.current.playbackRate = speed
+    }
+  }, [speed])
 
   useEffect(() => {
     const container = containerRef.current
@@ -44,6 +52,7 @@ export function useLocalPlayer(
       if (startAt > 0) {
         element.currentTime = startAt
       }
+      element.playbackRate = speedRef.current
       elementRef.current = element
       if (autoplay) {
         void element.play().catch(() => undefined)

@@ -58,6 +58,7 @@ You can then learn in two ways:
   **先聽再看** hides each sentence, in the subtitles and beside the video,
   and pauses at its end. **揭曉這一句** (or the W key) shows it. The
   transcript tab still shows everything.
+  A menu sets the playback speed, from 0.5 to 1.25 times. It is remembered.
 
 If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button
 appears next to every sentence of the video, word, grammar pattern, and

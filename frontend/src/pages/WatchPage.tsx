@@ -23,6 +23,7 @@ import {
 import { grammarCard, sentenceCard, vocabCard } from '../lib/haru'
 import { loopAction } from '../lib/loop'
 import { loadPosition, savePosition } from '../lib/position'
+import { loadSpeed, saveSpeed, SPEEDS } from '../lib/speed'
 import { segmentIndexAt } from '../lib/subtitles'
 import type {
   GrammarEntry,
@@ -119,6 +120,7 @@ export default function WatchPage() {
   const [revealed, setRevealed] = useState<number | null>(null)
   // Without the pause the next sentence would start before the answer.
   const stopEach = pauseEach || listenFirst
+  const [speed, setSpeed] = useState(loadSpeed)
   const [known] = useStoredSet(KNOWN_WORDS)
   // null keeps the default split: the video takes the room that the side
   // panel leaves.
@@ -205,6 +207,7 @@ export default function WatchPage() {
     download.local ? null : video.id,
     startAt,
     requested > 0,
+    speed,
     handleTime,
   )
   const localPlayer = useLocalPlayer(
@@ -212,6 +215,7 @@ export default function WatchPage() {
     download.local ? videoFileUrl(video.id) : null,
     startAt,
     requested > 0,
+    speed,
     handleTime,
   )
   const { playing, error, seek, pause, toggle } = download.local
@@ -523,6 +527,26 @@ export default function WatchPage() {
             checked={listenFirst}
             onChange={changeListenFirst}
           />
+          <select
+            aria-label="播放速度"
+            value={speed}
+            className={`min-h-10 shrink-0 rounded-full px-3 text-base lg:text-sm ${
+              speed === 1
+                ? 'bg-card text-muted'
+                : 'bg-accent-soft font-semibold text-accent'
+            }`}
+            onChange={(event) => {
+              const next = Number(event.target.value)
+              setSpeed(next)
+              saveSpeed(next)
+            }}
+          >
+            {SPEEDS.map((value) => (
+              <option key={value} value={value}>
+                {value === 1 ? '原速' : `${value} 倍速`}
+              </option>
+            ))}
+          </select>
           <Toggle label="韓文字幕" checked={showKo} onChange={setShowKo} />
           <Toggle label="中文字幕" checked={showZh} onChange={setShowZh} />
           {!listenFirst && (

@@ -5,6 +5,7 @@ export interface YouTubePlayer {
   seekTo(seconds: number, allowSeekAhead: boolean): void
   playVideo(): void
   pauseVideo(): void
+  setPlaybackRate(rate: number): void
   destroy(): void
   /** Undocumented, but the only way to turn the player's captions off. */
   unloadModule?(name: string): void

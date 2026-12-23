@@ -349,6 +349,7 @@ test('listen first hides each sentence until it is revealed', async ({
           getPlayerState() { return this.state }
           seekTo(seconds) { window.time = seconds }
           playVideo() { this.set(1) }
+          setPlaybackRate(rate) { window.rate = rate }
           pauseVideo() { window.pauses += 1; this.set(2) }
           destroy() {}
         }
@@ -360,6 +361,9 @@ test('listen first hides each sentence until it is revealed', async ({
   await page.goto('/v/abcdefghijk/watch')
   await page.waitForFunction('window.playerReady')
   const panel = page.locator('aside')
+
+  await page.getByLabel('播放速度').selectOption('0.75 倍速')
+  expect(await page.evaluate('window.rate')).toBe(0.75)
 
   await page.getByRole('switch', { name: '先聽再看' }).click()
   await expect(panel.getByText('不小心看到貓了。')).toBeHidden()
@@ -384,6 +388,7 @@ test('listen first hides each sentence until it is revealed', async ({
   await page.keyboard.press('w')
   await expect(panel.getByText('我喜歡貓。')).toBeVisible()
   await page.reload()
+  await expect.poll(() => page.evaluate('window.rate')).toBe(0.75)
   await expect(panel.getByRole('button', { name: '揭曉這一句' })).toBeVisible()
 
   await page.getByRole('switch', { name: '先聽再看' }).click()
