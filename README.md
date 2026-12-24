@@ -46,6 +46,11 @@ as the speech recognition, still finishes before the next video starts.
 **常見單字**, at the top of the list, shows the words that appear in two or
 more videos, those of the most videos first, with links to each place.
 
+The star on a word or grammar card keeps it in **星號卡片** (starred cards),
+which gathers the cards of all videos. A card that other videos use too says
+so, with links to each place. Grammar matches when its pattern is written
+the same, apart from spaces. The browser keeps the stars.
+
 You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by

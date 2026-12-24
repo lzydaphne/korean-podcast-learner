@@ -1,50 +1,34 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import CardStar from '../components/CardStar'
 import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
 import KnownButton from '../components/KnownButton'
 import LevelBadge from '../components/LevelBadge'
+import PlaceList from '../components/PlaceList'
 import SpeakButton from '../components/SpeakButton'
 import Toggle from '../components/Toggle'
+import { useCards } from '../hooks/useCards'
 import { useStoredFlag } from '../hooks/useStoredFlag'
-import { KNOWN_WORDS, useStoredSet } from '../hooks/useStoredSet'
-import { listVideos, listWords } from '../lib/api'
+import {
+  KNOWN_WORDS,
+  STARRED_WORDS,
+  useStoredSet,
+} from '../hooks/useStoredSet'
 import { countByLevel } from '../lib/study'
-import { formatTime } from '../lib/subtitles'
-import type { CommonWord } from '../lib/words'
+import { isShared } from '../lib/words'
 import { LEVELS } from '../types/video'
 import type { Level } from '../types/video'
 
 const PAGE_SIZE = 50
 
 export default function WordsPage() {
-  const [words, setWords] = useState<CommonWord[] | null>(null)
-  const [titles, setTitles] = useState<ReadonlyMap<string, string>>(new Map())
-  const [error, setError] = useState('')
+  const { index, error } = useCards()
+  const words = useMemo(() => index?.cards.words.filter(isShared), [index])
   const [levels, setLevels] = useState<ReadonlySet<Level>>(new Set())
   const [limit, setLimit] = useState(PAGE_SIZE)
   const [known] = useStoredSet(KNOWN_WORDS)
   const [hideKnown, setHideKnown] = useStoredFlag('hide-known', true)
-
-  useEffect(() => {
-    let left = false
-    listVideos()
-      .then(async (videos) => {
-        const found = await listWords(videos)
-        if (!left) {
-          setTitles(new Map(videos.map(({ id, title }) => [id, title])))
-          setWords(found)
-        }
-      })
-      .catch((reason: Error) => {
-        if (!left) {
-          setError(reason.message)
-        }
-      })
-    return () => {
-      left = true
-    }
-  }, [])
 
   const knownCount = useMemo(
     () => (words ?? []).filter(({ id }) => known.has(id)).length,
@@ -157,28 +141,14 @@ export default function WordsPage() {
                     <p className="mt-1 font-semibold">{word.meaning}</p>
                   </div>
                   <SpeakButton text={word.word} label="朗讀單字" />
+                  <CardStar list={STARRED_WORDS} id={word.id} />
                   <KnownButton id={word.id} />
                 </div>
-                <details className="mt-1 text-sm">
-                  <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-accent">
-                    出現在 {word.videos.length} 部影片，共 {word.count} 次
-                  </summary>
-                  <ul>
-                    {word.videos.map(({ id, start }) => (
-                      <li key={id}>
-                        <Link
-                          to={`/v/${id}/watch?t=${start}`}
-                          className="flex min-h-11 items-center gap-2 rounded-lg px-1.5 hover:bg-paper"
-                        >
-                          <span className="shrink-0 text-xs font-semibold text-accent tabular-nums">
-                            ▶ {formatTime(start)}
-                          </span>
-                          <span className="truncate">{titles.get(id)}</span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </details>
+                <PlaceList
+                  summary={`出現在 ${word.videos.length} 部影片，共 ${word.count} 次`}
+                  places={word.videos}
+                  titles={index!.titles}
+                />
               </li>
             ))}
           </ul>

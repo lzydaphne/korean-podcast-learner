@@ -191,6 +191,76 @@ test('common words lists what several videos share', async ({ page }) => {
   await expect(page.getByText('貓', { exact: true })).toBeHidden()
 })
 
+test('starred cards are kept, with the videos that share them', async ({
+  page,
+}) => {
+  const second = { ...META, id: 'bbbbbbbbbbb', title: '여행 이야기' }
+  await page.route('**/api/videos', (route) =>
+    route.fulfill({ json: [META, second] }),
+  )
+  await page.route('**/api/videos/bbbbbbbbbbb', (route) =>
+    route.fulfill({
+      json: {
+        ...VIDEO,
+        ...second,
+        vocabulary: [VIDEO.vocabulary[0]],
+        // Its own number, and other spaces.
+        grammar: [
+          {
+            ...VIDEO.grammar[0],
+            id: 'g7',
+            pattern: '-아/어버리다',
+            occurrences: [{ segment: 1, text: '' }],
+          },
+        ],
+      },
+    }),
+  )
+  await page.goto('/v/abcdefghijk/study')
+  const cards = page.locator('li.rounded-2xl')
+  const cat = cards.filter({ hasText: '指家貓' })
+  const see = cards.filter({ hasText: '用眼睛看' })
+  await expect(cat.getByText('其他 1 部影片也有出現')).toBeVisible()
+  await expect(see.getByText('部影片也有出現')).toBeHidden()
+
+  // A word of one video only can be starred too.
+  await see.getByRole('button', { name: '加上星號' }).click()
+  await page.getByRole('switch', { name: '只看星號 1' }).click()
+  await expect(cat).toBeHidden()
+  await expect(see).toBeVisible()
+
+  await page.getByRole('button', { name: /^文法/ }).click()
+  const rule = cards.filter({ hasText: '動詞語幹' })
+  await rule.getByRole('button', { name: '加上星號' }).click()
+  await rule.getByText('其他 1 部影片也有出現').click()
+  await rule.getByRole('link', { name: /여행 이야기/ }).click()
+  await expect(page).toHaveURL(/\/v\/bbbbbbbbbbb\/watch/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    '여행 이야기',
+  )
+
+  // The star belongs to the pattern, in every video.
+  await page.getByRole('link', { name: '先學習' }).click()
+  await page.getByRole('button', { name: /^文法/ }).click()
+  await expect(
+    page.getByRole('button', { name: '加上星號' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+
+  await page.getByRole('link', { name: '我的影片' }).click()
+  await page.getByRole('link', { name: '星號卡片' }).click()
+  await expect(page.getByText('單字 1')).toBeVisible()
+  await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
+  await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeVisible()
+
+  // A removed star can be put back until the page is left.
+  const star = page.getByRole('button', { name: '加上星號' }).first()
+  await star.click()
+  await expect(star).toHaveAttribute('aria-pressed', 'false')
+  await page.reload()
+  await expect(page.getByText('單字 1')).toBeHidden()
+  await expect(page.getByText('文法 1')).toBeVisible()
+})
+
 test('videos are sorted into folders', async ({ page }) => {
   const videos = [
     { ...META, folder: '' },

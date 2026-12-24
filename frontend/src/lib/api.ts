@@ -2,8 +2,8 @@ import type { ReadyVideo, Video, VideoMeta } from '../types/video'
 import type { InboxStatus } from './inbox'
 import { READ_ONLY } from './site'
 import type { SyncResult } from './sync'
-import { collectWords } from './words'
-import type { CommonWord } from './words'
+import { collectCards } from './words'
+import type { Cards } from './words'
 
 /** An error answer of the backend. `code` names the kind of failure. */
 export class ApiError extends Error {
@@ -66,16 +66,17 @@ export function getVideo(id: string): Promise<Video> {
   )
 }
 
-/** The words that several videos share. The hosted copy has them ready. */
-export async function listWords(videos: VideoMeta[]): Promise<CommonWord[]> {
+/** The cards of all videos together. The hosted copy has them ready. */
+export async function listCards(videos: VideoMeta[]): Promise<Cards> {
   if (READ_ONLY) {
-    return request(dataUrl('words.json'))
+    return request(dataUrl('cards.json'))
   }
   const ready = videos.filter((video) => video.status === 'ready')
   const loaded = await Promise.all(ready.map((video) => getVideo(video.id)))
-  return collectWords(
+  return collectCards(
     loaded.filter(
-      (video): video is ReadyVideo => !!video.vocabulary && !!video.segments,
+      (video): video is ReadyVideo =>
+        !!video.vocabulary && !!video.grammar && !!video.segments,
     ),
   )
 }

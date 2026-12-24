@@ -11,9 +11,15 @@ import {
   sentenceCard,
   vocabCard,
 } from '../lib/haru'
+import { useElsewhere } from '../hooks/useCards'
+import { STARRED_GRAMMAR, STARRED_WORDS } from '../hooks/useStoredSet'
+import { grammarKey } from '../lib/words'
+import type { Place } from '../lib/words'
+import CardStar from './CardStar'
 import HaruButton from './HaruButton'
 import KnownButton from './KnownButton'
 import LevelBadge from './LevelBadge'
+import PlaceList from './PlaceList'
 import SpeakButton from './SpeakButton'
 
 const MAX_OCCURRENCES = 5
@@ -40,6 +46,21 @@ function ExampleLine({
       </p>
       <p className="text-sm text-muted">{example.zh}</p>
     </div>
+  )
+}
+
+/** Tells that other videos use the same card, and where. */
+function OtherVideos({ places }: { places?: Place[] }) {
+  const elsewhere = useElsewhere()
+  if (!elsewhere || !places?.length) {
+    return null
+  }
+  return (
+    <PlaceList
+      summary={`其他 ${places.length} 部影片也有出現`}
+      places={places}
+      titles={elsewhere.titles}
+    />
   )
 }
 
@@ -138,6 +159,7 @@ export function VocabDetail({
   onSeek,
   onKnown,
 }: VocabProps) {
+  const elsewhere = useElsewhere()
   return (
     <div>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -164,10 +186,14 @@ export function VocabDetail({
           />
         </span>
         <span className="self-center">
+          <CardStar list={STARRED_WORDS} id={entry.id} />
+        </span>
+        <span className="self-center">
           <KnownButton id={entry.id} onChange={onKnown} />
         </span>
       </div>
       <p className="mt-2 text-[1.05rem] font-semibold">{entry.meaning}</p>
+      <OtherVideos places={elsewhere?.words.get(entry.id)} />
 
       <Label>用法</Label>
       <p className="text-sm leading-relaxed">{entry.usage}</p>
@@ -193,6 +219,7 @@ interface GrammarProps {
 }
 
 export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
+  const elsewhere = useElsewhere()
   return (
     <div>
       <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -206,8 +233,12 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
             card={(video) => grammarCard(entry, video.url)}
           />
         </span>
+        <span className="self-center">
+          <CardStar list={STARRED_GRAMMAR} id={grammarKey(entry)} />
+        </span>
       </div>
       <p className="mt-2 text-[1.05rem] font-semibold">{entry.meaning}</p>
+      <OtherVideos places={elsewhere?.grammar.get(grammarKey(entry))} />
 
       <Label>接續</Label>
       <p lang="ko" className="text-sm">
