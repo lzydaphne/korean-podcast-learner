@@ -1,0 +1,1189 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "Hello everyone,"
+    } ]
+  }, {
+    "tStartMs": 2470,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "how are you?"
+    } ]
+  }, {
+    "tStartMs": 4740,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "I’m getting ready to go outside right now"
+    } ]
+  }, {
+    "tStartMs": 9190,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "I’ve finished getting everything ready"
+    } ]
+  }, {
+    "tStartMs": 12200,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "Today is my day off"
+    } ]
+  }, {
+    "tStartMs": 15330,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "Because it’s a day off,"
+    } ]
+  }, {
+    "tStartMs": 16960,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "I’m going to go out"
+    } ]
+  }, {
+    "tStartMs": 18630,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "and spend the whole day on my own"
+    } ]
+  }, {
+    "tStartMs": 21780,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "By watching and listening to my day,"
+    } ]
+  }, {
+    "tStartMs": 25730,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "you'll learn Korean"
+    } ]
+  }, {
+    "tStartMs": 28200,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Just watch closely and listen well"
+    } ]
+  }, {
+    "tStartMs": 31120,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "Then let’s see how many Korean expressions"
+    } ]
+  }, {
+    "tStartMs": 33860,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "you can learn from this video!"
+    } ]
+  }, {
+    "tStartMs": 38630,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "Right now, I’m walking to the subway station"
+    } ]
+  }, {
+    "tStartMs": 43540,
+    "dDurationMs": 6370,
+    "segs": [ {
+      "utf8": "Actually, these days I take the bus more than the subway"
+    } ]
+  }, {
+    "tStartMs": 49910,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "When I lived in Seoul,"
+    } ]
+  }, {
+    "tStartMs": 52090,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "I took the subway more often than the bus,"
+    } ]
+  }, {
+    "tStartMs": 56640,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "but when I live in Busan,"
+    } ]
+  }, {
+    "tStartMs": 59030,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "I take the bus more than the subway"
+    } ]
+  }, {
+    "tStartMs": 63260,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "But I just checked the bus schedule"
+    } ]
+  }, {
+    "tStartMs": 67480,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "the bus will arrive in 20 minutes,"
+    } ]
+  }, {
+    "tStartMs": 71080,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "so I’m going to take the subway"
+    } ]
+  }, {
+    "tStartMs": 74080,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "Go into the subway entrance,"
+    } ]
+  }, {
+    "tStartMs": 77440,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "go down the stairs"
+    } ]
+  }, {
+    "tStartMs": 80640,
+    "dDurationMs": 6050,
+    "segs": [ {
+      "utf8": "There are places to get on the subway to the left and to the right"
+    } ]
+  }, {
+    "tStartMs": 86690,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "I’m going to the left"
+    } ]
+  }, {
+    "tStartMs": 90150,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "you can’t go the other way"
+    } ]
+  }, {
+    "tStartMs": 93800,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "Tap your transit card"
+    } ]
+  }, {
+    "tStartMs": 97120,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "the subway is two stops ahead"
+    } ]
+  }, {
+    "tStartMs": 101670,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "Look at the route map"
+    } ]
+  }, {
+    "tStartMs": 104960,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "Busan has fewer subway lines than Seoul"
+    } ]
+  }, {
+    "tStartMs": 111040,
+    "dDurationMs": 8290,
+    "segs": [ {
+      "utf8": "There are Line 1, Line 2, Line 3, and Line 4"
+    } ]
+  }, {
+    "tStartMs": 119330,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "I transfer to a different subway line"
+    } ]
+  }, {
+    "tStartMs": 122150,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "I transfer from Line 1 to Line 2,"
+    } ]
+  }, {
+    "tStartMs": 127910,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "I follow the signs"
+    } ]
+  }, {
+    "tStartMs": 132390,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "People are sitting side by side"
+    } ]
+  }, {
+    "tStartMs": 136750,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "The subway stops"
+    } ]
+  }, {
+    "tStartMs": 140260,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "The doors open"
+    } ]
+  }, {
+    "tStartMs": 143270,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "Get off the subway"
+    } ]
+  }, {
+    "tStartMs": 146920,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "Take the escalator up"
+    } ]
+  }, {
+    "tStartMs": 151360,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Exit through Exit 3"
+    } ]
+  }, {
+    "tStartMs": 155880,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "I just got off the subway"
+    } ]
+  }, {
+    "tStartMs": 159470,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "The reason I came to this neighborhood is that"
+    } ]
+  }, {
+    "tStartMs": 162840,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "Last time, when I traveled to Busan with my family,"
+    } ]
+  }, {
+    "tStartMs": 167250,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "I found a shop that sells really pretty postcards"
+    } ]
+  }, {
+    "tStartMs": 172440,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I really like postcards"
+    } ]
+  }, {
+    "tStartMs": 175520,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "So I’ll go there today to look around,"
+    } ]
+  }, {
+    "tStartMs": 179620,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "and if there are pretty postcards,"
+    } ]
+  }, {
+    "tStartMs": 181530,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "I’ll buy a few"
+    } ]
+  }, {
+    "tStartMs": 183520,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "I’ll buy a few postcards,"
+    } ]
+  }, {
+    "tStartMs": 186080,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "then go to a nice café nearby and write the postcards"
+    } ]
+  }, {
+    "tStartMs": 191800,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "There’s a sea around here"
+    } ]
+  }, {
+    "tStartMs": 194530,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "So I’m going to write a few postcards for my friends at this pretty cafe"
+    } ]
+  }, {
+    "tStartMs": 198530,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "where you can see the ocean"
+    } ]
+  }, {
+    "tStartMs": 213500,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "They sell cups, tumblers, and socks too"
+    } ]
+  }, {
+    "tStartMs": 222180,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "There are really so many types of postcards"
+    } ]
+  }, {
+    "tStartMs": 227560,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "There are lots of pretty postcards, right?"
+    } ]
+  }, {
+    "tStartMs": 230630,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "A postcard stands out to me"
+    } ]
+  }, {
+    "tStartMs": 233790,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "It stands out to me"
+    } ]
+  }, {
+    "tStartMs": 236390,
+    "dDurationMs": 6790,
+    "segs": [ {
+      "utf8": "Pick that postcard"
+    } ]
+  }, {
+    "tStartMs": 243180,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "you can find writing on top of photos taken in many countries"
+    } ]
+  }, {
+    "tStartMs": 250860,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "There’s calm music playing in the shop"
+    } ]
+  }, {
+    "tStartMs": 255810,
+    "dDurationMs": 19430,
+    "segs": [ {
+      "utf8": "Postcards cost 1,500 won each"
+    } ]
+  }, {
+    "tStartMs": 275240,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "We also have accessories like necklaces,"
+    } ]
+  }, {
+    "tStartMs": 279430,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "bracelets, rings, and earrings"
+    } ]
+  }, {
+    "tStartMs": 282300,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "I don’t wear accessories very often,"
+    } ]
+  }, {
+    "tStartMs": 287030,
+    "dDurationMs": 7610,
+    "segs": [ {
+      "utf8": "but I like earrings the most"
+    } ]
+  }, {
+    "tStartMs": 294640,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "There’s a superstition that a four-leaf"
+    } ]
+  }, {
+    "tStartMs": 298520,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "clover brings good luck"
+    } ]
+  }, {
+    "tStartMs": 303430,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "you can pay for it at the superstition counter"
+    } ]
+  }, {
+    "tStartMs": 306360,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "Sir,"
+    } ]
+  }, {
+    "tStartMs": 310550,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "Can I pay for this postcard, please"
+    } ]
+  }, {
+    "tStartMs": 314980,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "Did you take it yourself?"
+    } ]
+  }, {
+    "tStartMs": 316190,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "Oh, yes. Our CEO"
+    } ]
+  }, {
+    "tStartMs": 317840,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "took these photos himself while traveling"
+    } ]
+  }, {
+    "tStartMs": 319180,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "They’re so beautiful"
+    } ]
+  }, {
+    "tStartMs": 320710,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "Would you like a receipt?"
+    } ]
+  }, {
+    "tStartMs": 321750,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "No, it's okay"
+    } ]
+  }, {
+    "tStartMs": 326370,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "I'm walking along the seaside like this right now,"
+    } ]
+  }, {
+    "tStartMs": 331350,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "and there are lots of cafés facing the ocean"
+    } ]
+  }, {
+    "tStartMs": 336440,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "So I'm going to pick one café and go in"
+    } ]
+  }, {
+    "tStartMs": 341330,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "Busan has a higher temperature than Seoul,"
+    } ]
+  }, {
+    "tStartMs": 345810,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "but it’s very windy"
+    } ]
+  }, {
+    "tStartMs": 347860,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "Because it’s right by the sea like this,"
+    } ]
+  }, {
+    "tStartMs": 351410,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "it’s so windy"
+    } ]
+  }, {
+    "tStartMs": 353450,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "that it feels a little chilly"
+    } ]
+  }, {
+    "tStartMs": 359690,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Since I’m from Seoul, seeing the sea"
+    } ]
+  }, {
+    "tStartMs": 361730,
+    "dDurationMs": 5540,
+    "segs": [ {
+      "utf8": "like this is still a bit special to me"
+    } ]
+  }, {
+    "tStartMs": 367270,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "If you live in Seoul, you can’t often see the ocean,"
+    } ]
+  }, {
+    "tStartMs": 371700,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "so seeing it feels a little special"
+    } ]
+  }, {
+    "tStartMs": 375470,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "But I heard that for people in Busan,"
+    } ]
+  }, {
+    "tStartMs": 378400,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "seeing the ocean is so familiar"
+    } ]
+  }, {
+    "tStartMs": 380000,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "that it doesn’t feel special"
+    } ]
+  }, {
+    "tStartMs": 384730,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "Recently, while staying here,"
+    } ]
+  }, {
+    "tStartMs": 388650,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "I talked a bit with people from Busan"
+    } ]
+  }, {
+    "tStartMs": 392770,
+    "dDurationMs": 6170,
+    "segs": [ {
+      "utf8": "Some said they live right near the sea,"
+    } ]
+  }, {
+    "tStartMs": 398940,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "but it had been more than eight years since they’d last seen it"
+    } ]
+  }, {
+    "tStartMs": 403330,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "It’s fun, right?"
+    } ]
+  }, {
+    "tStartMs": 405710,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "I just arrived at this cafe,"
+    } ]
+  }, {
+    "tStartMs": 407920,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "look at the opening hours"
+    } ]
+  }, {
+    "tStartMs": 410130,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "This cafe is open from morning until late at night"
+    } ]
+  }, {
+    "tStartMs": 415810,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "The café faces the sea"
+    } ]
+  }, {
+    "tStartMs": 419870,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "faces the sea"
+    } ]
+  }, {
+    "tStartMs": 423720,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "take off your coat"
+    } ]
+  }, {
+    "tStartMs": 427140,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "The Christmas decorations are pretty"
+    } ]
+  }, {
+    "tStartMs": 431790,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "There’s a snowman and a Christmas tree"
+    } ]
+  }, {
+    "tStartMs": 435890,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "I’m a little hungry,"
+    } ]
+  }, {
+    "tStartMs": 438510,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "so I ordered a sandwich and a latte"
+    } ]
+  }, {
+    "tStartMs": 442880,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "I’m really hungry because I still haven’t"
+    } ]
+  }, {
+    "tStartMs": 445470,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "eaten lunch yet"
+    } ]
+  }, {
+    "tStartMs": 447380,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "So I ordered a sandwich,"
+    } ]
+  }, {
+    "tStartMs": 450500,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "and it looks like it has cheese,"
+    } ]
+  }, {
+    "tStartMs": 455680,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "egg, and ham inside"
+    } ]
+  }, {
+    "tStartMs": 458120,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "I’m sitting in a café right now"
+    } ]
+  }, {
+    "tStartMs": 461870,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "I’ll have a cup of coffee here,"
+    } ]
+  }, {
+    "tStartMs": 465890,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "eat a sandwich, and write a letter"
+    } ]
+  }, {
+    "tStartMs": 471020,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "And I also have to do a little work"
+    } ]
+  }, {
+    "tStartMs": 474090,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "I’m off today,"
+    } ]
+  }, {
+    "tStartMs": 477030,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "but I still have to edit videos and"
+    } ]
+  }, {
+    "tStartMs": 479950,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "create lesson materials,"
+    } ]
+  }, {
+    "tStartMs": 482720,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "so I have a lot to do"
+    } ]
+  }, {
+    "tStartMs": 485200,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "But since I get to work with"
+    } ]
+  }, {
+    "tStartMs": 489660,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "such a beautiful view,"
+    } ]
+  }, {
+    "tStartMs": 490890,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "it's not bad"
+    } ]
+  }, {
+    "tStartMs": 493700,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "I have to work,"
+    } ]
+  }, {
+    "tStartMs": 495710,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "so I sit in a place where there are outlets"
+    } ]
+  }, {
+    "tStartMs": 499650,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "I plug the cord into the outlet"
+    } ]
+  }, {
+    "tStartMs": 502910,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "I plug it in"
+    } ]
+  }, {
+    "tStartMs": 504360,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "I bought two postcards at"
+    } ]
+  }, {
+    "tStartMs": 507610,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "that postcard shop just a moment ago"
+    } ]
+  }, {
+    "tStartMs": 510300,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "These postcards were made from photos"
+    } ]
+  }, {
+    "tStartMs": 513150,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "the owner of this postcard shop"
+    } ]
+  }, {
+    "tStartMs": 515650,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "took while traveling all around the world"
+    } ]
+  }, {
+    "tStartMs": 519980,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "I bought two of them"
+    } ]
+  }, {
+    "tStartMs": 522670,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "Why did these two postcards catch my eye?"
+    } ]
+  }, {
+    "tStartMs": 526310,
+    "dDurationMs": 6750,
+    "segs": [ {
+      "utf8": "A while ago, I traveled together with my friend to Gangneung"
+    } ]
+  }, {
+    "tStartMs": 533060,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "and also to Vietnam"
+    } ]
+  }, {
+    "tStartMs": 536160,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "I wanted to send this postcard to that friend"
+    } ]
+  }, {
+    "tStartMs": 540290,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "So I bought these two cards like this"
+    } ]
+  }, {
+    "tStartMs": 543630,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "I’ll write this postcard here,"
+    } ]
+  }, {
+    "tStartMs": 546910,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "then go to the post office to mail it"
+    } ]
+  }, {
+    "tStartMs": 550400,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "That friend lives abroad"
+    } ]
+  }, {
+    "tStartMs": 552710,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "I don’t get to see them often because they live overseas,"
+    } ]
+  }, {
+    "tStartMs": 556820,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "but now it’s Christmas"
+    } ]
+  }, {
+    "tStartMs": 559730,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "and it’s the end of the year,"
+    } ]
+  }, {
+    "tStartMs": 563080,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "so if I send a postcard like this, I think my friend will be happy"
+    } ]
+  }, {
+    "tStartMs": 565920,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "When writing a letter to a friend in Korean,"
+    } ]
+  }, {
+    "tStartMs": 569920,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "you write the recipient’s name"
+    } ]
+  }, {
+    "tStartMs": 572790,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "and then add ‘에게’ after it"
+    } ]
+  }, {
+    "tStartMs": 575550,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "After writing what you want to say,"
+    } ]
+  }, {
+    "tStartMs": 579060,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "write the sender's name, and"
+    } ]
+  }, {
+    "tStartMs": 582140,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "and then add \"가\" or \"이.\""
+    } ]
+  }, {
+    "tStartMs": 586320,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "If the name doesn’t have a final consonant, add \"가\","
+    } ]
+  }, {
+    "tStartMs": 590140,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "if it does have a final consonant, add \"이.\""
+    } ]
+  }, {
+    "tStartMs": 593830,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "For example,"
+    } ]
+  }, {
+    "tStartMs": 595140,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "You can write “From Summer” and “To Pascal” like this."
+    } ]
+  }, {
+    "tStartMs": 600610,
+    "dDurationMs": 11020,
+    "segs": [ {
+      "utf8": "How often do you write letters?"
+    } ]
+  }, {
+    "tStartMs": 611630,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "I was working,"
+    } ]
+  }, {
+    "tStartMs": 614180,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "and it was so cold that I put on an outer coat now"
+    } ]
+  }, {
+    "tStartMs": 617990,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "I was shivering because it was so cold"
+    } ]
+  }, {
+    "tStartMs": 621620,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "Because the café window is wide open"
+    } ]
+  }, {
+    "tStartMs": 625860,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "it's open, so the wind comes in"
+    } ]
+  }, {
+    "tStartMs": 629920,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "It's already 5 o'clock now"
+    } ]
+  }, {
+    "tStartMs": 633010,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "But I have to go to the post office"
+    } ]
+  }, {
+    "tStartMs": 635810,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "I need to go to the post office and mail a postcard,"
+    } ]
+  }, {
+    "tStartMs": 639920,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "but the post office is open until 6 o'clock"
+    } ]
+  }, {
+    "tStartMs": 643110,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "It will close its doors at 6"
+    } ]
+  }, {
+    "tStartMs": 645910,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "So before the post office closes,"
+    } ]
+  }, {
+    "tStartMs": 649730,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "I’m going to go there and send"
+    } ]
+  }, {
+    "tStartMs": 652220,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "the postcard"
+    } ]
+  }, {
+    "tStartMs": 654630,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "I’m walking to the post office,"
+    } ]
+  }, {
+    "tStartMs": 658440,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "but it’s so cold"
+    } ]
+  }, {
+    "tStartMs": 660770,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "Still, it’s good that the post office is close"
+    } ]
+  }, {
+    "tStartMs": 664930,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "It takes about 8 minutes from here to get there"
+    } ]
+  }, {
+    "tStartMs": 669850,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "I can see the post office"
+    } ]
+  }, {
+    "tStartMs": 673260,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "I write the address on the envelope"
+    } ]
+  }, {
+    "tStartMs": 676630,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "Put the postcard into the envelope"
+    } ]
+  }, {
+    "tStartMs": 679420,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "Put it in"
+    } ]
+  }, {
+    "tStartMs": 684450,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "I’m sending a postcard at the post office,"
+    } ]
+  }, {
+    "tStartMs": 687970,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "and now I’m going home"
+    } ]
+  }, {
+    "tStartMs": 690370,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "Sending a postcard is"
+    } ]
+  }, {
+    "tStartMs": 691990,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "really simple and easy"
+    } ]
+  }, {
+    "tStartMs": 695220,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "And it’s really inexpensive"
+    } ]
+  }, {
+    "tStartMs": 697620,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "I was surprised because it’s even cheaper than I expected"
+    } ]
+  }, {
+    "tStartMs": 702320,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "But I heard that postcards sent overseas"
+    } ]
+  }, {
+    "tStartMs": 705650,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "are often lost,"
+    } ]
+  }, {
+    "tStartMs": 708970,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "so I'm a bit worried"
+    } ]
+  }, {
+    "tStartMs": 711480,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "I’m going to take the bus home"
+    } ]
+  }, {
+    "tStartMs": 716480,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "I like buses more than the subway,"
+    } ]
+  }, {
+    "tStartMs": 720420,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "so even if it takes a little longer,"
+    } ]
+  }, {
+    "tStartMs": 722800,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "I always take the bus"
+    } ]
+  }, {
+    "tStartMs": 726710,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "Everyone, as you watched my video today,"
+    } ]
+  }, {
+    "tStartMs": 730040,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "did you learn some new expressions?"
+    } ]
+  }, {
+    "tStartMs": 732930,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "Please let me know what expression"
+    } ]
+  }, {
+    "tStartMs": 735070,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "you learned"
+    } ]
+  }, {
+    "tStartMs": 737230,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "See you again in the next video"
+    } ]
+  } ]
+}
