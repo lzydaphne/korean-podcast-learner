@@ -1,0 +1,751 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "안녕하세요 저는 지금 밖에 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 5030,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "지금 지하철역으로 가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 9660,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "요즘 제 파리에서의 일상은"
+    } ]
+  }, {
+    "tStartMs": 12790,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "정말 평범해요"
+    } ]
+  }, {
+    "tStartMs": 15010,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "한국에서의 일상하고 비슷해요"
+    } ]
+  }, {
+    "tStartMs": 19060,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "음... 지금은 카페에 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 23180,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "제가 카페에 정말 자주 가죠"
+    } ]
+  }, {
+    "tStartMs": 26920,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "저는 커피도 좋아하지만"
+    } ]
+  }, {
+    "tStartMs": 29540,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "카페의 분위기를 정말 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 33090,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "거의 매일 카페에 가요"
+    } ]
+  }, {
+    "tStartMs": 36560,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "한국 사람들은 카페에서 많은 시간을 보내요"
+    } ]
+  }, {
+    "tStartMs": 40910,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "하지만 파리에는 노트북으로 일할 수 있는 카페가"
+    } ]
+  }, {
+    "tStartMs": 46160,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "많지 않은 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 48460,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "그래서 요즘은 집에서 많이 일해요"
+    } ]
+  }, {
+    "tStartMs": 52390,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "오늘도 노트북을 집에 두고 왔어요"
+    } ]
+  }, {
+    "tStartMs": 56190,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "오늘은 파리 시내에 있는 카페에 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 60780,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "집에서 카페까지"
+    } ]
+  }, {
+    "tStartMs": 63540,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "지하철로 30분 정도 걸려요"
+    } ]
+  }, {
+    "tStartMs": 67370,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "멀지 않지만"
+    } ]
+  }, {
+    "tStartMs": 68740,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "지하철을 한 번 갈아타야 돼요"
+    } ]
+  }, {
+    "tStartMs": 72250,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "그래서 조금 더 오래 걸려요"
+    } ]
+  }, {
+    "tStartMs": 75420,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "여러분도 카페에 자주 가요?"
+    } ]
+  }, {
+    "tStartMs": 78720,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "보통 카페에서 뭐해요?"
+    } ]
+  }, {
+    "tStartMs": 81310,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "지금 지하철역에 거의 다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 85340,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "지금 지하철역에서 지하철을 기다려요"
+    } ]
+  }, {
+    "tStartMs": 89760,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "지하철을 8분 동안 기다려야 돼요"
+    } ]
+  }, {
+    "tStartMs": 93030,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "제가 오늘 가는 카페는"
+    } ]
+  }, {
+    "tStartMs": 95370,
+    "dDurationMs": 6390,
+    "segs": [ {
+      "utf8": "제가 파리에서 제일 좋아하는 카페 중에 하나예요"
+    } ]
+  }, {
+    "tStartMs": 101760,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "파리에는 정말 다양한 카페가 있어요"
+    } ]
+  }, {
+    "tStartMs": 106240,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "한국식 카페, 프랑스식 카페, 일본식 카페..."
+    } ]
+  }, {
+    "tStartMs": 110850,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "하지만 항상 사람이 너무 너무 많아요"
+    } ]
+  }, {
+    "tStartMs": 116160,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "주말에는 사람이 너무 많아서"
+    } ]
+  }, {
+    "tStartMs": 119130,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "거의 항상 자리가 없어요"
+    } ]
+  }, {
+    "tStartMs": 122810,
+    "dDurationMs": 7140,
+    "segs": [ {
+      "utf8": "평일에는 그래도 사람이 덜 많아요"
+    } ]
+  }, {
+    "tStartMs": 129950,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "지하철을 반대로 타서"
+    } ]
+  }, {
+    "tStartMs": 132710,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "다시 돌아가요"
+    } ]
+  }, {
+    "tStartMs": 136220,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "저는 한국에서도 맨날 이래요"
+    } ]
+  }, {
+    "tStartMs": 146500,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "저는 지금 지하철에서 내려서"
+    } ]
+  }, {
+    "tStartMs": 149470,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "카페로 걸어가요"
+    } ]
+  }, {
+    "tStartMs": 151200,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "여기에서 카페까지"
+    } ]
+  }, {
+    "tStartMs": 153290,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "걸어서 8분 정도 걸려요"
+    } ]
+  }, {
+    "tStartMs": 156440,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "사실 더 빨리 도착할 수 있었지만"
+    } ]
+  }, {
+    "tStartMs": 160560,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "지하철을 반대로 타서"
+    } ]
+  }, {
+    "tStartMs": 162950,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "더 오래 걸렸어요"
+    } ]
+  }, {
+    "tStartMs": 165610,
+    "dDurationMs": 7570,
+    "segs": [ {
+      "utf8": "하지만 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 173180,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "이건 문법 책인데"
+    } ]
+  }, {
+    "tStartMs": 176870,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "사실 저는 원래"
+    } ]
+  }, {
+    "tStartMs": 178620,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "문법 공부를 많이 하지는 않아요"
+    } ]
+  }, {
+    "tStartMs": 183780,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "문법을 조금 공부하고"
+    } ]
+  }, {
+    "tStartMs": 186420,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "문장을 많이 만들어 보는 편이에요"
+    } ]
+  }, {
+    "tStartMs": 190390,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그리고 영상도 많이 보고"
+    } ]
+  }, {
+    "tStartMs": 194690,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "많이 말해 보는 게 제일 중요한 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 199150,
+    "dDurationMs": 5710,
+    "segs": [ {
+      "utf8": "그래서 오늘은 이 책으로 조금 공부를 하고"
+    } ]
+  }, {
+    "tStartMs": 204860,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "일기도 조금 쓸 거예요"
+    } ]
+  }, {
+    "tStartMs": 207360,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "오늘은 카페에 사람이 별로 없어요"
+    } ]
+  }, {
+    "tStartMs": 210720,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "엄청 조용해요"
+    } ]
+  }, {
+    "tStartMs": 213280,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "지금 너무 조용해서"
+    } ]
+  }, {
+    "tStartMs": 216120,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "공부하기 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 219520,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "저는 아이스라떼 한 잔하고"
+    } ]
+  }, {
+    "tStartMs": 222780,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "초콜릿칩 쿠키를 하나 시켰어요"
+    } ]
+  }, {
+    "tStartMs": 239050,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "저는 이제 카페에서 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 242750,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "어... 카페에서"
+    } ]
+  }, {
+    "tStartMs": 244880,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "프랑스어를 2시간 정도 공부했어요"
+    } ]
+  }, {
+    "tStartMs": 248050,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "생각보다 오래 있었어요"
+    } ]
+  }, {
+    "tStartMs": 251200,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "음... 하지만 책은 별로 안 봤어요"
+    } ]
+  }, {
+    "tStartMs": 255990,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "그냥 영상을 조금 보고"
+    } ]
+  }, {
+    "tStartMs": 259100,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "모르는 표현을 조금 공부했어요"
+    } ]
+  }, {
+    "tStartMs": 261960,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "지금 지하철에서 내려서"
+    } ]
+  }, {
+    "tStartMs": 264660,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "집으로 걸어 가요"
+    } ]
+  }, {
+    "tStartMs": 267100,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "가는 길에 슈퍼마켓에 들를 거예요"
+    } ]
+  }, {
+    "tStartMs": 270590,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "장을 조금 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 272770,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "요즘 여기는 해가 진짜 늦게 져요"
+    } ]
+  }, {
+    "tStartMs": 277240,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "저녁 일곱 시 여덟 시에도"
+    } ]
+  }, {
+    "tStartMs": 281470,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "밖이 정말 밝아요"
+    } ]
+  }, {
+    "tStartMs": 283720,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "아, 저는 며칠 전에 디즈니랜드에 갔어요"
+    } ]
+  }, {
+    "tStartMs": 288120,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "옛날에 도쿄에서 한 번 가 봤는데,"
+    } ]
+  }, {
+    "tStartMs": 291900,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "오래돼서 기억이 안나요"
+    } ]
+  }, {
+    "tStartMs": 294850,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "파리 디즈니랜드는 처음 가봤어요"
+    } ]
+  }, {
+    "tStartMs": 298990,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "근데 너무 크고 귀여웠어요"
+    } ]
+  }, {
+    "tStartMs": 302900,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "사실 가기 전에는 조금 걱정했어요"
+    } ]
+  }, {
+    "tStartMs": 306890,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "너무 덥거나 사람이 많아서"
+    } ]
+  }, {
+    "tStartMs": 310800,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "힘들면 어떡하지?"
+    } ]
+  }, {
+    "tStartMs": 312680,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "걱정했지만 생각보다 괜찮았어요"
+    } ]
+  }, {
+    "tStartMs": 316900,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "저는 무서운 놀이기구를 싫어해서"
+    } ]
+  }, {
+    "tStartMs": 320720,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "놀이기구는 두 개만 탔어요"
+    } ]
+  }, {
+    "tStartMs": 324420,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "그리고 파리 디즈니랜드는 정말 컸어요"
+    } ]
+  }, {
+    "tStartMs": 329200,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "저는 너무 많이 걸어서"
+    } ]
+  }, {
+    "tStartMs": 331750,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "다리가 아팠어요"
+    } ]
+  }, {
+    "tStartMs": 334000,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "만 육천 보 정도 걸었어요"
+    } ]
+  }, {
+    "tStartMs": 337810,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "어.. 그리고 저녁에 불꽃놀이를 보고 싶었는데"
+    } ]
+  }, {
+    "tStartMs": 343970,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "다리가 너무 아파서"
+    } ]
+  }, {
+    "tStartMs": 345380,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "그냥 집에 돌아왔어요"
+    } ]
+  }, {
+    "tStartMs": 349420,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "여러분도 놀이기구 타는 거 좋아해요?"
+    } ]
+  }, {
+    "tStartMs": 353060,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "그러면 나중에 한국에서"
+    } ]
+  }, {
+    "tStartMs": 355300,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "롯데월드에 꼭 가보세요"
+    } ]
+  }, {
+    "tStartMs": 357570,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "지금 슈퍼마켓에 거의 다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 361280,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "이 슈퍼마켓은 아주 크지 않지만,"
+    } ]
+  }, {
+    "tStartMs": 365240,
+    "dDurationMs": 7350,
+    "segs": [ {
+      "utf8": "어... 필요한 건 다 있어요"
+    } ]
+  }, {
+    "tStartMs": 372590,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "지금은 슈퍼마켓에서 장을 봐요"
+    } ]
+  }, {
+    "tStartMs": 376650,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "이렇게 다양한 고기도 있고"
+    } ]
+  }, {
+    "tStartMs": 380310,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "야채도 있어요"
+    } ]
+  }, {
+    "tStartMs": 382530,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "한국 슈퍼마켓하고 조금 다른 점은"
+    } ]
+  }, {
+    "tStartMs": 386720,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "치즈 종류가 진짜 많아요"
+    } ]
+  }, {
+    "tStartMs": 389930,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "한국 슈퍼마켓에서는"
+    } ]
+  }, {
+    "tStartMs": 391690,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "이렇게 다양한 치즈를 찾기 어려워요"
+    } ]
+  }, {
+    "tStartMs": 396000,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "저는 쇼핑은 싫어하지만"
+    } ]
+  }, {
+    "tStartMs": 398580,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "장을 보는 건 정말 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 401570,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "너무 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 403370,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "여러분은 어때요?"
+    } ]
+  }, {
+    "tStartMs": 404860,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "얼마나 자주 장을 봐요?"
+    } ]
+  }, {
+    "tStartMs": 407690,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "저는 이렇게 거의 매일"
+    } ]
+  }, {
+    "tStartMs": 410110,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "슈퍼마켓에서 장을 봐요"
+    } ]
+  }, {
+    "tStartMs": 412490,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "오늘은 소고기하고 감자하고"
+    } ]
+  }, {
+    "tStartMs": 416160,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "휴지를 사야 돼요"
+    } ]
+  }, {
+    "tStartMs": 424700,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "생각해보니까 치즈도 필요해요"
+    } ]
+  }, {
+    "tStartMs": 432470,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "원래 소고기하고 감자하고"
+    } ]
+  }, {
+    "tStartMs": 435640,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "휴지만 사려고 했는데,"
+    } ]
+  }, {
+    "tStartMs": 438200,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "생각보다 필요한 게 많아요"
+    } ]
+  }, {
+    "tStartMs": 441650,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "우유도 사야 돼요"
+    } ]
+  }, {
+    "tStartMs": 446100,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "저는 이제 장을 다 보고 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 449330,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "이제 집에 가서 저녁을 먹을 거에요"
+    } ]
+  }, {
+    "tStartMs": 452890,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "제 일상이 너무 평범하죠?"
+    } ]
+  }, {
+    "tStartMs": 455780,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "우리는 다음 영상에서 또 만나요!"
+    } ]
+  } ]
+}
