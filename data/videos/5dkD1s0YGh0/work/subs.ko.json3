@@ -1,0 +1,661 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2110,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4060,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "저는 오늘 쉬는 날이에요"
+    } ]
+  }, {
+    "tStartMs": 6530,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "그래서 지금 병원에 가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 11760,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "저는 어렸을 때부터 피부병이 있어요"
+    } ]
+  }, {
+    "tStartMs": 16090,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "아주 심해요"
+    } ]
+  }, {
+    "tStartMs": 17890,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "그래서 한국에 있을 때"
+    } ]
+  }, {
+    "tStartMs": 20760,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "이렇게 정기적으로 병원에 가요"
+    } ]
+  }, {
+    "tStartMs": 25710,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "어... 한국 병원 시스템은"
+    } ]
+  }, {
+    "tStartMs": 28950,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "다른 나라하고 조금 다른 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 33740,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "예를 들어서 이가 아프면 치과에 가고,"
+    } ]
+  }, {
+    "tStartMs": 38400,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "피부가 안 좋으면 피부과에 가고,"
+    } ]
+  }, {
+    "tStartMs": 42280,
+    "dDurationMs": 6330,
+    "segs": [ {
+      "utf8": "귀나 코나 목이 안 좋으면 이비인후과에 가요"
+    } ]
+  }, {
+    "tStartMs": 48610,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "감기에 걸리면 내과나 이비인후과에 가고,"
+    } ]
+  }, {
+    "tStartMs": 53790,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "눈이 안 좋으면 안과에 가요"
+    } ]
+  }, {
+    "tStartMs": 57710,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "이렇게 분야가 다 나누어져 있어요"
+    } ]
+  }, {
+    "tStartMs": 61630,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "여러분의 나라는 어때요?"
+    } ]
+  }, {
+    "tStartMs": 63990,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "한국하고 비슷해요?"
+    } ]
+  }, {
+    "tStartMs": 66050,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "아니면 달라요?"
+    } ]
+  }, {
+    "tStartMs": 68670,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "아무튼 저는 지금 조금 늦었어요"
+    } ]
+  }, {
+    "tStartMs": 73130,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "근데 여러분하고 병원에 대해서"
+    } ]
+  }, {
+    "tStartMs": 76290,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "조금 얘기하면서 가고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 80220,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "어... 한국 사람들은"
+    } ]
+  }, {
+    "tStartMs": 82820,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "병원에 자주 가는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 85500,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "저도 정말 자주 가요"
+    } ]
+  }, {
+    "tStartMs": 99390,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "저는 진료를 받고 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 102630,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "사람이 너무 많아서"
+    } ]
+  }, {
+    "tStartMs": 104510,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "오래 기다렸어요"
+    } ]
+  }, {
+    "tStartMs": 106790,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "50분 정도 기다렸어요"
+    } ]
+  }, {
+    "tStartMs": 109730,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "한국에서 작은 병원에 갈 때는"
+    } ]
+  }, {
+    "tStartMs": 112640,
+    "dDurationMs": 5450,
+    "segs": [ {
+      "utf8": "예약을 안 해도 진료를 받을 수 있고,"
+    } ]
+  }, {
+    "tStartMs": 118090,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "오래 기다리지 않아도 돼요"
+    } ]
+  }, {
+    "tStartMs": 120930,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "그런데 이런 큰 병원은"
+    } ]
+  }, {
+    "tStartMs": 123690,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "정말 사람도 많고"
+    } ]
+  }, {
+    "tStartMs": 125950,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "항상 예약을 해야 되고"
+    } ]
+  }, {
+    "tStartMs": 129150,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "오래 기다려야 돼요"
+    } ]
+  }, {
+    "tStartMs": 131060,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "저는 처방전을 받았어요"
+    } ]
+  }, {
+    "tStartMs": 133600,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "이 처방전으로"
+    } ]
+  }, {
+    "tStartMs": 135040,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "약국에서 약을 지을 거예요"
+    } ]
+  }, {
+    "tStartMs": 149400,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "약국에서 약을 지었어요"
+    } ]
+  }, {
+    "tStartMs": 151980,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "사람이 별로 없어서"
+    } ]
+  }, {
+    "tStartMs": 154640,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "5분 정도밖에 안 걸렸어요"
+    } ]
+  }, {
+    "tStartMs": 157450,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "병원에는 사람이 너무 많은데"
+    } ]
+  }, {
+    "tStartMs": 160410,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "약국에는 사람이 별로 없어요"
+    } ]
+  }, {
+    "tStartMs": 163450,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "조금 이상해요"
+    } ]
+  }, {
+    "tStartMs": 165090,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "저는 지금 폴댄스 학원에 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 168890,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "근데 시간이 1시간 정도 남았어요"
+    } ]
+  }, {
+    "tStartMs": 175000,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "뭘 할까요?"
+    } ]
+  }, {
+    "tStartMs": 176260,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "저는 시간이 조금 남아서"
+    } ]
+  }, {
+    "tStartMs": 179380,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "올리브영을 구경하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 182330,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "진짜 다양한 브랜드하고 제품이 많은데"
+    } ]
+  }, {
+    "tStartMs": 187030,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "저는 스킨케어를 잘 모르고"
+    } ]
+  }, {
+    "tStartMs": 190720,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "화장품에도 별로 관심이 없어서 잘 몰라요"
+    } ]
+  }, {
+    "tStartMs": 195870,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "근데 최근에 선크림이 필요하고"
+    } ]
+  }, {
+    "tStartMs": 200790,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "립스틱도 새로 사고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 204290,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "그걸 조금 구경할 거예요"
+    } ]
+  }, {
+    "tStartMs": 230370,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "아까 시간 가는 줄 모르고"
+    } ]
+  }, {
+    "tStartMs": 232580,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "올리브영을 구경하다가"
+    } ]
+  }, {
+    "tStartMs": 234620,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "수업에 늦을 뻔했어요"
+    } ]
+  }, {
+    "tStartMs": 237220,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "빨리 가서 수업을 듣고"
+    } ]
+  }, {
+    "tStartMs": 239890,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "어... 지금 집에서 샤워를 하고"
+    } ]
+  }, {
+    "tStartMs": 242720,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "다시 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 244980,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "저는 근처 카페에 가서"
+    } ]
+  }, {
+    "tStartMs": 247590,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "프랑스어 수업을 듣고"
+    } ]
+  }, {
+    "tStartMs": 250080,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "일을 조금 하다가"
+    } ]
+  }, {
+    "tStartMs": 251970,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "저녁에 사촌을 만날 거예요"
+    } ]
+  }, {
+    "tStartMs": 255140,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "오늘은 너무너무 바쁜 날이에요"
+    } ]
+  }, {
+    "tStartMs": 258450,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "지금도 4시에 프랑스어 수업이 있는데"
+    } ]
+  }, {
+    "tStartMs": 262880,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "벌써 3시 50분이에요"
+    } ]
+  }, {
+    "tStartMs": 265910,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "조금 늦을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 279400,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "벌써 날이 어두워졌어요"
+    } ]
+  }, {
+    "tStartMs": 281860,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "저는 지금 사촌을 만나러 가요"
+    } ]
+  }, {
+    "tStartMs": 285530,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "한국에서는 사촌을 부를 때,"
+    } ]
+  }, {
+    "tStartMs": 288300,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "호칭이 나이나 성별에 따라서 달라요"
+    } ]
+  }, {
+    "tStartMs": 292830,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "나보다 나이가 많은 여자 사촌은 사촌 언니,"
+    } ]
+  }, {
+    "tStartMs": 298220,
+    "dDurationMs": 5350,
+    "segs": [ {
+      "utf8": "나보다 나이가 많은 남자 사촌은 사촌 오빠,"
+    } ]
+  }, {
+    "tStartMs": 303570,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "그리고 나보다 나이가 어린 사촌은 사촌 동생이에요"
+    } ]
+  }, {
+    "tStartMs": 308610,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "저는 오늘 사촌 언니를 만나러 가요"
+    } ]
+  }, {
+    "tStartMs": 312800,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "우리는 같이 저녁을 먹고 커피를 마실 거예요"
+    } ]
+  }, {
+    "tStartMs": 317760,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "떡볶이를 먹을지 파스타를 먹을지 고민했지만"
+    } ]
+  }, {
+    "tStartMs": 323070,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "우리는 떡볶이를 먹기로 했어요"
+    } ]
+  }, {
+    "tStartMs": 325980,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "오늘 하루가 너무 바빠서"
+    } ]
+  }, {
+    "tStartMs": 328180,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "정신이 없어요"
+    } ]
+  }, {
+    "tStartMs": 355580,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "너무 오랜만이야"
+    } ]
+  }, {
+    "tStartMs": 356890,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "저희 아이스 아메리카노 디카페인 두 잔 주세요"
+    } ]
+  }, {
+    "tStartMs": 360770,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "아이스 블랙커피 디카페인 두 잔이요, 드시고 가시죠?"
+    } ]
+  }, {
+    "tStartMs": 366590,
+    "dDurationMs": 10020,
+    "segs": [ {
+      "utf8": "토스페이로 결제할게요"
+    } ]
+  }, {
+    "tStartMs": 376610,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "저는 사촌 언니하고 놀다가"
+    } ]
+  }, {
+    "tStartMs": 379230,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "지금 헤어졌어요"
+    } ]
+  }, {
+    "tStartMs": 381380,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "버스를 기다리고 있어요"
+    } ]
+  }, {
+    "tStartMs": 384900,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "얘기가 너무 재미있어서"
+    } ]
+  }, {
+    "tStartMs": 387100,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "시간이 진짜 빨리 갔어요"
+    } ]
+  }, {
+    "tStartMs": 390630,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "우리는 떡볶이를 먹었어요"
+    } ]
+  }, {
+    "tStartMs": 393610,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "저는 떡볶이를 제일 좋아하는데"
+    } ]
+  }, {
+    "tStartMs": 397660,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "안 먹은 지 너무 오래돼서"
+    } ]
+  }, {
+    "tStartMs": 400280,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "떡볶이가 진짜 먹고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 403780,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "그래서 떡볶이를 맛있게 먹고,"
+    } ]
+  }, {
+    "tStartMs": 407300,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "같이 커피를 마시면서 얘기했어요"
+    } ]
+  }, {
+    "tStartMs": 411020,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "아, 복권도 샀어요"
+    } ]
+  }, {
+    "tStartMs": 413060,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "언니가 복권을 사 줬어요"
+    } ]
+  }, {
+    "tStartMs": 415840,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "물론 당첨될 가능성은 거의 없지만"
+    } ]
+  }, {
+    "tStartMs": 419850,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "그래도 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 421700,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "여러분의 나라에도 이렇게 복권이 있어요?"
+    } ]
+  }, {
+    "tStartMs": 425840,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "여러분은 가끔 복권을 사요?"
+    } ]
+  }, {
+    "tStartMs": 428500,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "저는 이제 2분 후에 버스가 도착해요"
+    } ]
+  }, {
+    "tStartMs": 432750,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "오늘은 정말 긴 하루였어요"
+    } ]
+  }, {
+    "tStartMs": 436710,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "오늘 하루도 저하고 같이 보내줘서 고마워요"
+    } ]
+  }, {
+    "tStartMs": 440800,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "다음에 또 만나요, 안녕"
+    } ]
+  } ]
+}
