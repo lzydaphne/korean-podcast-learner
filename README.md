@@ -39,6 +39,10 @@ pushed and synced with them. The hosted copy can filter by folder but not
 change one. The top of the page offers to go on with the last video played
 in that browser.
 
+A video that is queued or being analyzed can be cancelled with **取消分析**
+(cancel), on its card or on its page. A step that is already running, such
+as the speech recognition, still finishes before the next video starts.
+
 **常見單字**, at the top of the list, shows the words that appear in two or
 more videos, those of the most videos first, with links to each place.
 

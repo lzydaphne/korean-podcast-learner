@@ -1,10 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
-import { Link, NavLink, Outlet, useParams } from 'react-router-dom'
+import { Link, NavLink, Outlet, useNavigate, useParams } from 'react-router-dom'
 import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
-import { getVideo, pullVideo, submitVideo } from '../lib/api'
+import { deleteVideo, getVideo, pullVideo, submitVideo } from '../lib/api'
 import { READ_ONLY } from '../lib/site'
-import { hasProgress, isActive, stageLabel } from '../lib/stages'
+import {
+  deleteQuestion,
+  hasProgress,
+  isActive,
+  stageLabel,
+} from '../lib/stages'
 import type { ReadyVideo, Video } from '../types/video'
 
 const POLL_MS = 2000
@@ -73,7 +78,13 @@ function PullButton({ id, onUpdated }: { id: string; onUpdated: () => void }) {
   )
 }
 
-function Progress({ video }: { video: Video }) {
+function Progress({
+  video,
+  onCancel,
+}: {
+  video: Video
+  onCancel: () => void
+}) {
   const known = hasProgress(video)
   return (
     <div className="mx-auto mt-16 max-w-md text-center">
@@ -91,6 +102,15 @@ function Progress({ video }: { video: Video }) {
         沒有韓文字幕的影片需要先在本機做語音辨識，會花比較久的時間。
         可以先離開這個頁面，處理會在背景繼續。
       </p>
+      {!READ_ONLY && (
+        <button
+          type="button"
+          className="mt-4 min-h-11 rounded-xl px-4 text-sm font-semibold text-danger hover:bg-accent-soft"
+          onClick={onCancel}
+        >
+          取消分析
+        </button>
+      )}
     </div>
   )
 }
@@ -102,6 +122,7 @@ const TAB_CLASS = ({ isActive: active }: { isActive: boolean }) =>
 
 export default function VideoLayout() {
   const { id = '' } = useParams()
+  const navigate = useNavigate()
   const [video, setVideo] = useState<Video | null>(null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
@@ -134,6 +155,18 @@ export default function VideoLayout() {
       window.clearTimeout(timer)
     }
   }, [id, attempt])
+
+  async function cancel() {
+    if (!video || !window.confirm(deleteQuestion(video))) {
+      return
+    }
+    try {
+      await deleteVideo(video.id)
+      navigate('/')
+    } catch (reason) {
+      setError((reason as Error).message)
+    }
+  }
 
   async function retry() {
     if (!video) {
@@ -191,7 +224,9 @@ export default function VideoLayout() {
       {!video && !error && (
         <p className="mt-16 text-center text-muted">載入中…</p>
       )}
-      {video && isActive(video) && <Progress video={video} />}
+      {video && isActive(video) && (
+        <Progress video={video} onCancel={() => void cancel()} />
+      )}
       {video?.status === 'failed' && (
         <div className="mx-auto mt-16 max-w-md text-center">
           <p className="text-lg font-semibold">處理失敗</p>

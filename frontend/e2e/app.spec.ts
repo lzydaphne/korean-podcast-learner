@@ -334,6 +334,39 @@ test('a video is dragged into a folder', async ({ page }) => {
   await expect(folder('旅遊 1')).toBeVisible()
 })
 
+test('a queued video can be cancelled', async ({ page }) => {
+  const queued = { ...META, status: 'queued', stage: 'queued' }
+  let videos = [queued]
+  await page.route('**/api/videos', (route) => route.fulfill({ json: videos }))
+  await page.route('**/api/videos/abcdefghijk', (route) => {
+    if (route.request().method() === 'DELETE') {
+      videos = []
+      return route.fulfill({ status: 204 })
+    }
+    return route.fulfill({ json: queued })
+  })
+  const questions: string[] = []
+  page.on('dialog', (dialog) => {
+    questions.push(dialog.message())
+    return questions.length === 1 ? dialog.dismiss() : dialog.accept()
+  })
+
+  await page.goto('/')
+  const cancel = page.getByRole('button', { name: '取消分析' })
+  await cancel.click()
+  await expect(cancel).toBeVisible()
+  expect(videos).toHaveLength(1)
+  await cancel.click()
+  await expect(page.getByText('還沒有影片')).toBeVisible()
+  expect(questions[0]).toContain('不要分析')
+
+  videos = [queued]
+  await page.goto('/v/abcdefghijk')
+  await cancel.click()
+  await expect(page.getByText('還沒有影片')).toBeVisible()
+  await expect(page).toHaveURL('/')
+})
+
 test('the library offers to go on with the last video', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('last-video', 'abcdefghijk')

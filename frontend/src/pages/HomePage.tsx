@@ -19,6 +19,7 @@ import {
 import { inFolder, listFolders } from '../lib/folders'
 import type { FolderFilter } from '../lib/folders'
 import { READ_ONLY } from '../lib/site'
+import { deleteQuestion } from '../lib/stages'
 import { syncMessage } from '../lib/sync'
 import type { VideoMeta } from '../types/video'
 
@@ -91,7 +92,7 @@ export default function HomePage() {
   }
 
   async function handleDelete(video: VideoMeta) {
-    if (!window.confirm(`確定要刪除「${video.title || video.url}」嗎？`)) {
+    if (!window.confirm(deleteQuestion(video))) {
       return
     }
     try {

@@ -158,15 +158,13 @@ export default function VideoCard({
                 <option value={NEW_FOLDER}>＋ 新資料夾…</option>
               </select>
             </label>
-            {!isActive(video) && (
-              <button
-                type="button"
-                className="ml-auto min-h-10 px-1 hover:text-danger"
-                onClick={() => onDelete(video)}
-              >
-                刪除
-              </button>
-            )}
+            <button
+              type="button"
+              className="ml-auto min-h-10 shrink-0 px-1 hover:text-danger"
+              onClick={() => onDelete(video)}
+            >
+              {isActive(video) ? '取消分析' : '刪除'}
+            </button>
           </div>
         )}
       </div>

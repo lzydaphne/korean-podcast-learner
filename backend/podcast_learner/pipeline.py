@@ -21,6 +21,10 @@ _LOG = logging.getLogger(__name__)
 _FOLDER_LENGTH = 40
 
 
+class _Cancelled(Exception):
+    """The user does not want the video anymore."""
+
+
 class Pipeline:
     """Run one video at a time on a background thread.
 
@@ -56,6 +60,8 @@ class Pipeline:
         self._downloads = concurrent.futures.ThreadPoolExecutor(
             max_workers=1)
         self._active = set()
+        # The cancel flag of each queued or running analysis, by video id.
+        self._runs = {}
         self._lock = threading.Lock()
         if publisher is None and settings.auto_push:
             publisher = publish_module.publish
@@ -127,6 +133,23 @@ class Pipeline:
             "added": len(after - before),
             "removed": len(before - after),
         }
+
+    def cancel(self, video_id):
+        """Remove a video that is queued or being analyzed.
+
+        A running step cannot be stopped halfway. Its result is dropped,
+        and the next video starts after it.
+
+        :returns: False when the video has no analysis to cancel.
+        """
+        with self._lock:
+            cancelled = self._runs.pop(video_id, None)
+            if cancelled is None:
+                return False
+            cancelled.set()
+            self._active.discard(video_id)
+            self.store.delete(video_id)
+            return True
 
     def delete(self, video_id):
         """Delete a video and publish its removal."""
@@ -227,7 +250,9 @@ class Pipeline:
             }
             self.store.save_meta(meta)
             self._active.add(video_id)
-        self._executor.submit(self._run, video_id, tracks, download)
+            cancelled = self._runs[video_id] = threading.Event()
+        self._executor.submit(
+            self._run, video_id, tracks, download, cancelled)
         return meta
 
     def _existing(self, video_id):
@@ -289,25 +314,45 @@ class Pipeline:
             video_id, self.store.work_dir(video_id), throttled)
         os.replace(path, self.store.video_path(video_id))
 
-    def _run(self, video_id, tracks, download):
+    def _run(self, video_id, tracks, download, cancelled):
+        update = functools.partial(self._update_run, video_id, cancelled)
         try:
-            self._process(video_id, tracks, download)
-        except errors.PipelineError as exc:
-            self.store.update_meta(video_id, status="failed", error=str(exc))
-        except Exception as exc:
-            _LOG.exception("processing %s failed", video_id)
-            self.store.update_meta(
-                video_id, status="failed", error=f"處理失敗：{exc}")
+            try:
+                self._process(video_id, tracks, download, update)
+            except errors.PipelineError as exc:
+                update(status="failed", error=str(exc))
+            except _Cancelled:
+                raise
+            except Exception as exc:
+                _LOG.exception("processing %s failed", video_id)
+                update(status="failed", error=f"處理失敗：{exc}")
+        except _Cancelled:
+            _LOG.info("%s was cancelled", video_id)
         finally:
             with self._lock:
-                self._active.discard(video_id)
+                if self._runs.get(video_id) is cancelled:
+                    del self._runs[video_id]
+                    self._active.discard(video_id)
+                elif video_id not in self._active:
+                    # The step that was running may have written files.
+                    self.store.delete(video_id)
 
-    def _process(self, video_id, tracks, download):
-        update = functools.partial(self.store.update_meta, video_id)
+    def _update_run(self, video_id, cancelled, **fields):
+        """Update the metadata, or stop the analysis if it is cancelled.
+
+        The video may be queued again already, and a cancelled run must
+        not write to that new entry.
+        """
+        with self._lock:
+            if cancelled.is_set():
+                raise _Cancelled
+            return self.store.update_meta(video_id, **fields)
+
+    def _process(self, video_id, tracks, download, update):
+        update(status="processing")
         work_dir = self.store.work_dir(video_id)
         title = self.store.get_meta(video_id)["title"]
 
-        update(status="processing")
         if download and not self.store.video_path(video_id).is_file():
             update(stage="video", progress=0)
             self._save_video(

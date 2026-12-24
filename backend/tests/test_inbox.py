@@ -90,6 +90,27 @@ def test_deleted_video_does_not_come_back(tmp_path):
     assert stored(pipeline) == set()
 
 
+def test_cancelled_video_does_not_come_back(tmp_path):
+    source = fakes.FakeSource()
+    source.playlist = IDS[:1]
+    release = threading.Event()
+    answer = fakes.FakeRunner()
+
+    def runner(*args):
+        release.wait(60)
+        return answer(*args)
+
+    pipeline, inbox = make(tmp_path, source, runner=runner)
+    inbox.connect(PLAYLIST)
+    inbox.check()
+    assert stored(pipeline) == set(IDS[:1])
+
+    assert pipeline.cancel(IDS[0])
+    assert inbox.check()["waiting"] == 0
+    release.set()
+    assert stored(pipeline) == set()
+
+
 def test_video_of_the_other_computer_is_left_alone(tmp_path):
     source = fakes.FakeSource()
     source.playlist = IDS[:2]

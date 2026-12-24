@@ -16,6 +16,16 @@ export function isActive(meta: Pick<VideoMeta, 'status'>): boolean {
   return meta.status === 'queued' || meta.status === 'processing'
 }
 
+/** Ask before a video is deleted, or cancelled when it is not done. */
+export function deleteQuestion(
+  meta: Pick<VideoMeta, 'status' | 'title' | 'url'>,
+): string {
+  const name = meta.title || meta.url
+  return isActive(meta)
+    ? `不要分析「${name}」了嗎？它會從清單移除。`
+    : `確定要刪除「${name}」嗎？`
+}
+
 /** Whether the stage reports how far along it is. */
 export function hasProgress(meta: Pick<VideoMeta, 'stage'>): boolean {
   return ['video', 'proofread', 'analyze'].includes(meta.stage)

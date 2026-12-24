@@ -365,6 +365,92 @@ def test_list_and_delete(tmp_path):
     assert client.get(f"/api/videos/{fakes.VIDEO_ID}").status_code == 404
 
 
+class BlockedRunner(fakes.FakeRunner):
+    """Hold every answer back until ``release`` is set."""
+
+    def __init__(self):
+        super().__init__()
+        self.started = threading.Event()
+        self.release = threading.Event()
+
+    def __call__(self, prompt, system, schema):
+        self.started.set()
+        self.release.wait(60)
+        return super().__call__(prompt, system, schema)
+
+
+OTHER_ID = "bbbbbbbbbbb"
+
+
+def wait_for_folder_to_go(folder):
+    deadline = time.monotonic() + 10
+    while folder.exists():
+        if time.monotonic() > deadline:
+            pytest.fail("the cancelled video left files behind")
+        time.sleep(0.02)
+
+
+def test_queued_video_can_be_cancelled(tmp_path):
+    runner = BlockedRunner()
+    published = []
+    client = make_client(
+        tmp_path, runner=runner,
+        publisher=lambda folder, message: published.append(folder.name))
+    client.post("/api/videos", json={"url": URL})
+    client.post("/api/videos", json={"url": OTHER_ID})
+    assert client.get(f"/api/videos/{OTHER_ID}").json()["status"] == "queued"
+
+    assert client.delete(f"/api/videos/{OTHER_ID}").status_code == 204
+    assert [video["id"] for video in client.get("/api/videos").json()] == [
+        fakes.VIDEO_ID]
+    runner.release.set()
+
+    # The other video goes on, and the cancelled one never starts.
+    assert wait_until_done(client)["status"] == "ready"
+    client.post("/api/videos", json={"url": "ccccccccccc"})
+    wait_until_done(client, "ccccccccccc")
+    assert client.get(f"/api/videos/{OTHER_ID}").status_code == 404
+    assert not (tmp_path / "videos" / OTHER_ID).exists()
+    assert OTHER_ID not in published
+
+
+def test_running_video_can_be_cancelled(tmp_path):
+    runner = BlockedRunner()
+    published = []
+    client = make_client(
+        tmp_path, runner=runner,
+        publisher=lambda folder, message: published.append(folder.name))
+    client.post("/api/videos", json={"url": URL})
+    assert runner.started.wait(60)
+
+    assert client.delete(f"/api/videos/{fakes.VIDEO_ID}").status_code == 204
+    assert client.get("/api/videos").json() == []
+    client.post("/api/videos", json={"url": OTHER_ID})
+    runner.release.set()
+
+    assert wait_until_done(client, OTHER_ID)["status"] == "ready"
+    assert client.get(f"/api/videos/{fakes.VIDEO_ID}").status_code == 404
+    wait_for_folder_to_go(tmp_path / "videos" / fakes.VIDEO_ID)
+    assert fakes.VIDEO_ID not in published
+
+
+def test_cancelled_video_can_be_submitted_again_at_once(tmp_path):
+    runner = BlockedRunner()
+    client = make_client(tmp_path, runner=runner)
+    client.post("/api/videos", json={"url": URL})
+    assert runner.started.wait(60)
+    client.delete(f"/api/videos/{fakes.VIDEO_ID}")
+
+    again = client.post("/api/videos", json={"url": URL}).json()
+    assert again["status"] == "queued"
+    runner.release.set()
+
+    # The end of the first run must not remove or change the second.
+    video = wait_until_done(client)
+    assert video["status"] == "ready"
+    assert video["segments"]
+
+
 def test_finished_and_deleted_videos_are_published(tmp_path):
     published = []
     done = threading.Event()

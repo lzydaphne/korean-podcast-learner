@@ -158,9 +158,11 @@ def create_app(pipeline=None, inbox=None):
     @router.delete("/videos/{video_id}", status_code=204)
     def delete_video(video_id: str):
         require_meta(video_id)
+        if pipeline.cancel(video_id):
+            return
         if pipeline.is_active(video_id):
             raise HTTPException(
-                status_code=409, detail="影片還在處理中，無法刪除。")
+                status_code=409, detail="影片正在下載或更新，請等它完成再刪除。")
         pipeline.delete(video_id)
 
     # Not at import: the tests import this module, and must not start work.
