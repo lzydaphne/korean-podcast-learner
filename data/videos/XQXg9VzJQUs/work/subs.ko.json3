@@ -1,0 +1,907 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2050,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4320,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "저는 방금 일어났어요"
+    } ]
+  }, {
+    "tStartMs": 7730,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "어... 조금 졸려요"
+    } ]
+  }, {
+    "tStartMs": 10490,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "얼굴도 조금 부었어요"
+    } ]
+  }, {
+    "tStartMs": 13700,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "오늘은 여러분하고 저하고"
+    } ]
+  }, {
+    "tStartMs": 16520,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "제 아침을 같이 보낼 거예요"
+    } ]
+  }, {
+    "tStartMs": 20150,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그러면 여러분은 한국어의 일상 표현을"
+    } ]
+  }, {
+    "tStartMs": 24450,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "배울 수 있을 거예요"
+    } ]
+  }, {
+    "tStartMs": 27530,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "지금 아홉 시가 조금 넘었어요"
+    } ]
+  }, {
+    "tStartMs": 31640,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "저는 요즘 밤에 잠을 잘 못 자요"
+    } ]
+  }, {
+    "tStartMs": 35660,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "그래서 아침에 늦게 일어나요"
+    } ]
+  }, {
+    "tStartMs": 38820,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "아침에 일어나면"
+    } ]
+  }, {
+    "tStartMs": 40390,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "보통 창문을 열어서 환기를 시켜요"
+    } ]
+  }, {
+    "tStartMs": 45110,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "그리고 침대를 정리해야 돼요"
+    } ]
+  }, {
+    "tStartMs": 51380,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "요즘 날씨가 더워서"
+    } ]
+  }, {
+    "tStartMs": 53860,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "항상 선풍기를 켜고 자요"
+    } ]
+  }, {
+    "tStartMs": 57340,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "지금 선풍기를 끌 거예요"
+    } ]
+  }, {
+    "tStartMs": 60470,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "선풍기를 꺼요"
+    } ]
+  }, {
+    "tStartMs": 62590,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "한국에는 선풍기에 대한 미신이 있어요"
+    } ]
+  }, {
+    "tStartMs": 67310,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "제가 어렸을 때"
+    } ]
+  }, {
+    "tStartMs": 69280,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "사람들이 선풍기를 켜고 자면"
+    } ]
+  }, {
+    "tStartMs": 72970,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "죽는다고 했어요"
+    } ]
+  }, {
+    "tStartMs": 75230,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "저는 무서워서"
+    } ]
+  }, {
+    "tStartMs": 77030,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "항상 선풍기를 끄고 잤어요"
+    } ]
+  }, {
+    "tStartMs": 81860,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "하지만 이제 신경 안 써요"
+    } ]
+  }, {
+    "tStartMs": 84820,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "항상 선풍기를 켜고 자요"
+    } ]
+  }, {
+    "tStartMs": 88200,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "지금은 화장실에 있어요"
+    } ]
+  }, {
+    "tStartMs": 91260,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "아침에 일어나자마자"
+    } ]
+  }, {
+    "tStartMs": 93470,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "항상 세수를 하고"
+    } ]
+  }, {
+    "tStartMs": 95790,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "이를 닦아요"
+    } ]
+  }, {
+    "tStartMs": 97230,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "여러분은 아침을 먹기 전에 이를 닦아요?"
+    } ]
+  }, {
+    "tStartMs": 102190,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "아니면 아침을 먹은 후에 이를 닦아요?"
+    } ]
+  }, {
+    "tStartMs": 107330,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "사람마다 다르죠"
+    } ]
+  }, {
+    "tStartMs": 109680,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "저는 아침을 먹기 전에도 이를 닦고"
+    } ]
+  }, {
+    "tStartMs": 114560,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "아침을 먹은 후에도 한 번 더 닦아요"
+    } ]
+  }, {
+    "tStartMs": 118580,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "세수를 하고"
+    } ]
+  }, {
+    "tStartMs": 120090,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "수건으로 물을 닦았어요"
+    } ]
+  }, {
+    "tStartMs": 123460,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "저는 아침에는 비누를 안 쓰고"
+    } ]
+  }, {
+    "tStartMs": 128010,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "물로만 세수해요"
+    } ]
+  }, {
+    "tStartMs": 130260,
+    "dDurationMs": 6330,
+    "segs": [ {
+      "utf8": "그리고 빗으로 머리도 한 번 빗어요"
+    } ]
+  }, {
+    "tStartMs": 136590,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "저는 아침에 일어나면"
+    } ]
+  }, {
+    "tStartMs": 138960,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "너무 배가 고파요"
+    } ]
+  }, {
+    "tStartMs": 141320,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "그래서 바로 아침을 먹어야 돼요"
+    } ]
+  }, {
+    "tStartMs": 145430,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "그런데 지금 집에 빵이 없어서"
+    } ]
+  }, {
+    "tStartMs": 149360,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "빵을 사러 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 151900,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "우리 같이 가요!"
+    } ]
+  }, {
+    "tStartMs": 166670,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "빵집에서 빵을 사서"
+    } ]
+  }, {
+    "tStartMs": 168510,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "집에 돌아왔어요"
+    } ]
+  }, {
+    "tStartMs": 170590,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "이제 아침을 준비할 거예요"
+    } ]
+  }, {
+    "tStartMs": 173940,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "너무 배고파서"
+    } ]
+  }, {
+    "tStartMs": 175790,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "빨리 아침을 먹고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 179200,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "어... 제가 원래 항상 바게트만 먹어요"
+    } ]
+  }, {
+    "tStartMs": 184350,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "저는 바게트를 정말 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 187790,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "매일 똑같은 걸 사요"
+    } ]
+  }, {
+    "tStartMs": 190400,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "하지만 오늘은"
+    } ]
+  }, {
+    "tStartMs": 191950,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "새로운 빵을 먹어 보고 싶었어요"
+    } ]
+  }, {
+    "tStartMs": 195400,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "제가 빵집에 갈 때마다"
+    } ]
+  }, {
+    "tStartMs": 197990,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "이 동그란 빵이 너무 궁금했어요"
+    } ]
+  }, {
+    "tStartMs": 202700,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "정말 동그랗죠?"
+    } ]
+  }, {
+    "tStartMs": 205520,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "그래서 오늘은 이 빵을 한번 먹어 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 210270,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "이렇게, 이렇게 한번 잘라 볼게요"
+    } ]
+  }, {
+    "tStartMs": 221410,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "저는 아침을 다 준비했어요"
+    } ]
+  }, {
+    "tStartMs": 225590,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "요거트볼을 만들었어요"
+    } ]
+  }, {
+    "tStartMs": 228320,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "바나나도 한 개 넣었어요"
+    } ]
+  }, {
+    "tStartMs": 231550,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "그리고 빵을 이렇게 잘랐어요"
+    } ]
+  }, {
+    "tStartMs": 236080,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "너무 맛있어 보여요!"
+    } ]
+  }, {
+    "tStartMs": 239620,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "냄새도 정말 좋아요"
+    } ]
+  }, {
+    "tStartMs": 242380,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "맛이 기대돼요"
+    } ]
+  }, {
+    "tStartMs": 244330,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "저는 이 빵에 땅콩 버터를 발라서 먹을 거예요"
+    } ]
+  }, {
+    "tStartMs": 250240,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "땅콩 버터는 정말 질리지가 않아요"
+    } ]
+  }, {
+    "tStartMs": 254370,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "그리고 저는 항상 이렇게 따뜻한 차를 마셔요"
+    } ]
+  }, {
+    "tStartMs": 259640,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "저는 커피를 좋아하지만"
+    } ]
+  }, {
+    "tStartMs": 263490,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "아침에는 물을 많이 마시고 싶어서"
+    } ]
+  }, {
+    "tStartMs": 267740,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "이렇게 차를 마셔요"
+    } ]
+  }, {
+    "tStartMs": 270780,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "이건 복숭아 향 차예요"
+    } ]
+  }, {
+    "tStartMs": 273900,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "저는 보통 아침을 먹을 때"
+    } ]
+  }, {
+    "tStartMs": 276880,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "유튜브로 프랑스어 팟캐스트를 듣거나"
+    } ]
+  }, {
+    "tStartMs": 281210,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "넷플릭스 드라마를 봐요"
+    } ]
+  }, {
+    "tStartMs": 284160,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "오늘은 드라마를 보고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 287630,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "요즘 미국 드라마 슈츠에 푹 빠졌어요"
+    } ]
+  }, {
+    "tStartMs": 293350,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "이 드라마가 정말 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 296900,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "저는 원래 변호사 드라마를 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 301910,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "어... 근데 이 드라마는 특히"
+    } ]
+  }, {
+    "tStartMs": 306050,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "배우들이 너무 매력 있어요"
+    } ]
+  }, {
+    "tStartMs": 309170,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "그리고 내용이 지루하지 않아요"
+    } ]
+  }, {
+    "tStartMs": 313430,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "이 드라마는 시즌이 9개 있어요"
+    } ]
+  }, {
+    "tStartMs": 318050,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "저는 벌써 6시즌까지 봤어요"
+    } ]
+  }, {
+    "tStartMs": 322560,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "끝까지 다 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 325530,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "여러분도 이 드라마 봤어요?"
+    } ]
+  }, {
+    "tStartMs": 328760,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "봤으면 스포하지 마세요"
+    } ]
+  }, {
+    "tStartMs": 331440,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "저는 방금 아침을 다 먹고 치웠어요"
+    } ]
+  }, {
+    "tStartMs": 335900,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "빵이 너무 맛있었어요"
+    } ]
+  }, {
+    "tStartMs": 339500,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "저는 이 빵에 완전 중독됐어요"
+    } ]
+  }, {
+    "tStartMs": 343840,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "앞으로 매일 이 빵을 먹을 거예요"
+    } ]
+  }, {
+    "tStartMs": 348140,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "그리고 드라마가 너무 재미있었어요"
+    } ]
+  }, {
+    "tStartMs": 351660,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "그래서 멈출 수 없었어요"
+    } ]
+  }, {
+    "tStartMs": 355200,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "하지만 이제 운동을 해야 돼요"
+    } ]
+  }, {
+    "tStartMs": 358320,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "그래서 운동복으로 갈아입었어요"
+    } ]
+  }, {
+    "tStartMs": 362980,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "헬스장에 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 365290,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "저하고 같이 가요"
+    } ]
+  }, {
+    "tStartMs": 367560,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "저는 지금 헬스장에 가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 371350,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "집에서 헬스장은 가까워요"
+    } ]
+  }, {
+    "tStartMs": 374080,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "저는 예전에는 매일 운동했어요"
+    } ]
+  }, {
+    "tStartMs": 377460,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "운동을 정말 많이 했어요"
+    } ]
+  }, {
+    "tStartMs": 381380,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "하지만 요즘은 많이 안 해요"
+    } ]
+  }, {
+    "tStartMs": 385110,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "이틀이나 3일에 한 번 정도 운동해요"
+    } ]
+  }, {
+    "tStartMs": 389340,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "오늘은 유산소 운동을 20분 정도 하고"
+    } ]
+  }, {
+    "tStartMs": 394370,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "근력 운동을 30분 정도 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 399240,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "스트레칭도 할 거예요"
+    } ]
+  }, {
+    "tStartMs": 401970,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "보통 헬스장에서 1시간 정도 운동해요"
+    } ]
+  }, {
+    "tStartMs": 407850,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "여러분도 헬스장에 다녀요?"
+    } ]
+  }, {
+    "tStartMs": 418150,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "저는 운동을 끝내고"
+    } ]
+  }, {
+    "tStartMs": 420480,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "집에 와서 샤워를 했어요"
+    } ]
+  }, {
+    "tStartMs": 424320,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "오늘은 운동을 정말 조금 했어요"
+    } ]
+  }, {
+    "tStartMs": 427850,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "하지만 운동을 한 후에는"
+    } ]
+  }, {
+    "tStartMs": 430400,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "항상 기분이 좋아요"
+    } ]
+  }, {
+    "tStartMs": 433120,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "아직 머리가 안 말랐어요"
+    } ]
+  }, {
+    "tStartMs": 437250,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "오늘은 평일이라서"
+    } ]
+  }, {
+    "tStartMs": 439040,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "헬스장에 사람이 별로 없었어요"
+    } ]
+  }, {
+    "tStartMs": 443140,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "저는 사람이 없는 헬스장을 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 446800,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "오늘은 노트북으로"
+    } ]
+  }, {
+    "tStartMs": 448750,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "집에서 조금 일할 거예요"
+    } ]
+  }, {
+    "tStartMs": 451900,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "영상 편집도 하고"
+    } ]
+  }, {
+    "tStartMs": 454170,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "수업 자료도 만들어야 돼요"
+    } ]
+  }, {
+    "tStartMs": 457770,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "2시간 정도 일하다가"
+    } ]
+  }, {
+    "tStartMs": 460310,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "밖에 나갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 462940,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "카페에 가서"
+    } ]
+  }, {
+    "tStartMs": 464210,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "프랑스어를 조금 공부하고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 468560,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "저는 요즘 프랑스어를 정말 열심히 공부해요"
+    } ]
+  }, {
+    "tStartMs": 474120,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "매일 꾸준히 공부하려고 노력해요"
+    } ]
+  }, {
+    "tStartMs": 478140,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "사실 프랑스에 있어도"
+    } ]
+  }, {
+    "tStartMs": 482530,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "프랑스어를 공부하지 않으면"
+    } ]
+  }, {
+    "tStartMs": 484970,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "안 느는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 487160,
+    "dDurationMs": 5540,
+    "segs": [ {
+      "utf8": "여러분 중에서도 한국에 사는 사람들이 있겠죠?"
+    } ]
+  }, {
+    "tStartMs": 492700,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "어때요?"
+    } ]
+  }, {
+    "tStartMs": 493920,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "한국에 살면 한국어가 저절로 늘어요?"
+    } ]
+  }, {
+    "tStartMs": 497900,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "아니면 공부를 열심히 해야 돼요?"
+    } ]
+  }, {
+    "tStartMs": 501940,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "음... 여러분은 어떻게 생각하는지 궁금해요"
+    } ]
+  }, {
+    "tStartMs": 506840,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "그 나라에 살면"
+    } ]
+  }, {
+    "tStartMs": 508550,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "언어가 저절로 는다고 생각해요?"
+    } ]
+  }, {
+    "tStartMs": 512090,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "아니면 따로 열심히 공부해야"
+    } ]
+  }, {
+    "tStartMs": 515390,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "언어가 는다고 생각해요?"
+    } ]
+  }, {
+    "tStartMs": 518000,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "저한테 알려 주세요"
+    } ]
+  }, {
+    "tStartMs": 519850,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "여러분, 오늘 제 아침을 같이 보내면서"
+    } ]
+  }, {
+    "tStartMs": 523560,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "어떤 표현을 배웠어요?"
+    } ]
+  }, {
+    "tStartMs": 526440,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "이 영상이 도움이 됐어요?"
+    } ]
+  }, {
+    "tStartMs": 528900,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "그러면 저는 이제 일을 시작할게요"
+    } ]
+  }, {
+    "tStartMs": 532700,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "우리는 다음 영상에서 또 만나요, 안녕"
+    } ]
+  } ]
+}
