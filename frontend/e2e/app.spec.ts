@@ -541,6 +541,19 @@ test('watch mode explains a word picked from a sentence', async ({ page }) => {
   await expect(detail.getByText('[보다]')).toBeVisible()
   await expect(detail.getByText('영화를 봐요.')).toBeVisible()
 
+  // Nothing of the card is under the close button.
+  const close = (await detail
+    .getByRole('button', { name: '關閉' })
+    .boundingBox())!
+  for (const button of await detail.getByRole('button').all()) {
+    const box = (await button.boundingBox())!
+    if (box.x !== close.x || box.y !== close.y) {
+      expect(
+        box.x + box.width <= close.x || box.y >= close.y + close.height,
+      ).toBe(true)
+    }
+  }
+
   await page.getByRole('button', { name: /-아\/어 버리다/ }).click()
   await expect(detail.getByText('動詞語幹＋아/어 버리다')).toBeVisible()
 })

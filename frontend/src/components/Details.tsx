@@ -11,6 +11,7 @@ import {
   sentenceCard,
   vocabCard,
 } from '../lib/haru'
+import type { ReactNode } from 'react'
 import { useElsewhere } from '../hooks/useCards'
 import { STARRED_GRAMMAR, STARRED_WORDS } from '../hooks/useStoredSet'
 import { grammarKey } from '../lib/words'
@@ -24,6 +25,34 @@ import SpeakButton from './SpeakButton'
 
 const MAX_OCCURRENCES = 5
 
+interface HeadProps {
+  name: ReactNode
+  speak?: ReactNode
+  /** Pronunciation, part of speech and level, in small type. */
+  facts: ReactNode
+  meaning: string
+  /** What can be done with the card. */
+  children: ReactNode
+}
+
+/** The top of a card. Each kind of thing has a row, so none wraps oddly. */
+function CardHead({ name, speak, facts, meaning, children }: HeadProps) {
+  return (
+    <>
+      {/* The right end is free for the close button of a panel. */}
+      <div className="flex items-center gap-2 pr-9">
+        <span className="min-w-0 break-words">{name}</span>
+        {speak}
+      </div>
+      <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-muted">
+        {facts}
+      </div>
+      <p className="mt-3 text-[1.05rem] font-semibold">{meaning}</p>
+      <div className="mt-3 flex items-center gap-2">{children}</div>
+    </>
+  )
+}
+
 function ExampleLine({
   example,
   about,
@@ -35,7 +64,7 @@ function ExampleLine({
   return (
     <div className="rounded-xl bg-paper px-3 py-2.5">
       <p className="flex items-start gap-1.5">
-        <span lang="ko" className="min-w-0 flex-1 pt-0.5 font-medium">
+        <span lang="ko" className="min-w-0 flex-1 pt-1.5 font-medium">
           {example.ko}
         </span>
         <SpeakButton text={example.ko} label="朗讀例句" />
@@ -162,37 +191,36 @@ export function VocabDetail({
   const elsewhere = useElsewhere()
   return (
     <div>
-      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <span lang="ko" className="text-[1.7rem] leading-tight font-bold">
-          {entry.word}
-        </span>
-        <span lang="ko" className="text-sm text-muted">
-          {entry.reading}
-        </span>
-        {entry.hanja && (
-          <span lang="zh-Hant" className="text-muted" title="漢字詞">
-            {entry.hanja}
+      <CardHead
+        name={
+          <span lang="ko" className="text-[1.7rem] leading-tight font-bold">
+            {entry.word}
           </span>
-        )}
-        <span className="self-center">
-          <SpeakButton text={entry.word} label="朗讀單字" />
-        </span>
-        <span className="text-xs text-muted">{entry.pos}</span>
-        <LevelBadge level={entry.level} />
-        <span className="self-center">
+        }
+        speak={<SpeakButton text={entry.word} label="朗讀單字" />}
+        facts={
+          <>
+            <span lang="ko">{entry.reading}</span>
+            {entry.hanja && (
+              <span lang="zh-Hant" title="漢字詞">
+                {entry.hanja}
+              </span>
+            )}
+            <span>{entry.pos}</span>
+            <LevelBadge level={entry.level} />
+          </>
+        }
+        meaning={entry.meaning}
+      >
+        <CardStar list={STARRED_WORDS} id={entry.id} label />
+        <KnownButton id={entry.id} onChange={onKnown} />
+        <span className="ml-auto">
           <HaruButton
             label="收藏單字到 Haru"
             card={(video) => vocabCard(entry, video.url)}
           />
         </span>
-        <span className="self-center">
-          <CardStar list={STARRED_WORDS} id={entry.id} />
-        </span>
-        <span className="self-center">
-          <KnownButton id={entry.id} onChange={onKnown} />
-        </span>
-      </div>
-      <p className="mt-2 text-[1.05rem] font-semibold">{entry.meaning}</p>
+      </CardHead>
       <OtherVideos places={elsewhere?.words.get(entry.id)} />
 
       <Label>用法</Label>
@@ -222,22 +250,23 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
   const elsewhere = useElsewhere()
   return (
     <div>
-      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-        <span lang="ko" className="text-xl font-bold text-plum">
-          {entry.pattern}
-        </span>
-        <LevelBadge level={entry.level} />
-        <span className="self-center">
+      <CardHead
+        name={
+          <span lang="ko" className="text-xl font-bold text-plum">
+            {entry.pattern}
+          </span>
+        }
+        facts={<LevelBadge level={entry.level} />}
+        meaning={entry.meaning}
+      >
+        <CardStar list={STARRED_GRAMMAR} id={grammarKey(entry)} label />
+        <span className="ml-auto">
           <HaruButton
             label="收藏文法到 Haru"
             card={(video) => grammarCard(entry, video.url)}
           />
         </span>
-        <span className="self-center">
-          <CardStar list={STARRED_GRAMMAR} id={grammarKey(entry)} />
-        </span>
-      </div>
-      <p className="mt-2 text-[1.05rem] font-semibold">{entry.meaning}</p>
+      </CardHead>
       <OtherVideos places={elsewhere?.grammar.get(grammarKey(entry))} />
 
       <Label>接續</Label>

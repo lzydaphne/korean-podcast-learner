@@ -105,7 +105,7 @@ function SaveButton({ card, label }: Props) {
         aria-label={label}
         title={message || label}
         disabled={state === 'saving'}
-        className={`inline-flex h-6 items-center justify-center gap-0.5 rounded-full border px-1.5 text-xs transition-colors hover:border-accent hover:bg-accent-soft hover:text-accent ${
+        className={`inline-flex min-h-9 items-center justify-center gap-0.5 rounded-full border px-2.5 text-xs transition-colors hover:border-accent hover:bg-accent-soft hover:text-accent ${
           state === 'error'
             ? 'border-red-300 text-red-600'
             : state === 'saved'
