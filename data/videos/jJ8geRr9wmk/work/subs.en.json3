@@ -1,0 +1,769 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 493,
+    "dDurationMs": 650,
+    "segs": [ {
+      "utf8": "Why don't you answer?"
+    } ]
+  }, {
+    "tStartMs": 1520,
+    "dDurationMs": 1411,
+    "segs": [ {
+      "utf8": "I'm thinking about what to say"
+    } ]
+  }, {
+    "tStartMs": 3126,
+    "dDurationMs": 2056,
+    "segs": [ {
+      "utf8": "Why is your battery always low?"
+    } ]
+  }, {
+    "tStartMs": 5416,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "I'll give you the portable charger"
+    } ]
+  }, {
+    "tStartMs": 6710,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "Oh, it's fine"
+    } ]
+  }, {
+    "tStartMs": 7859,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "I'll do it later"
+    } ]
+  }, {
+    "tStartMs": 8593,
+    "dDurationMs": 1617,
+    "segs": [ {
+      "utf8": "It lasts long"
+    } ]
+  }, {
+    "tStartMs": 10288,
+    "dDurationMs": 2195,
+    "segs": [ {
+      "utf8": "I think you should organize your phone"
+    } ]
+  }, {
+    "tStartMs": 12483,
+    "dDurationMs": 936,
+    "segs": [ {
+      "utf8": "Read those"
+    } ]
+  }, {
+    "tStartMs": 13536,
+    "dDurationMs": 1378,
+    "segs": [ {
+      "utf8": "I should assign a day for it"
+    } ]
+  }, {
+    "tStartMs": 15167,
+    "dDurationMs": 739,
+    "segs": [ {
+      "utf8": "I can do it for you now"
+    } ]
+  }, {
+    "tStartMs": 15984,
+    "dDurationMs": 2226,
+    "segs": [ {
+      "utf8": "No, I'll do it someday"
+    } ]
+  }, {
+    "tStartMs": 18742,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "It's our 300th day soon"
+    } ]
+  }, {
+    "tStartMs": 20793,
+    "dDurationMs": 1698,
+    "segs": [ {
+      "utf8": "What do you want to get for the 300th day?"
+    } ]
+  }, {
+    "tStartMs": 22543,
+    "dDurationMs": 1678,
+    "segs": [ {
+      "utf8": "I want a handwritten letter"
+    } ]
+  }, {
+    "tStartMs": 24221,
+    "dDurationMs": 2678,
+    "segs": [ {
+      "utf8": "A handwritten letter? How long?"
+    } ]
+  }, {
+    "tStartMs": 26899,
+    "dDurationMs": 1552,
+    "segs": [ {
+      "utf8": "(Lazy perfectionist)\nAs much as you love me"
+    } ]
+  }, {
+    "tStartMs": 32476,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "I'll clean up when on a good day"
+    } ]
+  }, {
+    "tStartMs": 37277,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "Oh, the letter"
+    } ]
+  }, {
+    "tStartMs": 39419,
+    "dDurationMs": 1294,
+    "segs": [ {
+      "utf8": "How can I impress her?"
+    } ]
+  }, {
+    "tStartMs": 41116,
+    "dDurationMs": 1542,
+    "segs": [ {
+      "utf8": "The first sentence is important"
+    } ]
+  }, {
+    "tStartMs": 43501,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "Thank you so much, I'm so impressed"
+    } ]
+  }, {
+    "tStartMs": 46867,
+    "dDurationMs": 1621,
+    "segs": [ {
+      "utf8": "I'm crying"
+    } ]
+  }, {
+    "tStartMs": 50916,
+    "dDurationMs": 629,
+    "segs": [ {
+      "utf8": "I need to pee"
+    } ]
+  }, {
+    "tStartMs": 52126,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "I'm too lazy now, I'll go later"
+    } ]
+  }, {
+    "tStartMs": 54417,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "It's 300th day with So-hyun soon\nWhat should I give to her?"
+    } ]
+  }, {
+    "tStartMs": 57418,
+    "dDurationMs": 882,
+    "segs": [ {
+      "utf8": "Buy her flowers and cake"
+    } ]
+  }, {
+    "tStartMs": 58543,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "They are useless, she won't like them"
+    } ]
+  }, {
+    "tStartMs": 60459,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "What about a necklace or ring?"
+    } ]
+  }, {
+    "tStartMs": 62209,
+    "dDurationMs": 1496,
+    "segs": [ {
+      "utf8": "They are too lame"
+    } ]
+  }, {
+    "tStartMs": 64030,
+    "dDurationMs": 1062,
+    "segs": [ {
+      "utf8": "Aren't they expensive?"
+    } ]
+  }, {
+    "tStartMs": 65507,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "You should get a part-time job"
+    } ]
+  }, {
+    "tStartMs": 66652,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "I'm searching for one, but I can't find a good one"
+    } ]
+  }, {
+    "tStartMs": 69856,
+    "dDurationMs": 1854,
+    "segs": [ {
+      "utf8": "You've been searching for several months"
+    } ]
+  }, {
+    "tStartMs": 71944,
+    "dDurationMs": 1018,
+    "segs": [ {
+      "utf8": "Did you finish your assignment?"
+    } ]
+  }, {
+    "tStartMs": 73183,
+    "dDurationMs": 524,
+    "segs": [ {
+      "utf8": "I did"
+    } ]
+  }, {
+    "tStartMs": 73949,
+    "dDurationMs": 279,
+    "segs": [ {
+      "utf8": "What about you?"
+    } ]
+  }, {
+    "tStartMs": 75111,
+    "dDurationMs": 1484,
+    "segs": [ {
+      "utf8": "I submitted yesterday\nIt's due today"
+    } ]
+  }, {
+    "tStartMs": 76881,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "Did you not finish it yet?"
+    } ]
+  }, {
+    "tStartMs": 78000,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "That professor is strict, you should be punctual"
+    } ]
+  }, {
+    "tStartMs": 80706,
+    "dDurationMs": 2058,
+    "segs": [ {
+      "utf8": "I don't get an inspiration"
+    } ]
+  }, {
+    "tStartMs": 83141,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "(*Inspiration and an old man sound the same in Korean)\nInspiration, an old man with a lump?"
+    } ]
+  }, {
+    "tStartMs": 86280,
+    "dDurationMs": 2222,
+    "segs": [ {
+      "utf8": "I'm still thinking about what to write"
+    } ]
+  }, {
+    "tStartMs": 88866,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "Why do you need to think that much?"
+    } ]
+  }, {
+    "tStartMs": 91750,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "I can quickly write if I get what to write"
+    } ]
+  }, {
+    "tStartMs": 94268,
+    "dDurationMs": 2661,
+    "segs": [ {
+      "utf8": "But it's too hard to start writing"
+    } ]
+  }, {
+    "tStartMs": 97163,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "You could finish it while thinking"
+    } ]
+  }, {
+    "tStartMs": 98915,
+    "dDurationMs": 1064,
+    "segs": [ {
+      "utf8": "(Where are we going tomorrow?)"
+    } ]
+  }, {
+    "tStartMs": 102602,
+    "dDurationMs": 2243,
+    "segs": [ {
+      "utf8": "Is this place good?"
+    } ]
+  }, {
+    "tStartMs": 105235,
+    "dDurationMs": 1274,
+    "segs": [ {
+      "utf8": "It doesn't have many reviews"
+    } ]
+  }, {
+    "tStartMs": 107015,
+    "dDurationMs": 1154,
+    "segs": [ {
+      "utf8": "Does it have window seats?"
+    } ]
+  }, {
+    "tStartMs": 108442,
+    "dDurationMs": 2201,
+    "segs": [ {
+      "utf8": "Oh, I should also write the letter"
+    } ]
+  }, {
+    "tStartMs": 110786,
+    "dDurationMs": 4128,
+    "segs": [ {
+      "utf8": "Just do it now without saying you should do it"
+    } ]
+  }, {
+    "tStartMs": 115042,
+    "dDurationMs": 1846,
+    "segs": [ {
+      "utf8": "I'm thinking now"
+    } ]
+  }, {
+    "tStartMs": 117226,
+    "dDurationMs": 899,
+    "segs": [ {
+      "utf8": "Do you have trouble making a decision?"
+    } ]
+  }, {
+    "tStartMs": 118969,
+    "dDurationMs": 1476,
+    "segs": [ {
+      "utf8": "I'm a perfectionist"
+    } ]
+  }, {
+    "tStartMs": 120848,
+    "dDurationMs": 1905,
+    "segs": [ {
+      "utf8": "You know he gets A by cramming"
+    } ]
+  }, {
+    "tStartMs": 123042,
+    "dDurationMs": 1296,
+    "segs": [ {
+      "utf8": "Is he just a smart one?"
+    } ]
+  }, {
+    "tStartMs": 124883,
+    "dDurationMs": 3449,
+    "segs": [ {
+      "utf8": "I'm jealous\nI should work hard to get an A"
+    } ]
+  }, {
+    "tStartMs": 128916,
+    "dDurationMs": 651,
+    "segs": [ {
+      "utf8": "Stupid"
+    } ]
+  }, {
+    "tStartMs": 129827,
+    "dDurationMs": 3339,
+    "segs": [ {
+      "utf8": "I can just start writing, but I don't want to write roughly"
+    } ]
+  }, {
+    "tStartMs": 133958,
+    "dDurationMs": 3783,
+    "segs": [ {
+      "utf8": "It's 9:30 now, I'll start after watching this for 30 minutes"
+    } ]
+  }, {
+    "tStartMs": 137741,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "I'm not playing now"
+    } ]
+  }, {
+    "tStartMs": 138893,
+    "dDurationMs": 2184,
+    "segs": [ {
+      "utf8": "I'm getting all information for my assignment"
+    } ]
+  }, {
+    "tStartMs": 141077,
+    "dDurationMs": 3485,
+    "segs": [ {
+      "utf8": "9:32? It's a bad time to start something"
+    } ]
+  }, {
+    "tStartMs": 144793,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "Alright, I can finish it in two hours\nI'll start at 10"
+    } ]
+  }, {
+    "tStartMs": 155727,
+    "dDurationMs": 1313,
+    "segs": [ {
+      "utf8": "Oh, shxt"
+    } ]
+  }, {
+    "tStartMs": 157417,
+    "dDurationMs": 833,
+    "segs": [ {
+      "utf8": "18 minutes left"
+    } ]
+  }, {
+    "tStartMs": 159899,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "I'm screwed"
+    } ]
+  }, {
+    "tStartMs": 166851,
+    "dDurationMs": 1095,
+    "segs": [ {
+      "utf8": "Shxt, the attachment"
+    } ]
+  }, {
+    "tStartMs": 168626,
+    "dDurationMs": 1339,
+    "segs": [ {
+      "utf8": "Shxt, shxt"
+    } ]
+  }, {
+    "tStartMs": 177720,
+    "dDurationMs": 757,
+    "segs": [ {
+      "utf8": "I'm really screwed"
+    } ]
+  }, {
+    "tStartMs": 180074,
+    "dDurationMs": 4843,
+    "segs": [ {
+      "utf8": "I didn't attach the file, so I sent it again after sending the mail at 12"
+    } ]
+  }, {
+    "tStartMs": 184917,
+    "dDurationMs": 1373,
+    "segs": [ {
+      "utf8": "I'm wondering about scoring"
+    } ]
+  }, {
+    "tStartMs": 186290,
+    "dDurationMs": 3547,
+    "segs": [ {
+      "utf8": "(Lee Jung-woo, late submissions after 12 will get 0)"
+    } ]
+  }, {
+    "tStartMs": 194028,
+    "dDurationMs": 1455,
+    "segs": [ {
+      "utf8": "Why didn't you come to class today?"
+    } ]
+  }, {
+    "tStartMs": 195821,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "I just skipped"
+    } ]
+  }, {
+    "tStartMs": 196960,
+    "dDurationMs": 1584,
+    "segs": [ {
+      "utf8": "The professor cares about attendance a lot"
+    } ]
+  }, {
+    "tStartMs": 198635,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "You know the GPA doesn't matter when you get a job"
+    } ]
+  }, {
+    "tStartMs": 201861,
+    "dDurationMs": 1521,
+    "segs": [ {
+      "utf8": "You guys should enjoy your life"
+    } ]
+  }, {
+    "tStartMs": 203642,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "You just live for your GPA"
+    } ]
+  }, {
+    "tStartMs": 206766,
+    "dDurationMs": 1051,
+    "segs": [ {
+      "utf8": "Did you get a gift for your girlfriend?"
+    } ]
+  }, {
+    "tStartMs": 208245,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "Oh"
+    } ]
+  }, {
+    "tStartMs": 209156,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "You could buy one before\nAren't you meeting her right after the class ends?"
+    } ]
+  }, {
+    "tStartMs": 213183,
+    "dDurationMs": 1526,
+    "segs": [ {
+      "utf8": "I should get one now"
+    } ]
+  }, {
+    "tStartMs": 215124,
+    "dDurationMs": 1207,
+    "segs": [ {
+      "utf8": "You've been thinking for days"
+    } ]
+  }, {
+    "tStartMs": 216759,
+    "dDurationMs": 379,
+    "segs": [ {
+      "utf8": "Yes"
+    } ]
+  }, {
+    "tStartMs": 217670,
+    "dDurationMs": 742,
+    "segs": [ {
+      "utf8": "And you didn't pick one?"
+    } ]
+  }, {
+    "tStartMs": 218840,
+    "dDurationMs": 2465,
+    "segs": [ {
+      "utf8": "I keep thinking to get a better one"
+    } ]
+  }, {
+    "tStartMs": 222577,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "He has deep thoughts though"
+    } ]
+  }, {
+    "tStartMs": 225770,
+    "dDurationMs": 737,
+    "segs": [ {
+      "utf8": "What are you getting?"
+    } ]
+  }, {
+    "tStartMs": 226852,
+    "dDurationMs": 383,
+    "segs": [ {
+      "utf8": "So-hyun"
+    } ]
+  }, {
+    "tStartMs": 228438,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Ta-da"
+    } ]
+  }, {
+    "tStartMs": 230367,
+    "dDurationMs": 565,
+    "segs": [ {
+      "utf8": "Is that a present?"
+    } ]
+  }, {
+    "tStartMs": 230932,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "I think you'll need this soon"
+    } ]
+  }, {
+    "tStartMs": 233933,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "I heard crew members use this a lot"
+    } ]
+  }, {
+    "tStartMs": 236466,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "Oh, wow"
+    } ]
+  }, {
+    "tStartMs": 239472,
+    "dDurationMs": 3451,
+    "segs": [ {
+      "utf8": "It's pretty, thank you\nI really needed it"
+    } ]
+  }, {
+    "tStartMs": 243000,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "That's good"
+    } ]
+  }, {
+    "tStartMs": 243877,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "Wow, umm..."
+    } ]
+  }, {
+    "tStartMs": 247071,
+    "dDurationMs": 1696,
+    "segs": [ {
+      "utf8": "Here's my present for you"
+    } ]
+  }, {
+    "tStartMs": 254880,
+    "dDurationMs": 311,
+    "segs": [ {
+      "utf8": "Thank you"
+    } ]
+  }, {
+    "tStartMs": 257048,
+    "dDurationMs": 2798,
+    "segs": [ {
+      "utf8": "What about the letter?"
+    } ]
+  }, {
+    "tStartMs": 262949,
+    "dDurationMs": 1555,
+    "segs": [ {
+      "utf8": "I can't find it"
+    } ]
+  }, {
+    "tStartMs": 266607,
+    "dDurationMs": 895,
+    "segs": [ {
+      "utf8": "Oh, right"
+    } ]
+  }, {
+    "tStartMs": 269021,
+    "dDurationMs": 1871,
+    "segs": [ {
+      "utf8": "So-hyun, I forgot it"
+    } ]
+  }, {
+    "tStartMs": 270892,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "Oh"
+    } ]
+  }, {
+    "tStartMs": 272142,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "You forgot?"
+    } ]
+  }, {
+    "tStartMs": 273418,
+    "dDurationMs": 1985,
+    "segs": [ {
+      "utf8": "I was too busy working on my assignments"
+    } ]
+  }, {
+    "tStartMs": 275403,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "Oh, I forgot that one"
+    } ]
+  }, {
+    "tStartMs": 277399,
+    "dDurationMs": 1242,
+    "segs": [ {
+      "utf8": "I asked you to write me one"
+    } ]
+  }, {
+    "tStartMs": 279407,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "That was the only thing I asked you"
+    } ]
+  }, {
+    "tStartMs": 283523,
+    "dDurationMs": 1848,
+    "segs": [ {
+      "utf8": "Oh, I'm sorry"
+    } ]
+  }, {
+    "tStartMs": 286345,
+    "dDurationMs": 823,
+    "segs": [ {
+      "utf8": "I was so..."
+    } ]
+  }, {
+    "tStartMs": 290024,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "I'll write you later"
+    } ]
+  }, {
+    "tStartMs": 292752,
+    "dDurationMs": 1043,
+    "segs": [ {
+      "utf8": "It's fine"
+    } ]
+  }, {
+    "tStartMs": 294496,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "Seriously"
+    } ]
+  }, {
+    "tStartMs": 297195,
+    "dDurationMs": 3037,
+    "segs": [ {
+      "utf8": "Thank you for dating me for 300 days"
+    } ]
+  }, {
+    "tStartMs": 300881,
+    "dDurationMs": 726,
+    "segs": [ {
+      "utf8": "and I love you"
+    } ]
+  }, {
+    "tStartMs": 302438,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "From So-hyun"
+    } ]
+  }, {
+    "tStartMs": 308714,
+    "dDurationMs": 1058,
+    "segs": [ {
+      "utf8": "So-hyun,"
+    } ]
+  }, {
+    "tStartMs": 316942,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "I'll write a little later"
+    } ]
+  }, {
+    "tStartMs": 324950,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "Pathetic"
+    } ]
+  }, {
+    "tStartMs": 333292,
+    "dDurationMs": 847,
+    "segs": [ {
+      "utf8": "Shxt"
+    } ]
+  }, {
+    "tStartMs": 336420,
+    "dDurationMs": 1315,
+    "segs": [ {
+      "utf8": "How can I impress her?"
+    } ]
+  }, {
+    "tStartMs": 343469,
+    "dDurationMs": 3726,
+    "segs": [ {
+      "utf8": "I just wanted to do it well"
+    } ]
+  } ]
+}
