@@ -240,6 +240,54 @@ test('videos are sorted into folders', async ({ page }) => {
   await expect(bar.getByRole('button', { name: '未分類 1' })).toBeVisible()
 })
 
+test('several videos go into a new folder at once', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 })
+  const videos = ['a', 'b', 'c'].map((name) => ({
+    ...META,
+    id: name.repeat(11),
+    title: `영상 ${name}`,
+    folder: '',
+  }))
+  await page.route('**/api/videos', (route) => route.fulfill({ json: videos }))
+  await page.route('**/api/videos/*/folder', (route) => {
+    const id = route.request().url().split('/').at(-2)
+    const video = videos.find((item) => item.id === id)!
+    video.folder = route.request().postDataJSON().folder
+    return route.fulfill({ json: video })
+  })
+  await page.goto('/')
+
+  // The sidebar is there before the first folder, beside the videos.
+  const nav = page.getByRole('group', { name: '資料夾' })
+  const list = page.getByRole('heading', { name: '我的影片' })
+  const navBox = (await nav.boundingBox())!
+  expect(navBox.x + navBox.width).toBeLessThan((await list.boundingBox())!.x)
+
+  await nav.getByRole('button', { name: '新資料夾' }).click()
+  const dialog = page.getByRole('dialog')
+  const save = dialog.getByRole('button', { name: /勾選影片|放入/ })
+  await dialog.getByLabel('資料夾名稱').fill('  aespa ')
+  await expect(save).toBeDisabled()
+  await dialog.getByLabel('영상 a').check()
+  await dialog.getByLabel('영상 c').check()
+  await save.click()
+
+  await expect(dialog).toBeHidden()
+  await expect(nav.getByRole('button', { name: 'aespa 2' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  )
+  await expect(page.getByRole('link', { name: '영상 b' })).toBeHidden()
+
+  // An open folder offers only the videos that it does not have.
+  await page.getByRole('button', { name: '加入影片' }).click()
+  await expect(dialog.getByRole('checkbox')).toHaveCount(1)
+  await dialog.getByLabel('영상 b').check()
+  await save.click()
+  await expect(nav.getByRole('button', { name: 'aespa 3' })).toBeVisible()
+  await expect(nav.getByRole('button', { name: /未分類/ })).toBeHidden()
+})
+
 test('the library offers to go on with the last video', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('last-video', 'abcdefghijk')

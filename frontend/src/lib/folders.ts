@@ -21,3 +21,12 @@ export function inFolder(videos: VideoMeta[], filter: FolderFilter) {
     ? videos
     : videos.filter((video) => (video.folder ?? '') === filter)
 }
+
+/** The videos that can move to a folder, those in no folder first. */
+export function candidates(videos: VideoMeta[], folder: string) {
+  const others = videos.filter((video) => !folder || video.folder !== folder)
+  return [
+    ...others.filter((video) => !video.folder),
+    ...others.filter((video) => video.folder),
+  ]
+}

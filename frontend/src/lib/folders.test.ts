@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { VideoMeta } from '../types/video'
-import { inFolder, listFolders } from './folders'
+import { candidates, inFolder, listFolders } from './folders'
 
 const video = (id: string, folder?: string) => ({ id, folder }) as VideoMeta
 
@@ -25,5 +25,22 @@ describe('folders', () => {
     expect(ids(null)).toEqual(['a', 'b', 'c', 'd', 'e'])
     expect(ids('')).toEqual(['b', 'd'])
     expect(ids('旅遊')).toEqual(['a', 'c'])
+  })
+})
+
+describe('candidates', () => {
+  const list = [
+    { id: 'a', folder: 'x' },
+    { id: 'b', folder: '' },
+    { id: 'c', folder: 'y' },
+  ] as VideoMeta[]
+  const ids = (folder: string) => candidates(list, folder).map(({ id }) => id)
+
+  it('puts the videos without a folder first', () => {
+    expect(ids('')).toEqual(['b', 'a', 'c'])
+  })
+
+  it('leaves out what the folder already has', () => {
+    expect(ids('x')).toEqual(['b', 'c'])
   })
 })

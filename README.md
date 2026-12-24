@@ -29,9 +29,10 @@ button when the YouTube player reports an error. A downloaded file stays in
 `data/videos/<id>/video.mp4` until you delete the video in the app. Download
 only videos that you are allowed to keep a copy of.
 
-Videos can be sorted into **folders** (資料夾). Pick one, or make a new one,
-in the menu under a video; the chips above the list show one folder at a
-time, and the open folder can be renamed or removed. Removing a folder keeps
+Videos can be sorted into **folders** (資料夾). They are in a sidebar on a
+computer and in a row above the list on a phone. **＋ 新資料夾** makes one
+from several videos at once, and the menu under a video moves only that one.
+The open folder can take more videos, be renamed, or be removed. Removing a folder keeps
 its videos. A folder is a name in the `meta.json` of its videos, so it is
 pushed and synced with them. The hosted copy can filter by folder but not
 change one. The top of the page offers to go on with the last video played

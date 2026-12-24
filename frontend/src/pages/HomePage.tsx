@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import ContinueCard from '../components/ContinueCard'
-import FolderBar from '../components/FolderBar'
+import FolderDialog from '../components/FolderDialog'
+import FolderNav from '../components/FolderNav'
 import HaruLink from '../components/HaruLink'
 import InboxCard from '../components/InboxCard'
 import VideoCard from '../components/VideoCard'
@@ -33,6 +34,8 @@ export default function HomePage() {
   const [blocked, setBlocked] = useState(false)
   const [syncing, setSyncing] = useState(false)
   const [syncNote, setSyncNote] = useState('')
+  // The folder that the dialog fills: '' for a new one, null when closed.
+  const [filling, setFilling] = useState<string | null>(null)
   // The folder is in the address, so that going back returns to it.
   const [params, setParams] = useSearchParams()
   const folders = listFolders(videos ?? [])
@@ -41,6 +44,9 @@ export default function HomePage() {
     wanted === '' || folders.some((folder) => folder.name === wanted)
   const filter: FolderFilter = known ? wanted : null
   const shown = inFolder(videos ?? [], filter)
+
+  // The hosted copy cannot make the first folder.
+  const showFolders = !READ_ONLY || folders.length > 0
 
   const refresh = useCallback(
     () =>
@@ -121,6 +127,19 @@ export default function HomePage() {
     void refresh()
   }
 
+  async function fillFolder(folder: string, chosen: VideoMeta[]) {
+    try {
+      for (const video of chosen) {
+        await moveVideo(video.id, folder)
+      }
+      setError('')
+    } catch (reason) {
+      setError((reason as Error).message)
+    }
+    await refresh()
+    selectFolder(folder)
+  }
+
   async function changeFolder(folder: string, name: string) {
     try {
       await renameFolder(folder, name)
@@ -159,7 +178,7 @@ export default function HomePage() {
   }
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-5 sm:py-8">
+    <main className="mx-auto max-w-7xl px-4 py-5 sm:py-8">
       <header className="flex items-center gap-3">
         <span
           lang="ko"
@@ -174,127 +193,160 @@ export default function HomePage() {
         <HaruLink />
       </header>
 
-      {videos !== null && <ContinueCard videos={videos} />}
+      <div
+        className={
+          showFolders
+            ? 'lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-6'
+            : ''
+        }
+      >
+        <div className="lg:col-start-2">
+          {videos !== null && <ContinueCard videos={videos} />}
 
-      {!READ_ONLY && (
-        <form
-          onSubmit={handleSubmit}
-          className="mt-4 flex gap-2 rounded-2xl bg-card p-2"
-        >
-          <input
-            type="text"
-            inputMode="url"
-            value={url}
-            onChange={(event) => {
-              setUrl(event.target.value)
-              setBlocked(false)
-            }}
-            placeholder="貼上韓語 YouTube 影片的連結"
-            aria-label="YouTube 影片連結"
-            className="min-w-0 flex-1 rounded-xl bg-transparent px-3"
-          />
-          <button
-            type="submit"
-            disabled={submitting || !url.trim()}
-            className="min-h-12 shrink-0 rounded-xl bg-fill px-5 font-semibold text-white transition-opacity disabled:opacity-45"
-          >
-            {submitting ? '送出中…' : '開始分析'}
-          </button>
-        </form>
-      )}
-      {!READ_ONLY && <InboxCard onChange={() => void refresh()} />}
-      {error && (
-        <p role="alert" className="mt-3 text-sm font-semibold text-danger">
-          {error}
-        </p>
-      )}
-      {blocked && (
-        <button
-          type="button"
-          disabled={submitting}
-          className="mt-2 min-h-11 rounded-xl bg-accent-soft px-4 text-sm font-semibold text-accent disabled:opacity-45"
-          onClick={() => void submit(true)}
-        >
-          下載影片到本機
-        </button>
-      )}
-
-      <section className="mt-7">
-        <div className="flex min-h-11 flex-wrap items-center gap-x-3">
-          <h2 className="text-lg font-bold">我的影片</h2>
-          <Link
-            to="/words"
-            className="ml-auto inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft"
-          >
-            常見單字 →
-          </Link>
           {!READ_ONLY && (
-            <button
-              type="button"
-              disabled={syncing}
-              title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
-              className="min-h-11 rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft disabled:opacity-45"
-              onClick={() => void handleSync()}
+            <form
+              onSubmit={handleSubmit}
+              className="mt-4 flex gap-2 rounded-2xl bg-card p-2"
             >
-              {syncing ? '同步中…' : '⇅ 同步'}
-            </button>
+              <input
+                type="text"
+                inputMode="url"
+                value={url}
+                onChange={(event) => {
+                  setUrl(event.target.value)
+                  setBlocked(false)
+                }}
+                placeholder="貼上韓語 YouTube 影片的連結"
+                aria-label="YouTube 影片連結"
+                className="min-w-0 flex-1 rounded-xl bg-transparent px-3"
+              />
+              <button
+                type="submit"
+                disabled={submitting || !url.trim()}
+                className="min-h-12 shrink-0 rounded-xl bg-fill px-5 font-semibold text-white transition-opacity disabled:opacity-45"
+              >
+                {submitting ? '送出中…' : '開始分析'}
+              </button>
+            </form>
           )}
-          {syncNote && (
-            <p role="status" className="w-full text-sm text-muted">
-              {syncNote}
+          {!READ_ONLY && <InboxCard onChange={() => void refresh()} />}
+          {error && (
+            <p role="alert" className="mt-3 text-sm font-semibold text-danger">
+              {error}
             </p>
           )}
+          {blocked && (
+            <button
+              type="button"
+              disabled={submitting}
+              className="mt-2 min-h-11 rounded-xl bg-accent-soft px-4 text-sm font-semibold text-accent disabled:opacity-45"
+              onClick={() => void submit(true)}
+            >
+              下載影片到本機
+            </button>
+          )}
+
         </div>
-        {folders.length > 0 && videos && (
-          <FolderBar
-            total={videos.length}
-            unfiled={inFolder(videos, '').length}
-            folders={folders}
-            selected={filter}
-            onSelect={selectFolder}
-          />
-        )}
-        {!READ_ONLY && filter && (
-          <div className="flex gap-1 text-sm text-muted">
-            <button
-              type="button"
-              className="min-h-11 pr-3 hover:text-accent"
-              onClick={() => handleRename(filter)}
-            >
-              重新命名資料夾
-            </button>
-            <button
-              type="button"
-              className="min-h-11 px-3 hover:text-danger"
-              onClick={() => handleDissolve(filter)}
-            >
-              移除資料夾
-            </button>
-          </div>
-        )}
-        {videos === null && !error && (
-          <p className="mt-4 text-muted">載入中…</p>
-        )}
-        {videos?.length === 0 && (
-          <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
-            {READ_ONLY
-              ? '還沒有影片。'
-              : '還沒有影片。貼上第一個連結開始學習吧！'}
-          </p>
-        )}
-        <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-          {shown.map((video) => (
-            <VideoCard
-              key={video.id}
-              video={video}
-              folders={folders.map(({ name }) => name)}
-              onMove={(item, folder) => void handleMove(item, folder)}
-              onDelete={handleDelete}
-              onRetry={handleRetry}
+
+        {showFolders && (
+          <aside className="mt-5 lg:sticky lg:top-5 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start">
+            <FolderNav
+              total={videos?.length ?? 0}
+              unfiled={inFolder(videos ?? [], '').length}
+              folders={folders}
+              selected={filter}
+              onSelect={selectFolder}
+              onCreate={READ_ONLY ? undefined : () => setFilling('')}
             />
-          ))}
-        </ul>
-      </section>
+          </aside>
+        )}
+
+        <section className="mt-3 lg:col-start-2 lg:mt-7">
+          <div className="flex min-h-11 flex-wrap items-center gap-x-3">
+            <h2 className="max-w-full min-w-0 truncate text-lg font-bold">
+              {filter === null ? '我的影片' : filter || '未分類'}
+            </h2>
+            <Link
+              to="/words"
+              className="ml-auto inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft"
+            >
+              常見單字 →
+            </Link>
+            {!READ_ONLY && (
+              <button
+                type="button"
+                disabled={syncing}
+                title="上傳這台電腦分析好的影片，並下載其他電腦的影片（透過 GitHub）"
+                className="min-h-11 rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft disabled:opacity-45"
+                onClick={() => void handleSync()}
+              >
+                {syncing ? '同步中…' : '⇅ 同步'}
+              </button>
+            )}
+            {syncNote && (
+              <p role="status" className="w-full text-sm text-muted">
+                {syncNote}
+              </p>
+            )}
+          </div>
+          {!READ_ONLY && filter && (
+            <div className="flex flex-wrap gap-x-1 text-sm text-muted">
+              <button
+                type="button"
+                className="min-h-11 pr-3 hover:text-accent"
+                onClick={() => setFilling(filter)}
+              >
+                ＋ 加入影片
+              </button>
+              <button
+                type="button"
+                className="min-h-11 px-3 hover:text-accent"
+                onClick={() => handleRename(filter)}
+              >
+                重新命名資料夾
+              </button>
+              <button
+                type="button"
+                className="min-h-11 px-3 hover:text-danger"
+                onClick={() => handleDissolve(filter)}
+              >
+                移除資料夾
+              </button>
+            </div>
+          )}
+          {videos === null && !error && (
+            <p className="mt-4 text-muted">載入中…</p>
+          )}
+          {videos?.length === 0 && (
+            <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
+              {READ_ONLY
+                ? '還沒有影片。'
+                : '還沒有影片。貼上第一個連結開始學習吧！'}
+            </p>
+          )}
+          <ul className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+            {shown.map((video) => (
+              <VideoCard
+                key={video.id}
+                video={video}
+                folders={folders.map(({ name }) => name)}
+                onMove={(item, folder) => void handleMove(item, folder)}
+                onDelete={handleDelete}
+                onRetry={handleRetry}
+              />
+            ))}
+          </ul>
+        </section>
+      </div>
+
+      {filling !== null && (
+        <FolderDialog
+          folder={filling}
+          videos={videos ?? []}
+          onSave={fillFolder}
+          onClose={() => setFilling(null)}
+        />
+      )}
     </main>
   )
 }
