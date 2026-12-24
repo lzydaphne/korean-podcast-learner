@@ -1,0 +1,823 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2460,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4570,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "저도 잘 지내고 있어요"
+    } ]
+  }, {
+    "tStartMs": 7670,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "요즘 하루 하루가 너무 빨리 가요"
+    } ]
+  }, {
+    "tStartMs": 12080,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "오늘은 벌써 9월이에요"
+    } ]
+  }, {
+    "tStartMs": 16920,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "저는 지금 인터넷으로 쇼핑하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 21860,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "요즘 날씨가 많이 쌀쌀해졌어요"
+    } ]
+  }, {
+    "tStartMs": 26400,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "낮에는 날씨가 딱 좋은데"
+    } ]
+  }, {
+    "tStartMs": 30620,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "저녁에는 날씨가 꽤 쌀쌀해요"
+    } ]
+  }, {
+    "tStartMs": 34130,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "하지만 저는 여름 옷밖에 없고"
+    } ]
+  }, {
+    "tStartMs": 37830,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "가을 옷이 하나도 없어요"
+    } ]
+  }, {
+    "tStartMs": 41210,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "그래서 가을 옷을 사야 돼요"
+    } ]
+  }, {
+    "tStartMs": 43810,
+    "dDurationMs": 6090,
+    "segs": [ {
+      "utf8": "지금 인터넷으로 쇼핑몰을 구경하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 49900,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "저는 쇼핑을 너무너무 싫어해서"
+    } ]
+  }, {
+    "tStartMs": 53510,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "항상 인터넷으로 옷을 사요"
+    } ]
+  }, {
+    "tStartMs": 58510,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "하지만 인터넷에서는 옷을 입어 볼 수 없어서"
+    } ]
+  }, {
+    "tStartMs": 63410,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "자세히 봐야 돼요"
+    } ]
+  }, {
+    "tStartMs": 65150,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "아직 어떤 옷을 살지 못 정했어요"
+    } ]
+  }, {
+    "tStartMs": 69100,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "저는 보통 편하고 캐주얼한 옷을 자주 입어요"
+    } ]
+  }, {
+    "tStartMs": 74660,
+    "dDurationMs": 6010,
+    "segs": [ {
+      "utf8": "그래서 니트하고 청바지를 꼭 사고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 80670,
+    "dDurationMs": 7020,
+    "segs": [ {
+      "utf8": "그리고 후드집업도 하나 있으면 좋을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 87690,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "운동복도 하나 더 필요해요"
+    } ]
+  }, {
+    "tStartMs": 92620,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "여러분은 어떤 옷을 자주 입어요?"
+    } ]
+  }, {
+    "tStartMs": 96190,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "가을 옷을 준비했어요?"
+    } ]
+  }, {
+    "tStartMs": 99450,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "저는 여름 옷을 정말 좋아하지만"
+    } ]
+  }, {
+    "tStartMs": 103420,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "가을 옷이나 겨울 옷은 별로 안 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 108000,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "그래서 지금 보고 있는데"
+    } ]
+  }, {
+    "tStartMs": 111420,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "마음에 드는 옷이 하나도 없어요"
+    } ]
+  }, {
+    "tStartMs": 123870,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "저는 아직도 옷을 못 골랐어요"
+    } ]
+  }, {
+    "tStartMs": 127810,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "음... 날씨가 많이 추워져서"
+    } ]
+  }, {
+    "tStartMs": 131710,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "빨리 옷을 사야 되는데 큰일이에요"
+    } ]
+  }, {
+    "tStartMs": 136130,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "오늘 저녁에 다시 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 139310,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "저는 지금 밖에 나갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 142470,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "오늘은 날씨가 정말 좋아요"
+    } ]
+  }, {
+    "tStartMs": 145730,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "그래서 시내에 가서"
+    } ]
+  }, {
+    "tStartMs": 147870,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "공원에서 산책을 하고"
+    } ]
+  }, {
+    "tStartMs": 150620,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "카페에서 커피도 한 잔 마시고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 154680,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "카페에서 노트북으로 일을 조금 하고"
+    } ]
+  }, {
+    "tStartMs": 158530,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "집에 올 거예요"
+    } ]
+  }, {
+    "tStartMs": 161080,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "준비를 다 끝났고"
+    } ]
+  }, {
+    "tStartMs": 163200,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "이제 마지막으로 가방을 챙기고 나갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 168620,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "어 저는 항상 가방이 무거워요"
+    } ]
+  }, {
+    "tStartMs": 172610,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "오늘은 밖에 잠깐 있을 거지만"
+    } ]
+  }, {
+    "tStartMs": 176380,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "필요한 게 너무 많아요"
+    } ]
+  }, {
+    "tStartMs": 179070,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "먼저 오늘은 노트북으로 일을 할 거라서"
+    } ]
+  }, {
+    "tStartMs": 183870,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "노트북을 챙겼어요"
+    } ]
+  }, {
+    "tStartMs": 186140,
+    "dDurationMs": 7070,
+    "segs": [ {
+      "utf8": "그리고 노트북 충전기도 같이 챙겼어요"
+    } ]
+  }, {
+    "tStartMs": 193210,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "제가 항상 챙기는 게 몇 개 있어요"
+    } ]
+  }, {
+    "tStartMs": 197300,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "먼저, 이어폰!"
+    } ]
+  }, {
+    "tStartMs": 200130,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "이어폰은 꼭 필요해요"
+    } ]
+  }, {
+    "tStartMs": 202210,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "걸으면서 음악을 듣고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 206730,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "그리고 핸드폰을 충전하기 위해서"
+    } ]
+  }, {
+    "tStartMs": 211860,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "보조배터리도 가방에 넣어요"
+    } ]
+  }, {
+    "tStartMs": 215750,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "그리고 저는 항상"
+    } ]
+  }, {
+    "tStartMs": 218980,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "휴지하고 물티슈가 가방에 있어요"
+    } ]
+  }, {
+    "tStartMs": 222670,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "저는 이걸 정말 자주 써요"
+    } ]
+  }, {
+    "tStartMs": 226710,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "그리고 아!"
+    } ]
+  }, {
+    "tStartMs": 228380,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "오늘은 일기예보에서 비가 안 온다고 했지만"
+    } ]
+  }, {
+    "tStartMs": 233310,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "요즘 일기예보가 자주 틀려요"
+    } ]
+  }, {
+    "tStartMs": 237090,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "그래서 혹시 모르니까"
+    } ]
+  }, {
+    "tStartMs": 240830,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "우산을 챙겨요"
+    } ]
+  }, {
+    "tStartMs": 243630,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "또 뭐가 있을까요?"
+    } ]
+  }, {
+    "tStartMs": 248450,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "저는 입술이 자주 건조해서"
+    } ]
+  }, {
+    "tStartMs": 251580,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "립밤을 항상 가지고 다녀요"
+    } ]
+  }, {
+    "tStartMs": 254850,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "립밤을 자주 발라야 돼요"
+    } ]
+  }, {
+    "tStartMs": 257500,
+    "dDurationMs": 6300,
+    "segs": [ {
+      "utf8": "이건 제 학생이 예전에 저한테 선물해줬어요"
+    } ]
+  }, {
+    "tStartMs": 263800,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "정말 좋아요"
+    } ]
+  }, {
+    "tStartMs": 265020,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "벌써 거의 다 썼어요"
+    } ]
+  }, {
+    "tStartMs": 268050,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "이건 독일에서 산 립밤이에요"
+    } ]
+  }, {
+    "tStartMs": 272810,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "지갑은 제일 중요해요"
+    } ]
+  }, {
+    "tStartMs": 276750,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "이제 가방을 다 챙겼으니까"
+    } ]
+  }, {
+    "tStartMs": 280030,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "저하고 같이 나가요"
+    } ]
+  }, {
+    "tStartMs": 301300,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "저는 지금 공원에서 산책하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 305860,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "공원이 정말 크고 예뻐요"
+    } ]
+  }, {
+    "tStartMs": 309250,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "이 공원은 올 때마다 기분이 좋아요"
+    } ]
+  }, {
+    "tStartMs": 313640,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "오늘 날씨가 좋아서"
+    } ]
+  }, {
+    "tStartMs": 315770,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "사람이 진짜 많아요"
+    } ]
+  }, {
+    "tStartMs": 319790,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "사람들이 여기에서 점심을 먹거나"
+    } ]
+  }, {
+    "tStartMs": 323580,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "커피를 마셔요"
+    } ]
+  }, {
+    "tStartMs": 325910,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "그리고 어떤 사람들은 친구들하고 얘기하고"
+    } ]
+  }, {
+    "tStartMs": 330400,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "어떤 사람들은 책을 읽어요"
+    } ]
+  }, {
+    "tStartMs": 334760,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "어떤 사람들은 전화하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 337950,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "사람 구경하는 게 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 341810,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "하늘이 정말 파래요"
+    } ]
+  }, {
+    "tStartMs": 345340,
+    "dDurationMs": 8770,
+    "segs": [ {
+      "utf8": "너무 예쁘죠?"
+    } ]
+  }, {
+    "tStartMs": 354110,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "저는 사실 여름을 제일 좋아하지만,"
+    } ]
+  }, {
+    "tStartMs": 359150,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "지난 여름은 너무 더웠어요"
+    } ]
+  }, {
+    "tStartMs": 362110,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "그래서 이렇게 가을이 오는 게 조금 반가워요"
+    } ]
+  }, {
+    "tStartMs": 375900,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "햇빛이 아직 조금 강하지만"
+    } ]
+  }, {
+    "tStartMs": 378620,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "바람이 불어서 많이 덥지 않아요"
+    } ]
+  }, {
+    "tStartMs": 382060,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "저는 그늘로 가서 걸을 거예요"
+    } ]
+  }, {
+    "tStartMs": 385660,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "사람들이 정말 여유로워 보여요"
+    } ]
+  }, {
+    "tStartMs": 390370,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "저는 여기에서"
+    } ]
+  }, {
+    "tStartMs": 392220,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "나무가..."
+    } ]
+  }, {
+    "tStartMs": 393810,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "저는 여기에서 조금 산책하다가"
+    } ]
+  }, {
+    "tStartMs": 397340,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "카페에 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 399420,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "근데 가방에 노트북이 있어서"
+    } ]
+  }, {
+    "tStartMs": 402720,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "가방이 조금 무거워요"
+    } ]
+  }, {
+    "tStartMs": 405120,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "한국에도 공원이 있지만"
+    } ]
+  }, {
+    "tStartMs": 408020,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "이렇게 크고 예쁜 공원이 더 많았으면 좋겠어요"
+    } ]
+  }, {
+    "tStartMs": 413980,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "여러분도 공원에 자주 가요?"
+    } ]
+  }, {
+    "tStartMs": 421980,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "저는 공원에서 산책을 조금 하고"
+    } ]
+  }, {
+    "tStartMs": 425700,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "지금 카페로 걸어가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 429380,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "이 근처에 새로 생긴 일본식 카페가 있어요"
+    } ]
+  }, {
+    "tStartMs": 434630,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "근데 그 카페가 정말 좋다고 들었어요"
+    } ]
+  }, {
+    "tStartMs": 439560,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "그래서 한번 가 보려고요"
+    } ]
+  }, {
+    "tStartMs": 442800,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "여기에서 꽤 가까워요"
+    } ]
+  }, {
+    "tStartMs": 445120,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "지도를 보니까"
+    } ]
+  }, {
+    "tStartMs": 446500,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "3분 정도 걸으면 도착해요"
+    } ]
+  }, {
+    "tStartMs": 478410,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "저는 지금 카페에 앉아 있어요"
+    } ]
+  }, {
+    "tStartMs": 483060,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "오늘 여기에서 한..."
+    } ]
+  }, {
+    "tStartMs": 485300,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "1시간 반에서 2시간 정도 노트북으로 일했어요"
+    } ]
+  }, {
+    "tStartMs": 490110,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "커피도 한 잔 마셨어요"
+    } ]
+  }, {
+    "tStartMs": 492600,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "이 카페는 조금 특이해요"
+    } ]
+  }, {
+    "tStartMs": 495230,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "일본 스타일 카페인데"
+    } ]
+  }, {
+    "tStartMs": 498610,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "일본 식재료하고 음식도 팔고"
+    } ]
+  }, {
+    "tStartMs": 501990,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "디저트하고 커피도 팔아요"
+    } ]
+  }, {
+    "tStartMs": 505680,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "이 카페는 말차나 호지차 같은"
+    } ]
+  }, {
+    "tStartMs": 508940,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "일본 음료가 유명한데..."
+    } ]
+  }, {
+    "tStartMs": 512500,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "저는 그냥 라떼를 주문했어요"
+    } ]
+  }, {
+    "tStartMs": 516430,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "파리에서 말차를 주문하면"
+    } ]
+  }, {
+    "tStartMs": 519410,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "한국에서 먹는 말차하고 많이 달라요"
+    } ]
+  }, {
+    "tStartMs": 523600,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "한국에서는 엄청 달아요"
+    } ]
+  }, {
+    "tStartMs": 527300,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "근데 여기에서는 말차가 안 달아요"
+    } ]
+  }, {
+    "tStartMs": 530500,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "그래서 조금 놀랐어요"
+    } ]
+  }, {
+    "tStartMs": 532570,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "디저트는... 음..."
+    } ]
+  }, {
+    "tStartMs": 535230,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "팥으로 만든 케이크를 시켰는데,"
+    } ]
+  }, {
+    "tStartMs": 538800,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "생각보다 맛있었어요"
+    } ]
+  }, {
+    "tStartMs": 541120,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "음... 너무 달지 않아서 더 좋았어요"
+    } ]
+  }, {
+    "tStartMs": 545600,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "그리고 이 카페에서는"
+    } ]
+  }, {
+    "tStartMs": 547350,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "일본 음식도 파는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 549850,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "다음에는 그것도 먹어 보고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 553220,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "저는 이제 저녁 시간이 돼서"
+    } ]
+  }, {
+    "tStartMs": 555700,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "집에 가서 저녁을 먹을 거예요"
+    } ]
+  }, {
+    "tStartMs": 559240,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "우리는 그러면 다음에 또 만나요"
+    } ]
+  } ]
+}
