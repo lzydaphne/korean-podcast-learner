@@ -40,6 +40,12 @@ describe('candidates', () => {
     expect(ids('')).toEqual(['b', 'a', 'c'])
   })
 
+  it('starts with the video that was dropped', () => {
+    expect(candidates(list, '', 'c').map(({ id }) => id)).toEqual([
+      'c', 'b', 'a',
+    ])
+  })
+
   it('leaves out what the folder already has', () => {
     expect(ids('x')).toEqual(['b', 'c'])
   })

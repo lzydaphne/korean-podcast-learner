@@ -288,6 +288,52 @@ test('several videos go into a new folder at once', async ({ page }) => {
   await expect(nav.getByRole('button', { name: /未分類/ })).toBeHidden()
 })
 
+test('a video is dragged into a folder', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 })
+  const videos = ['a', 'b'].map((name) => ({
+    ...META,
+    id: name.repeat(11),
+    title: `영상 ${name}`,
+    folder: name === 'b' ? 'aespa' : '',
+  }))
+  await page.route('**/api/videos', (route) => route.fulfill({ json: videos }))
+  await page.route('**/api/videos/*/folder', (route) => {
+    const id = route.request().url().split('/').at(-2)
+    const video = videos.find((item) => item.id === id)!
+    video.folder = route.request().postDataJSON().folder
+    return route.fulfill({ json: video })
+  })
+  await page.goto('/')
+  const nav = page.getByRole('group', { name: '資料夾' })
+  const folder = (name: string) => nav.getByRole('button', { name })
+  const card = (name: string) =>
+    page.getByRole('listitem').filter({ hasText: name })
+
+  // The title is a link, and must drag the card and not its address.
+  await card('영상 a').getByRole('link', { name: '영상 a' }).dragTo(folder('aespa'))
+  await expect(folder('aespa 2')).toBeVisible()
+  await expect(page).toHaveURL('/')
+
+  // Back out of a folder: 未分類 appears for the drag though it is empty.
+  await expect(folder('未分類')).toBeHidden()
+  await card('영상 a').hover({ position: { x: 5, y: 5 } })
+  await page.mouse.down()
+  await page.mouse.move(600, 500, { steps: 3 })
+  await folder('未分類').hover()
+  await folder('未分類').hover()
+  await page.mouse.up()
+  await expect(folder('aespa 1')).toBeVisible()
+  await expect(folder('未分類 1')).toBeVisible()
+
+  await card('영상 b').dragTo(folder('新資料夾'))
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.getByLabel('영상 b')).toBeChecked()
+  await expect(dialog.getByLabel('영상 a')).not.toBeChecked()
+  await dialog.getByLabel('資料夾名稱').fill('旅遊')
+  await dialog.getByRole('button', { name: '放入 1 部影片' }).click()
+  await expect(folder('旅遊 1')).toBeVisible()
+})
+
 test('the library offers to go on with the last video', async ({ page }) => {
   await page.addInitScript(() => {
     localStorage.setItem('last-video', 'abcdefghijk')

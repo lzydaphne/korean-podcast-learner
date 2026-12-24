@@ -22,11 +22,16 @@ export function inFolder(videos: VideoMeta[], filter: FolderFilter) {
     : videos.filter((video) => (video.folder ?? '') === filter)
 }
 
-/** The videos that can move to a folder, those in no folder first. */
-export function candidates(videos: VideoMeta[], folder: string) {
+/**
+ * The videos that can move to a folder: `first`, then those in no folder.
+ */
+export function candidates(
+  videos: VideoMeta[],
+  folder: string,
+  first?: string,
+) {
   const others = videos.filter((video) => !folder || video.folder !== folder)
-  return [
-    ...others.filter((video) => !video.folder),
-    ...others.filter((video) => video.folder),
-  ]
+  const rank = (video: VideoMeta) =>
+    video.id === first ? 0 : video.folder ? 2 : 1
+  return others.sort((a, b) => rank(a) - rank(b))
 }

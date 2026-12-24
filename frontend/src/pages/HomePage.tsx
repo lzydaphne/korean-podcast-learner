@@ -36,6 +36,9 @@ export default function HomePage() {
   const [syncNote, setSyncNote] = useState('')
   // The folder that the dialog fills: '' for a new one, null when closed.
   const [filling, setFilling] = useState<string | null>(null)
+  const [dragged, setDragged] = useState<VideoMeta | null>(null)
+  // The video dropped on 新資料夾, which the dialog starts with.
+  const [first, setFirst] = useState<string>()
   // The folder is in the address, so that going back returns to it.
   const [params, setParams] = useSearchParams()
   const folders = listFolders(videos ?? [])
@@ -125,6 +128,21 @@ export default function HomePage() {
       setError((reason as Error).message)
     }
     void refresh()
+  }
+
+  function openDialog(folder: string, videoId?: string) {
+    setFirst(videoId)
+    setFilling(folder)
+  }
+
+  function handleDrop(folder: FolderFilter) {
+    if (dragged && folder === null) {
+      openDialog('', dragged.id)
+    } else if (dragged && folder !== null) {
+      void handleMove(dragged, folder)
+    }
+    // A card that leaves the list never reports the end of its drag.
+    setDragged(null)
   }
 
   async function fillFolder(folder: string, chosen: VideoMeta[]) {
@@ -249,14 +267,18 @@ export default function HomePage() {
         </div>
 
         {showFolders && (
-          <aside className="mt-5 lg:sticky lg:top-5 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start">
+          <aside
+            className={`mt-5 ${dragged ? 'sticky top-0 z-10 bg-paper' : ''} lg:sticky lg:top-5 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-start`}
+          >
             <FolderNav
               total={videos?.length ?? 0}
               unfiled={inFolder(videos ?? [], '').length}
               folders={folders}
               selected={filter}
               onSelect={selectFolder}
-              onCreate={READ_ONLY ? undefined : () => setFilling('')}
+              onCreate={READ_ONLY ? undefined : () => openDialog('')}
+              dragged={dragged && (dragged.folder ?? '')}
+              onDrop={handleDrop}
             />
           </aside>
         )}
@@ -294,7 +316,7 @@ export default function HomePage() {
               <button
                 type="button"
                 className="min-h-11 pr-3 hover:text-accent"
-                onClick={() => setFilling(filter)}
+                onClick={() => openDialog(filter)}
               >
                 ＋ 加入影片
               </button>
@@ -333,6 +355,7 @@ export default function HomePage() {
                 onMove={(item, folder) => void handleMove(item, folder)}
                 onDelete={handleDelete}
                 onRetry={handleRetry}
+                onDrag={setDragged}
               />
             ))}
           </ul>
@@ -342,6 +365,7 @@ export default function HomePage() {
       {filling !== null && (
         <FolderDialog
           folder={filling}
+          first={first}
           videos={videos ?? []}
           onSave={fillFolder}
           onClose={() => setFilling(null)}

@@ -14,6 +14,8 @@ interface Props {
   onMove: (video: VideoMeta, folder: string) => void
   onDelete: (video: VideoMeta) => void
   onRetry: (video: VideoMeta) => void
+  /** The card is picked up, or let go with null. */
+  onDrag: (video: VideoMeta | null) => void
 }
 
 export default function VideoCard({
@@ -22,6 +24,7 @@ export default function VideoCard({
   onMove,
   onDelete,
   onRetry,
+  onDrag,
 }: Props) {
   const title = video.title || video.url
   const position = loadPosition(video.id, video.duration)
@@ -38,9 +41,21 @@ export default function VideoCard({
   }
 
   return (
-    <li className="flex min-w-0 gap-3 rounded-2xl bg-card p-3 sm:flex-col">
+    <li
+      draggable={!READ_ONLY}
+      className={`flex min-w-0 gap-3 rounded-2xl bg-card p-3 sm:flex-col ${
+        READ_ONLY ? '' : 'cursor-grab'
+      }`}
+      onDragStart={(event) => {
+        event.dataTransfer.effectAllowed = 'move'
+        event.dataTransfer.setData('text/plain', title)
+        onDrag(video)
+      }}
+      onDragEnd={() => onDrag(null)}
+    >
       <Link
         to={`/v/${video.id}`}
+        draggable={READ_ONLY}
         tabIndex={-1}
         aria-hidden="true"
         className="relative block aspect-video w-32 shrink-0 self-start overflow-hidden rounded-xl bg-accent-soft sm:w-full"
@@ -50,6 +65,7 @@ export default function VideoCard({
             src={video.thumbnail}
             alt=""
             loading="lazy"
+            draggable={READ_ONLY}
             className="h-full w-full object-cover"
           />
         )}
@@ -69,6 +85,7 @@ export default function VideoCard({
       <div className="flex min-w-0 flex-1 flex-col">
         <Link
           to={`/v/${video.id}`}
+          draggable={READ_ONLY}
           lang="ko"
           className="line-clamp-2 leading-snug font-semibold hover:text-accent"
         >
@@ -87,12 +104,14 @@ export default function VideoCard({
           <div className="mt-auto flex flex-wrap gap-2 pt-3 text-sm font-semibold">
             <Link
               to={`/v/${video.id}/study`}
+              draggable={READ_ONLY}
               className="inline-flex min-h-10 items-center rounded-xl bg-fill px-3.5 text-white hover:opacity-90"
             >
               先學習
             </Link>
             <Link
               to={`/v/${video.id}/watch`}
+              draggable={READ_ONLY}
               className="inline-flex min-h-10 items-center rounded-xl bg-accent-soft px-3.5 text-accent hover:bg-line"
             >
               邊看邊學

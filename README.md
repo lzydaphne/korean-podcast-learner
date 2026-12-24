@@ -30,8 +30,9 @@ button when the YouTube player reports an error. A downloaded file stays in
 only videos that you are allowed to keep a copy of.
 
 Videos can be sorted into **folders** (資料夾). They are in a sidebar on a
-computer and in a row above the list on a phone. **＋ 新資料夾** makes one
-from several videos at once, and the menu under a video moves only that one.
+computer and in a row above the list on a phone. Drag a video onto a
+folder to move it, or onto **＋ 新資料夾** to make one, which can take several
+videos at once. The menu under a video does the same without a mouse.
 The open folder can take more videos, be renamed, or be removed. Removing a folder keeps
 its videos. A folder is a name in the `meta.json` of its videos, so it is
 pushed and synced with them. The hosted copy can filter by folder but not

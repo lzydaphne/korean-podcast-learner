@@ -8,6 +8,8 @@ interface Props {
   /** The folder that gets the videos, or '' to make a new one. */
   folder: string
   videos: VideoMeta[]
+  /** The video that is checked from the start. */
+  first?: string
   onSave: (folder: string, videos: VideoMeta[]) => Promise<void>
   onClose: () => void
 }
@@ -16,14 +18,17 @@ interface Props {
 export default function FolderDialog({
   folder,
   videos,
+  first,
   onSave,
   onClose,
 }: Props) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [name, setName] = useState(folder)
-  const [picked, setPicked] = useState<ReadonlySet<string>>(new Set())
+  const [picked, setPicked] = useState<ReadonlySet<string>>(
+    new Set(first ? [first] : []),
+  )
   const [saving, setSaving] = useState(false)
-  const choices = candidates(videos, folder)
+  const choices = candidates(videos, folder, first)
 
   useEffect(() => {
     dialog.current?.showModal()

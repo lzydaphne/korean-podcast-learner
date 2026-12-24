@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import type { DragEvent } from 'react'
 import type { FolderFilter } from '../lib/folders'
 import Icon from './Icon'
 
@@ -9,6 +11,10 @@ interface Props {
   onSelect: (filter: FolderFilter) => void
   /** Missing where folders cannot change. */
   onCreate?: () => void
+  /** The folder of the video that is being dragged, or null. */
+  dragged: FolderFilter
+  /** A video was dropped on a folder, or on 新資料夾 (null). */
+  onDrop: (folder: FolderFilter) => void
 }
 
 const ITEM =
@@ -22,12 +28,52 @@ export default function FolderNav({
   selected,
   onSelect,
   onCreate,
+  dragged,
+  onDrop,
 }: Props) {
+  const [over, setOver] = useState<string | null>(null)
+  const dragging = dragged !== null
   const items: { value: FolderFilter; label: string; count: number }[] = [
     { value: null, label: '全部', count: total },
     ...folders.map(({ name, count }) => ({ value: name, label: name, count })),
-    ...(unfiled > 0 ? [{ value: '', label: '未分類', count: unfiled }] : []),
+    ...(unfiled > 0 || dragging
+      ? [{ value: '', label: '未分類', count: unfiled }]
+      : []),
   ]
+
+  /** What makes a button take a dragged video. */
+  function target(key: string, folder: FolderFilter) {
+    if (!dragging || folder === dragged) {
+      return {}
+    }
+    return {
+      onDragOver: (event: DragEvent) => {
+        event.preventDefault()
+        event.dataTransfer.dropEffect = 'move'
+        setOver(key)
+      },
+      onDragLeave: () => setOver(null),
+      onDrop: (event: DragEvent) => {
+        event.preventDefault()
+        setOver(null)
+        onDrop(folder)
+      },
+    }
+  }
+
+  function targetStyle(key: string, accepts: boolean) {
+    if (!dragging) {
+      return ''
+    }
+    if (!accepts) {
+      return 'opacity-45'
+    }
+    // The children must not take the events of the button.
+    return `*:pointer-events-none outline-2 -outline-offset-2 ${
+      over === key ? 'outline-sun' : 'outline-dashed outline-line'
+    }`
+  }
+
   return (
     <div
       role="group"
@@ -41,13 +87,14 @@ export default function FolderNav({
         <button
           key={value ?? '*'}
           type="button"
+          {...(value === null ? {} : target(`/${value}`, value))}
           title={label}
           aria-pressed={selected === value}
           className={`${ITEM} ${
             selected === value
               ? 'bg-fill font-semibold text-white'
               : 'bg-card text-ink hover:bg-accent-soft'
-          }`}
+          } ${targetStyle(`/${value}`, value !== null && value !== dragged)}`}
           onClick={() => onSelect(value)}
         >
           <Icon name="folder" className="hidden h-4 w-4 lg:block" />
@@ -58,11 +105,17 @@ export default function FolderNav({
       {onCreate && (
         <button
           type="button"
-          className={`${ITEM} font-semibold text-accent hover:bg-accent-soft`}
+          {...target('+', null)}
+          className={`${ITEM} font-semibold text-accent hover:bg-accent-soft ${targetStyle('+', true)}`}
           onClick={onCreate}
         >
           ＋ 新資料夾
         </button>
+      )}
+      {onCreate && (
+        <p className="hidden px-3 pt-1 pb-2 text-xs text-muted lg:block">
+          把影片拖到資料夾就能分類。
+        </p>
       )}
     </div>
   )
