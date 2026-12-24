@@ -1,0 +1,3365 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "mhModeHint": 2,
+    "juJustifCode": 0,
+    "sdScrollDir": 3
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 6,
+    "ahHorPos": 20,
+    "avVerPos": 100,
+    "rcRows": 2,
+    "ccCols": 40
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 242620,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 0,
+    "dDurationMs": 2000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "으",
+      "acAsrConf": 232
+    } ]
+  }, {
+    "tStartMs": 2269,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 2279,
+    "dDurationMs": 4321,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "걔",
+      "acAsrConf": 209
+    } ]
+  }, {
+    "tStartMs": 5040,
+    "dDurationMs": 1560,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 5050,
+    "dDurationMs": 4550,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "으",
+      "acAsrConf": 232
+    } ]
+  }, {
+    "tStartMs": 6590,
+    "dDurationMs": 3010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 6600,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "아",
+      "acAsrConf": 232
+    } ]
+  }, {
+    "tStartMs": 9830,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 9840,
+    "dDurationMs": 6010,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "아",
+      "acAsrConf": 232
+    }, {
+      "utf8": " 진짜",
+      "tOffsetMs": 1000,
+      "acAsrConf": 252
+    }, {
+      "utf8": " 수가",
+      "tOffsetMs": 1719,
+      "acAsrConf": 249
+    }, {
+      "utf8": " 있다",
+      "tOffsetMs": 2049,
+      "acAsrConf": 186
+    }, {
+      "utf8": " 엄지언",
+      "tOffsetMs": 2200,
+      "acAsrConf": 146
+    } ]
+  }, {
+    "tStartMs": 13290,
+    "dDurationMs": 2560,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 13300,
+    "dDurationMs": 4860,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "어어",
+      "acAsrConf": 181
+    }, {
+      "utf8": " 놈은",
+      "tOffsetMs": 450,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 840,
+      "acAsrConf": 144
+    }, {
+      "utf8": " 쑤셔서",
+      "tOffsetMs": 960,
+      "acAsrConf": 145
+    }, {
+      "utf8": " 이런걸로",
+      "tOffsetMs": 1410,
+      "acAsrConf": 123
+    }, {
+      "utf8": " 수록",
+      "tOffsetMs": 2160,
+      "acAsrConf": 82
+    } ]
+  }, {
+    "tStartMs": 15840,
+    "dDurationMs": 2320,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 15850,
+    "dDurationMs": 6740,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "호건의",
+      "acAsrConf": 130
+    }, {
+      "utf8": " 온줄",
+      "tOffsetMs": 390,
+      "acAsrConf": 70
+    }, {
+      "utf8": " 없애",
+      "tOffsetMs": 780,
+      "acAsrConf": 121
+    }, {
+      "utf8": " 버려",
+      "tOffsetMs": 960,
+      "acAsrConf": 133
+    }, {
+      "utf8": " 봤어",
+      "tOffsetMs": 1170,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 커플링",
+      "tOffsetMs": 1920,
+      "acAsrConf": 124
+    } ]
+  }, {
+    "tStartMs": 18150,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 18160,
+    "dDurationMs": 4430,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "학회에",
+      "acAsrConf": 150
+    }, {
+      "utf8": " 넣어서",
+      "tOffsetMs": 840,
+      "acAsrConf": 115
+    }, {
+      "utf8": " 넘게",
+      "tOffsetMs": 1500,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 태몽을",
+      "tOffsetMs": 1800,
+      "acAsrConf": 255
+    } ]
+  }, {
+    "tStartMs": 22589,
+    "dDurationMs": 1,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 22599,
+    "dDurationMs": 5171,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "이제",
+      "acAsrConf": 216
+    }, {
+      "utf8": " 사람에게",
+      "tOffsetMs": 211,
+      "acAsrConf": 203
+    }, {
+      "utf8": " 건물",
+      "tOffsetMs": 631,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 앞에",
+      "tOffsetMs": 961,
+      "acAsrConf": 187
+    } ]
+  }, {
+    "tStartMs": 25480,
+    "dDurationMs": 2290,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 25490,
+    "dDurationMs": 4320,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "다시",
+      "acAsrConf": 96
+    }, {
+      "utf8": " 없는",
+      "tOffsetMs": 240,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 개",
+      "tOffsetMs": 510,
+      "acAsrConf": 245
+    }, {
+      "utf8": " 열반",
+      "tOffsetMs": 660,
+      "acAsrConf": 128
+    }, {
+      "utf8": " 한번은",
+      "tOffsetMs": 1020,
+      "acAsrConf": 237
+    }, {
+      "utf8": " 그",
+      "tOffsetMs": 1379,
+      "acAsrConf": 252
+    }, {
+      "utf8": " 후엔",
+      "tOffsetMs": 1470,
+      "acAsrConf": 236
+    } ]
+  }, {
+    "tStartMs": 27760,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 27770,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "화자에게",
+      "acAsrConf": 241
+    }, {
+      "utf8": " 볼링",
+      "tOffsetMs": 690,
+      "acAsrConf": 194
+    }, {
+      "utf8": " 졸라",
+      "tOffsetMs": 900,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 주었는데",
+      "tOffsetMs": 1110,
+      "acAsrConf": 159
+    }, {
+      "utf8": " 트",
+      "tOffsetMs": 1500,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 폴링",
+      "tOffsetMs": 1680,
+      "acAsrConf": 202
+    } ]
+  }, {
+    "tStartMs": 29800,
+    "dDurationMs": 1510,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 29810,
+    "dDurationMs": 3540,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "오늘",
+      "acAsrConf": 213
+    }, {
+      "utf8": " 진급했다",
+      "tOffsetMs": 180,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 서",
+      "tOffsetMs": 629,
+      "acAsrConf": 168
+    } ]
+  }, {
+    "tStartMs": 31300,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 31310,
+    "dDurationMs": 4350,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "뭐야",
+      "acAsrConf": 187
+    }, {
+      "utf8": " 이거",
+      "tOffsetMs": 570,
+      "acAsrConf": 175
+    }, {
+      "utf8": " 진짜",
+      "tOffsetMs": 900,
+      "acAsrConf": 235
+    }, {
+      "utf8": " 맛있더라",
+      "tOffsetMs": 1140,
+      "acAsrConf": 204
+    }, {
+      "utf8": " 없습니다",
+      "tOffsetMs": 1530,
+      "acAsrConf": 247
+    } ]
+  }, {
+    "tStartMs": 33340,
+    "dDurationMs": 2320,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 33350,
+    "dDurationMs": 3930,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "백단향",
+      "acAsrConf": 225
+    }, {
+      "utf8": " 게",
+      "tOffsetMs": 510,
+      "acAsrConf": 219
+    }, {
+      "utf8": " 뭔가",
+      "tOffsetMs": 720,
+      "acAsrConf": 246
+    }, {
+      "utf8": " 거기에",
+      "tOffsetMs": 1470,
+      "acAsrConf": 185
+    }, {
+      "utf8": " 주장했습니다",
+      "tOffsetMs": 1680,
+      "acAsrConf": 238
+    } ]
+  }, {
+    "tStartMs": 35650,
+    "dDurationMs": 1630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 35660,
+    "dDurationMs": 4710,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "네",
+      "acAsrConf": 215
+    }, {
+      "utf8": " 아이가",
+      "tOffsetMs": 149,
+      "acAsrConf": 216
+    }, {
+      "utf8": " 빼는거",
+      "tOffsetMs": 420,
+      "acAsrConf": 248
+    }, {
+      "utf8": " 야",
+      "tOffsetMs": 930,
+      "acAsrConf": 241
+    } ]
+  }, {
+    "tStartMs": 37270,
+    "dDurationMs": 3100,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 37280,
+    "dDurationMs": 7580,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "예",
+      "acAsrConf": 235
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 60,
+      "acAsrConf": 212
+    }, {
+      "utf8": " 힘",
+      "tOffsetMs": 900,
+      "acAsrConf": 154
+    }, {
+      "utf8": " 부탁도",
+      "tOffsetMs": 1380,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 않나요",
+      "tOffsetMs": 1830,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 너구리",
+      "tOffsetMs": 2610,
+      "acAsrConf": 151
+    }, {
+      "utf8": " 그",
+      "tOffsetMs": 3000,
+      "acAsrConf": 209
+    } ]
+  }, {
+    "tStartMs": 40360,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 40370,
+    "dDurationMs": 7280,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "때문에",
+      "acAsrConf": 203
+    }, {
+      "utf8": " 언어와",
+      "tOffsetMs": 330,
+      "acAsrConf": 141
+    }, {
+      "utf8": " 8",
+      "tOffsetMs": 660,
+      "acAsrConf": 158
+    }, {
+      "utf8": " 본더",
+      "tOffsetMs": 1320,
+      "acAsrConf": 74
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 1710,
+      "acAsrConf": 142
+    } ]
+  }, {
+    "tStartMs": 44850,
+    "dDurationMs": 2800,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 44860,
+    "dDurationMs": 4770,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "아",
+      "acAsrConf": 232
+    }, {
+      "utf8": " 계속",
+      "acAsrConf": 218
+    }, {
+      "utf8": " 번째",
+      "tOffsetMs": 540,
+      "acAsrConf": 184
+    }, {
+      "utf8": " 같았어요",
+      "tOffsetMs": 960,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 벌고",
+      "tOffsetMs": 1800,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 또",
+      "tOffsetMs": 2220,
+      "acAsrConf": 119
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 2340,
+      "acAsrConf": 137
+    } ]
+  }, {
+    "tStartMs": 47640,
+    "dDurationMs": 1990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 47650,
+    "dDurationMs": 4130,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "좀",
+      "acAsrConf": 202
+    }, {
+      "utf8": " 사람",
+      "tOffsetMs": 630,
+      "acAsrConf": 232
+    }, {
+      "utf8": " 뭐죠",
+      "tOffsetMs": 960,
+      "acAsrConf": 223
+    } ]
+  }, {
+    "tStartMs": 49620,
+    "dDurationMs": 2160,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 49630,
+    "dDurationMs": 4699,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "파일",
+      "acAsrConf": 236
+    }, {
+      "utf8": " 헤비",
+      "tOffsetMs": 360,
+      "acAsrConf": 238
+    }, {
+      "utf8": " n",
+      "tOffsetMs": 690,
+      "acAsrConf": 148
+    } ]
+  }, {
+    "tStartMs": 51770,
+    "dDurationMs": 2559,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 51780,
+    "dDurationMs": 7520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "으",
+      "acAsrConf": 232
+    }, {
+      "utf8": " 으",
+      "tOffsetMs": 200,
+      "acAsrConf": 232
+    }, {
+      "utf8": " 빨리",
+      "tOffsetMs": 1200,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 오는",
+      "tOffsetMs": 1470,
+      "acAsrConf": 191
+    }, {
+      "utf8": " 까지",
+      "tOffsetMs": 1830,
+      "acAsrConf": 220
+    }, {
+      "utf8": " 나는",
+      "tOffsetMs": 2099,
+      "acAsrConf": 142
+    }, {
+      "utf8": " 내게",
+      "tOffsetMs": 2340,
+      "acAsrConf": 221
+    } ]
+  }, {
+    "tStartMs": 54319,
+    "dDurationMs": 4981,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 54329,
+    "dDurationMs": 6951,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "물었죠",
+      "acAsrConf": 237
+    }, {
+      "utf8": " 그곳에",
+      "tOffsetMs": 991,
+      "acAsrConf": 158
+    }, {
+      "utf8": " 보시나요",
+      "tOffsetMs": 1410,
+      "acAsrConf": 241
+    }, {
+      "utf8": " 말과",
+      "tOffsetMs": 2101,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 뭐야",
+      "tOffsetMs": 2730,
+      "acAsrConf": 216
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 3091,
+      "acAsrConf": 206
+    } ]
+  }, {
+    "tStartMs": 59290,
+    "dDurationMs": 1990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 59300,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "보다",
+      "acAsrConf": 233
+    }, {
+      "utf8": " 휴먼",
+      "tOffsetMs": 150,
+      "acAsrConf": 234
+    }, {
+      "utf8": " 도체가",
+      "tOffsetMs": 540,
+      "acAsrConf": 66
+    }, {
+      "utf8": " 있네",
+      "tOffsetMs": 750,
+      "acAsrConf": 228
+    }, {
+      "utf8": " 이번엔",
+      "tOffsetMs": 1350,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 답을",
+      "tOffsetMs": 1680,
+      "acAsrConf": 207
+    } ]
+  }, {
+    "tStartMs": 61270,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 61280,
+    "dDurationMs": 3360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "올려",
+      "acAsrConf": 121
+    }, {
+      "utf8": " 준",
+      "tOffsetMs": 60,
+      "acAsrConf": 144
+    }, {
+      "utf8": " 터울의",
+      "tOffsetMs": 450,
+      "acAsrConf": 167
+    }, {
+      "utf8": " 맺는다",
+      "tOffsetMs": 959,
+      "acAsrConf": 64
+    }, {
+      "utf8": " 데이트",
+      "tOffsetMs": 1320,
+      "acAsrConf": 216
+    }, {
+      "utf8": " 통장",
+      "tOffsetMs": 1620,
+      "acAsrConf": 251
+    } ]
+  }, {
+    "tStartMs": 63190,
+    "dDurationMs": 1450,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 63200,
+    "dDurationMs": 4080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "했던걸",
+      "acAsrConf": 241
+    } ]
+  }, {
+    "tStartMs": 64630,
+    "dDurationMs": 2650,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 64640,
+    "dDurationMs": 5339,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "토너가",
+      "acAsrConf": 227
+    }, {
+      "utf8": " 있던",
+      "tOffsetMs": 419,
+      "acAsrConf": 204
+    }, {
+      "utf8": " 및",
+      "tOffsetMs": 930,
+      "acAsrConf": 217
+    }, {
+      "utf8": " 얼마",
+      "tOffsetMs": 1020,
+      "acAsrConf": 229
+    }, {
+      "utf8": " 38만",
+      "tOffsetMs": 1580,
+      "acAsrConf": 143
+    }, {
+      "utf8": " 2천",
+      "tOffsetMs": 2580,
+      "acAsrConf": 201
+    } ]
+  }, {
+    "tStartMs": 67270,
+    "dDurationMs": 2709,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 67280,
+    "dDurationMs": 3930,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "심했나",
+      "acAsrConf": 134
+    }, {
+      "utf8": " 발생",
+      "tOffsetMs": 900,
+      "acAsrConf": 163
+    }, {
+      "utf8": " 후",
+      "tOffsetMs": 1350,
+      "acAsrConf": 128
+    }, {
+      "utf8": " 할",
+      "tOffsetMs": 1800,
+      "acAsrConf": 144
+    }, {
+      "utf8": " 수",
+      "tOffsetMs": 1980,
+      "acAsrConf": 144
+    }, {
+      "utf8": " 체포는",
+      "tOffsetMs": 2070,
+      "acAsrConf": 64
+    }, {
+      "utf8": " 남",
+      "tOffsetMs": 2430,
+      "acAsrConf": 201
+    } ]
+  }, {
+    "tStartMs": 69969,
+    "dDurationMs": 1241,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 69979,
+    "dDurationMs": 3841,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "들었어요",
+      "acAsrConf": 208
+    } ]
+  }, {
+    "tStartMs": 71200,
+    "dDurationMs": 2620,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 71210,
+    "dDurationMs": 5190,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "아이언이",
+      "acAsrConf": 121
+    }, {
+      "utf8": " 아직도",
+      "tOffsetMs": 450,
+      "acAsrConf": 206
+    }, {
+      "utf8": " 쓸쓸한",
+      "tOffsetMs": 810,
+      "acAsrConf": 161
+    }, {
+      "utf8": " 돼",
+      "tOffsetMs": 1470,
+      "acAsrConf": 228
+    } ]
+  }, {
+    "tStartMs": 73810,
+    "dDurationMs": 2590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 73820,
+    "dDurationMs": 4230,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "책을",
+      "acAsrConf": 238
+    }, {
+      "utf8": " 하나",
+      "tOffsetMs": 690,
+      "acAsrConf": 220
+    }, {
+      "utf8": " 딱",
+      "tOffsetMs": 930,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 1번밖에",
+      "tOffsetMs": 1170,
+      "acAsrConf": 60
+    }, {
+      "utf8": " 멀",
+      "tOffsetMs": 1530,
+      "acAsrConf": 188
+    }, {
+      "utf8": " 먹고",
+      "tOffsetMs": 1890,
+      "acAsrConf": 252
+    }, {
+      "utf8": " 오면",
+      "tOffsetMs": 2070,
+      "acAsrConf": 236
+    } ]
+  }, {
+    "tStartMs": 76390,
+    "dDurationMs": 1660,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 76400,
+    "dDurationMs": 4590,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "틀어지게",
+      "acAsrConf": 200
+    }, {
+      "utf8": " 다",
+      "tOffsetMs": 420,
+      "acAsrConf": 225
+    }, {
+      "utf8": " 먹어요",
+      "tOffsetMs": 510,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 짝이",
+      "tOffsetMs": 990,
+      "acAsrConf": 155
+    }, {
+      "utf8": " 수도",
+      "tOffsetMs": 1290,
+      "acAsrConf": 244
+    }, {
+      "utf8": " 없게",
+      "tOffsetMs": 1440,
+      "acAsrConf": 231
+    } ]
+  }, {
+    "tStartMs": 78040,
+    "dDurationMs": 2950,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 78050,
+    "dDurationMs": 4530,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "너무한",
+      "acAsrConf": 206
+    }, {
+      "utf8": " 먼저",
+      "tOffsetMs": 360,
+      "acAsrConf": 172
+    }, {
+      "utf8": " 게",
+      "tOffsetMs": 1170,
+      "acAsrConf": 188
+    }, {
+      "utf8": " 참",
+      "tOffsetMs": 1380,
+      "acAsrConf": 188
+    }, {
+      "utf8": " 주시나",
+      "tOffsetMs": 1830,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 여러분들",
+      "tOffsetMs": 2490,
+      "acAsrConf": 133
+    } ]
+  }, {
+    "tStartMs": 80980,
+    "dDurationMs": 1600,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 80990,
+    "dDurationMs": 3660,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "하는데",
+      "acAsrConf": 206
+    }, {
+      "utf8": " 가격을",
+      "tOffsetMs": 210,
+      "acAsrConf": 137
+    }, {
+      "utf8": " 찍고",
+      "tOffsetMs": 570,
+      "acAsrConf": 231
+    }, {
+      "utf8": " 그때",
+      "tOffsetMs": 780,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 예측한다",
+      "tOffsetMs": 1050,
+      "acAsrConf": 227
+    } ]
+  }, {
+    "tStartMs": 82570,
+    "dDurationMs": 2080,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 82580,
+    "dDurationMs": 4590,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "그래가지고",
+      "acAsrConf": 122
+    }, {
+      "utf8": " 그",
+      "tOffsetMs": 270,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 다가가는",
+      "tOffsetMs": 750,
+      "acAsrConf": 190
+    }, {
+      "utf8": " 탭이",
+      "tOffsetMs": 1380,
+      "acAsrConf": 141
+    }, {
+      "utf8": " 다시",
+      "tOffsetMs": 1590,
+      "acAsrConf": 109
+    }, {
+      "utf8": " 본",
+      "tOffsetMs": 1800,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 84640,
+    "dDurationMs": 2530,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 84650,
+    "dDurationMs": 4770,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "후",
+      "acAsrConf": 63
+    }, {
+      "utf8": " 보험",
+      "tOffsetMs": 450,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 하에",
+      "tOffsetMs": 630,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 바닥도",
+      "tOffsetMs": 930,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 거죠",
+      "tOffsetMs": 1440,
+      "acAsrConf": 164
+    }, {
+      "utf8": " 않는데",
+      "tOffsetMs": 1800,
+      "acAsrConf": 135
+    }, {
+      "utf8": " 나",
+      "tOffsetMs": 2370,
+      "acAsrConf": 246
+    } ]
+  }, {
+    "tStartMs": 87160,
+    "dDurationMs": 2260,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 87170,
+    "dDurationMs": 4140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "그냥",
+      "acAsrConf": 247
+    }, {
+      "utf8": " 영재가",
+      "tOffsetMs": 420,
+      "acAsrConf": 203
+    }, {
+      "utf8": " 호",
+      "tOffsetMs": 930,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 착잡한",
+      "tOffsetMs": 1199,
+      "acAsrConf": 247
+    }, {
+      "utf8": " 단연",
+      "tOffsetMs": 1650,
+      "acAsrConf": 112
+    }, {
+      "utf8": " 밥먹으러",
+      "tOffsetMs": 1890,
+      "acAsrConf": 113
+    } ]
+  }, {
+    "tStartMs": 89410,
+    "dDurationMs": 1900,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 89420,
+    "dDurationMs": 3479,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "갈",
+      "acAsrConf": 207
+    }, {
+      "utf8": " 놈",
+      "tOffsetMs": 120,
+      "acAsrConf": 230
+    }, {
+      "utf8": " 정보를",
+      "tOffsetMs": 540,
+      "acAsrConf": 248
+    }, {
+      "utf8": " 주고",
+      "tOffsetMs": 960,
+      "acAsrConf": 250
+    }, {
+      "utf8": " 너한테",
+      "tOffsetMs": 1140,
+      "acAsrConf": 246
+    }, {
+      "utf8": " 뭘",
+      "tOffsetMs": 1380,
+      "acAsrConf": 250
+    }, {
+      "utf8": " 은",
+      "tOffsetMs": 1680,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 91300,
+    "dDurationMs": 1599,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 91310,
+    "dDurationMs": 3809,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "요새",
+      "acAsrConf": 0
+    }, {
+      "utf8": " 취업",
+      "tOffsetMs": 270,
+      "acAsrConf": 110
+    }, {
+      "utf8": " 나은거",
+      "tOffsetMs": 570,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 친해져서",
+      "tOffsetMs": 870,
+      "acAsrConf": 222
+    }, {
+      "utf8": " 그런데",
+      "tOffsetMs": 1260,
+      "acAsrConf": 242
+    } ]
+  }, {
+    "tStartMs": 92889,
+    "dDurationMs": 2230,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 92899,
+    "dDurationMs": 4351,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "물이",
+      "acAsrConf": 218
+    }, {
+      "utf8": " 나올",
+      "tOffsetMs": 481,
+      "acAsrConf": 117
+    }, {
+      "utf8": " 때를",
+      "tOffsetMs": 601,
+      "acAsrConf": 127
+    }, {
+      "utf8": " 책이구요",
+      "tOffsetMs": 781,
+      "acAsrConf": 122
+    }, {
+      "utf8": " 타고",
+      "tOffsetMs": 1110,
+      "acAsrConf": 73
+    }, {
+      "utf8": " 뺏기는",
+      "tOffsetMs": 1801,
+      "acAsrConf": 165
+    } ]
+  }, {
+    "tStartMs": 95109,
+    "dDurationMs": 2141,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 95119,
+    "dDurationMs": 4261,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "것",
+      "acAsrConf": 222
+    }, {
+      "utf8": " 은",
+      "tOffsetMs": 211,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 줘",
+      "tOffsetMs": 301,
+      "acAsrConf": 148
+    }, {
+      "utf8": " 아울러",
+      "tOffsetMs": 601,
+      "acAsrConf": 243
+    }, {
+      "utf8": " 구독해",
+      "tOffsetMs": 901,
+      "acAsrConf": 145
+    }, {
+      "utf8": " 주려구요",
+      "tOffsetMs": 1201,
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 97240,
+    "dDurationMs": 2140,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 97250,
+    "dDurationMs": 3750,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "암닭",
+      "acAsrConf": 0
+    }, {
+      "utf8": " 오만의",
+      "tOffsetMs": 330,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 고마운",
+      "tOffsetMs": 690,
+      "acAsrConf": 71
+    }, {
+      "utf8": " 라제폰",
+      "tOffsetMs": 1440,
+      "acAsrConf": 156
+    }, {
+      "utf8": " 요코",
+      "tOffsetMs": 1740,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 99370,
+    "dDurationMs": 1630,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 99380,
+    "dDurationMs": 3870,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "11003",
+      "acAsrConf": 201
+    }, {
+      "utf8": " 다",
+      "tOffsetMs": 450,
+      "acAsrConf": 249
+    }, {
+      "utf8": " 분야",
+      "tOffsetMs": 540,
+      "acAsrConf": 243
+    }, {
+      "utf8": " 어디로",
+      "tOffsetMs": 840,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 거길",
+      "tOffsetMs": 1379,
+      "acAsrConf": 115
+    } ]
+  }, {
+    "tStartMs": 100990,
+    "dDurationMs": 2260,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 101000,
+    "dDurationMs": 4050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "사원도",
+      "acAsrConf": 78
+    }, {
+      "utf8": " 때",
+      "tOffsetMs": 450,
+      "acAsrConf": 235
+    }, {
+      "utf8": " 너무",
+      "tOffsetMs": 660,
+      "acAsrConf": 237
+    }, {
+      "utf8": " 좋아하면",
+      "tOffsetMs": 1200,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 캐쉬",
+      "tOffsetMs": 1500,
+      "acAsrConf": 122
+    }, {
+      "utf8": " 어",
+      "tOffsetMs": 1979,
+      "acAsrConf": 221
+    }, {
+      "utf8": " 또",
+      "tOffsetMs": 2039,
+      "acAsrConf": 224
+    } ]
+  }, {
+    "tStartMs": 103240,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 103250,
+    "dDurationMs": 4979,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "뽑아야",
+      "acAsrConf": 227
+    }, {
+      "utf8": " 나절",
+      "tOffsetMs": 420,
+      "acAsrConf": 130
+    }, {
+      "utf8": " 내가",
+      "tOffsetMs": 869,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 갈",
+      "tOffsetMs": 1080,
+      "acAsrConf": 66
+    }, {
+      "utf8": " 때",
+      "tOffsetMs": 1229,
+      "acAsrConf": 139
+    }, {
+      "utf8": " 오너가",
+      "tOffsetMs": 1350,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 올",
+      "tOffsetMs": 1649,
+      "acAsrConf": 137
+    } ]
+  }, {
+    "tStartMs": 105040,
+    "dDurationMs": 3189,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 105050,
+    "dDurationMs": 6840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "때",
+      "acAsrConf": 124
+    }, {
+      "utf8": " 4",
+      "tOffsetMs": 150,
+      "acAsrConf": 121
+    }, {
+      "utf8": " 전날",
+      "tOffsetMs": 480,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 힘",
+      "tOffsetMs": 1260,
+      "acAsrConf": 149
+    }, {
+      "utf8": " 너에게",
+      "tOffsetMs": 1530,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 2250,
+      "acAsrConf": 127
+    } ]
+  }, {
+    "tStartMs": 108219,
+    "dDurationMs": 3671,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 108229,
+    "dDurationMs": 4441,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "회계학",
+      "acAsrConf": 236
+    }, {
+      "utf8": " 없어",
+      "tOffsetMs": 420,
+      "acAsrConf": 255
+    }, {
+      "utf8": " 늘",
+      "tOffsetMs": 831,
+      "acAsrConf": 225
+    }, {
+      "utf8": " 어느",
+      "tOffsetMs": 1831,
+      "acAsrConf": 234
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 2101,
+      "acAsrConf": 114
+    }, {
+      "utf8": " 지킨다고",
+      "tOffsetMs": 2661,
+      "acAsrConf": 134
+    } ]
+  }, {
+    "tStartMs": 111880,
+    "dDurationMs": 790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 111890,
+    "dDurationMs": 4619,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "합니다",
+      "acAsrConf": 197
+    } ]
+  }, {
+    "tStartMs": 112660,
+    "dDurationMs": 3849,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 112670,
+    "dDurationMs": 5940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "예",
+      "acAsrConf": 175
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 59,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 으",
+      "tOffsetMs": 930,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 함께",
+      "tOffsetMs": 1850,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 올려요",
+      "tOffsetMs": 2850,
+      "acAsrConf": 210
+    }, {
+      "utf8": " 쫌",
+      "tOffsetMs": 3210,
+      "acAsrConf": 208
+    }, {
+      "utf8": " 한다고",
+      "tOffsetMs": 3479,
+      "acAsrConf": 217
+    } ]
+  }, {
+    "tStartMs": 116499,
+    "dDurationMs": 2111,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 116509,
+    "dDurationMs": 4110,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "소문이",
+      "acAsrConf": 156
+    }, {
+      "utf8": " 말아줘",
+      "tOffsetMs": 271,
+      "acAsrConf": 127
+    }, {
+      "utf8": " 왼쪽에",
+      "tOffsetMs": 811,
+      "acAsrConf": 107
+    }, {
+      "utf8": " 하였고",
+      "tOffsetMs": 1231,
+      "acAsrConf": 130
+    }, {
+      "utf8": " 서초",
+      "tOffsetMs": 1681,
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 118600,
+    "dDurationMs": 2019,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 118610,
+    "dDurationMs": 4980,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "에서",
+      "acAsrConf": 201
+    }, {
+      "utf8": " 떡살",
+      "tOffsetMs": 149,
+      "acAsrConf": 239
+    }, {
+      "utf8": " 합니다",
+      "tOffsetMs": 509,
+      "acAsrConf": 243
+    }, {
+      "utf8": " 회사",
+      "tOffsetMs": 750,
+      "acAsrConf": 247
+    }, {
+      "utf8": " 바로",
+      "tOffsetMs": 1080,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 만",
+      "tOffsetMs": 1289,
+      "acAsrConf": 181
+    }, {
+      "utf8": " 뭔가",
+      "tOffsetMs": 1500,
+      "acAsrConf": 82
+    } ]
+  }, {
+    "tStartMs": 120609,
+    "dDurationMs": 2981,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 120619,
+    "dDurationMs": 7610,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "했네",
+      "acAsrConf": 154
+    }, {
+      "utf8": " 올해",
+      "tOffsetMs": 301,
+      "acAsrConf": 133
+    }, {
+      "utf8": " 열여덟",
+      "tOffsetMs": 721,
+      "acAsrConf": 123
+    }, {
+      "utf8": " 왜케",
+      "tOffsetMs": 1561,
+      "acAsrConf": 117
+    }, {
+      "utf8": " 마시는게",
+      "tOffsetMs": 1771,
+      "acAsrConf": 145
+    }, {
+      "utf8": " 형제",
+      "tOffsetMs": 2491,
+      "acAsrConf": 98
+    } ]
+  }, {
+    "tStartMs": 123580,
+    "dDurationMs": 4649,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 123590,
+    "dDurationMs": 4639,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "셀러",
+      "acAsrConf": 236
+    }, {
+      "utf8": " 청소기",
+      "tOffsetMs": 360,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 있는데",
+      "tOffsetMs": 839,
+      "acAsrConf": 246
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 1639,
+      "acAsrConf": 197
+    } ]
+  }, {
+    "tStartMs": 128639,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 128649,
+    "dDurationMs": 5351,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "좀",
+      "acAsrConf": 232
+    }, {
+      "utf8": " 자",
+      "tOffsetMs": 1000,
+      "acAsrConf": 232
+    }, {
+      "utf8": " 있어요",
+      "tOffsetMs": 1181,
+      "acAsrConf": 192
+    }, {
+      "utf8": " 악성",
+      "tOffsetMs": 1750,
+      "acAsrConf": 188
+    }, {
+      "utf8": " 쌍생아",
+      "tOffsetMs": 2080,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 3",
+      "tOffsetMs": 2411,
+      "acAsrConf": 201
+    } ]
+  }, {
+    "tStartMs": 131260,
+    "dDurationMs": 2740,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 131270,
+    "dDurationMs": 4530,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "여러분의",
+      "acAsrConf": 114
+    }, {
+      "utf8": " 삶",
+      "tOffsetMs": 360,
+      "acAsrConf": 217
+    }, {
+      "utf8": " 속에",
+      "tOffsetMs": 480,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 보기",
+      "tOffsetMs": 750,
+      "acAsrConf": 65
+    }, {
+      "utf8": " 노을과",
+      "tOffsetMs": 1140,
+      "acAsrConf": 247
+    }, {
+      "utf8": " 바다",
+      "tOffsetMs": 1470,
+      "acAsrConf": 235
+    } ]
+  }, {
+    "tStartMs": 133990,
+    "dDurationMs": 1810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 134000,
+    "dDurationMs": 3780,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "컵을",
+      "acAsrConf": 204
+    }, {
+      "utf8": " 족저",
+      "tOffsetMs": 300,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 닫아",
+      "tOffsetMs": 569,
+      "acAsrConf": 61
+    }, {
+      "utf8": " 5분거리",
+      "tOffsetMs": 870,
+      "acAsrConf": 240
+    }, {
+      "utf8": " 라고",
+      "tOffsetMs": 1410,
+      "acAsrConf": 252
+    }, {
+      "utf8": " 했고",
+      "tOffsetMs": 1560,
+      "acAsrConf": 212
+    } ]
+  }, {
+    "tStartMs": 135790,
+    "dDurationMs": 1990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 135800,
+    "dDurationMs": 4140,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "창업",
+      "acAsrConf": 216
+    }, {
+      "utf8": " 공간",
+      "tOffsetMs": 420,
+      "acAsrConf": 147
+    }, {
+      "utf8": " 4",
+      "tOffsetMs": 540,
+      "acAsrConf": 219
+    }, {
+      "utf8": " 여기",
+      "tOffsetMs": 1080,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 숙소",
+      "tOffsetMs": 1350,
+      "acAsrConf": 255
+    }, {
+      "utf8": " 도착해서",
+      "tOffsetMs": 1560,
+      "acAsrConf": 255
+    } ]
+  }, {
+    "tStartMs": 137770,
+    "dDurationMs": 2170,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 137780,
+    "dDurationMs": 4920,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "누가",
+      "acAsrConf": 240
+    }, {
+      "utf8": " 문제와",
+      "tOffsetMs": 510,
+      "acAsrConf": 160
+    }, {
+      "utf8": " 지정",
+      "tOffsetMs": 780,
+      "acAsrConf": 206
+    }, {
+      "utf8": " 확인해요",
+      "tOffsetMs": 1020,
+      "acAsrConf": 230
+    }, {
+      "utf8": " 너무",
+      "tOffsetMs": 1470,
+      "acAsrConf": 237
+    }, {
+      "utf8": " 최대",
+      "tOffsetMs": 1860,
+      "acAsrConf": 244
+    } ]
+  }, {
+    "tStartMs": 139930,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 139940,
+    "dDurationMs": 4350,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "경향을",
+      "acAsrConf": 143
+    }, {
+      "utf8": " 감속",
+      "tOffsetMs": 480,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 타",
+      "tOffsetMs": 870,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 해봤자",
+      "tOffsetMs": 1019,
+      "acAsrConf": 150
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 1769,
+      "acAsrConf": 203
+    }, {
+      "utf8": " 5정도",
+      "tOffsetMs": 1800,
+      "acAsrConf": 111
+    } ]
+  }, {
+    "tStartMs": 142690,
+    "dDurationMs": 1600,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 142700,
+    "dDurationMs": 3420,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "지금",
+      "acAsrConf": 255
+    }, {
+      "utf8": " 나만",
+      "tOffsetMs": 180,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 힘들어",
+      "tOffsetMs": 420,
+      "acAsrConf": 175
+    }, {
+      "utf8": " 없어",
+      "tOffsetMs": 630,
+      "acAsrConf": 235
+    }, {
+      "utf8": " 요샌",
+      "tOffsetMs": 1230,
+      "acAsrConf": 62
+    }, {
+      "utf8": " 때",
+      "tOffsetMs": 1500,
+      "acAsrConf": 64
+    } ]
+  }, {
+    "tStartMs": 144280,
+    "dDurationMs": 1840,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 144290,
+    "dDurationMs": 5309,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "하지만",
+      "acAsrConf": 236
+    }, {
+      "utf8": " 아침에",
+      "tOffsetMs": 330,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 눈",
+      "tOffsetMs": 630,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 번개처럼",
+      "tOffsetMs": 779,
+      "acAsrConf": 249
+    }, {
+      "utf8": " 400",
+      "tOffsetMs": 1169,
+      "acAsrConf": 142
+    } ]
+  }, {
+    "tStartMs": 146110,
+    "dDurationMs": 3489,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 146120,
+    "dDurationMs": 6150,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "500",
+      "acAsrConf": 128
+    }, {
+      "utf8": " 기차가",
+      "tOffsetMs": 600,
+      "acAsrConf": 125
+    }, {
+      "utf8": " 넘고",
+      "tOffsetMs": 1350,
+      "acAsrConf": 180
+    }, {
+      "utf8": " 줄어든",
+      "tOffsetMs": 2190,
+      "acAsrConf": 238
+    }, {
+      "utf8": " 맛밤",
+      "tOffsetMs": 2760,
+      "acAsrConf": 139
+    }, {
+      "utf8": " 에",
+      "tOffsetMs": 3420,
+      "acAsrConf": 149
+    } ]
+  }, {
+    "tStartMs": 149589,
+    "dDurationMs": 2681,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 149599,
+    "dDurationMs": 4591,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "수",
+      "acAsrConf": 149
+    }, {
+      "utf8": " 없어",
+      "tOffsetMs": 421,
+      "acAsrConf": 193
+    }, {
+      "utf8": " 되지",
+      "tOffsetMs": 661,
+      "acAsrConf": 234
+    }, {
+      "utf8": " 듯한",
+      "tOffsetMs": 901,
+      "acAsrConf": 109
+    }, {
+      "utf8": " 하얀",
+      "tOffsetMs": 1411,
+      "acAsrConf": 169
+    }, {
+      "utf8": " 거짓말",
+      "tOffsetMs": 1621,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 봐도",
+      "tOffsetMs": 2461,
+      "acAsrConf": 223
+    } ]
+  }, {
+    "tStartMs": 152260,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 152270,
+    "dDurationMs": 4469,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "좋은",
+      "acAsrConf": 217
+    }, {
+      "utf8": " 다스",
+      "tOffsetMs": 270,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 밥을",
+      "tOffsetMs": 510,
+      "acAsrConf": 119
+    }, {
+      "utf8": " 남겨",
+      "tOffsetMs": 780,
+      "acAsrConf": 216
+    }, {
+      "utf8": " 가지고",
+      "tOffsetMs": 1170,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 다음날",
+      "tOffsetMs": 1290,
+      "acAsrConf": 146
+    } ]
+  }, {
+    "tStartMs": 154180,
+    "dDurationMs": 2559,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 154190,
+    "dDurationMs": 3690,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "톤",
+      "acAsrConf": 233
+    }, {
+      "utf8": " 부터가",
+      "tOffsetMs": 269,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 뒤태가",
+      "tOffsetMs": 840,
+      "acAsrConf": 59
+    }, {
+      "utf8": " 썼고",
+      "tOffsetMs": 1200,
+      "acAsrConf": 60
+    }, {
+      "utf8": " 홍백",
+      "tOffsetMs": 1560,
+      "acAsrConf": 186
+    }, {
+      "utf8": " 양을",
+      "tOffsetMs": 2310,
+      "acAsrConf": 218
+    } ]
+  }, {
+    "tStartMs": 156729,
+    "dDurationMs": 1151,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 156739,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "해놓고",
+      "acAsrConf": 207
+    } ]
+  }, {
+    "tStartMs": 157870,
+    "dDurationMs": 1869,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 157880,
+    "dDurationMs": 3840,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "은",
+      "acAsrConf": 153
+    }, {
+      "utf8": " 국물",
+      "tOffsetMs": 270,
+      "acAsrConf": 137
+    }, {
+      "utf8": " 아트",
+      "tOffsetMs": 630,
+      "acAsrConf": 141
+    }, {
+      "utf8": " 야",
+      "tOffsetMs": 930,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 너",
+      "tOffsetMs": 1050,
+      "acAsrConf": 245
+    } ]
+  }, {
+    "tStartMs": 159729,
+    "dDurationMs": 1991,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 159739,
+    "dDurationMs": 4171,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "왜냐",
+      "acAsrConf": 247
+    }, {
+      "utf8": " 벼룩시장",
+      "tOffsetMs": 661,
+      "acAsrConf": 143
+    }, {
+      "utf8": " 가까운",
+      "tOffsetMs": 1171,
+      "acAsrConf": 139
+    }, {
+      "utf8": " 대로",
+      "tOffsetMs": 1470,
+      "acAsrConf": 132
+    }, {
+      "utf8": " 가든지",
+      "tOffsetMs": 1621,
+      "acAsrConf": 202
+    } ]
+  }, {
+    "tStartMs": 161710,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 161720,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "거기",
+      "acAsrConf": 0
+    }, {
+      "utf8": " 주문",
+      "tOffsetMs": 360,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 굉장",
+      "tOffsetMs": 629,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 양",
+      "tOffsetMs": 1050,
+      "acAsrConf": 233
+    }, {
+      "utf8": " 중앙시장",
+      "tOffsetMs": 1200,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 죄",
+      "tOffsetMs": 1769,
+      "acAsrConf": 67
+    }, {
+      "utf8": " 또",
+      "tOffsetMs": 1980,
+      "acAsrConf": 238
+    } ]
+  }, {
+    "tStartMs": 163900,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 163910,
+    "dDurationMs": 3900,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "가운데서",
+      "acAsrConf": 237
+    }, {
+      "utf8": " 셀",
+      "tOffsetMs": 450,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 잡",
+      "tOffsetMs": 630,
+      "acAsrConf": 196
+    }, {
+      "utf8": " 99",
+      "tOffsetMs": 840,
+      "acAsrConf": 206
+    }, {
+      "utf8": " 아주",
+      "tOffsetMs": 1380,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 문제나",
+      "tOffsetMs": 1590,
+      "acAsrConf": 135
+    } ]
+  }, {
+    "tStartMs": 165910,
+    "dDurationMs": 1900,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 165920,
+    "dDurationMs": 4500,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "중앙",
+      "acAsrConf": 174
+    }, {
+      "utf8": " 한",
+      "tOffsetMs": 390,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 다음에",
+      "tOffsetMs": 510,
+      "acAsrConf": 153
+    }, {
+      "utf8": " 먹고",
+      "tOffsetMs": 810,
+      "acAsrConf": 137
+    }, {
+      "utf8": " 싶은",
+      "tOffsetMs": 1590,
+      "acAsrConf": 143
+    }, {
+      "utf8": " 걸",
+      "tOffsetMs": 1800,
+      "acAsrConf": 142
+    } ]
+  }, {
+    "tStartMs": 167800,
+    "dDurationMs": 2620,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 167810,
+    "dDurationMs": 4080,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "생각해야",
+      "acAsrConf": 130
+    }, {
+      "utf8": " 속세",
+      "tOffsetMs": 360,
+      "acAsrConf": 124
+    }, {
+      "utf8": " 먹지",
+      "tOffsetMs": 630,
+      "acAsrConf": 208
+    }, {
+      "utf8": " 않게",
+      "tOffsetMs": 960,
+      "acAsrConf": 251
+    }, {
+      "utf8": " 굿",
+      "tOffsetMs": 1140,
+      "acAsrConf": 163
+    } ]
+  }, {
+    "tStartMs": 170410,
+    "dDurationMs": 1480,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 170420,
+    "dDurationMs": 4440,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "타가",
+      "acAsrConf": 136
+    }, {
+      "utf8": " 언더",
+      "tOffsetMs": 270,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 아냐",
+      "tOffsetMs": 510,
+      "acAsrConf": 224
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 720,
+      "acAsrConf": 213
+    }, {
+      "utf8": " 이",
+      "tOffsetMs": 1050,
+      "acAsrConf": 195
+    }, {
+      "utf8": " 개발로",
+      "tOffsetMs": 1110,
+      "acAsrConf": 226
+    } ]
+  }, {
+    "tStartMs": 171880,
+    "dDurationMs": 2980,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 171890,
+    "dDurationMs": 5160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "교양정보",
+      "acAsrConf": 201
+    }, {
+      "utf8": " 이같은",
+      "tOffsetMs": 420,
+      "acAsrConf": 95
+    }, {
+      "utf8": " 또",
+      "tOffsetMs": 1349,
+      "acAsrConf": 245
+    }, {
+      "utf8": " 양대",
+      "tOffsetMs": 1440,
+      "acAsrConf": 60
+    }, {
+      "utf8": " 귀엽죠",
+      "tOffsetMs": 2190,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 근데",
+      "tOffsetMs": 2700,
+      "acAsrConf": 216
+    } ]
+  }, {
+    "tStartMs": 174850,
+    "dDurationMs": 2200,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 174860,
+    "dDurationMs": 4890,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "제가",
+      "acAsrConf": 159
+    }, {
+      "utf8": " 까",
+      "tOffsetMs": 209,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 390,
+      "acAsrConf": 216
+    }, {
+      "utf8": " 쥐",
+      "tOffsetMs": 570,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 저가",
+      "tOffsetMs": 750,
+      "acAsrConf": 158
+    }, {
+      "utf8": " 내",
+      "tOffsetMs": 989,
+      "acAsrConf": 108
+    }, {
+      "utf8": " 빨리",
+      "tOffsetMs": 1200,
+      "acAsrConf": 132
+    }, {
+      "utf8": " 먹는다",
+      "tOffsetMs": 1920,
+      "acAsrConf": 233
+    } ]
+  }, {
+    "tStartMs": 177040,
+    "dDurationMs": 2710,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 177050,
+    "dDurationMs": 4710,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "받게끔",
+      "acAsrConf": 167
+    }, {
+      "utf8": " 해준",
+      "tOffsetMs": 570,
+      "acAsrConf": 141
+    }, {
+      "utf8": " 좋게",
+      "tOffsetMs": 990,
+      "acAsrConf": 238
+    }, {
+      "utf8": " 약방",
+      "tOffsetMs": 1290,
+      "acAsrConf": 138
+    }, {
+      "utf8": " 쉽게",
+      "tOffsetMs": 1799,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 찌고",
+      "tOffsetMs": 2519,
+      "acAsrConf": 216
+    } ]
+  }, {
+    "tStartMs": 179740,
+    "dDurationMs": 2020,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 179750,
+    "dDurationMs": 4230,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "싶어",
+      "acAsrConf": 248
+    }, {
+      "utf8": " 약간",
+      "tOffsetMs": 150,
+      "acAsrConf": 98
+    }, {
+      "utf8": " 더",
+      "tOffsetMs": 599,
+      "acAsrConf": 178
+    }, {
+      "utf8": " 80초",
+      "tOffsetMs": 690,
+      "acAsrConf": 232
+    }, {
+      "utf8": " 근데",
+      "tOffsetMs": 1319,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 걔",
+      "tOffsetMs": 1470,
+      "acAsrConf": 231
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 1680,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 더",
+      "tOffsetMs": 1860,
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 181750,
+    "dDurationMs": 2230,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 181760,
+    "dDurationMs": 4260,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "수",
+      "acAsrConf": 207
+    }, {
+      "utf8": " 너를",
+      "tOffsetMs": 180,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 지금",
+      "tOffsetMs": 540,
+      "acAsrConf": 78
+    }, {
+      "utf8": " 발치",
+      "tOffsetMs": 780,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 나온다",
+      "tOffsetMs": 1080,
+      "acAsrConf": 183
+    }, {
+      "utf8": " 불면의",
+      "tOffsetMs": 1440,
+      "acAsrConf": 0
+    } ]
+  }, {
+    "tStartMs": 183970,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 183980,
+    "dDurationMs": 3960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "양들이",
+      "acAsrConf": 241
+    }, {
+      "utf8": " 아",
+      "tOffsetMs": 540,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 김",
+      "tOffsetMs": 630,
+      "acAsrConf": 115
+    }, {
+      "utf8": " 이기야",
+      "tOffsetMs": 1050,
+      "acAsrConf": 119
+    }, {
+      "utf8": " 여러분의",
+      "tOffsetMs": 1560,
+      "acAsrConf": 223
+    }, {
+      "utf8": " 카페",
+      "tOffsetMs": 1830,
+      "acAsrConf": 255
+    } ]
+  }, {
+    "tStartMs": 186010,
+    "dDurationMs": 1930,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 186020,
+    "dDurationMs": 4020,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "막",
+      "acAsrConf": 0
+    }, {
+      "utf8": " 가자",
+      "tOffsetMs": 150,
+      "acAsrConf": 167
+    }, {
+      "utf8": " 어여",
+      "tOffsetMs": 359,
+      "acAsrConf": 165
+    }, {
+      "utf8": " 카프",
+      "tOffsetMs": 750,
+      "acAsrConf": 95
+    }, {
+      "utf8": " 총",
+      "tOffsetMs": 1020,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 않은",
+      "tOffsetMs": 1320,
+      "acAsrConf": 109
+    }, {
+      "utf8": " 차량은",
+      "tOffsetMs": 1590,
+      "acAsrConf": 66
+    } ]
+  }, {
+    "tStartMs": 187930,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 187940,
+    "dDurationMs": 5360,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "나타내어",
+      "acAsrConf": 227
+    }, {
+      "utf8": " 등위",
+      "tOffsetMs": 390,
+      "acAsrConf": 128
+    }, {
+      "utf8": " 이모님이",
+      "tOffsetMs": 780,
+      "acAsrConf": 200
+    } ]
+  }, {
+    "tStartMs": 190030,
+    "dDurationMs": 3270,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 190040,
+    "dDurationMs": 4029,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "엄청",
+      "acAsrConf": 78
+    }, {
+      "utf8": " 잘",
+      "tOffsetMs": 720,
+      "acAsrConf": 239
+    }, {
+      "utf8": " 되어",
+      "tOffsetMs": 870,
+      "acAsrConf": 215
+    }, {
+      "utf8": " 비자",
+      "tOffsetMs": 1140,
+      "acAsrConf": 114
+    }, {
+      "utf8": " 화는",
+      "tOffsetMs": 1620,
+      "acAsrConf": 100
+    }, {
+      "utf8": " 개코",
+      "tOffsetMs": 2010,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 있고",
+      "tOffsetMs": 2430,
+      "acAsrConf": 130
+    } ]
+  }, {
+    "tStartMs": 193290,
+    "dDurationMs": 779,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 193300,
+    "dDurationMs": 2769,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[음악]"
+    } ]
+  }, {
+    "tStartMs": 194059,
+    "dDurationMs": 2010,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 194069,
+    "dDurationMs": 2000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "으",
+      "acAsrConf": 232
+    } ]
+  }, {
+    "tStartMs": 197780,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 197790,
+    "dDurationMs": 3720,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "이렇게",
+      "acAsrConf": 249
+    }, {
+      "utf8": " 닮았다",
+      "tOffsetMs": 210,
+      "acAsrConf": 234
+    }, {
+      "utf8": " 음",
+      "tOffsetMs": 570,
+      "acAsrConf": 207
+    }, {
+      "utf8": " 그대",
+      "tOffsetMs": 870,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 플리스",
+      "tOffsetMs": 1050,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 게",
+      "tOffsetMs": 1380,
+      "acAsrConf": 227
+    } ]
+  }, {
+    "tStartMs": 199370,
+    "dDurationMs": 2140,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 199380,
+    "dDurationMs": 4800,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "누구야",
+      "acAsrConf": 245
+    }, {
+      "utf8": " 드라마",
+      "tOffsetMs": 300,
+      "acAsrConf": 208
+    }, {
+      "utf8": " 거",
+      "tOffsetMs": 660,
+      "acAsrConf": 223
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 840,
+      "acAsrConf": 251
+    }, {
+      "utf8": " 협력",
+      "tOffsetMs": 1230,
+      "acAsrConf": 215
+    }, {
+      "utf8": " 방향",
+      "tOffsetMs": 1530,
+      "acAsrConf": 215
+    }, {
+      "utf8": " 깨게",
+      "tOffsetMs": 1710,
+      "acAsrConf": 241
+    } ]
+  }, {
+    "tStartMs": 201500,
+    "dDurationMs": 2680,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 201510,
+    "dDurationMs": 4890,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "4",
+      "acAsrConf": 206
+    }, {
+      "utf8": " 그건",
+      "tOffsetMs": 540,
+      "acAsrConf": 117
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 720,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 억울해",
+      "tOffsetMs": 810,
+      "acAsrConf": 230
+    }, {
+      "utf8": " 해봤어",
+      "tOffsetMs": 1080,
+      "acAsrConf": 225
+    }, {
+      "utf8": " 백야",
+      "tOffsetMs": 1680,
+      "acAsrConf": 247
+    } ]
+  }, {
+    "tStartMs": 204170,
+    "dDurationMs": 2230,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 204180,
+    "dDurationMs": 4200,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "전",
+      "acAsrConf": 248
+    }, {
+      "utf8": " 이제",
+      "tOffsetMs": 210,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 임플란",
+      "tOffsetMs": 390,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 성가",
+      "tOffsetMs": 900,
+      "acAsrConf": 149
+    }, {
+      "utf8": " 봐",
+      "tOffsetMs": 1140,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 이것도",
+      "tOffsetMs": 1590,
+      "acAsrConf": 208
+    }, {
+      "utf8": " 싶은",
+      "tOffsetMs": 1860,
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 206390,
+    "dDurationMs": 1990,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 206400,
+    "dDurationMs": 3750,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "총이나",
+      "acAsrConf": 242
+    }, {
+      "utf8": " 확신",
+      "tOffsetMs": 390,
+      "acAsrConf": 219
+    }, {
+      "utf8": " 짝",
+      "tOffsetMs": 690,
+      "acAsrConf": 200
+    }, {
+      "utf8": " 대부업",
+      "tOffsetMs": 810,
+      "acAsrConf": 137
+    }, {
+      "utf8": " 따라서",
+      "tOffsetMs": 1230,
+      "acAsrConf": 236
+    }, {
+      "utf8": " 너무",
+      "tOffsetMs": 1650,
+      "acAsrConf": 150
+    } ]
+  }, {
+    "tStartMs": 208370,
+    "dDurationMs": 1780,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 208380,
+    "dDurationMs": 3810,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "발리스타",
+      "acAsrConf": 143
+    }, {
+      "utf8": " 키워",
+      "tOffsetMs": 390,
+      "acAsrConf": 248
+    }, {
+      "utf8": " 어울렸던",
+      "tOffsetMs": 660,
+      "acAsrConf": 249
+    }, {
+      "utf8": " 것",
+      "tOffsetMs": 1170,
+      "acAsrConf": 247
+    }, {
+      "utf8": " 같아요",
+      "tOffsetMs": 1320,
+      "acAsrConf": 247
+    }, {
+      "utf8": " 딱",
+      "tOffsetMs": 1620,
+      "acAsrConf": 203
+    } ]
+  }, {
+    "tStartMs": 210140,
+    "dDurationMs": 2050,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 210150,
+    "dDurationMs": 4620,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "팔로우",
+      "acAsrConf": 207
+    }, {
+      "utf8": " 날",
+      "tOffsetMs": 360,
+      "acAsrConf": 239
+    }, {
+      "utf8": " 나의",
+      "tOffsetMs": 570,
+      "acAsrConf": 152
+    }, {
+      "utf8": " 말로",
+      "tOffsetMs": 1380,
+      "acAsrConf": 224
+    }, {
+      "utf8": " 임하는",
+      "tOffsetMs": 1710,
+      "acAsrConf": 131
+    }, {
+      "utf8": " 게",
+      "tOffsetMs": 1980,
+      "acAsrConf": 145
+    } ]
+  }, {
+    "tStartMs": 212180,
+    "dDurationMs": 2590,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 212190,
+    "dDurationMs": 5490,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "있잖아",
+      "acAsrConf": 129
+    }, {
+      "utf8": " 쪽팔릴",
+      "tOffsetMs": 270,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 문자",
+      "tOffsetMs": 690,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 2",
+      "tOffsetMs": 900,
+      "acAsrConf": 165
+    }, {
+      "utf8": " 대포장",
+      "tOffsetMs": 1350,
+      "acAsrConf": 123
+    }, {
+      "utf8": " 조커가",
+      "tOffsetMs": 1680,
+      "acAsrConf": 121
+    } ]
+  }, {
+    "tStartMs": 214760,
+    "dDurationMs": 2920,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 214770,
+    "dDurationMs": 5160,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "신체",
+      "acAsrConf": 151
+    }, {
+      "utf8": " 인생이",
+      "tOffsetMs": 300,
+      "acAsrConf": 201
+    }, {
+      "utf8": " 김이",
+      "tOffsetMs": 690,
+      "acAsrConf": 81
+    }, {
+      "utf8": " 해봐야",
+      "tOffsetMs": 960,
+      "acAsrConf": 230
+    }, {
+      "utf8": " 그냥",
+      "tOffsetMs": 1830,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 갖다가",
+      "tOffsetMs": 2490,
+      "acAsrConf": 191
+    } ]
+  }, {
+    "tStartMs": 217670,
+    "dDurationMs": 2260,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 217680,
+    "dDurationMs": 4380,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "수정하자",
+      "acAsrConf": 218
+    }, {
+      "utf8": " 잡았어",
+      "tOffsetMs": 690,
+      "acAsrConf": 204
+    } ]
+  }, {
+    "tStartMs": 219920,
+    "dDurationMs": 2140,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 219930,
+    "dDurationMs": 4890,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "이문을",
+      "acAsrConf": 143
+    }, {
+      "utf8": " 계산좀",
+      "tOffsetMs": 270,
+      "acAsrConf": 133
+    }, {
+      "utf8": " 해주세요",
+      "tOffsetMs": 690,
+      "acAsrConf": 227
+    }, {
+      "utf8": " 세상에",
+      "tOffsetMs": 1230,
+      "acAsrConf": 203
+    }, {
+      "utf8": " 딱",
+      "tOffsetMs": 1500,
+      "acAsrConf": 205
+    }, {
+      "utf8": " 왜",
+      "tOffsetMs": 1950,
+      "acAsrConf": 214
+    } ]
+  }, {
+    "tStartMs": 222050,
+    "dDurationMs": 2770,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 222060,
+    "dDurationMs": 5220,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "더",
+      "acAsrConf": 128
+    }, {
+      "utf8": " 힐",
+      "tOffsetMs": 570,
+      "acAsrConf": 59
+    }, {
+      "utf8": " 날아",
+      "tOffsetMs": 930,
+      "acAsrConf": 104
+    }, {
+      "utf8": " 올라",
+      "tOffsetMs": 1170,
+      "acAsrConf": 115
+    }, {
+      "utf8": " 감도",
+      "tOffsetMs": 1620,
+      "acAsrConf": 0
+    }, {
+      "utf8": " 없구요",
+      "tOffsetMs": 1920,
+      "acAsrConf": 209
+    }, {
+      "utf8": " 텐트만",
+      "tOffsetMs": 2370,
+      "acAsrConf": 153
+    } ]
+  }, {
+    "tStartMs": 224810,
+    "dDurationMs": 2470,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 224820,
+    "dDurationMs": 3870,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "세탁",
+      "acAsrConf": 243
+    }, {
+      "utf8": " 뭐",
+      "tOffsetMs": 600,
+      "acAsrConf": 244
+    }, {
+      "utf8": " 잘",
+      "tOffsetMs": 810,
+      "acAsrConf": 202
+    }, {
+      "utf8": " 좀",
+      "tOffsetMs": 1230,
+      "acAsrConf": 226
+    }, {
+      "utf8": " 멈춰줘",
+      "tOffsetMs": 1410,
+      "acAsrConf": 178
+    }, {
+      "utf8": " 골로",
+      "tOffsetMs": 1710,
+      "acAsrConf": 195
+    }, {
+      "utf8": " 생각과",
+      "tOffsetMs": 1980,
+      "acAsrConf": 169
+    } ]
+  }, {
+    "tStartMs": 227270,
+    "dDurationMs": 1420,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 227280,
+    "dDurationMs": 3150,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "히터가",
+      "acAsrConf": 203
+    }, {
+      "utf8": " 있으며",
+      "tOffsetMs": 360,
+      "acAsrConf": 170
+    }, {
+      "utf8": " 닫혀버린",
+      "tOffsetMs": 600,
+      "acAsrConf": 167
+    }, {
+      "utf8": " 그만의",
+      "tOffsetMs": 870,
+      "acAsrConf": 62
+    } ]
+  }, {
+    "tStartMs": 228680,
+    "dDurationMs": 1750,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 228690,
+    "dDurationMs": 4520,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "이번에도",
+      "acAsrConf": 202
+    }, {
+      "utf8": " 풍장",
+      "tOffsetMs": 540,
+      "acAsrConf": 111
+    } ]
+  }, {
+    "tStartMs": 230420,
+    "dDurationMs": 2790,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 230430,
+    "dDurationMs": 2780,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "생각하자",
+      "acAsrConf": 235
+    } ]
+  }, {
+    "tStartMs": 233810,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 233820,
+    "dDurationMs": 2940,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "5",
+      "acAsrConf": 212
+    } ]
+  }, {
+    "tStartMs": 234650,
+    "dDurationMs": 2110,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 234660,
+    "dDurationMs": 3000,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "동업자가",
+      "acAsrConf": 123
+    }, {
+      "utf8": " 3개",
+      "tOffsetMs": 360,
+      "acAsrConf": 220
+    }, {
+      "utf8": " 섬으로",
+      "tOffsetMs": 690,
+      "acAsrConf": 232
+    }, {
+      "utf8": " 드립니다",
+      "tOffsetMs": 930,
+      "acAsrConf": 215
+    } ]
+  }, {
+    "tStartMs": 236750,
+    "dDurationMs": 910,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 236760,
+    "dDurationMs": 2810,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "아까",
+      "acAsrConf": 131
+    } ]
+  }, {
+    "tStartMs": 237650,
+    "dDurationMs": 1920,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 237660,
+    "dDurationMs": 4960,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "괴로워요",
+      "acAsrConf": 241
+    } ]
+  }, {
+    "tStartMs": 239560,
+    "dDurationMs": 3060,
+    "wWinId": 1,
+    "aAppend": 1,
+    "segs": [ {
+      "utf8": "\n"
+    } ]
+  }, {
+    "tStartMs": 239570,
+    "dDurationMs": 3050,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "[음악]"
+    } ]
+  } ]
+}
