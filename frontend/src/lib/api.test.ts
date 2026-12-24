@@ -1,6 +1,9 @@
 const answer = (body: unknown, status = 200) =>
   vi.fn(() => Promise.resolve(new Response(JSON.stringify(body), { status })))
 
+// A cached list would hide a video that was just synced.
+const fresh = { cache: 'no-cache' }
+
 async function load(mode: string) {
   vi.resetModules()
   vi.stubEnv('MODE', mode)
@@ -20,8 +23,8 @@ describe('reading videos', () => {
     const api = await load('development')
     await api.listVideos()
     await api.getVideo('abc')
-    expect(fetch).toHaveBeenNthCalledWith(1, '/api/videos', undefined)
-    expect(fetch).toHaveBeenNthCalledWith(2, '/api/videos/abc', undefined)
+    expect(fetch).toHaveBeenNthCalledWith(1, '/api/videos', fresh)
+    expect(fetch).toHaveBeenNthCalledWith(2, '/api/videos/abc', fresh)
   })
 
   it('reads the files of the hosted copy, under its base path', async () => {
@@ -31,10 +34,10 @@ describe('reading videos', () => {
     await api.listVideos()
     await api.getVideo('abc')
     expect(fetch).toHaveBeenNthCalledWith(
-      1, '/site/data/videos.json', undefined,
+      1, '/site/data/videos.json', fresh,
     )
     expect(fetch).toHaveBeenNthCalledWith(
-      2, '/site/data/videos/abc.json', undefined,
+      2, '/site/data/videos/abc.json', fresh,
     )
   })
 

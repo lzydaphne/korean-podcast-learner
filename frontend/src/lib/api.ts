@@ -23,7 +23,9 @@ export function isNotEmbeddable(reason: unknown): boolean {
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   let response: Response
   try {
-    response = await fetch(path, init)
+    // GitHub Pages lets a browser reuse a file for ten minutes, which hides
+    // a video that was just synced. This asks whether the file changed.
+    response = await fetch(path, { cache: 'no-cache', ...init })
   } catch {
     throw new Error(
       READ_ONLY
