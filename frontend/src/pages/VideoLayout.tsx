@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, useNavigate, useParams } from 'react-router-dom'
 import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
+import { ElsewhereContext, useOtherVideos } from '../hooks/useCards'
 import { deleteVideo, getVideo, pullVideo, submitVideo } from '../lib/api'
 import { READ_ONLY } from '../lib/site'
 import {
@@ -120,12 +121,18 @@ const TAB_CLASS = ({ isActive: active }: { isActive: boolean }) =>
     active ? 'bg-fill text-white' : 'text-muted hover:text-ink'
   }`
 
+/** A link to another video starts it anew, with nothing of the last one. */
 export default function VideoLayout() {
   const { id = '' } = useParams()
+  return <VideoFrame key={id} id={id} />
+}
+
+function VideoFrame({ id }: { id: string }) {
   const navigate = useNavigate()
   const [video, setVideo] = useState<Video | null>(null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
+  const elsewhere = useOtherVideos(id, !!video && isReady(video))
 
   useEffect(() => {
     let cancelled = false
@@ -240,7 +247,11 @@ export default function VideoLayout() {
           </button>
         </div>
       )}
-      {video && isReady(video) && <Outlet context={video} />}
+      {video && isReady(video) && (
+        <ElsewhereContext value={elsewhere}>
+          <Outlet context={video} />
+        </ElsewhereContext>
+      )}
     </div>
   )
 }

@@ -5,9 +5,15 @@ import Icon from '../components/Icon'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
 import { useStoredFlag } from '../hooks/useStoredFlag'
-import { KNOWN_WORDS, useStoredSet } from '../hooks/useStoredSet'
+import {
+  KNOWN_WORDS,
+  STARRED_GRAMMAR,
+  STARRED_WORDS,
+  useStoredSet,
+} from '../hooks/useStoredSet'
 import { countByLevel, filterGrammar, filterVocabulary } from '../lib/study'
 import type { VocabSort } from '../lib/study'
+import { grammarKey } from '../lib/words'
 import { LEVELS } from '../types/video'
 import type {
   Level,
@@ -40,6 +46,9 @@ export default function StudyPage() {
 
   const [known, setKnown] = useStoredSet(KNOWN_WORDS)
   const [hideKnown, setHideKnown] = useStoredFlag('hide-known', true)
+  const [starredWords] = useStoredSet(STARRED_WORDS)
+  const [starredGrammar] = useStoredSet(STARRED_GRAMMAR)
+  const [starsWanted, setStarsWanted] = useState(false)
   // The word that was marked last. Its card is gone, so offer it back.
   const [marked, setMarked] = useState<VocabEntry | null>(null)
 
@@ -54,17 +63,31 @@ export default function StudyPage() {
         : video.vocabulary,
     [video.vocabulary, known, hideKnown],
   )
+  const starred = useMemo(
+    () => ({
+      vocabulary: words.filter((entry) => starredWords.has(entry.id)),
+      grammar: video.grammar.filter((entry) =>
+        starredGrammar.has(grammarKey(entry)),
+      ),
+    }),
+    [words, video.grammar, starredWords, starredGrammar],
+  )
+  const starCount = tab === 'transcript' ? 0 : starred[tab].length
+  // Without a star left, the list would be empty and its switch gone.
+  const starsOnly = starsWanted && starCount > 0
+  const wordList = starsOnly ? starred.vocabulary : words
+  const grammarList = starsOnly ? starred.grammar : video.grammar
   const vocabulary = useMemo(
-    () => filterVocabulary(words, { levels, query }, sort),
-    [words, levels, query, sort],
+    () => filterVocabulary(wordList, { levels, query }, sort),
+    [wordList, levels, query, sort],
   )
   const grammar = useMemo(
-    () => filterGrammar(video.grammar, { levels, query }),
-    [video.grammar, levels, query],
+    () => filterGrammar(grammarList, { levels, query }),
+    [grammarList, levels, query],
   )
   const levelCounts = useMemo(
-    () => countByLevel(tab === 'grammar' ? video.grammar : words),
-    [tab, video.grammar, words],
+    () => countByLevel(tab === 'grammar' ? grammarList : wordList),
+    [tab, grammarList, wordList],
   )
   const lookedUp = lookup
     ? video.vocabulary.find((entry) => entry.id === lookup)
@@ -143,6 +166,16 @@ export default function StudyPage() {
             aria-label="TOPIK 級數"
             className="scroll-row -mx-4 flex basis-[calc(100%+2rem)] gap-2 overflow-x-auto px-4 sm:mx-0 sm:basis-auto sm:px-0"
           >
+            {starCount > 0 && (
+              <Toggle
+                label={`只看星號 ${starCount}`}
+                checked={starsOnly}
+                onChange={(on) => {
+                  setStarsWanted(on)
+                  setLimit(PAGE_SIZE)
+                }}
+              />
+            )}
             {tab === 'vocabulary' && knownCount > 0 && (
               <Toggle
                 label={`隱藏已會 ${knownCount}`}

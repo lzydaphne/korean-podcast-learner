@@ -295,6 +295,12 @@ export default function HomePage() {
             >
               常見單字 →
             </Link>
+            <Link
+              to="/stars"
+              className="inline-flex min-h-11 items-center rounded-xl px-3 text-sm font-semibold text-accent hover:bg-accent-soft"
+            >
+              星號卡片 →
+            </Link>
             {!READ_ONLY && (
               <button
                 type="button"

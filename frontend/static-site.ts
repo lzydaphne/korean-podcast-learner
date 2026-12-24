@@ -1,7 +1,7 @@
 import { copyFileSync, existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Plugin } from 'vite'
-import { collectWords } from './src/lib/words'
+import { collectCards } from './src/lib/words'
 
 /** Read the finished videos, newest first, as the backend returns them. */
 export function readVideos(root: string) {
@@ -43,8 +43,8 @@ export function staticSite(root: string): Plugin {
         })
       emit('data/videos.json', videos.map(({ meta }) => meta))
       emit(
-        'data/words.json',
-        collectWords(
+        'data/cards.json',
+        collectCards(
           videos.map(({ meta, content }) => ({ ...content, id: meta.id })),
         ),
       )
