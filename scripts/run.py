@@ -63,6 +63,8 @@ def main(argv):
         start([npm, "run", "dev", "--", "--host", host],
               cwd=ROOT / "frontend"),
     ]
+    # Without this, a SIGTERM from launchd would leave the servers running.
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
     try:
         while all(server.poll() is None for server in servers):
             time.sleep(1)

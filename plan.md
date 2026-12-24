@@ -139,6 +139,16 @@ data/videos/<video id>/
   read, because the metadata travels between computers and the video file
   does not.
 
+- `inbox.py` reads one unlisted YouTube playlist on a background thread and
+  submits its new videos: one at a time, at most five a day. The state is
+  in `data/inbox.json`, which git ignores, so only the computer where the
+  playlist was connected works on it. Before submitting, it skips the
+  videos that are already on GitHub. `recover` marks a video that a restart
+  cut off as `interrupted`, and the inbox submits it again. The routes are
+  `GET`, `PUT` and `DELETE /api/inbox` and `POST /api/inbox/check`.
+- A playlist was chosen over a form on the hosted copy: that copy has no
+  backend, and a write from it would need a token on the phone.
+
 ## Frontend
 
 - `/` lists the videos and accepts a new link. It offers the last video

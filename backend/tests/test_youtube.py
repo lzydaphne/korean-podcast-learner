@@ -1,5 +1,7 @@
 import pytest
+import yt_dlp
 
+from podcast_learner import errors
 from podcast_learner import youtube
 
 
@@ -29,6 +31,46 @@ def test_parse_video_id_accepts_the_common_url_forms(url):
 ])
 def test_parse_video_id_rejects_everything_else(url):
     assert youtube.parse_video_id(url) is None
+
+
+@pytest.mark.parametrize("url, expected", [
+    ("https://youtube.com/playlist?list=PLabcdefghijkl&si=x",
+     "PLabcdefghijkl"),
+    ("https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=PLabcdefghijkl",
+     "PLabcdefghijkl"),
+    # Watch later needs a login, and a mix has no fixed content.
+    ("https://www.youtube.com/playlist?list=WL", None),
+    ("https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ",
+     None),
+    ("https://example.com/playlist?list=PLabcdefghijkl", None),
+    ("https://youtu.be/dQw4w9WgXcQ", None),
+])
+def test_parse_playlist_id_accepts_only_lists_of_a_user(url, expected):
+    assert youtube.parse_playlist_id(url) == expected
+
+
+def test_fetch_playlist_keeps_only_the_videos(monkeypatch):
+    entries = [
+        {"id": "dQw4w9WgXcQ", "title": "영상"},
+        None,
+        {"id": "UCnotavideo-but-a-channel", "title": "채널"},
+    ]
+    monkeypatch.setattr(
+        yt_dlp.YoutubeDL, "extract_info",
+        lambda self, url, download: {"title": "韓文", "entries": entries})
+
+    assert youtube.fetch_playlist("PLabcdefghijkl") == {
+        "title": "韓文",
+        "videos": [{"id": "dQw4w9WgXcQ", "title": "영상"}]}
+
+
+def test_private_playlist_tells_what_to_change(monkeypatch):
+    def refuse(self, url, download):
+        raise yt_dlp.utils.DownloadError("The playlist does not exist.")
+
+    monkeypatch.setattr(yt_dlp.YoutubeDL, "extract_info", refuse)
+    with pytest.raises(errors.PipelineError, match="不公開"):
+        youtube.fetch_playlist("PLabcdefghijkl")
 
 
 @pytest.mark.parametrize("page, status", [

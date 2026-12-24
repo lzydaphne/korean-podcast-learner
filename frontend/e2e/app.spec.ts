@@ -18,6 +18,16 @@ const META = {
   counts: { segments: 2, vocabulary: 2, grammar: 1 },
 }
 
+const INBOX = {
+  playlist: '',
+  title: '',
+  waiting: 0,
+  limit: 5,
+  limit_reached: false,
+  error: '',
+  skipped: [],
+}
+
 const VIDEO = {
   ...META,
   segments: [
@@ -96,6 +106,9 @@ const VIDEO = {
 
 async function mockBackend(page: Page) {
   await page.route('**/api/videos', (route) => route.fulfill({ json: [META] }))
+  await page.route('**/api/inbox', (route) =>
+    route.fulfill({ json: INBOX }),
+  )
   await page.route('**/api/videos/abcdefghijk', (route) =>
     route.fulfill({ json: VIDEO }),
   )
@@ -256,6 +269,58 @@ test('the sync button exchanges videos and reports what came', async ({
     '同步完成：新增 1 部影片。',
   )
   expect(synced).toBe(1)
+})
+
+test('a playlist brings videos from the phone', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 })
+  let inbox = { ...INBOX }
+  let checks = 0
+  await page.route('**/api/inbox', (route) => {
+    const request = route.request()
+    if (request.method() === 'PUT') {
+      const { url } = request.postDataJSON() as { url: string }
+      if (!url.includes('list=PL')) {
+        return route.fulfill({
+          status: 400,
+          json: { detail: '請貼上播放清單的連結。', code: 'error' },
+        })
+      }
+      inbox = { ...INBOX, playlist: 'PL1', title: '韓文', waiting: 2 }
+    } else if (request.method() === 'DELETE') {
+      inbox = { ...INBOX }
+    }
+    return route.fulfill({ json: inbox })
+  })
+  await page.route('**/api/inbox/check', (route) => {
+    checks += 1
+    inbox = {
+      ...inbox,
+      waiting: 0,
+      skipped: [
+        { id: 'x', title: '막힌 영상', url: 'https://youtu.be/x', error: '不能嵌入' },
+      ] as never[],
+    }
+    return route.fulfill({ json: inbox })
+  })
+
+  await page.goto('/')
+  await page.getByText('從手機加影片').click()
+  const field = page.getByLabel('播放清單連結')
+  await field.fill('https://youtu.be/abcdefghijk')
+  await page.getByRole('button', { name: '連接' }).click()
+  await expect(page.getByRole('alert')).toHaveText('請貼上播放清單的連結。')
+
+  await field.fill('https://youtube.com/playlist?list=PL1')
+  await page.getByRole('button', { name: '連接' }).click()
+  await expect(page.getByRole('status')).toContainText('還有 2 部')
+  await page.getByRole('button', { name: '立即檢查' }).click()
+  await expect(page.getByRole('link', { name: '막힌 영상' })).toBeVisible()
+  expect(checks).toBe(1)
+  const width = await page.evaluate(() => document.documentElement.scrollWidth)
+  expect(width).toBe(375)
+
+  await page.getByRole('button', { name: '停止使用這個清單' }).click()
+  await expect(field).toBeVisible()
 })
 
 test('study mode filters vocabulary and lists grammar', async ({ page }) => {

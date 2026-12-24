@@ -1,11 +1,14 @@
 """FastAPI application. All routes live under ``/api``."""
 
+import contextlib
+
 from fastapi import APIRouter, FastAPI, HTTPException
 from fastapi import responses
 import pydantic
 
 from podcast_learner import config
 from podcast_learner import errors
+from podcast_learner import inbox as inbox_module
 from podcast_learner import pipeline as pipeline_module
 from podcast_learner import store as store_module
 
@@ -13,6 +16,10 @@ from podcast_learner import store as store_module
 class SubmitRequest(pydantic.BaseModel):
     url: str
     download: bool = False
+
+
+class InboxRequest(pydantic.BaseModel):
+    url: str
 
 
 class FolderRequest(pydantic.BaseModel):
@@ -29,11 +36,13 @@ def _refusal(exc):
         status_code=400, content={"detail": str(exc), "code": exc.code})
 
 
-def create_app(pipeline=None):
+def create_app(pipeline=None, inbox=None):
     """Return the application.
 
     :param pipeline: A ``pipeline.Pipeline``. The default one stores data
         under the configured data directory.
+    :param inbox: An ``inbox.Inbox``. The default one keeps its state
+        beside the videos of the pipeline.
     """
     if pipeline is None:
         settings = config.load()
@@ -41,6 +50,9 @@ def create_app(pipeline=None):
             store_module.Store(settings.data_dir), settings)
         pipeline.recover()
     store = pipeline.store
+    if inbox is None:
+        inbox = inbox_module.Inbox(
+            pipeline, store.videos_dir().parent / "inbox.json")
     router = APIRouter(prefix="/api")
 
     def require_meta(video_id):
@@ -73,6 +85,25 @@ def create_app(pipeline=None):
             return pipeline.sync()
         except errors.PipelineError as exc:
             return _refusal(exc)
+
+    @router.get("/inbox")
+    def get_inbox():
+        return inbox.status()
+
+    @router.put("/inbox")
+    def connect_inbox(request: InboxRequest):
+        try:
+            return inbox.connect(request.url)
+        except errors.PipelineError as exc:
+            return _refusal(exc)
+
+    @router.delete("/inbox")
+    def disconnect_inbox():
+        return inbox.disconnect()
+
+    @router.post("/inbox/check")
+    def check_inbox():
+        return inbox.check()
 
     @router.get("/videos/{video_id}")
     def get_video(video_id: str):
@@ -132,7 +163,14 @@ def create_app(pipeline=None):
                 status_code=409, detail="影片還在處理中，無法刪除。")
         pipeline.delete(video_id)
 
-    app = FastAPI(title="Korean Podcast Learner")
+    # Not at import: the tests import this module, and must not start work.
+    @contextlib.asynccontextmanager
+    async def lifespan(_app):
+        inbox.start()
+        yield
+        inbox.stop()
+
+    app = FastAPI(title="Korean Podcast Learner", lifespan=lifespan)
     app.include_router(router)
     return app
 

@@ -39,7 +39,7 @@ default: help
 help:
 	@echo "Backend:  pyinstall serve pytest flake8"
 	@echo "Frontend: npminstall dev build site vitest e2e eslint tsc"
-	@echo "Both:     install run test lint checktws"
+	@echo "Both:     install run autostart autostart-off test lint checktws"
 
 # Install
 
@@ -72,6 +72,16 @@ run:
 	while kill -0 $$backend 2>/dev/null && kill -0 $$frontend 2>/dev/null; \
 		do sleep 1; done
 endif
+
+# Start the app at every login, without a terminal window.
+.PHONY: autostart
+autostart:
+	$(PYTHON) $(ROOT)/scripts/autostart.py on $(PYTHON) $(BACKEND_APP) \
+		$(BACKEND_HOST) $(BACKEND_PORT) $(HOST)
+
+.PHONY: autostart-off
+autostart-off:
+	$(PYTHON) $(ROOT)/scripts/autostart.py off
 
 .PHONY: serve
 serve:

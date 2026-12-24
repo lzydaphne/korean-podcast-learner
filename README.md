@@ -201,6 +201,29 @@ repository is public and an analysis contains the subtitles of the video,
 so analyze only videos whose creators agreed. Downloaded audio and video
 are never committed.
 
+### Adding Videos From a Phone
+
+A YouTube playlist is the inbox:
+
+1. In YouTube, make a playlist and set it to 不公開 (unlisted). A private
+   list, Watch later, and Liked videos cannot be read without a login.
+2. On the home page of the app on your computer, open **從手機加影片** and
+   paste the link of the playlist.
+3. On the phone, save a video to that playlist.
+
+While the app runs, it reads the playlist every five minutes and analyzes
+the new videos one at a time, at most five a day (`DAILY_LIMIT` in
+`inbox.py`) to spare the Claude quota. A video that a shutdown cut off goes
+on after the next start. A video that you delete in the app does not come
+back. Videos that cannot be embedded are listed in the same place. Connect
+the playlist on one computer only: two would analyze the same videos. As
+with any video, the finished analysis is pushed to GitHub.
+
+`make autostart` starts the app at every login, without a terminal, on macOS
+and Windows. Stop a running `make run` first. Run it again after moving the
+project or changing a `PODCAST_LEARNER_*` variable. `make autostart-off`
+undoes it.
+
 ### Using Two Computers
 
 Clone the repository on both computers, for example a Mac and a Windows

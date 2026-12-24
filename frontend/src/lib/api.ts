@@ -1,4 +1,5 @@
 import type { ReadyVideo, Video, VideoMeta } from '../types/video'
+import type { InboxStatus } from './inbox'
 import { READ_ONLY } from './site'
 import type { SyncResult } from './sync'
 import { collectWords } from './words'
@@ -126,6 +127,28 @@ export function renameFolder(
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ folder, name }),
   })
+}
+
+/** The YouTube playlist that this computer watches for new videos. */
+export function getInbox(): Promise<InboxStatus> {
+  return request('/api/inbox')
+}
+
+export function connectInbox(url: string): Promise<InboxStatus> {
+  return request('/api/inbox', {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ url }),
+  })
+}
+
+export function disconnectInbox(): Promise<InboxStatus> {
+  return request('/api/inbox', { method: 'DELETE' })
+}
+
+/** Read the playlist now instead of at the next interval. */
+export function checkInbox(): Promise<InboxStatus> {
+  return request('/api/inbox/check', { method: 'POST' })
 }
 
 /** Exchange the finished videos with GitHub: commit, pull, and push. */

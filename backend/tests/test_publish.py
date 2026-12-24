@@ -258,6 +258,16 @@ def test_sync_after_pulling_one_video(other):
     assert git(other, "status", "--porcelain") == ""
 
 
+def test_remote_ids_lists_the_videos_of_the_other_computer(repo, second):
+    work, _ = repo
+    publish.publish(video(work, "abc"), "Add A")
+    folder = videos(second)
+    folder.mkdir(parents=True, exist_ok=True)
+
+    assert publish.remote_ids(folder) == {"abc"}
+    assert publish.remote_ids(folder / "missing") == set()
+
+
 def test_sync_needs_an_upstream_branch(repo):
     work, remote = repo
     git(work, "switch", "--quiet", "--create", "local-only")

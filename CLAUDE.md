@@ -43,6 +43,8 @@ installation.
   On Windows, make runs recipes with cmd.exe, so this target runs
   `scripts/run.py` there instead of shell job control. Keep the other
   user-facing recipes free of shell syntax for the same reason.
+- `make autostart` / `make autostart-off` -- start the app at login
+  (`scripts/autostart.py`: launchd on macOS, the Startup folder on Windows).
 - `make serve` -- backend dev server at `http://127.0.0.1:8000` with reload.
   The ASGI app is `BACKEND_APP` (default `podcast_learner.app:app`).
 - `make dev` -- frontend dev server at `http://127.0.0.1:5173/`. Vite proxies
@@ -95,6 +97,8 @@ frontend/
   the network, Whisper, or Claude.
 - `publish.py` commits and pushes each finished video, and `sync` behind
   `POST /api/sync` also pulls, so a Mac and a Windows PC share videos.
+- `inbox.py` submits the new videos of a YouTube playlist, so that a phone
+  can add videos. Its state (`data/inbox.json`) stays on one computer.
 - A folder of videos is only the `folder` name in their `meta.json`. There is
   no list of folders, so there is nothing to merge between computers.
 - Colors come from the tokens in `frontend/src/index.css`, which match the

@@ -184,6 +184,26 @@ def _sync(videos_dir, ready_ids):
     return {"pulled": pulled, "pushed": pushed}
 
 
+def remote_ids(videos_dir):
+    """Return the ids of the videos on the remote branch.
+
+    It only saves double work, so a failure gives an empty set.
+    """
+    try:
+        if _git(videos_dir, "fetch", "--quiet").returncode != 0:
+            return set()
+        # Without the slash, git names the folder and not its content.
+        listing = _git(
+            videos_dir, "ls-tree", "--name-only", "@{upstream}", "./")
+    except (OSError, subprocess.SubprocessError):
+        _LOG.exception("listing the videos on GitHub failed")
+        return set()
+    if listing.returncode != 0:
+        return set()
+    return {line.strip("/").split("/")[-1]
+            for line in listing.stdout.splitlines()}
+
+
 def _count(cwd, revisions):
     result = _git(cwd, "rev-list", "--count", revisions)
     _check(result, "git rev-list")

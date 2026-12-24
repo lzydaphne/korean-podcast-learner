@@ -14,6 +14,7 @@ class FakeSource:
 
     parse_video_id = staticmethod(youtube.parse_video_id)
     watch_url = staticmethod(youtube.watch_url)
+    parse_playlist_id = staticmethod(youtube.parse_playlist_id)
 
     def __init__(self, subtitle_lang="ko", fail=False, embeddable=True,
                  captions=None):
@@ -26,6 +27,15 @@ class FakeSource:
         self.video_downloads = 0
         self.video_fails = False
         self.audio_downloads = 0
+        self.playlist = []
+        self.playlist_fails = False
+
+    def fetch_playlist(self, playlist_id):
+        if self.playlist_fails:
+            raise errors.PipelineError("讀不到這個播放清單：測試")
+        return {"title": "韓文", "videos": [
+            {"id": video_id, "title": f"影片 {video_id}"}
+            for video_id in self.playlist]}
 
     def fetch_info(self, video_id):
         self.info_fetches += 1

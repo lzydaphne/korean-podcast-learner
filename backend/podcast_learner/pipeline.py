@@ -36,15 +36,18 @@ class Pipeline:
         with its version on GitHub and returns whether it changed.
     :param syncer: ``syncer(videos_dir, ready_ids)`` behind the sync
         button. The default commits, pulls, and pushes with git.
+    :param remote_lister: ``remote_lister(videos_dir)`` returning the ids
+        of the videos on GitHub.
     """
 
     def __init__(self, store, settings, source=youtube,
                  transcriber=transcribe.transcribe, runner=None,
                  publisher=None, puller=publish_module.pull,
-                 syncer=publish_module.sync):
+                 syncer=publish_module.sync,
+                 remote_lister=publish_module.remote_ids):
         self.store = store
         self._settings = settings
-        self._source = source
+        self.source = source
         self._transcriber = transcriber
         self._runner = runner or functools.partial(
             claude.run_json, settings=settings)
@@ -59,6 +62,7 @@ class Pipeline:
         self._publisher = publisher
         self._puller = puller
         self._syncer = syncer
+        self._remote_lister = remote_lister
         # git must not run twice at once, nor hold up an analysis.
         self._publishing = concurrent.futures.ThreadPoolExecutor(
             max_workers=1)
@@ -68,7 +72,7 @@ class Pipeline:
         for meta in self.store.list_meta():
             if meta["status"] in ("queued", "processing"):
                 self.store.update_meta(
-                    meta["id"], status="failed",
+                    meta["id"], status="failed", interrupted=True,
                     error="伺服器在處理途中重新啟動，請再試一次。")
             if meta.get("video_download") == "running":
                 self.store.update_meta(
@@ -162,6 +166,15 @@ class Pipeline:
             self.move(video_id, name)
         return len(ids)
 
+    def remote_ids(self):
+        """Return the ids of the videos that are on GitHub."""
+        return self._publishing.submit(
+            self._remote_lister, self.store.videos_dir()).result()
+
+    def is_busy(self):
+        with self._lock:
+            return bool(self._active)
+
     def is_active(self, video_id):
         with self._lock:
             return video_id in self._active
@@ -175,7 +188,7 @@ class Pipeline:
         :param download: Keep a copy of the video and play that. Without
             it, a video that the page cannot embed is refused.
         """
-        video_id = self._source.parse_video_id(url)
+        video_id = self.source.parse_video_id(url)
         if video_id is None:
             raise errors.PipelineError("請輸入有效的 YouTube 影片連結。")
         with self._lock:
@@ -185,7 +198,7 @@ class Pipeline:
 
         # The slow steps are wasted on a video that the page cannot play,
         # so this is checked before anything is queued.
-        info = self._source.fetch_info(video_id)
+        info = self.source.fetch_info(video_id)
         if not info.pop("embeddable", True) and not download:
             raise errors.NotEmbeddableError(
                 "這部影片不允許在 YouTube 以外的網站播放（上傳者關閉了嵌入，"
@@ -200,7 +213,7 @@ class Pipeline:
             previous = self.store.get_meta(video_id) or {}
             meta = {
                 "id": video_id,
-                "url": self._source.watch_url(video_id),
+                "url": self.source.watch_url(video_id),
                 **info,
                 "created_at": previous.get("created_at", time.time()),
                 "folder": previous.get("folder", ""),
@@ -272,7 +285,7 @@ class Pipeline:
                 last = fraction
                 on_progress(fraction)
 
-        path = self._source.download_video(
+        path = self.source.download_video(
             video_id, self.store.work_dir(video_id), throttled)
         os.replace(path, self.store.video_path(video_id))
 
@@ -337,7 +350,7 @@ class Pipeline:
             if lang is None or name in captions:
                 continue
             try:
-                document = self._source.download_subtitles(
+                document = self.source.download_subtitles(
                     video_id, lang, work_dir, automatic=name == "auto")
             except errors.PipelineError as exc:
                 _LOG.warning("no %s captions of %s: %s", name, video_id, exc)
@@ -356,7 +369,7 @@ class Pipeline:
 
         if subtitle_lang is not None:
             update(stage="subtitles")
-            document = self._source.download_subtitles(
+            document = self.source.download_subtitles(
                 video_id, subtitle_lang, work_dir)
             raw = transcript.parse_json3(document)
             source = "youtube"
@@ -366,7 +379,7 @@ class Pipeline:
                 audio_path = video_path
             else:
                 update(stage="audio")
-                audio_path = self._source.download_audio(video_id, work_dir)
+                audio_path = self.source.download_audio(video_id, work_dir)
             update(stage="transcribe")
             raw = self._transcriber(audio_path, self._settings.whisper_model)
             if audio_path != video_path:

@@ -19,6 +19,7 @@ _VIDEO_FORMAT = (
 # Translations that help to proofread, the most common one first.
 _REFERENCE_LANGUAGES = ("en", "ja", "zh")
 
+_PLAYLIST_RE = re.compile(r"PL[A-Za-z0-9_-]{10,60}")
 _ID_RE = re.compile(r"[A-Za-z0-9_-]{11}")
 _PATH_PREFIXES = ("shorts", "embed", "live", "v")
 _QUIET = {"quiet": True, "no_warnings": True, "noprogress": True}
@@ -52,6 +53,44 @@ def parse_video_id(url):
     if candidate and _ID_RE.fullmatch(candidate):
         return candidate
     return None
+
+
+def parse_playlist_id(url):
+    """Return the id of a playlist that a user made, or None.
+
+    Lists such as Watch later (``WL``) need a login, and a mix (``RD``)
+    has no fixed content.
+    """
+    url = url.strip()
+    if "://" not in url:
+        url = "https://" + url
+    parsed = urllib.parse.urlparse(url)
+    host = (parsed.hostname or "").removeprefix("www.").removeprefix("m.")
+    if host not in ("youtube.com", "music.youtube.com", "youtu.be"):
+        return None
+    playlist = urllib.parse.parse_qs(parsed.query).get("list", [""])[0]
+    return playlist if _PLAYLIST_RE.fullmatch(playlist) else None
+
+
+def fetch_playlist(playlist_id):
+    """Return the title and the videos (id and title) of a playlist."""
+    options = {**_QUIET, "skip_download": True, "extract_flat": True}
+    try:
+        with yt_dlp.YoutubeDL(options) as ydl:
+            info = ydl.extract_info(
+                f"https://www.youtube.com/playlist?list={playlist_id}",
+                download=False)
+    except yt_dlp.utils.DownloadError as exc:
+        raise errors.PipelineError(
+            "讀不到這個播放清單。請確認網路，以及清單的隱私設定是"
+            "「不公開」，不是「私人」。") from exc
+    return {
+        "title": info.get("title") or playlist_id,
+        "videos": [
+            {"id": entry["id"], "title": entry.get("title") or entry["id"]}
+            for entry in info.get("entries") or []
+            if entry and _ID_RE.fullmatch(entry.get("id") or "")],
+    }
 
 
 def watch_url(video_id):

@@ -4,6 +4,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import ContinueCard from '../components/ContinueCard'
 import FolderBar from '../components/FolderBar'
 import HaruLink from '../components/HaruLink'
+import InboxCard from '../components/InboxCard'
 import VideoCard from '../components/VideoCard'
 import {
   deleteVideo,
@@ -201,6 +202,7 @@ export default function HomePage() {
           </button>
         </form>
       )}
+      {!READ_ONLY && <InboxCard onChange={() => void refresh()} />}
       {error && (
         <p role="alert" className="mt-3 text-sm font-semibold text-danger">
           {error}
