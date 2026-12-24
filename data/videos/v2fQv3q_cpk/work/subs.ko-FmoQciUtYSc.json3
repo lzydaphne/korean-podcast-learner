@@ -1,0 +1,775 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 3631,
+    "segs": [ {
+      "utf8": "[현재]"
+    } ]
+  }, {
+    "tStartMs": 5615,
+    "dDurationMs": 1077,
+    "segs": [ {
+      "utf8": "뭔 소리야?"
+    } ]
+  }, {
+    "tStartMs": 10092,
+    "dDurationMs": 1507,
+    "segs": [ {
+      "utf8": "운동회 하는 소리가 여기까지 들리냐..."
+    } ]
+  }, {
+    "tStartMs": 11600,
+    "dDurationMs": 877,
+    "segs": [ {
+      "utf8": "아 저기요"
+    } ]
+  }, {
+    "tStartMs": 12954,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "아니"
+    } ]
+  }, {
+    "tStartMs": 14646,
+    "dDurationMs": 1353,
+    "segs": [ {
+      "utf8": "운동회 소리 때문에 시끄러워서"
+    } ]
+  }, {
+    "tStartMs": 16000,
+    "dDurationMs": 1815,
+    "segs": [ {
+      "utf8": "집에 있을 수가 없다고요 지금"
+    } ]
+  }, {
+    "tStartMs": 18415,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "아니 저도 오늘이 쉬는 날이에요"
+    } ]
+  }, {
+    "tStartMs": 19877,
+    "dDurationMs": 1738,
+    "segs": [ {
+      "utf8": "나 쉬는 날 일주일에 하루 밖에 없는데"
+    } ]
+  }, {
+    "tStartMs": 21616,
+    "dDurationMs": 2538,
+    "segs": [ {
+      "utf8": "시끄러워서 지금 잠도 못 자겠다니까"
+    } ]
+  }, {
+    "tStartMs": 24554,
+    "dDurationMs": 1491,
+    "segs": [ {
+      "utf8": "아니 저번에도 시끄럽다고 얘기했는데"
+    } ]
+  }, {
+    "tStartMs": 26046,
+    "dDurationMs": 1108,
+    "segs": [ {
+      "utf8": "왜 자꾸 하는 거예요?"
+    } ]
+  }, {
+    "tStartMs": 27800,
+    "dDurationMs": 851,
+    "segs": [ {
+      "utf8": "아 몰라요 좀"
+    } ]
+  }, {
+    "tStartMs": 28677,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "어떻게 좀 해봐요"
+    } ]
+  }, {
+    "tStartMs": 29678,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "자 오늘 결과는!"
+    } ]
+  }, {
+    "tStartMs": 31338,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "무승부!"
+    } ]
+  }, {
+    "tStartMs": 32523,
+    "dDurationMs": 1922,
+    "segs": [ {
+      "utf8": "[과거]"
+    } ]
+  }, {
+    "tStartMs": 34446,
+    "dDurationMs": 1507,
+    "segs": [ {
+      "utf8": "아 운동회 하는구나"
+    } ]
+  }, {
+    "tStartMs": 35954,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "아이 참"
+    } ]
+  }, {
+    "tStartMs": 38877,
+    "dDurationMs": 507,
+    "segs": [ {
+      "utf8": "야!"
+    } ]
+  }, {
+    "tStartMs": 39846,
+    "dDurationMs": 1722,
+    "segs": [ {
+      "utf8": "너 교문에 차 빼 인마!"
+    } ]
+  }, {
+    "tStartMs": 41569,
+    "dDurationMs": 1246,
+    "segs": [ {
+      "utf8": "애들 운동회 하는데"
+    } ]
+  }, {
+    "tStartMs": 42816,
+    "dDurationMs": 1015,
+    "segs": [ {
+      "utf8": "방해되게 그거!"
+    } ]
+  }, {
+    "tStartMs": 43938,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "아 진짜 뭐 하는 거야"
+    } ]
+  }, {
+    "tStartMs": 44909,
+    "dDurationMs": 1337,
+    "segs": [ {
+      "utf8": "애들 불편하게"
+    } ]
+  }, {
+    "tStartMs": 46247,
+    "dDurationMs": 645,
+    "segs": [ {
+      "utf8": "청팀!"
+    } ]
+  }, {
+    "tStartMs": 47246,
+    "dDurationMs": 1108,
+    "segs": [ {
+      "utf8": "할 수 있다!"
+    } ]
+  }, {
+    "tStartMs": 48355,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "화이팅!"
+    } ]
+  }, {
+    "tStartMs": 49892,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "청팀 승리!"
+    } ]
+  }, {
+    "tStartMs": 51523,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "예!"
+    } ]
+  }, {
+    "tStartMs": 55046,
+    "dDurationMs": 831,
+    "segs": [ {
+      "utf8": "야"
+    } ]
+  }, {
+    "tStartMs": 55878,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "동네가 시끌시끌하니 아주 좋네"
+    } ]
+  }, {
+    "tStartMs": 57969,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 58570,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "그러니까요!"
+    } ]
+  }, {
+    "tStartMs": 82784,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "어!"
+    } ]
+  }, {
+    "tStartMs": 84354,
+    "dDurationMs": 969,
+    "segs": [ {
+      "utf8": "어 고마워요"
+    } ]
+  }, {
+    "tStartMs": 85324,
+    "dDurationMs": 1244,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 86907,
+    "dDurationMs": 831,
+    "segs": [ {
+      "utf8": "몇 층 가세요?"
+    } ]
+  }, {
+    "tStartMs": 87739,
+    "dDurationMs": 830,
+    "segs": [ {
+      "utf8": "아 8층"
+    } ]
+  }, {
+    "tStartMs": 89415,
+    "dDurationMs": 1262,
+    "segs": [ {
+      "utf8": "아가씨는 10층 사나 보네?"
+    } ]
+  }, {
+    "tStartMs": 90678,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 91569,
+    "dDurationMs": 1185,
+    "segs": [ {
+      "utf8": "내가 이렇게 예쁜 아가씨를"
+    } ]
+  }, {
+    "tStartMs": 92755,
+    "dDurationMs": 1306,
+    "segs": [ {
+      "utf8": "지금까지 한 번도 못 봤네"
+    } ]
+  }, {
+    "tStartMs": 94569,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "아니에요"
+    } ]
+  }, {
+    "tStartMs": 99892,
+    "dDurationMs": 985,
+    "segs": [ {
+      "utf8": "뭐 어쩐 일이세요?"
+    } ]
+  }, {
+    "tStartMs": 100878,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "저 아랫집인데요"
+    } ]
+  }, {
+    "tStartMs": 103015,
+    "dDurationMs": 1845,
+    "segs": [ {
+      "utf8": "쿵쿵거리는 소리가 너무 심해서요"
+    } ]
+  }, {
+    "tStartMs": 105092,
+    "dDurationMs": 1938,
+    "segs": [ {
+      "utf8": "저희 집은 쿵쿵거린 적이 없는데요"
+    } ]
+  }, {
+    "tStartMs": 107554,
+    "dDurationMs": 1475,
+    "segs": [ {
+      "utf8": "아기 좀 조용히 시켜주세요"
+    } ]
+  }, {
+    "tStartMs": 109030,
+    "dDurationMs": 1276,
+    "segs": [ {
+      "utf8": "한두 번 아니잖아요"
+    } ]
+  }, {
+    "tStartMs": 110307,
+    "dDurationMs": 1922,
+    "segs": [ {
+      "utf8": "아니 저희 애는 조용히 다녀요"
+    } ]
+  }, {
+    "tStartMs": 112846,
+    "dDurationMs": 1307,
+    "segs": [ {
+      "utf8": "아니 그리고 여기 무슨 주택도 아니고"
+    } ]
+  }, {
+    "tStartMs": 114154,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "아파트 살면서"
+    } ]
+  }, {
+    "tStartMs": 115307,
+    "dDurationMs": 1493,
+    "segs": [ {
+      "utf8": "좀 너무 예민하신 거 아니에요?"
+    } ]
+  }, {
+    "tStartMs": 117677,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "그럼 그냥 관리사무소에 신고할게요"
+    } ]
+  }, {
+    "tStartMs": 121323,
+    "dDurationMs": 1354,
+    "segs": [ {
+      "utf8": "뭐야 이상한 여자 아니야"
+    } ]
+  }, {
+    "tStartMs": 124430,
+    "dDurationMs": 1984,
+    "segs": [ {
+      "utf8": "안녕 너 누구야?"
+    } ]
+  }, {
+    "tStartMs": 126415,
+    "dDurationMs": 1322,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 127738,
+    "dDurationMs": 1384,
+    "segs": [ {
+      "utf8": "저는 윗집에 사는"
+    } ]
+  }, {
+    "tStartMs": 129123,
+    "dDurationMs": 2523,
+    "segs": [ {
+      "utf8": "2학년 5반 이은호입니다"
+    } ]
+  }, {
+    "tStartMs": 132323,
+    "dDurationMs": 2692,
+    "segs": [ {
+      "utf8": "그동안 저 때문에 많이 시끄러웠죠"
+    } ]
+  }, {
+    "tStartMs": 135415,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "정말 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 137107,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "아니야 하나도 안 시끄러웠는데?"
+    } ]
+  }, {
+    "tStartMs": 139277,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "고마워"
+    } ]
+  }, {
+    "tStartMs": 140138,
+    "dDurationMs": 784,
+    "segs": [ {
+      "utf8": "정말요?"
+    } ]
+  }, {
+    "tStartMs": 140923,
+    "dDurationMs": 630,
+    "segs": [ {
+      "utf8": "응!"
+    } ]
+  }, {
+    "tStartMs": 141753,
+    "dDurationMs": 1939,
+    "segs": [ {
+      "utf8": "엄마가 이거 주라고 했어요"
+    } ]
+  }, {
+    "tStartMs": 144200,
+    "dDurationMs": 1214,
+    "segs": [ {
+      "utf8": "진짜로?"
+    } ]
+  }, {
+    "tStartMs": 145415,
+    "dDurationMs": 554,
+    "segs": [ {
+      "utf8": "고마워"
+    } ]
+  }, {
+    "tStartMs": 145970,
+    "dDurationMs": 1813,
+    "segs": [ {
+      "utf8": "엄마한테 꼭 감사하다고 전해줘"
+    } ]
+  }, {
+    "tStartMs": 147784,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 149107,
+    "dDurationMs": 1615,
+    "segs": [ {
+      "utf8": "안녕히 계세요"
+    } ]
+  }, {
+    "tStartMs": 150723,
+    "dDurationMs": 2123,
+    "segs": [ {
+      "utf8": "잘 가 고마워"
+    } ]
+  }, {
+    "tStartMs": 154800,
+    "dDurationMs": 738,
+    "segs": [ {
+      "utf8": "실례하겠습니다"
+    } ]
+  }, {
+    "tStartMs": 156168,
+    "dDurationMs": 1431,
+    "segs": [ {
+      "utf8": "저희 지금 영수증 리뷰 써주시면"
+    } ]
+  }, {
+    "tStartMs": 157600,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "음료수 드리고 있는데"
+    } ]
+  }, {
+    "tStartMs": 158584,
+    "dDurationMs": 1277,
+    "segs": [ {
+      "utf8": "아 아니요 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 160430,
+    "dDurationMs": 1077,
+    "segs": [ {
+      "utf8": "알겠습니다"
+    } ]
+  }, {
+    "tStartMs": 165338,
+    "dDurationMs": 1045,
+    "segs": [ {
+      "utf8": "사장님 이거 뭐예요?"
+    } ]
+  }, {
+    "tStartMs": 166384,
+    "dDurationMs": 1753,
+    "segs": [ {
+      "utf8": "귤 들어왔는데 달더라고"
+    } ]
+  }, {
+    "tStartMs": 168138,
+    "dDurationMs": 761,
+    "segs": [ {
+      "utf8": "잡숴보라고"
+    } ]
+  }, {
+    "tStartMs": 168900,
+    "dDurationMs": 1776,
+    "segs": [ {
+      "utf8": "어 감사해요"
+    } ]
+  }, {
+    "tStartMs": 170677,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "떡도 있는데 좀 드려?"
+    } ]
+  }, {
+    "tStartMs": 171938,
+    "dDurationMs": 1245,
+    "segs": [ {
+      "utf8": "저 떡 너무 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 173184,
+    "dDurationMs": 907,
+    "segs": [ {
+      "utf8": "어 오케이"
+    } ]
+  }, {
+    "tStartMs": 174092,
+    "dDurationMs": 1107,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  }, {
+    "tStartMs": 191046,
+    "dDurationMs": 2137,
+    "segs": [ {
+      "utf8": "얘들아 식당에서 뛰지 말라 그랬지"
+    } ]
+  }, {
+    "tStartMs": 193384,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "아유 됐어요"
+    } ]
+  }, {
+    "tStartMs": 195153,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "애들이 뛰어놀아야 애들이지"
+    } ]
+  }, {
+    "tStartMs": 197153,
+    "dDurationMs": 923,
+    "segs": [ {
+      "utf8": "괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 198861,
+    "dDurationMs": 1108,
+    "segs": [ {
+      "utf8": "죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 200215,
+    "dDurationMs": 1285,
+    "segs": [ {
+      "utf8": "너네 사탕 먹을래?"
+    } ]
+  }, {
+    "tStartMs": 202030,
+    "dDurationMs": 1269,
+    "segs": [ {
+      "utf8": "고맙습니다 해야지"
+    } ]
+  }, {
+    "tStartMs": 203300,
+    "dDurationMs": 1053,
+    "segs": [ {
+      "utf8": "고맙습니다"
+    } ]
+  }, {
+    "tStartMs": 204354,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "맛있게 먹어"
+    } ]
+  }, {
+    "tStartMs": 224476,
+    "dDurationMs": 1523,
+    "segs": [ {
+      "utf8": "아 왜 안 돼..."
+    } ]
+  }, {
+    "tStartMs": 234492,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "나 지금 집 앞인데"
+    } ]
+  }, {
+    "tStartMs": 235461,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "도어락이 안 돼"
+    } ]
+  }, {
+    "tStartMs": 236461,
+    "dDurationMs": 1138,
+    "segs": [ {
+      "utf8": "해결 방안 알려줘"
+    } ]
+  }, {
+    "tStartMs": 238738,
+    "dDurationMs": 1261,
+    "segs": [ {
+      "utf8": "아 열쇠 어디 갔지"
+    } ]
+  }, {
+    "tStartMs": 240876,
+    "dDurationMs": 1108,
+    "segs": [ {
+      "utf8": "아 배고픈데..."
+    } ]
+  }, {
+    "tStartMs": 245230,
+    "dDurationMs": 708,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 245939,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "뭔 일 있어요?"
+    } ]
+  }, {
+    "tStartMs": 246800,
+    "dDurationMs": 2075,
+    "segs": [ {
+      "utf8": "제가 열쇠를 잃어버린 것 같아가지고..."
+    } ]
+  }, {
+    "tStartMs": 248876,
+    "dDurationMs": 1522,
+    "segs": [ {
+      "utf8": "아이고 어쩌다가 그랬대?"
+    } ]
+  }, {
+    "tStartMs": 250399,
+    "dDurationMs": 1816,
+    "segs": [ {
+      "utf8": "아 그러니까요 큰일 났네"
+    } ]
+  }, {
+    "tStartMs": 252768,
+    "dDurationMs": 1354,
+    "segs": [ {
+      "utf8": "밥은 먹었어요?"
+    } ]
+  }, {
+    "tStartMs": 254600,
+    "dDurationMs": 752,
+    "segs": [ {
+      "utf8": "아니요"
+    } ]
+  }, {
+    "tStartMs": 255645,
+    "dDurationMs": 615,
+    "segs": [ {
+      "utf8": "저기..."
+    } ]
+  }, {
+    "tStartMs": 256261,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "그럼 우리 집 가서 밥 먹을래요?"
+    } ]
+  }, {
+    "tStartMs": 258630,
+    "dDurationMs": 646,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 259277,
+    "dDurationMs": 1798,
+    "segs": [ {
+      "utf8": "아니... 나 장 봐가지고"
+    } ]
+  }, {
+    "tStartMs": 261076,
+    "dDurationMs": 1661,
+    "segs": [ {
+      "utf8": "지금 막 저녁 하려던 참이야"
+    } ]
+  }, {
+    "tStartMs": 263076,
+    "dDurationMs": 985,
+    "segs": [ {
+      "utf8": "가요 우리 집 가요"
+    } ]
+  }, {
+    "tStartMs": 265138,
+    "dDurationMs": 630,
+    "segs": [ {
+      "utf8": "아..."
+    } ]
+  }, {
+    "tStartMs": 266938,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "감사합니다..."
+    } ]
+  }, {
+    "tStartMs": 267922,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "왜 그러고 서 있었어"
+    } ]
+  }, {
+    "tStartMs": 269784,
+    "dDurationMs": 1322,
+    "segs": [ {
+      "utf8": "우리 집 아저씨 있는데 가가지고"
+    } ]
+  }, {
+    "tStartMs": 271107,
+    "dDurationMs": 1431,
+    "segs": [ {
+      "utf8": "문 좀 두들기고 그러지 그랬어"
+    } ]
+  }, {
+    "tStartMs": 274415,
+    "dDurationMs": 1706,
+    "segs": [ {
+      "utf8": "제가 어떻게 죄송해서 그래요..."
+    } ]
+  }, {
+    "tStartMs": 276122,
+    "dDurationMs": 1016,
+    "segs": [ {
+      "utf8": "에유..."
+    } ]
+  }, {
+    "tStartMs": 278030,
+    "dDurationMs": 1892,
+    "segs": [ {
+      "utf8": "뭐 이렇게 삭막하게 산대"
+    } ]
+  }, {
+    "tStartMs": 280615,
+    "dDurationMs": 537,
+    "segs": [ {
+      "utf8": "가요"
+    } ]
+  }, {
+    "tStartMs": 281153,
+    "dDurationMs": 1123,
+    "segs": [ {
+      "utf8": "내가 맛있게 밥 해줄게"
+    } ]
+  }, {
+    "tStartMs": 282277,
+    "dDurationMs": 984,
+    "segs": [ {
+      "utf8": "어여 가가가"
+    } ]
+  }, {
+    "tStartMs": 283262,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "네 감사해요"
+    } ]
+  }, {
+    "tStartMs": 284663,
+    "dDurationMs": 1505,
+    "segs": [ {
+      "utf8": "어여 가 가자 가자"
+    } ]
+  } ]
+}
