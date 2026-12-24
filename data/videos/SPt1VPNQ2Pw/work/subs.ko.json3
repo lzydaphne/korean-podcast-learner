@@ -1,0 +1,913 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "안녕하세요, 여러분"
+    } ]
+  }, {
+    "tStartMs": 2170,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "잘 지냈어요?"
+    } ]
+  }, {
+    "tStartMs": 4030,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "저는 지금 미용실에 갔다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 8710,
+    "dDurationMs": 6290,
+    "segs": [ {
+      "utf8": "어.. 미용실에 간지 8개월 정도 돼서"
+    } ]
+  }, {
+    "tStartMs": 15000,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "최근에 머리가 너무 마음에 안 들었어요"
+    } ]
+  }, {
+    "tStartMs": 19510,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "그래서 오늘 즉흥적으로 파마를 했어요"
+    } ]
+  }, {
+    "tStartMs": 24250,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "사실 머리가 많이 상해서 많이 엉켰어요"
+    } ]
+  }, {
+    "tStartMs": 29750,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "그래서 조금 다듬으려고 했는데,"
+    } ]
+  }, {
+    "tStartMs": 33890,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "미용사님하고 상담을 하다가"
+    } ]
+  }, {
+    "tStartMs": 36930,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "즉흥적으로 파마를 하기로 결정했어요"
+    } ]
+  }, {
+    "tStartMs": 41350,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "근데 정말 마음에 들어요"
+    } ]
+  }, {
+    "tStartMs": 45780,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "지금은 카페로 걸어가고 있어요"
+    } ]
+  }, {
+    "tStartMs": 49880,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "미용실 근처에"
+    } ]
+  }, {
+    "tStartMs": 51550,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "제가 좋아하는 카페가 하나 있어서"
+    } ]
+  }, {
+    "tStartMs": 55310,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "그 카페에 들르려고 해요"
+    } ]
+  }, {
+    "tStartMs": 60400,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "지금 거의 다 왔어요"
+    } ]
+  }, {
+    "tStartMs": 82880,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "저는 지금 카페에 앉아 있어요"
+    } ]
+  }, {
+    "tStartMs": 86630,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "이 카페는 진짜 다양한 디저트하고"
+    } ]
+  }, {
+    "tStartMs": 90610,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "빵을 많이 팔아요"
+    } ]
+  }, {
+    "tStartMs": 92990,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "그래서 올 때마다"
+    } ]
+  }, {
+    "tStartMs": 94910,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "뭘 먹을지 고르는 게 너무 힘들어요"
+    } ]
+  }, {
+    "tStartMs": 98480,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "근데 저는 이 카페의 라떼를 너무 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 103390,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "오늘도 라떼를 시켰어요"
+    } ]
+  }, {
+    "tStartMs": 106340,
+    "dDurationMs": 5660,
+    "segs": [ {
+      "utf8": "이 라떼는 다른 카페 라떼보다 조금 더 고소해요"
+    } ]
+  }, {
+    "tStartMs": 112000,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "왠지 모르겠지만 더 고소해요"
+    } ]
+  }, {
+    "tStartMs": 114900,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "오늘 머리를 하는데"
+    } ]
+  }, {
+    "tStartMs": 116630,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "시간이 너무 오래 걸렸어요"
+    } ]
+  }, {
+    "tStartMs": 119940,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "생각보다 오래 걸려서"
+    } ]
+  }, {
+    "tStartMs": 122490,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "일할 시간이 많이 없을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 125670,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "왜냐하면 오늘 6시 반에 운동하러 가야 되는데"
+    } ]
+  }, {
+    "tStartMs": 130910,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "벌써 5시가 넘었어요"
+    } ]
+  }, {
+    "tStartMs": 134010,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "그래서 여기서 일을 조금 하고 여러분하고"
+    } ]
+  }, {
+    "tStartMs": 138250,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "얘기도 조금 하고"
+    } ]
+  }, {
+    "tStartMs": 140290,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "바로 운동하러 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 143410,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "오늘은 시간이 평소보다 더 빨리 가는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 148030,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "오늘 원래 머리를"
+    } ]
+  }, {
+    "tStartMs": 150530,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "끝부분만 조금 다듬으려고 했는데"
+    } ]
+  }, {
+    "tStartMs": 154240,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "파마를 해서 3시간이나 걸렸어요"
+    } ]
+  }, {
+    "tStartMs": 157760,
+    "dDurationMs": 7530,
+    "segs": [ {
+      "utf8": "저는 미용실에 1년에 한 번에서 두 번 정도 가는데"
+    } ]
+  }, {
+    "tStartMs": 165290,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "지난 겨울에 미용실에 가고"
+    } ]
+  }, {
+    "tStartMs": 169220,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "8개월 동안 미용실을 안 갔어요"
+    } ]
+  }, {
+    "tStartMs": 171970,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "그래서 최근에 며칠 동안"
+    } ]
+  }, {
+    "tStartMs": 174680,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "머리가 너무 마음에 안 들었어요"
+    } ]
+  }, {
+    "tStartMs": 178790,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "그래서 미용사님하고 얘기를 하다가"
+    } ]
+  }, {
+    "tStartMs": 182560,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "결국 파마를 했어요"
+    } ]
+  }, {
+    "tStartMs": 185020,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "근데 저는 너무 마음에 들어요"
+    } ]
+  }, {
+    "tStartMs": 188580,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "처음에 머리를 감고 거울을 봤을 때"
+    } ]
+  }, {
+    "tStartMs": 193600,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "머리가 너무 꼬불꼬불한가?"
+    } ]
+  }, {
+    "tStartMs": 196450,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "이렇게 생각했는데"
+    } ]
+  }, {
+    "tStartMs": 198910,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "볼수록 더 마음에 들어요"
+    } ]
+  }, {
+    "tStartMs": 201310,
+    "dDurationMs": 5980,
+    "segs": [ {
+      "utf8": "사실 저는 이렇게 꼬불꼬불한 머리를 진짜 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 207290,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "그래서 항상 파마를 해요"
+    } ]
+  }, {
+    "tStartMs": 210660,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "음 한국 여자들은"
+    } ]
+  }, {
+    "tStartMs": 212910,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "보통 생머리를 선호하는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 216840,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "근데 저는 이렇게 꼬불꼬불한 머리가"
+    } ]
+  }, {
+    "tStartMs": 220800,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "더 잘 어울린다고 생각해요"
+    } ]
+  }, {
+    "tStartMs": 224200,
+    "dDurationMs": 6070,
+    "segs": [ {
+      "utf8": "최근에 단발머리도 해보고 싶다고 생각했는데"
+    } ]
+  }, {
+    "tStartMs": 230270,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "사실 용기가 없어요"
+    } ]
+  }, {
+    "tStartMs": 232650,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "제가 20대 초반에"
+    } ]
+  }, {
+    "tStartMs": 235550,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "단발머리를 한 번 했었는데"
+    } ]
+  }, {
+    "tStartMs": 238430,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "그때 주변 사람들도"
+    } ]
+  }, {
+    "tStartMs": 240030,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "사람들이 저한테 잘 어울린다고 했어요"
+    } ]
+  }, {
+    "tStartMs": 244240,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "근데 머리는 한 번 자르면"
+    } ]
+  }, {
+    "tStartMs": 248130,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "기르는 데 오래 걸려요"
+    } ]
+  }, {
+    "tStartMs": 250590,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "그래서 용기가 필요해요"
+    } ]
+  }, {
+    "tStartMs": 254300,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "어때요? 여러분은"
+    } ]
+  }, {
+    "tStartMs": 256980,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "저한테 이 머리가 잘 어울리는 것 같아요?"
+    } ]
+  }, {
+    "tStartMs": 260690,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "아니면 다른 스타일이 더 잘 어울릴 것 같아요?"
+    } ]
+  }, {
+    "tStartMs": 266020,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "여러분은 어떤 머리 스타일을 좋아해요?"
+    } ]
+  }, {
+    "tStartMs": 270290,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "미용실에 얼마나 자주 가요?"
+    } ]
+  }, {
+    "tStartMs": 273910,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "저는 이 미용실에 다닌 지 4년 됐어요"
+    } ]
+  }, {
+    "tStartMs": 279610,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "사실 이 미용실은"
+    } ]
+  }, {
+    "tStartMs": 281470,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "다른 미용실 보다 조금 더 비싸요"
+    } ]
+  }, {
+    "tStartMs": 285600,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "근데 머리는 한번 망하면"
+    } ]
+  }, {
+    "tStartMs": 289150,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "오랫동안 기분이 안 좋아서"
+    } ]
+  }, {
+    "tStartMs": 292160,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "잘하는 곳에서 해야 돼요"
+    } ]
+  }, {
+    "tStartMs": 295790,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "그래서 저는 조금 비싸도 이 미용실에 가요"
+    } ]
+  }, {
+    "tStartMs": 299460,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "머리를 하는 동안"
+    } ]
+  }, {
+    "tStartMs": 300780,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "조금 지루해서 졸았어요"
+    } ]
+  }, {
+    "tStartMs": 304440,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "그래서 미용사님이"
+    } ]
+  }, {
+    "tStartMs": 305730,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "음료수하고 간식도 주셨어요"
+    } ]
+  }, {
+    "tStartMs": 308720,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "아 그리고 저는 파마는 자주 하지만"
+    } ]
+  }, {
+    "tStartMs": 312540,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "염색은 안 해요"
+    } ]
+  }, {
+    "tStartMs": 314570,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "옛날에 어렸을 때 염색을 몇 번 했어요"
+    } ]
+  }, {
+    "tStartMs": 319690,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "분홍색도 해보고 회색도 해봤어요"
+    } ]
+  }, {
+    "tStartMs": 323740,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "아, 금발도 했어요"
+    } ]
+  }, {
+    "tStartMs": 326220,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "근데 너무 안 어울렸어요"
+    } ]
+  }, {
+    "tStartMs": 329340,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "그래서 그 이후로 한 번도 안 했어요"
+    } ]
+  }, {
+    "tStartMs": 333310,
+    "dDurationMs": 8110,
+    "segs": [ {
+      "utf8": "이렇게 자연스러운 색이 더 예쁜 것 같아요, 저한테는"
+    } ]
+  }, {
+    "tStartMs": 341420,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "진짜 이 라떼는 너무너무 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 345210,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "어... 저는 한국에서 커피를 시키면"
+    } ]
+  }, {
+    "tStartMs": 348720,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "보통 다 못 마셔요"
+    } ]
+  }, {
+    "tStartMs": 350910,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "왜냐하면 양이 진짜 많아요"
+    } ]
+  }, {
+    "tStartMs": 353690,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "다른 나라에서 아이스커피를 시키면"
+    } ]
+  }, {
+    "tStartMs": 358840,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "이렇게 크지 않은데"
+    } ]
+  }, {
+    "tStartMs": 360030,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "근데 한국에서는 커피 사이즈가 더 큰 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 365160,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "하지만 오늘은 이 커피가 너무 맛있어서"
+    } ]
+  }, {
+    "tStartMs": 368210,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "다 마실 수 있을 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 371490,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "어... 저는 지금 한 시간 정도 시간이 있으니까"
+    } ]
+  }, {
+    "tStartMs": 377490,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "일을 조금 하고"
+    } ]
+  }, {
+    "tStartMs": 378780,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "운동하러 갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 399200,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "안녕하세요 여러분"
+    } ]
+  }, {
+    "tStartMs": 400830,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "좋은 아침이에요"
+    } ]
+  }, {
+    "tStartMs": 402980,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "아침이 아니라 벌써 오후네요"
+    } ]
+  }, {
+    "tStartMs": 406180,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "저는 지금 산책로를 걷고 있어요"
+    } ]
+  }, {
+    "tStartMs": 410620,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "오늘은 날씨가 꽤 따뜻해요"
+    } ]
+  }, {
+    "tStartMs": 414430,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "음... 하지만 요즘 일교차가 커서"
+    } ]
+  }, {
+    "tStartMs": 418280,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "항상 재킷을 들고 다녀야 돼요"
+    } ]
+  }, {
+    "tStartMs": 421760,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "아니면 저녁에 추워요"
+    } ]
+  }, {
+    "tStartMs": 425030,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "저는 방금 부모님하고"
+    } ]
+  }, {
+    "tStartMs": 427450,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "식당에서 밥을 먹었어요"
+    } ]
+  }, {
+    "tStartMs": 430430,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "그래서 너무 배가 불러요"
+    } ]
+  }, {
+    "tStartMs": 433380,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "지금 조금 산책하고 있어요"
+    } ]
+  }, {
+    "tStartMs": 436850,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "소화를 시키려고요"
+    } ]
+  }, {
+    "tStartMs": 438460,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "저는 한국 식당에서 밥을 먹을 때"
+    } ]
+  }, {
+    "tStartMs": 442170,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "밑반찬을 많이 주는 게 정말 좋아요"
+    } ]
+  }, {
+    "tStartMs": 445940,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "그리고 보통 이 밑반찬은 무한 리필이에요"
+    } ]
+  }, {
+    "tStartMs": 450690,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "여러번 리필해서 먹을 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 454230,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "저는 외국에 가면"
+    } ]
+  }, {
+    "tStartMs": 456020,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "항상 그런 게 정말 그리웠어요"
+    } ]
+  }, {
+    "tStartMs": 459220,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "아, 그런데 재미있는 걸 봤어요"
+    } ]
+  }, {
+    "tStartMs": 462350,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "보통 한국에는 팁 문화가 없어요"
+    } ]
+  }, {
+    "tStartMs": 466350,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "그래서 팁을 안 내요"
+    } ]
+  }, {
+    "tStartMs": 469340,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "안 내도 괜찮아요"
+    } ]
+  }, {
+    "tStartMs": 472230,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "저는 한국에서 한 번도 팁을 내본 적이 없어요"
+    } ]
+  }, {
+    "tStartMs": 477410,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "근데 이 식당에서는"
+    } ]
+  }, {
+    "tStartMs": 479390,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "테이블에 노팁 표시가 있었어요"
+    } ]
+  }, {
+    "tStartMs": 482830,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "팁을 내지 말라고 써 놨어요"
+    } ]
+  }, {
+    "tStartMs": 485980,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "가끔 서비스가 마음에 들거나"
+    } ]
+  }, {
+    "tStartMs": 489250,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "기분이 좋은 손님들이 팁을 내는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 494750,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "근데 왜 팁을 내지 말라고 써 놨을까요?"
+    } ]
+  }, {
+    "tStartMs": 499140,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "여러분의 나라에서는 팁을 내요?"
+    } ]
+  }, {
+    "tStartMs": 502620,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "팁 문화가 있어요?"
+    } ]
+  }, {
+    "tStartMs": 504640,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "그리고 이 식당에서 직원이 서빙할 때"
+    } ]
+  }, {
+    "tStartMs": 508610,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "로봇이 서빙을 도와주고 있었어요"
+    } ]
+  }, {
+    "tStartMs": 512900,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "요즘은 이렇게 서빙하는 로봇을 자주 보는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 519300,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "한국에서는 이제 많이 흔해졌어요"
+    } ]
+  }, {
+    "tStartMs": 523870,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "여러분도 이렇게 서빙하는 로봇을 본 적이 있어요?"
+    } ]
+  }, {
+    "tStartMs": 529120,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "너무 신기하죠?"
+    } ]
+  }, {
+    "tStartMs": 530430,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "식당에서 밥을 다 먹고"
+    } ]
+  }, {
+    "tStartMs": 533920,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "디저트로 떡을 줬어요"
+    } ]
+  }, {
+    "tStartMs": 537500,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "여러분도 한국에 오면"
+    } ]
+  }, {
+    "tStartMs": 539960,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "이 떡을 꼭 먹어보세요"
+    } ]
+  }, {
+    "tStartMs": 542940,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "떡볶이도 맛있지만"
+    } ]
+  }, {
+    "tStartMs": 544510,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "이 떡 디저트도 정말 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 548520,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "그리고 다양한 종류가 있어서"
+    } ]
+  }, {
+    "tStartMs": 551650,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "여러분도 한번 먹어보세요"
+    } ]
+  }, {
+    "tStartMs": 555150,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "이번 주말도 정말 평범했죠?"
+    } ]
+  }, {
+    "tStartMs": 558160,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "저는 지금 일하러 갈 거에요"
+    } ]
+  }, {
+    "tStartMs": 561120,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "우리는 다음 영상에서 또 만나요"
+    } ]
+  } ]
+}
