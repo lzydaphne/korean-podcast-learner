@@ -1,0 +1,475 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "선생님 저는 문법도 많이 공부했고"
+    } ]
+  }, {
+    "tStartMs": 4020,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "단어도 많이 알지만"
+    } ]
+  }, {
+    "tStartMs": 6720,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "한국어로 말을 못해요"
+    } ]
+  }, {
+    "tStartMs": 9660,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "한국어로 문장을 길게 못 만들어요"
+    } ]
+  }, {
+    "tStartMs": 14110,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "이런 학생들이 너무 많았어요"
+    } ]
+  }, {
+    "tStartMs": 17380,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "그래서 제가 이 영상을 찍고 있어요"
+    } ]
+  }, {
+    "tStartMs": 20730,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "여러분, 한국어로 말할 때 어려운 이유는"
+    } ]
+  }, {
+    "tStartMs": 24540,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "이렇게 생각해서예요"
+    } ]
+  }, {
+    "tStartMs": 27030,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "나는 문법이 아직 조금 부족해"
+    } ]
+  }, {
+    "tStartMs": 30380,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "단어가 너무 부족해"
+    } ]
+  }, {
+    "tStartMs": 32740,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "더 공부하고"
+    } ]
+  }, {
+    "tStartMs": 34320,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "그 다음에 말하기를 연습해야지"
+    } ]
+  }, {
+    "tStartMs": 38210,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "이렇게 생각하면 더 어려워요"
+    } ]
+  }, {
+    "tStartMs": 41310,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "여러분 한국어는 퍼즐 게임 같아요"
+    } ]
+  }, {
+    "tStartMs": 45630,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "그냥 퍼즐을 하나씩 추가하는 거예요"
+    } ]
+  }, {
+    "tStartMs": 50600,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "무슨 말이에요?"
+    } ]
+  }, {
+    "tStartMs": 52180,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "제가 보여 줄게요"
+    } ]
+  }, {
+    "tStartMs": 55170,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "예를 들어서 저는 공부해요"
+    } ]
+  }, {
+    "tStartMs": 58770,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "이 문장은 다 알아요"
+    } ]
+  }, {
+    "tStartMs": 61290,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "너무 쉬워요"
+    } ]
+  }, {
+    "tStartMs": 62560,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "근데 뭘 공부해요?"
+    } ]
+  }, {
+    "tStartMs": 65250,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "한국어를 공부해요"
+    } ]
+  }, {
+    "tStartMs": 67610,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "저는 한국어를 공부해요"
+    } ]
+  }, {
+    "tStartMs": 70560,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "어디에서 공부해요?"
+    } ]
+  }, {
+    "tStartMs": 74380,
+    "dDurationMs": 5920,
+    "segs": [ {
+      "utf8": "저는 카페에서 한국어를 공부해요"
+    } ]
+  }, {
+    "tStartMs": 80300,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "근데 혼자 공부해요?"
+    } ]
+  }, {
+    "tStartMs": 82910,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "누구하고 공부해요?"
+    } ]
+  }, {
+    "tStartMs": 84990,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "저는 혼자 카페에서 한국어를 공부해요"
+    } ]
+  }, {
+    "tStartMs": 90420,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "근데 언제 공부해요?"
+    } ]
+  }, {
+    "tStartMs": 94290,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "저는 아침에 혼자"
+    } ]
+  }, {
+    "tStartMs": 97010,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "카페에서 한국어를 공부해요"
+    } ]
+  }, {
+    "tStartMs": 99940,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "그리고 뭐해요?"
+    } ]
+  }, {
+    "tStartMs": 101860,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "저는 아침에 혼자"
+    } ]
+  }, {
+    "tStartMs": 104900,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "카페에서 한국어를 공부하고"
+    } ]
+  }, {
+    "tStartMs": 109340,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "12시에 집에서 점심을 먹어요"
+    } ]
+  }, {
+    "tStartMs": 113570,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "여러분, 제가 이렇게 긴 문장을 만드는 동안"
+    } ]
+  }, {
+    "tStartMs": 118710,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "복잡한 문법이나 어려운 단어는"
+    } ]
+  }, {
+    "tStartMs": 122650,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "하나도 안 썼어요"
+    } ]
+  }, {
+    "tStartMs": 124580,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "그냥 조사하고 쉬운 단어만 썼어요"
+    } ]
+  }, {
+    "tStartMs": 128440,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "이 조사가 한국어에서는 정말 중요해요"
+    } ]
+  }, {
+    "tStartMs": 132940,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "단어의 신분증 같은 거예요"
+    } ]
+  }, {
+    "tStartMs": 136900,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "한국어에서는 이 조사가 있어서"
+    } ]
+  }, {
+    "tStartMs": 140930,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "영어보다 순서가 조금 더 자유로워요"
+    } ]
+  }, {
+    "tStartMs": 145470,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "하지만 중요한 거,"
+    } ]
+  }, {
+    "tStartMs": 147040,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "동사는 항상 마지막에 와요"
+    } ]
+  }, {
+    "tStartMs": 150200,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "근데 아까 만든 문장에서"
+    } ]
+  }, {
+    "tStartMs": 152890,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "우리는 더 길게 만들고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 156800,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "그러면 점심에 대해서 더 말해볼까요?"
+    } ]
+  }, {
+    "tStartMs": 162050,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "점심은"
+    } ]
+  }, {
+    "tStartMs": 163270,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "샐러드를 자주 먹어요"
+    } ]
+  }, {
+    "tStartMs": 166720,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "근데 저는 이유도 말하고 싶어요"
+    } ]
+  }, {
+    "tStartMs": 170540,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "그러면 우리 퍼즐 조각을 하나만 배우면 돼요"
+    } ]
+  }, {
+    "tStartMs": 175870,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "[아서/어서] 퍼즐 조각을 배우면"
+    } ]
+  }, {
+    "tStartMs": 179350,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "우리는 이유를 말할 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 181860,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "왜 점심은 샐러드를 자주 먹어요?"
+    } ]
+  }, {
+    "tStartMs": 186220,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "저는 야채를 좋아해서"
+    } ]
+  }, {
+    "tStartMs": 188760,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "점심은 샐러드를 자주 먹어요"
+    } ]
+  }, {
+    "tStartMs": 192980,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "이렇게 퍼즐 조각이 하나 더 있으면"
+    } ]
+  }, {
+    "tStartMs": 196610,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "여러분은 더 많은 문장을 만들 수 있겠죠?"
+    } ]
+  }, {
+    "tStartMs": 201440,
+    "dDurationMs": 6820,
+    "segs": [ {
+      "utf8": "이렇게 여러분이 지금 알고 있는 조사, 단어, 문법으로"
+    } ]
+  }, {
+    "tStartMs": 208260,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "먼저 말하기를 시작해 보세요"
+    } ]
+  }, {
+    "tStartMs": 212240,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "그리고 여러분이 말하고 싶은 게 있어요"
+    } ]
+  }, {
+    "tStartMs": 216800,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "하지만 퍼즐 조각이 하나 부족해요"
+    } ]
+  }, {
+    "tStartMs": 220570,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "그러면 그때 가져오면 돼요"
+    } ]
+  }, {
+    "tStartMs": 223410,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "그 퍼즐 조각을 가져와서"
+    } ]
+  }, {
+    "tStartMs": 225600,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "그걸로 또 많은 문장을 만들어보세요"
+    } ]
+  }, {
+    "tStartMs": 229450,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "처음부터 완벽하게 할 필요 없어요"
+    } ]
+  }, {
+    "tStartMs": 232930,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "여러분은 생각보다 한국어를 더 잘해요"
+    } ]
+  }, {
+    "tStartMs": 237610,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "생각보다 한국어로 많이 말할 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 241570,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "믿어보세요"
+    } ]
+  }, {
+    "tStartMs": 242590,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "자, 어때요 여러분?"
+    } ]
+  }, {
+    "tStartMs": 244060,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "어렵지 않았죠?"
+    } ]
+  }, {
+    "tStartMs": 245650,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "여러분도 여러분의 문장을 만들어서 써 보세요"
+    } ]
+  }, {
+    "tStartMs": 250560,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "그리고 질문이 있거나"
+    } ]
+  }, {
+    "tStartMs": 253410,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "여러분이 이런 영상이 좋으면"
+    } ]
+  }, {
+    "tStartMs": 255790,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "저한테 알려 주세요"
+    } ]
+  }, {
+    "tStartMs": 258140,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "그럼 다음에 또 만나요 안녕!"
+    } ]
+  } ]
+}
