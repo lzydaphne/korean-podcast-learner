@@ -78,8 +78,11 @@ export default function StarsPage() {
       )}
       {(!!words?.length || !!grammar?.length) && (
         <HaruBatch
-          words={words?.filter(({ id }) => starredWords.has(id))}
-          grammar={grammar?.filter(({ id }) => starredGrammar.has(id))}
+          // Not sorted: another order would load the videos again.
+          words={index?.cards.words.filter(({ id }) => starredWords.has(id))}
+          grammar={index?.cards.grammar.filter(({ id }) =>
+            starredGrammar.has(id),
+          )}
         />
       )}
       <StarSync />
