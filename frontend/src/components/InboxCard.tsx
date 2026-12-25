@@ -66,8 +66,7 @@ export default function InboxCard({ onChange }: { onChange: () => void }) {
           <>
             <p>
               在手機的 YouTube 把影片存到「{status.title}
-              」，這台電腦開著時會自動分析。每 5 分鐘檢查一次，一天最多{' '}
-              {status.limit} 部。
+              」，這台電腦開著時會自動分析。每 5 分鐘檢查一次，有新影片就一部一部處理。
             </p>
             <p role="status" className="mt-2 text-muted">
               {inboxMessage(status)}

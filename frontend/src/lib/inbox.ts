@@ -24,9 +24,6 @@ export interface InboxStatus {
   title: string
   /** Videos of the playlist that are not submitted yet. */
   waiting: number
-  /** How many videos a day are analyzed without being asked. */
-  limit: number
-  limit_reached: boolean
   error: string
   /** When the playlist was last read, in seconds since 1970, or 0. */
   checked_at: number
@@ -44,9 +41,6 @@ export function inboxMessage(status: InboxStatus): string {
     return failed.length
       ? `有 ${failed.length} 部分析失敗，不會自動重試。`
       : '沒有等待中的影片。'
-  }
-  if (status.limit_reached) {
-    return `今天已自動處理 ${status.limit} 部，其餘 ${status.waiting} 部明天繼續。`
   }
   return `還有 ${status.waiting} 部影片在等待，會一部一部處理。`
 }

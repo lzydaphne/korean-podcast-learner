@@ -246,12 +246,12 @@ A YouTube playlist is the inbox:
 3. On the phone, save a video to that playlist.
 
 While the app runs, it reads the playlist every five minutes and analyzes
-the new videos one at a time, at most five a day (`DAILY_LIMIT` in
-`inbox.py`) to spare the Claude quota. The card lists the videos of the
-playlist with what became of each. One that failed, or that was handled before
-but is not on this computer, has a button to analyze it again. A video that
-a shutdown cut off goes on after the next start. A video that you delete in
-the app does not come back by itself. Connect the playlist on one computer
+the new videos one at a time, with no daily limit. A long playlist can use up
+the Claude quota, and the videos after that fail. The card lists the videos
+of the playlist with what became of each. One that failed, or that was handled
+before but is not on this computer, has a button to analyze it again. A video
+that a shutdown cut off goes on after the next start. A video that you delete
+in the app does not come back by itself. Connect the playlist on one computer
 only: two would analyze the same videos. As with any video, the finished
 analysis is pushed to GitHub.
 

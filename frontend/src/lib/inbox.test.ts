@@ -9,8 +9,6 @@ const status = {
   playlist: 'PL1',
   title: '韓文',
   waiting: 0,
-  limit: 5,
-  limit_reached: false,
   error: '',
   checked_at: 1,
   videos: [video],
@@ -28,13 +26,6 @@ describe('inboxMessage', () => {
       '有 1 部分析失敗，不會自動重試。',
     )
     expect(videoState(failed)).toBe('分析失敗：額度')
-  })
-
-  it('explains why waiting videos do not start', () => {
-    const limited = { ...status, waiting: 3, limit_reached: true }
-    expect(inboxMessage(limited)).toBe(
-      '今天已自動處理 5 部，其餘 3 部明天繼續。',
-    )
   })
 
   it('puts a failure first', () => {

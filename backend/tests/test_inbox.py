@@ -1,4 +1,3 @@
-import datetime
 import threading
 import time
 
@@ -18,22 +17,14 @@ PLAYLIST = "https://youtube.com/playlist?list=PLabcdefghijklmnop&si=x"
 IDS = [f"video{index:06d}" for index in range(8)]
 
 
-class Day:
-    def __init__(self):
-        self.date = datetime.date(2026, 1, 1)
-
-    def __call__(self):
-        return self.date
-
-
-def make(tmp_path, source, remote=(), runner=None, today=None):
+def make(tmp_path, source, remote=(), runner=None):
     pipeline = pipeline_module.Pipeline(
         store_module.Store(tmp_path), config.Settings(data_dir=tmp_path),
         source=source, transcriber=fakes.fake_transcriber,
         runner=runner or fakes.FakeRunner(),
         remote_lister=lambda videos_dir: set(remote))
     return pipeline, inbox_module.Inbox(
-        pipeline, tmp_path / "inbox.json", today=today or Day())
+        pipeline, tmp_path / "inbox.json")
 
 
 def settle(pipeline):
@@ -153,24 +144,18 @@ def test_video_of_the_other_computer_is_left_alone(tmp_path):
     assert stored(pipeline) == {IDS[1]}
 
 
-def test_daily_limit_protects_the_claude_quota(tmp_path):
+def test_long_playlist_is_analyzed_without_a_daily_limit(tmp_path):
     source = fakes.FakeSource()
     source.playlist = IDS
-    day = Day()
-    pipeline, inbox = make(tmp_path, source, today=day)
+    pipeline, inbox = make(tmp_path, source)
     inbox.connect(PLAYLIST)
 
     for _ in IDS:
         inbox.check()
         settle(pipeline)
-    assert len(stored(pipeline)) == inbox_module.DAILY_LIMIT
-    assert inbox.status()["limit_reached"]
 
-    day.date += datetime.timedelta(days=1)
-    assert not inbox.status()["limit_reached"]
-    inbox.check()
-    settle(pipeline)
-    assert len(stored(pipeline)) == inbox_module.DAILY_LIMIT + 1
+    assert stored(pipeline) == set(IDS)
+    assert inbox.status()["waiting"] == 0
 
 
 def test_video_cut_off_by_a_shutdown_is_resumed(tmp_path):
