@@ -286,6 +286,13 @@ test('starred cards are kept, with the videos that share them', async ({
   ])
   expect(sent[1].notes).toContain('지갑을 잊어버렸어요.')
 
+  // The chosen order survives a reload.
+  const order = page.getByRole('combobox', { name: '排序' })
+  await expect(order).toHaveValue('newest')
+  await order.selectOption({ label: '依難度' })
+  await page.reload()
+  await expect(order).toHaveValue('level')
+
   // A removed star can be put back until the page is left.
   const star = page.getByRole('button', { name: '加上星號' }).first()
   await star.click()

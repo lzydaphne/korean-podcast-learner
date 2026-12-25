@@ -194,6 +194,8 @@ data/videos/<video id>/
 - Words marked 已會 are a set of vocabulary ids in `localStorage`
   (`lib/storedSet.ts`). An id is a dictionary form, so it holds in every
   video.
+- A set of stars keeps the order in which they were added, also after a sync.
+  `lib/starSort.ts` sorts the starred cards from it.
 - `vite build --mode static` makes the hosted copy. `static-site.ts` writes
   `data/videos.json` and `data/videos/<id>.json` in the shape of the API,
   and `READ_ONLY` (`src/lib/site.ts`) hides what needs the backend. Analysis

@@ -55,11 +55,15 @@ export function changeSet(key: string, item: string, present: boolean) {
   listeners.forEach((listener) => listener())
 }
 
-/** Replace the whole set, as when other devices changed it. */
+/** Replace the whole set and its order, as when other devices changed it. */
 export function replaceSet(key: string, items: Iterable<string>) {
   const next = new Set(items)
   const old = readSet(key)
-  if (next.size === old.size && [...next].every((item) => old.has(item))) {
+  const order = [...old]
+  if (
+    next.size === old.size &&
+    [...next].every((item, index) => item === order[index])
+  ) {
     return
   }
   cache.set(key, next)

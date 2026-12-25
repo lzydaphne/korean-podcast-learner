@@ -15,7 +15,19 @@ import {
   useStoredSet,
 } from '../hooks/useStoredSet'
 import { addToHaru } from '../lib/haruAccount'
+import {
+  STAR_SORTS,
+  loadStarSort,
+  saveStarSort,
+  sortStarred,
+} from '../lib/starSort'
+import type { StarSort } from '../lib/starSort'
 import type { CommonGrammar, CommonWord } from '../lib/words'
+
+const wordName = ({ word }: CommonWord) => word
+// The dash and brackets of -(으)면 say nothing about its place.
+const patternName = ({ pattern }: CommonGrammar) =>
+  pattern.replace(/[^\p{L}]/gu, '')
 
 /**
  * The starred cards of all videos. A card stays until the page is left, so
@@ -30,8 +42,12 @@ export default function StarsPage() {
   const shownWords = useSeen(starredWords)
   const shownGrammar = useSeen(starredGrammar)
 
-  const words = index?.cards.words.filter(({ id }) => shownWords.has(id))
-  const grammar = index?.cards.grammar.filter(({ id }) => shownGrammar.has(id))
+  const [sort, setSort] = useState(loadStarSort)
+
+  const words =
+    index && sortStarred(index.cards.words, shownWords, sort, wordName)
+  const grammar =
+    index && sortStarred(index.cards.grammar, shownGrammar, sort, patternName)
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-5 sm:py-8">
@@ -62,11 +78,34 @@ export default function StarsPage() {
       )}
       {(!!words?.length || !!grammar?.length) && (
         <HaruBatch
-          words={words?.filter(({ id }) => starredWords.has(id))}
-          grammar={grammar?.filter(({ id }) => starredGrammar.has(id))}
+          // Not sorted: another order would load the videos again.
+          words={index?.cards.words.filter(({ id }) => starredWords.has(id))}
+          grammar={index?.cards.grammar.filter(({ id }) =>
+            starredGrammar.has(id),
+          )}
         />
       )}
       <StarSync />
+      {(words?.length ?? 0) + (grammar?.length ?? 0) > 1 && (
+        <div className="mt-5 flex justify-end">
+          <select
+            value={sort}
+            onChange={(event) => {
+              const next = event.target.value as StarSort
+              setSort(next)
+              saveStarSort(next)
+            }}
+            aria-label="排序"
+            className="min-h-11 rounded-xl bg-card px-2 text-base lg:text-sm"
+          >
+            {STAR_SORTS.map(({ value, label }) => (
+              <option key={value} value={value}>
+                {label}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
       {index && !!words?.length && (
         <Section title={`單字 ${words.length}`}>
           {words.map((word) => (

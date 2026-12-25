@@ -1,4 +1,4 @@
-import { changeSet, readSet, subscribe } from './storedSet'
+import { changeSet, readSet, replaceSet, subscribe } from './storedSet'
 
 beforeEach(() => {
   localStorage.clear()
@@ -40,6 +40,16 @@ describe('stored set', () => {
     stop()
     changeSet('words', '집', true)
     expect(listener).toHaveBeenCalledTimes(2)
+  })
+
+  it('replaces the order too, but not a set that is the same', () => {
+    changeSet('words', '물', true)
+    changeSet('words', '불', true)
+    const before = readSet('words')
+    replaceSet('words', ['물', '불'])
+    expect(readSet('words')).toBe(before)
+    replaceSet('words', ['불', '물'])
+    expect([...readSet('words')]).toEqual(['불', '물'])
   })
 
   it('ignores a damaged value', () => {

@@ -121,7 +121,10 @@ function apply(remote: StarTimes) {
   // First the times: the changed sets then hold nothing new to note.
   localStorage.setItem(TIMES, JSON.stringify(kept))
   for (const name of LISTS) {
-    const stars = Object.entries(kept[name]).filter(([, at]) => at > 0)
+    // In the order they were added, which the page of the stars can show.
+    const stars = Object.entries(kept[name])
+      .filter(([, at]) => at > 0)
+      .sort(([, a], [, b]) => a - b)
     replaceSet(
       name,
       stars.map(([id]) => id),
