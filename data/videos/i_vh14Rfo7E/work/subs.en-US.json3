@@ -1,0 +1,997 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "Hello everyone, how have you been?"
+    } ]
+  }, {
+    "tStartMs": 3710,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "I am doing well too"
+    } ]
+  }, {
+    "tStartMs": 7240,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "These days, the weather in Korea is really nice"
+    } ]
+  }, {
+    "tStartMs": 11190,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "there's a lot of sunshine,"
+    } ]
+  }, {
+    "tStartMs": 13010,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "it's warm,"
+    } ]
+  }, {
+    "tStartMs": 15380,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "and it doesn't rain often"
+    } ]
+  }, {
+    "tStartMs": 17840,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "So I'm feeling really good"
+    } ]
+  }, {
+    "tStartMs": 21310,
+    "dDurationMs": 5930,
+    "segs": [ {
+      "utf8": "Guys, a few days ago, my friend got married"
+    } ]
+  }, {
+    "tStartMs": 27240,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "In Korea, people usually get married"
+    } ]
+  }, {
+    "tStartMs": 32510,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "around the age of thirty"
+    } ]
+  }, {
+    "tStartMs": 35900,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "Many people get married"
+    } ]
+  }, {
+    "tStartMs": 40860,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "in their late 20s to mid-30s"
+    } ]
+  }, {
+    "tStartMs": 45340,
+    "dDurationMs": 5990,
+    "segs": [ {
+      "utf8": "So, my friends are getting married a lot,"
+    } ]
+  }, {
+    "tStartMs": 51330,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "and today I wanted to talk about weddings"
+    } ]
+  }, {
+    "tStartMs": 56480,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "Korean weddings are really cool,"
+    } ]
+  }, {
+    "tStartMs": 61620,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "beautiful, and luxurious"
+    } ]
+  }, {
+    "tStartMs": 65350,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "So there is really a lot to prepare"
+    } ]
+  }, {
+    "tStartMs": 69300,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "and it costs a lot of money"
+    } ]
+  }, {
+    "tStartMs": 72150,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "So when my friends are preparing their weddings,"
+    } ]
+  }, {
+    "tStartMs": 76730,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "if I ask  \"How do you feel?\""
+    } ]
+  }, {
+    "tStartMs": 80990,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "they say things like, 'It's so hard'"
+    } ]
+  }, {
+    "tStartMs": 84400,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "or 'I just wish it would all be over quickly'"
+    } ]
+  }, {
+    "tStartMs": 88490,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "something like this"
+    } ]
+  }, {
+    "tStartMs": 89990,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "I haven't gotten married,"
+    } ]
+  }, {
+    "tStartMs": 92900,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "but I've heard a lot from my friends"
+    } ]
+  }, {
+    "tStartMs": 96080,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "and have been to many weddings"
+    } ]
+  }, {
+    "tStartMs": 100000,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "So today I want to talk about"
+    } ]
+  }, {
+    "tStartMs": 103050,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "the biggest characteristics of Korean weddings"
+    } ]
+  }, {
+    "tStartMs": 107290,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "First of all, the biggest feature of Korean weddings"
+    } ]
+  }, {
+    "tStartMs": 111170,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "is that they are really short"
+    } ]
+  }, {
+    "tStartMs": 114850,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "When preparing for a wedding,"
+    } ]
+  }, {
+    "tStartMs": 118060,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "people usually start planning about a year in advance"
+    } ]
+  }, {
+    "tStartMs": 122690,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "My friends started preparing for the wedding"
+    } ]
+  }, {
+    "tStartMs": 126550,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "a year in advance"
+    } ]
+  }, {
+    "tStartMs": 130050,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "But the wedding is only about 30 minutes long"
+    } ]
+  }, {
+    "tStartMs": 134620,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "They prepared for a year,"
+    } ]
+  }, {
+    "tStartMs": 138040,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "and the wedding is just 30 minutes"
+    } ]
+  }, {
+    "tStartMs": 140510,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "Isn't that too short?"
+    } ]
+  }, {
+    "tStartMs": 143230,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "Usually, when you go to a wedding,"
+    } ]
+  }, {
+    "tStartMs": 145980,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "you watch the ceremony"
+    } ]
+  }, {
+    "tStartMs": 148390,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "for about 30 minutes to an hour if it's long,"
+    } ]
+  }, {
+    "tStartMs": 152540,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "and then have a meal"
+    } ]
+  }, {
+    "tStartMs": 154490,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "People usually eat buffet-style food at weddings"
+    } ]
+  }, {
+    "tStartMs": 158080,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "Usually, buffets are the most common"
+    } ]
+  }, {
+    "tStartMs": 162160,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "After eating,"
+    } ]
+  }, {
+    "tStartMs": 163970,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "we go home"
+    } ]
+  }, {
+    "tStartMs": 165670,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "So I usually spend about..."
+    } ]
+  }, {
+    "tStartMs": 170110,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "2 hours at the wedding venue when I go to a wedding"
+    } ]
+  }, {
+    "tStartMs": 175760,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "Honestly, I think it's a shame"
+    } ]
+  }, {
+    "tStartMs": 180240,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "It's a really important day for the bride and groom, right?"
+    } ]
+  }, {
+    "tStartMs": 185680,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "So I think if you"
+    } ]
+  }, {
+    "tStartMs": 188920,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "take your time to talk with family and friends,"
+    } ]
+  }, {
+    "tStartMs": 192830,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "enjoy delicious food,"
+    } ]
+  }, {
+    "tStartMs": 195200,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "and dance,"
+    } ]
+  }, {
+    "tStartMs": 197280,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "it will be more memorable"
+    } ]
+  }, {
+    "tStartMs": 201970,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "And in Korean weddings,"
+    } ]
+  }, {
+    "tStartMs": 204400,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "a lot of people are invited"
+    } ]
+  }, {
+    "tStartMs": 209470,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "It's not just close friends and family who are invited"
+    } ]
+  }, {
+    "tStartMs": 214050,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "even colleagues from work"
+    } ]
+  }, {
+    "tStartMs": 217050,
+    "dDurationMs": 6030,
+    "segs": [ {
+      "utf8": "and your parents' colleagues sometimes come"
+    } ]
+  }, {
+    "tStartMs": 223080,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "they invite many people"
+    } ]
+  }, {
+    "tStartMs": 225330,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "and have a big wedding"
+    } ]
+  }, {
+    "tStartMs": 228000,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "However, recently small weddings have become popular"
+    } ]
+  }, {
+    "tStartMs": 232800,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "A small wedding is when only my close friends"
+    } ]
+  }, {
+    "tStartMs": 236520,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "and family are invited"
+    } ]
+  }, {
+    "tStartMs": 238720,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "for a smaller ceremony"
+    } ]
+  }, {
+    "tStartMs": 241860,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "Which type of wedding do you prefer?"
+    } ]
+  }, {
+    "tStartMs": 246420,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "If you get married,"
+    } ]
+  }, {
+    "tStartMs": 249220,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "Do you want to invite a lot of people"
+    } ]
+  }, {
+    "tStartMs": 251390,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "and have a big wedding?"
+    } ]
+  }, {
+    "tStartMs": 254230,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Or would you prefer a small wedding with just close"
+    } ]
+  }, {
+    "tStartMs": 258610,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "friends and family?"
+    } ]
+  }, {
+    "tStartMs": 261690,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "If I get married,"
+    } ]
+  }, {
+    "tStartMs": 266720,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I hope that only the people I truly love"
+    } ]
+  }, {
+    "tStartMs": 269720,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "will come to the wedding"
+    } ]
+  }, {
+    "tStartMs": 272650,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "In Korean weddings,"
+    } ]
+  }, {
+    "tStartMs": 275130,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "guests give money gift"
+    } ]
+  }, {
+    "tStartMs": 276920,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "which is money given to the bride and groom"
+    } ]
+  }, {
+    "tStartMs": 281430,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "The closer you are, the more you give"
+    } ]
+  }, {
+    "tStartMs": 284830,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "The cost of living has risen a lot compared to the past,"
+    } ]
+  }, {
+    "tStartMs": 289680,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "so the amount of money has also increased significantly"
+    } ]
+  }, {
+    "tStartMs": 292330,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "Recently, I think colleagues"
+    } ]
+  }, {
+    "tStartMs": 296770,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "or somewhat close friends give around 100,000 won"
+    } ]
+  }, {
+    "tStartMs": 301440,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "And for really close friends,"
+    } ]
+  }, {
+    "tStartMs": 305590,
+    "dDurationMs": 5990,
+    "segs": [ {
+      "utf8": "it seems like we give about 200,000 won"
+    } ]
+  }, {
+    "tStartMs": 311580,
+    "dDurationMs": 6170,
+    "segs": [ {
+      "utf8": "So this can sometimes be stressful for people too"
+    } ]
+  }, {
+    "tStartMs": 317750,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "How much do I need to pay?"
+    } ]
+  }, {
+    "tStartMs": 319330,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "If I only pay a little,"
+    } ]
+  }, {
+    "tStartMs": 322530,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "will my friend feel hurt?"
+    } ]
+  }, {
+    "tStartMs": 324630,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "That's what they think"
+    } ]
+  }, {
+    "tStartMs": 327170,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "So sometimes this seems a bit strange to me"
+    } ]
+  }, {
+    "tStartMs": 332020,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "Oh, and at Korean weddings,"
+    } ]
+  }, {
+    "tStartMs": 334730,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "everyone takes a photo together at the end"
+    } ]
+  }, {
+    "tStartMs": 338430,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "After the wedding ceremony,"
+    } ]
+  }, {
+    "tStartMs": 340800,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "the family comes out first to take photos,"
+    } ]
+  }, {
+    "tStartMs": 345720,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "and then the friends come forward"
+    } ]
+  }, {
+    "tStartMs": 349760,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "to take a group photo together"
+    } ]
+  }, {
+    "tStartMs": 352450,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "Oh, and in Korea, there is wedding photography"
+    } ]
+  }, {
+    "tStartMs": 356190,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "Usually, before the wedding,"
+    } ]
+  }, {
+    "tStartMs": 359400,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "people wear their dresses"
+    } ]
+  }, {
+    "tStartMs": 360740,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "and take beautiful photos"
+    } ]
+  }, {
+    "tStartMs": 363210,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "Usually, people rent a studio for photoshoots, but recently"
+    } ]
+  }, {
+    "tStartMs": 368610,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "many have been going to Jeju Island"
+    } ]
+  }, {
+    "tStartMs": 373600,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "or places with special memories to take pictures"
+    } ]
+  }, {
+    "tStartMs": 377870,
+    "dDurationMs": 6130,
+    "segs": [ {
+      "utf8": "I heard that this is not very common in other countries"
+    } ]
+  }, {
+    "tStartMs": 384000,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Oh, and in Korean culture,"
+    } ]
+  }, {
+    "tStartMs": 386400,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "there's one more really unique aspect"
+    } ]
+  }, {
+    "tStartMs": 390280,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "At weddings, the bride throws the bouquet, right?"
+    } ]
+  }, {
+    "tStartMs": 396130,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "Usually, friends gather together"
+    } ]
+  }, {
+    "tStartMs": 400020,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "and wait to catch the bouquet"
+    } ]
+  }, {
+    "tStartMs": 403280,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "Then the bride throws the bouquet,"
+    } ]
+  }, {
+    "tStartMs": 406440,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "and the person who catches"
+    } ]
+  }, {
+    "tStartMs": 409150,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "it is the next to get married"
+    } ]
+  }, {
+    "tStartMs": 411380,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "This is a common tradition"
+    } ]
+  }, {
+    "tStartMs": 414330,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "But in Korea, they decide in advance"
+    } ]
+  }, {
+    "tStartMs": 419160,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "who will catch the bouquet"
+    } ]
+  }, {
+    "tStartMs": 421400,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "Then that friend comes forward alone to catch the bouquet"
+    } ]
+  }, {
+    "tStartMs": 425420,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "thrown by the bride"
+    } ]
+  }, {
+    "tStartMs": 430780,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "If they miss the bouquet when it's thrown the first time,"
+    } ]
+  }, {
+    "tStartMs": 434070,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "they do it again,"
+    } ]
+  }, {
+    "tStartMs": 437250,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "and they keep throwing it until she catches it"
+    } ]
+  }, {
+    "tStartMs": 441510,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "I once caught a bouquet,"
+    } ]
+  }, {
+    "tStartMs": 445400,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "but I missed the first one"
+    } ]
+  }, {
+    "tStartMs": 448470,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "and got the second"
+    } ]
+  }, {
+    "tStartMs": 450690,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "Isn't it really unique?"
+    } ]
+  }, {
+    "tStartMs": 452900,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "One of the reasons foreigners are often surprised"
+    } ]
+  }, {
+    "tStartMs": 455850,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "by Korean weddings is the guests' outfits"
+    } ]
+  }, {
+    "tStartMs": 461170,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "At typical foreign weddings,"
+    } ]
+  }, {
+    "tStartMs": 463890,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "it seems like guests wear pretty dresses"
+    } ]
+  }, {
+    "tStartMs": 467390,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "or dress up quite a bit"
+    } ]
+  }, {
+    "tStartMs": 470160,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "However, at Korean weddings,"
+    } ]
+  }, {
+    "tStartMs": 472450,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "guests don't dress up much"
+    } ]
+  }, {
+    "tStartMs": 475760,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "they just wear neat outfits"
+    } ]
+  }, {
+    "tStartMs": 479580,
+    "dDurationMs": 5350,
+    "segs": [ {
+      "utf8": "Recently, there are also people who dress more casually"
+    } ]
+  }, {
+    "tStartMs": 484930,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "But we don't wear white clothes because"
+    } ]
+  }, {
+    "tStartMs": 488150,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "we think of it as the bride's day"
+    } ]
+  }, {
+    "tStartMs": 492210,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "I think this might be similar in other countries as well"
+    } ]
+  }, {
+    "tStartMs": 497140,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "Oh, and after the wedding, they go on a honeymoon"
+    } ]
+  }, {
+    "tStartMs": 502640,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "Koreans often go to vacation spots"
+    } ]
+  }, {
+    "tStartMs": 506820,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "like Bali or Hawaii,"
+    } ]
+  }, {
+    "tStartMs": 510730,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "but recently it seems that many are going on"
+    } ]
+  }, {
+    "tStartMs": 514210,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "honeymoon trips to really diverse countries"
+    } ]
+  }, {
+    "tStartMs": 517360,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Recently, my friend went to Spain"
+    } ]
+  }, {
+    "tStartMs": 521740,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "And another friend"
+    } ]
+  }, {
+    "tStartMs": 524370,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "went to Jeju Island"
+    } ]
+  }, {
+    "tStartMs": 527280,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "Which countries do people from your country"
+    } ]
+  }, {
+    "tStartMs": 529920,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "often go to for their honeymoon?"
+    } ]
+  }, {
+    "tStartMs": 533600,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "Is there anyone who goes to Korea for their honeymoon?"
+    } ]
+  }, {
+    "tStartMs": 538530,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "We talked a little about weddings,"
+    } ]
+  }, {
+    "tStartMs": 541530,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "but there is so much to talk about"
+    } ]
+  }, {
+    "tStartMs": 544280,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "I mentioned Korean weddings, but"
+    } ]
+  }, {
+    "tStartMs": 549010,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "I'm also very curious about weddings in other countries"
+    } ]
+  }, {
+    "tStartMs": 552600,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "Each country has its own unique wedding culture"
+    } ]
+  }, {
+    "tStartMs": 557080,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "and various traditions"
+    } ]
+  }, {
+    "tStartMs": 560530,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "what kind of wedding culture is there in your country"
+    } ]
+  }, {
+    "tStartMs": 566210,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "how it differs from Korea,"
+    } ]
+  }, {
+    "tStartMs": 569210,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "and what thoughts you had"
+    } ]
+  }, {
+    "tStartMs": 571990,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "after hearing about Korean weddings"
+    } ]
+  }, {
+    "tStartMs": 574550,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "Please let me know"
+    } ]
+  }, {
+    "tStartMs": 576740,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "Today I only talked about weddings,"
+    } ]
+  }, {
+    "tStartMs": 580490,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "but I think it would be fun"
+    } ]
+  }, {
+    "tStartMs": 583370,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "to discuss marriage again in another video"
+    } ]
+  }, {
+    "tStartMs": 587810,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "Then let's wrap up our conversation here for today,"
+    } ]
+  }, {
+    "tStartMs": 591600,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "and I'll see you in the next video, goodbye!"
+    } ]
+  } ]
+}
