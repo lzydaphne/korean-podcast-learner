@@ -1,0 +1,457 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5338,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "Hello, everyone! How have you been?"
+    } ]
+  }, {
+    "tStartMs": 9342,
+    "dDurationMs": 4538,
+    "segs": [ {
+      "utf8": "Do you often go to restaurants?"
+    } ]
+  }, {
+    "tStartMs": 13880,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "I often go to restaurants."
+    } ]
+  }, {
+    "tStartMs": 17751,
+    "dDurationMs": 3603,
+    "segs": [ {
+      "utf8": "I eat delicious food."
+    } ]
+  }, {
+    "tStartMs": 21354,
+    "dDurationMs": 6674,
+    "segs": [ {
+      "utf8": "What do you say when you go to a Korean restaurant?"
+    } ]
+  }, {
+    "tStartMs": 28028,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "How do you order?"
+    } ]
+  }, {
+    "tStartMs": 30997,
+    "dDurationMs": 8075,
+    "segs": [ {
+      "utf8": "Today, we're going to talk about how to order at a Korean restaurant."
+    } ]
+  }, {
+    "tStartMs": 39072,
+    "dDurationMs": 4237,
+    "segs": [ {
+      "utf8": "First, you enter the restaurant."
+    } ]
+  }, {
+    "tStartMs": 43309,
+    "dDurationMs": 7775,
+    "segs": [ {
+      "utf8": "When you enter the restaurant, a staff member asks, \"몇 분이세요? (How many people are in your party?)\""
+    } ]
+  }, {
+    "tStartMs": 51084,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "It means the same as \"몇 명이에요? (How many people are there?)\""
+    } ]
+  }, {
+    "tStartMs": 56289,
+    "dDurationMs": 6507,
+    "segs": [ {
+      "utf8": "If you went to the restaurant alone, you say, \"한 명이에요 (One person).\""
+    } ]
+  }, {
+    "tStartMs": 62796,
+    "dDurationMs": 8908,
+    "segs": [ {
+      "utf8": "But if you went with a friend, you say, \"두 명이에요 (Two people).\""
+    } ]
+  }, {
+    "tStartMs": 71704,
+    "dDurationMs": 5106,
+    "segs": [ {
+      "utf8": "Then, the staff member shows you to your table."
+    } ]
+  }, {
+    "tStartMs": 76810,
+    "dDurationMs": 5338,
+    "segs": [ {
+      "utf8": "Once you sit down, you first look at the menu."
+    } ]
+  }, {
+    "tStartMs": 82148,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "There is usually a menu on the table."
+    } ]
+  }, {
+    "tStartMs": 87053,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "Sometimes, there isn't a menu."
+    } ]
+  }, {
+    "tStartMs": 90690,
+    "dDurationMs": 6073,
+    "segs": [ {
+      "utf8": "In that case, the menu is displayed in large letters on the wall."
+    } ]
+  }, {
+    "tStartMs": 96763,
+    "dDurationMs": 5072,
+    "segs": [ {
+      "utf8": "You look at the menu on the wall and order."
+    } ]
+  }, {
+    "tStartMs": 101835,
+    "dDurationMs": 5538,
+    "segs": [ {
+      "utf8": "These days, many tables have tablets."
+    } ]
+  }, {
+    "tStartMs": 107373,
+    "dDurationMs": 6974,
+    "segs": [ {
+      "utf8": "Many restaurants let you order and pay immediately using a tablet."
+    } ]
+  }, {
+    "tStartMs": 114347,
+    "dDurationMs": 5706,
+    "segs": [ {
+      "utf8": "If there isn't a tablet, you have to order from a staff member."
+    } ]
+  }, {
+    "tStartMs": 120053,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "In that case, you call a staff member."
+    } ]
+  }, {
+    "tStartMs": 123756,
+    "dDurationMs": 8743,
+    "segs": [ {
+      "utf8": "At Korean restaurants, people often say \"저기요 (Excuse me)\" to call a staff member."
+    } ]
+  }, {
+    "tStartMs": 132499,
+    "dDurationMs": 8141,
+    "segs": [ {
+      "utf8": "You can slightly raise your hand and say, \"저기요 (Excuse me)\" or \"여기요 (Over here, please).\""
+    } ]
+  }, {
+    "tStartMs": 140640,
+    "dDurationMs": 4671,
+    "segs": [ {
+      "utf8": "You don't need to say it too loudly."
+    } ]
+  }, {
+    "tStartMs": 145311,
+    "dDurationMs": 5973,
+    "segs": [ {
+      "utf8": "Many restaurants also have a button on the table."
+    } ]
+  }, {
+    "tStartMs": 151284,
+    "dDurationMs": 5272,
+    "segs": [ {
+      "utf8": "When you press this button, a staff member comes to your table."
+    } ]
+  }, {
+    "tStartMs": 156556,
+    "dDurationMs": 4805,
+    "segs": [ {
+      "utf8": "So, you don't need to call them."
+    } ]
+  }, {
+    "tStartMs": 161361,
+    "dDurationMs": 9276,
+    "segs": [ {
+      "utf8": "When ordering from a staff member, say the name of the food you want and then say \"주세요 (Please give me).\""
+    } ]
+  }, {
+    "tStartMs": 170637,
+    "dDurationMs": 5305,
+    "segs": [ {
+      "utf8": "For example, I want to eat bibimbap."
+    } ]
+  }, {
+    "tStartMs": 175942,
+    "dDurationMs": 5072,
+    "segs": [ {
+      "utf8": "Then, I say, \"비빔밥 주세요 (Bibimbap, please).\""
+    } ]
+  }, {
+    "tStartMs": 181014,
+    "dDurationMs": 5772,
+    "segs": [ {
+      "utf8": "When ordering two or more things, use \"하고 (and).\""
+    } ]
+  }, {
+    "tStartMs": 186786,
+    "dDurationMs": 7141,
+    "segs": [ {
+      "utf8": "For example, you say, \"라면하고 김밥 주세요 (Ramen and gimbap, please).\""
+    } ]
+  }, {
+    "tStartMs": 193927,
+    "dDurationMs": 7874,
+    "segs": [ {
+      "utf8": "If you also want to order a drink, say, \"그리고 콜라도 주세요 (And a Coke, please).\""
+    } ]
+  }, {
+    "tStartMs": 201801,
+    "dDurationMs": 5339,
+    "segs": [ {
+      "utf8": "It is even better if you include the quantity."
+    } ]
+  }, {
+    "tStartMs": 207140,
+    "dDurationMs": 4838,
+    "segs": [ {
+      "utf8": "You can say things like \"한 개 (one),\" \"두 개 (two),\" and \"세 개 (three).\""
+    } ]
+  }, {
+    "tStartMs": 211978,
+    "dDurationMs": 9743,
+    "segs": [ {
+      "utf8": "For example, you can say, \"비빔밥 한 개 주세요 (One bibimbap, please)\" or \"라면 두 개 주세요 (Two ramens, please).\""
+    } ]
+  }, {
+    "tStartMs": 221721,
+    "dDurationMs": 5772,
+    "segs": [ {
+      "utf8": "You also say \"주세요 (Please give me)\" when you need something else."
+    } ]
+  }, {
+    "tStartMs": 227493,
+    "dDurationMs": 6574,
+    "segs": [ {
+      "utf8": "If you want to ask for water, say, \"물 주세요 (Water, please).\""
+    } ]
+  }, {
+    "tStartMs": 234067,
+    "dDurationMs": 12979,
+    "segs": [ {
+      "utf8": "When you need a cup, spoon, or chopsticks, you can also say, \"컵 주세요 (A cup, please)\" or \"숟가락하고 젓가락 주세요 (A spoon and chopsticks, please).\""
+    } ]
+  }, {
+    "tStartMs": 247046,
+    "dDurationMs": 7575,
+    "segs": [ {
+      "utf8": "At Korean restaurants, side dishes are often served with your food."
+    } ]
+  }, {
+    "tStartMs": 254621,
+    "dDurationMs": 4804,
+    "segs": [ {
+      "utf8": "You may get side dishes such as kimchi or seasoned vegetables."
+    } ]
+  }, {
+    "tStartMs": 259425,
+    "dDurationMs": 6674,
+    "segs": [ {
+      "utf8": "At most restaurants, you can get more side dishes for free."
+    } ]
+  }, {
+    "tStartMs": 266099,
+    "dDurationMs": 5105,
+    "segs": [ {
+      "utf8": "After you finish the side dishes, you may want some more."
+    } ]
+  }, {
+    "tStartMs": 271204,
+    "dDurationMs": 5605,
+    "segs": [ {
+      "utf8": "Then, say, \"반찬 더 주세요 (More side dishes, please).\""
+    } ]
+  }, {
+    "tStartMs": 276809,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "Maybe you only want more kimchi."
+    } ]
+  }, {
+    "tStartMs": 280613,
+    "dDurationMs": 5572,
+    "segs": [ {
+      "utf8": "Then, say, \"김치만 더 주세요 (Just some more kimchi, please).\""
+    } ]
+  }, {
+    "tStartMs": 286185,
+    "dDurationMs": 6774,
+    "segs": [ {
+      "utf8": "Sometimes, you may want to make a special request when ordering food."
+    } ]
+  }, {
+    "tStartMs": 292959,
+    "dDurationMs": 8642,
+    "segs": [ {
+      "utf8": "If you can't eat spicy food well, you can say, \"안 맵게 해 주세요 (Please make it not spicy).\""
+    } ]
+  }, {
+    "tStartMs": 301601,
+    "dDurationMs": 7107,
+    "segs": [ {
+      "utf8": "If you have an allergy, you can ask them to leave out that ingredient."
+    } ]
+  }, {
+    "tStartMs": 308708,
+    "dDurationMs": 10177,
+    "segs": [ {
+      "utf8": "If you have a peanut allergy, first ask, \"여기에 땅콩 들어가요? (Does this contain peanuts?)\""
+    } ]
+  }, {
+    "tStartMs": 318885,
+    "dDurationMs": 7641,
+    "segs": [ {
+      "utf8": "If the food contains peanuts, say, \"땅콩 빼 주실 수 있어요? (Could you leave out the peanuts?)\""
+    } ]
+  }, {
+    "tStartMs": 326526,
+    "dDurationMs": 5272,
+    "segs": [ {
+      "utf8": "After you finish eating, you need to pay."
+    } ]
+  }, {
+    "tStartMs": 331798,
+    "dDurationMs": 8208,
+    "segs": [ {
+      "utf8": "In Korea, people usually go to the counter and pay after finishing their meal."
+    } ]
+  }, {
+    "tStartMs": 340006,
+    "dDurationMs": 6139,
+    "segs": [ {
+      "utf8": "However, some restaurants let you pay at the table."
+    } ]
+  }, {
+    "tStartMs": 346145,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "When you want to pay, you can say, \"계산할게요 (I'd like to pay).\""
+    } ]
+  }, {
+    "tStartMs": 352785,
+    "dDurationMs": 4805,
+    "segs": [ {
+      "utf8": "You can pay with cash or by card."
+    } ]
+  }, {
+    "tStartMs": 357590,
+    "dDurationMs": 9977,
+    "segs": [ {
+      "utf8": "If you want to pay by card, you give your card to the staff member or insert it into the card reader yourself."
+    } ]
+  }, {
+    "tStartMs": 367567,
+    "dDurationMs": 6740,
+    "segs": [ {
+      "utf8": "A lot of people in Korea pay by card."
+    } ]
+  }, {
+    "tStartMs": 374307,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "Maybe several people ate together."
+    } ]
+  }, {
+    "tStartMs": 378878,
+    "dDurationMs": 8342,
+    "segs": [ {
+      "utf8": "In that case, one person can pay for everyone, or everyone can pay separately."
+    } ]
+  }, {
+    "tStartMs": 387220,
+    "dDurationMs": 7774,
+    "segs": [ {
+      "utf8": "If you want to pay separately, you can say, \"따로 계산할게요 (We'll pay separately).\""
+    } ]
+  }, {
+    "tStartMs": 394994,
+    "dDurationMs": 7608,
+    "segs": [ {
+      "utf8": "After you pay, the staff member may ask, \"영수증 필요하세요? (Do you need a receipt?)\""
+    } ]
+  }, {
+    "tStartMs": 402602,
+    "dDurationMs": 6106,
+    "segs": [ {
+      "utf8": "If you want a receipt, say, \"네, 주세요 (Yes, please).\""
+    } ]
+  }, {
+    "tStartMs": 408708,
+    "dDurationMs": 6473,
+    "segs": [ {
+      "utf8": "If you don't need one, you can say, \"아니요, 괜찮아요 (No, that's okay).\""
+    } ]
+  }, {
+    "tStartMs": 415181,
+    "dDurationMs": 6773,
+    "segs": [ {
+      "utf8": "Ordering at a Korean restaurant may be difficult at first."
+    } ]
+  }, {
+    "tStartMs": 421954,
+    "dDurationMs": 5806,
+    "segs": [ {
+      "utf8": "But you don't need to say long sentences."
+    } ]
+  }, {
+    "tStartMs": 427760,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "You can order as long as you remember the name of the food and \"주세요 (Please give me).\""
+    } ]
+  }, {
+    "tStartMs": 434400,
+    "dDurationMs": 7374,
+    "segs": [ {
+      "utf8": "The next time you go to a Korean restaurant, try ordering in Korean yourself."
+    } ]
+  }, {
+    "tStartMs": 441774,
+    "dDurationMs": 6607,
+    "segs": [ {
+      "utf8": "You may feel nervous at first, but you will feel really proud when you succeed."
+    } ]
+  }, {
+    "tStartMs": 448381,
+    "dDurationMs": 6973,
+    "segs": [ {
+      "utf8": "Today, we talked about how to order at a Korean restaurant."
+    } ]
+  }, {
+    "tStartMs": 455354,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "Was it helpful?"
+    } ]
+  }, {
+    "tStartMs": 458357,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "Thank you for listening to my podcast today."
+    } ]
+  }, {
+    "tStartMs": 463062,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "I'll see you again next time! Goodbye!"
+    } ]
+  } ]
+}
