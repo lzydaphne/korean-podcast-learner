@@ -1,0 +1,415 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5872,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Hello, everyone~"
+    } ]
+  }, {
+    "tStartMs": 8141,
+    "dDurationMs": 4238,
+    "segs": [ {
+      "utf8": "Do you often take taxis?"
+    } ]
+  }, {
+    "tStartMs": 12379,
+    "dDurationMs": 4704,
+    "segs": [ {
+      "utf8": "I often take taxis in Korea."
+    } ]
+  }, {
+    "tStartMs": 17083,
+    "dDurationMs": 4538,
+    "segs": [ {
+      "utf8": "There are really many taxis in Korea."
+    } ]
+  }, {
+    "tStartMs": 21621,
+    "dDurationMs": 8075,
+    "segs": [ {
+      "utf8": "I use a taxi when I can’t take a bus or subway, or when I have a lot of luggage."
+    } ]
+  }, {
+    "tStartMs": 29696,
+    "dDurationMs": 5439,
+    "segs": [ {
+      "utf8": "Or, if I want to get somewhere quickly, I take a taxi."
+    } ]
+  }, {
+    "tStartMs": 35135,
+    "dDurationMs": 6039,
+    "segs": [ {
+      "utf8": "In Korea, people usually call taxis through an app."
+    } ]
+  }, {
+    "tStartMs": 41174,
+    "dDurationMs": 5072,
+    "segs": [ {
+      "utf8": "Especially, Kakao Taxi is used a lot."
+    } ]
+  }, {
+    "tStartMs": 46246,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "In the app, you search for the place where you want to get a taxi."
+    } ]
+  }, {
+    "tStartMs": 51451,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "Or you find your current location."
+    } ]
+  }, {
+    "tStartMs": 55889,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "And then you write down where you want to go."
+    } ]
+  }, {
+    "tStartMs": 59993,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "Then you can call a taxi."
+    } ]
+  }, {
+    "tStartMs": 64464,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "You can also check the fare in advance in the app."
+    } ]
+  }, {
+    "tStartMs": 69369,
+    "dDurationMs": 7007,
+    "segs": [ {
+      "utf8": "If you don’t have a taxi app, you can hail a taxi on the street."
+    } ]
+  }, {
+    "tStartMs": 76376,
+    "dDurationMs": 6373,
+    "segs": [ {
+      "utf8": "Stand on the street and raise your hand when a taxi passes by."
+    } ]
+  }, {
+    "tStartMs": 82749,
+    "dDurationMs": 7107,
+    "segs": [ {
+      "utf8": "You can catch a taxi more quickly on a main road than in an alley."
+    } ]
+  }, {
+    "tStartMs": 89856,
+    "dDurationMs": 4638,
+    "segs": [ {
+      "utf8": "There is a light on top of the taxi."
+    } ]
+  }, {
+    "tStartMs": 94494,
+    "dDurationMs": 5872,
+    "segs": [ {
+      "utf8": "Or the front of the taxi says “빈 차 (Available).”"
+    } ]
+  }, {
+    "tStartMs": 100366,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "That means there are no passengers, so you can take the taxi."
+    } ]
+  }, {
+    "tStartMs": 106306,
+    "dDurationMs": 7174,
+    "segs": [ {
+      "utf8": "If the light is off, someone is already in the taxi, so you can’t take it."
+    } ]
+  }, {
+    "tStartMs": 113480,
+    "dDurationMs": 5905,
+    "segs": [ {
+      "utf8": "Taxi prices in Korea are not very expensive."
+    } ]
+  }, {
+    "tStartMs": 119385,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "When you take a taxi, there is a basic fare."
+    } ]
+  }, {
+    "tStartMs": 124390,
+    "dDurationMs": 4839,
+    "segs": [ {
+      "utf8": "The basic fare is something you must pay."
+    } ]
+  }, {
+    "tStartMs": 129229,
+    "dDurationMs": 6072,
+    "segs": [ {
+      "utf8": "The basic fare for a Seoul taxi is 4,800 won."
+    } ]
+  }, {
+    "tStartMs": 135301,
+    "dDurationMs": 5406,
+    "segs": [ {
+      "utf8": "The fare is determined by distance and time."
+    } ]
+  }, {
+    "tStartMs": 140707,
+    "dDurationMs": 6273,
+    "segs": [ {
+      "utf8": "The farther you go and the longer you ride, the more expensive it gets."
+    } ]
+  }, {
+    "tStartMs": 146980,
+    "dDurationMs": 7340,
+    "segs": [ {
+      "utf8": "And most taxis in Korea accept cards."
+    } ]
+  }, {
+    "tStartMs": 154320,
+    "dDurationMs": 7074,
+    "segs": [ {
+      "utf8": "You can easily use a card, and you can use cash too."
+    } ]
+  }, {
+    "tStartMs": 161394,
+    "dDurationMs": 5672,
+    "segs": [ {
+      "utf8": "You can also use transportation cards like T-money."
+    } ]
+  }, {
+    "tStartMs": 167066,
+    "dDurationMs": 4572,
+    "segs": [ {
+      "utf8": "I usually pay by card."
+    } ]
+  }, {
+    "tStartMs": 171638,
+    "dDurationMs": 4971,
+    "segs": [ {
+      "utf8": "And you can take a taxi at night too."
+    } ]
+  }, {
+    "tStartMs": 176609,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "Inside Korean taxis, there is a card."
+    } ]
+  }, {
+    "tStartMs": 181314,
+    "dDurationMs": 8909,
+    "segs": [ {
+      "utf8": "On this card or in the app, you can see the driver’s name, face, and number."
+    } ]
+  }, {
+    "tStartMs": 190223,
+    "dDurationMs": 8275,
+    "segs": [ {
+      "utf8": "So if you feel worried when taking a taxi at night, you can check this."
+    } ]
+  }, {
+    "tStartMs": 198498,
+    "dDurationMs": 8108,
+    "segs": [ {
+      "utf8": "If you call a taxi through the app, you can send the taxi information to a friend."
+    } ]
+  }, {
+    "tStartMs": 206606,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "When you get in the taxi, the driver will say, “어디로 가세요? (Where are you going?)”"
+    } ]
+  }, {
+    "tStartMs": 213446,
+    "dDurationMs": 6440,
+    "segs": [ {
+      "utf8": "Then you say, “명동으로 가 주세요 (Please go to Myeongdong).”"
+    } ]
+  }, {
+    "tStartMs": 219886,
+    "dDurationMs": 8775,
+    "segs": [ {
+      "utf8": "If it’s too difficult to say the address, you can show the address."
+    } ]
+  }, {
+    "tStartMs": 228661,
+    "dDurationMs": 5773,
+    "segs": [ {
+      "utf8": "You can write it on paper or show it on your phone."
+    } ]
+  }, {
+    "tStartMs": 234434,
+    "dDurationMs": 7507,
+    "segs": [ {
+      "utf8": "You can talk inside the taxi, but it’s okay if you don’t."
+    } ]
+  }, {
+    "tStartMs": 241941,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "You can write it on paper or show it on your phone."
+    } ]
+  }, {
+    "tStartMs": 245311,
+    "dDurationMs": 4538,
+    "segs": [ {
+      "utf8": "You want to get out of the taxi."
+    } ]
+  }, {
+    "tStartMs": 249849,
+    "dDurationMs": 11111,
+    "segs": [ {
+      "utf8": "Then you say, “여기에서 내려 주세요 (Please drop me off here)” or “저기에서 내려주실 수 있어요? (Could you drop me off over there?)”"
+    } ]
+  }, {
+    "tStartMs": 260960,
+    "dDurationMs": 5172,
+    "segs": [ {
+      "utf8": "And in Korea, people don’t give tips."
+    } ]
+  }, {
+    "tStartMs": 266132,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "There is no tipping culture."
+    } ]
+  }, {
+    "tStartMs": 269569,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "You just need to pay the taxi fare."
+    } ]
+  }, {
+    "tStartMs": 274274,
+    "dDurationMs": 7374,
+    "segs": [ {
+      "utf8": "You can check the taxi fare on the small meter at the front."
+    } ]
+  }, {
+    "tStartMs": 281648,
+    "dDurationMs": 6606,
+    "segs": [ {
+      "utf8": "After paying, you can get out of the taxi and close the door."
+    } ]
+  }, {
+    "tStartMs": 288254,
+    "dDurationMs": 4938,
+    "segs": [ {
+      "utf8": "There are several types of taxis in Korea."
+    } ]
+  }, {
+    "tStartMs": 293192,
+    "dDurationMs": 7141,
+    "segs": [ {
+      "utf8": "Regular taxis are usually white, gray, or orange."
+    } ]
+  }, {
+    "tStartMs": 300333,
+    "dDurationMs": 5272,
+    "segs": [ {
+      "utf8": "They are the taxis people use the most."
+    } ]
+  }, {
+    "tStartMs": 305605,
+    "dDurationMs": 3603,
+    "segs": [ {
+      "utf8": "Next is the deluxe taxi."
+    } ]
+  }, {
+    "tStartMs": 309208,
+    "dDurationMs": 5473,
+    "segs": [ {
+      "utf8": "The car is better and more spacious than a regular taxi."
+    } ]
+  }, {
+    "tStartMs": 314681,
+    "dDurationMs": 7374,
+    "segs": [ {
+      "utf8": "They are usually black, and the drivers are more polite."
+    } ]
+  }, {
+    "tStartMs": 322055,
+    "dDurationMs": 5238,
+    "segs": [ {
+      "utf8": "You can reserve them through an app or by phone."
+    } ]
+  }, {
+    "tStartMs": 327293,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "But the fare is more expensive."
+    } ]
+  }, {
+    "tStartMs": 331464,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "Lastly, there are large taxis."
+    } ]
+  }, {
+    "tStartMs": 335635,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "They are big cars."
+    } ]
+  }, {
+    "tStartMs": 337704,
+    "dDurationMs": 5171,
+    "segs": [ {
+      "utf8": "Since they are large, about six people can ride them."
+    } ]
+  }, {
+    "tStartMs": 342875,
+    "dDurationMs": 7041,
+    "segs": [ {
+      "utf8": "If you have many people and a lot of luggage, you can take a large taxi."
+    } ]
+  }, {
+    "tStartMs": 349916,
+    "dDurationMs": 5372,
+    "segs": [ {
+      "utf8": "Large taxis are also more expensive than regular taxis."
+    } ]
+  }, {
+    "tStartMs": 355288,
+    "dDurationMs": 7107,
+    "segs": [ {
+      "utf8": "Today, I talked about Korean taxi culture and useful expressions."
+    } ]
+  }, {
+    "tStartMs": 362395,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "Have you ever taken a taxi in Korea?"
+    } ]
+  }, {
+    "tStartMs": 367300,
+    "dDurationMs": 5872,
+    "segs": [ {
+      "utf8": "How was it? Please write in the comments!"
+    } ]
+  }, {
+    "tStartMs": 373172,
+    "dDurationMs": 4205,
+    "segs": [ {
+      "utf8": "Thank you for listening to my podcast."
+    } ]
+  }, {
+    "tStartMs": 377377,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "See you next time!"
+    } ]
+  }, {
+    "tStartMs": 379445,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Goodbye~"
+    } ]
+  } ]
+}
