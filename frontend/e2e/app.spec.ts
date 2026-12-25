@@ -252,10 +252,34 @@ test('starred cards are kept, with the videos that share them', async ({
   await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
   await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeVisible()
 
+  // Both go to Haru in one link, with their full explanations.
+  await page.evaluate(() => {
+    window.open = (url) => {
+      Object.assign(window, { opened: String(url) })
+      return null
+    }
+  })
+  const send = page.getByRole('button', { name: /加到 Haru/ })
+  await expect(send).toHaveText('加到 Haru（2 張）')
+  await send.click()
+  const opened = new URL(await page.evaluate<string>('window.opened'))
+  const sent = JSON.parse(decodeURIComponent(opened.hash.slice(5)))
+  expect(opened.origin).toBe('https://haruharukorean.netlify.app')
+  expect(sent).toMatchObject([
+    {
+      kind: 'vocabulary',
+      korean: '보다',
+      vocabulary: { exampleKorean: '영화를 봐요.' },
+    },
+    { kind: 'grammar', korean: '-아/어 버리다' },
+  ])
+  expect(sent[1].notes).toContain('지갑을 잊어버렸어요.')
+
   // A removed star can be put back until the page is left.
   const star = page.getByRole('button', { name: '加上星號' }).first()
   await star.click()
   await expect(star).toHaveAttribute('aria-pressed', 'false')
+  await expect(send).toHaveText('加到 Haru（1 張）')
   await page.reload()
   await expect(page.getByText('單字 1')).toBeHidden()
   await expect(page.getByText('文法 1')).toBeVisible()

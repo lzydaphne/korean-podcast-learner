@@ -7,11 +7,13 @@ import LevelBadge from '../components/LevelBadge'
 import PlaceList from '../components/PlaceList'
 import SpeakButton from '../components/SpeakButton'
 import { useCards } from '../hooks/useCards'
+import { useHaruCards } from '../hooks/useHaruCards'
 import {
   STARRED_GRAMMAR,
   STARRED_WORDS,
   useStoredSet,
 } from '../hooks/useStoredSet'
+import { haruLink, linkBatches } from '../lib/haru'
 import type { CommonGrammar, CommonWord } from '../lib/words'
 
 /**
@@ -55,6 +57,12 @@ export default function StarsPage() {
           還沒有星號卡片。在單字或文法卡片上按星星，就會收在這裡。
         </p>
       )}
+      {(!!words?.length || !!grammar?.length) && (
+        <HaruBatch
+          words={words?.filter(({ id }) => starredWords.has(id))}
+          grammar={grammar?.filter(({ id }) => starredGrammar.has(id))}
+        />
+      )}
       {index && !!words?.length && (
         <Section title={`單字 ${words.length}`}>
           {words.map((word) => (
@@ -85,10 +93,52 @@ export default function StarsPage() {
       )}
       {index && (
         <p className="mt-6 text-sm text-muted">
-          星號只存在這個瀏覽器，手機和電腦不會同步。
+          星號只存在這個瀏覽器，手機和電腦不會同步。加到 Haru
+          並登入後，兩邊都能複習。
         </p>
       )}
     </main>
+  )
+}
+
+/** Offers the starred cards to Haru, which skips those it has. */
+function HaruBatch({
+  words,
+  grammar,
+}: {
+  words?: CommonWord[]
+  grammar?: CommonGrammar[]
+}) {
+  const { cards, error } = useHaruCards(words, grammar)
+  const batches = linkBatches(cards ?? [])
+  return (
+    <section className="mt-3 rounded-2xl bg-card p-4">
+      <p className="font-bold">把星號卡片加到 Haru 複習</p>
+      <p className="mt-1 text-sm text-muted">
+        會打開 Haru 讓你確認。已經收藏過的單字和文法會略過。
+      </p>
+      {error && (
+        <p role="alert" className="mt-2 text-sm text-danger">
+          {error}
+        </p>
+      )}
+      {!cards && !error && (
+        <p className="mt-3 text-sm text-muted">準備卡片中…</p>
+      )}
+      <div className="mt-3 flex flex-wrap gap-2">
+        {batches.map((batch, index) => (
+          <button
+            key={index}
+            type="button"
+            className="min-h-11 rounded-xl bg-fill px-4 text-sm font-semibold text-white"
+            onClick={() => window.open(haruLink(batch), 'haru')}
+          >
+            {batches.length > 1 && `第 ${index + 1} 批：`}加到 Haru（
+            {batch.length} 張）
+          </button>
+        ))}
+      </div>
+    </section>
   )
 }
 

@@ -156,10 +156,23 @@ export function grammarCard(entry: GrammarEntry, url: string): HaruCard {
 
 /**
  * A link that shows the card in Haru, which saves it only when the viewer
- * confirms. The part after # stays in the browser. Needs Haru 1.25.
+ * confirms. The part after # stays in the browser. Needs Haru 1.25, or 1.32
+ * for a list of cards.
  */
-export function haruLink(card: HaruCard): string {
+export function haruLink(card: HaruCard | HaruCard[]): string {
   return `${HARU_URL}#add=${encodeURIComponent(JSON.stringify(card))}`
+}
+
+/** The most cards that Haru takes from one link. */
+const LINK_CARDS = 100
+
+/** Lists of cards that each fit in one link. */
+export function linkBatches(cards: HaruCard[]): HaruCard[][] {
+  const batches = []
+  for (let start = 0; start < cards.length; start += LINK_CARDS) {
+    batches.push(cards.slice(start, start + LINK_CARDS))
+  }
+  return batches
 }
 
 interface BridgeReply {

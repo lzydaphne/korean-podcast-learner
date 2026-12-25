@@ -53,7 +53,10 @@ more videos, those of the most videos first, with links to each place.
 The star on a word or grammar card keeps it in **星號卡片** (starred cards),
 which gathers the cards of all videos. A card that other videos use too says
 so, with links to each place. Grammar matches when its pattern is written
-the same, apart from spaces. The browser keeps the stars.
+the same, apart from spaces. The browser keeps the stars. **加到 Haru** on
+that page sends all starred cards at once: Haru lists them, you confirm, and
+it skips the words and grammar that it has. This needs Haru 1.32 but no
+extension.
 
 You can then learn in two ways:
 
