@@ -45,6 +45,10 @@ def settle(pipeline):
         time.sleep(0.01)
 
 
+def states(status):
+    return [video["state"] for video in status["videos"]]
+
+
 def stored(pipeline):
     return {meta["id"] for meta in pipeline.store.list_meta()}
 
@@ -84,18 +88,36 @@ def test_deleted_video_does_not_come_back(tmp_path):
     settle(pipeline)
     inbox.connect(PLAYLIST)
 
-    assert inbox.check()["missing"] == []
+    assert states(inbox.check()) == ["ready"]
 
     pipeline.delete(IDS[0])
     status = inbox.check()
 
     assert stored(pipeline) == set()
     # The UI says so, and the user can ask for it again.
-    assert status["total"] == 1
-    assert [video["id"] for video in status["missing"]] == IDS[:1]
-    pipeline.submit(status["missing"][0]["url"])
-    assert inbox.status()["missing"] == []
+    assert states(status) == ["missing"]
+    pipeline.submit(status["videos"][0]["url"])
     settle(pipeline)
+    assert states(inbox.status()) == ["ready"]
+
+
+def test_failed_analysis_is_reported(tmp_path):
+    source = fakes.FakeSource()
+    source.playlist = IDS[:2]
+
+    def runner(*args):
+        raise errors.PipelineError("額度用完")
+
+    pipeline, inbox = make(tmp_path, source, runner=runner)
+    inbox.connect(PLAYLIST)
+    assert states(inbox.status()) == ["waiting", "waiting"]
+    inbox.check()
+    settle(pipeline)
+
+    # It does not count as waiting, so only its state tells about it.
+    status = inbox.status()
+    assert states(status) == ["failed", "waiting"]
+    assert "額度用完" in status["videos"][0]["error"]
 
 
 def test_cancelled_video_does_not_come_back(tmp_path):
@@ -184,8 +206,8 @@ def test_unplayable_video_is_reported_and_does_not_block(tmp_path):
     settle(pipeline)
 
     assert stored(pipeline) == {IDS[1]}
-    assert [item["id"] for item in status["skipped"]] == [IDS[0]]
-    assert "不允許" in status["skipped"][0]["error"]
+    assert states(status)[0] == "skipped"
+    assert "不允許" in status["videos"][0]["error"]
 
 
 def test_video_without_info_is_given_up_after_three_tries(tmp_path):
@@ -194,9 +216,9 @@ def test_video_without_info_is_given_up_after_three_tries(tmp_path):
     _, inbox = make(tmp_path, source)
     inbox.connect(PLAYLIST)
 
-    assert inbox.check()["skipped"] == []
+    assert states(inbox.check()) == ["waiting"]
     inbox.check()
-    assert len(inbox.check()["skipped"]) == 1
+    assert states(inbox.check()) == ["skipped"]
     inbox.check()
     assert source.info_fetches == 3
 

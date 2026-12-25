@@ -42,7 +42,7 @@ class Inbox:
         self._error = ""
         self._waiting = 0
         # What the last look at the playlist found, and when.
-        self._videos = None
+        self._videos = []
         self._checked_at = 0
 
     def start(self):
@@ -71,32 +71,31 @@ class Inbox:
             "playlist": state["playlist"],
             "title": state["title"],
             "waiting": self._waiting,
-            "total": None if self._videos is None else len(self._videos),
             "checked_at": self._checked_at,
-            "missing": self._missing(state),
             "limit": DAILY_LIMIT,
             "limit_reached": self._started_today(state) >= DAILY_LIMIT,
             "error": self._error,
-            "skipped": [
-                {"id": video_id, "title": item["title"],
-                 "url": self._pipeline.source.watch_url(video_id),
-                 "error": item["error"]}
-                for video_id, item in state["seen"].items()
-                if item.get("skipped")],
+            "videos": [
+                {"id": video["id"], "title": video["title"],
+                 "url": self._pipeline.source.watch_url(video["id"]),
+                 **self._describe(state, video["id"])}
+                for video in self._videos],
         }
 
-    def _missing(self, state):
-        """Return the videos that count as seen but are not on this computer.
+    def _describe(self, state, video_id):
+        """Tell what became of a video, so that none looks lost.
 
-        The user deleted them, or another computer analyzed them and this
-        one has not synced yet. Without a word about it, they look lost.
+        A ``missing`` video was handled but is not on this computer: the
+        user deleted it, or another computer analyzed it.
         """
-        return [
-            {"id": video["id"], "title": video["title"],
-             "url": self._pipeline.source.watch_url(video["id"])}
-            for video in self._videos or []
-            if state["seen"].get(video["id"], {}).get("attempts", 0) < 0
-            and self._pipeline.store.get_meta(video["id"]) is None]
+        meta = self._pipeline.store.get_meta(video_id)
+        if meta is not None:
+            return {"state": meta["status"], "error": meta["error"]}
+        seen = state["seen"].get(video_id, {"attempts": 0})
+        if seen.get("skipped"):
+            return {"state": "skipped", "error": seen["error"]}
+        return {"state": "missing" if seen["attempts"] < 0 else "waiting",
+                "error": seen.get("error", "")}
 
     def _note(self, found):
         self._videos = found["videos"]
@@ -131,7 +130,7 @@ class Inbox:
             self._save(state)
             self._error = ""
             self._waiting = 0
-            self._videos = None
+            self._videos = []
             self._checked_at = 0
         return self.status()
 

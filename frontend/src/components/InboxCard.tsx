@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 import {
   checkInbox,
   connectInbox,
@@ -7,7 +8,7 @@ import {
   getInbox,
   submitVideo,
 } from '../lib/api'
-import { inboxChecked, inboxMessage } from '../lib/inbox'
+import { inboxChecked, inboxMessage, videoState } from '../lib/inbox'
 import type { InboxStatus } from '../lib/inbox'
 
 const REFRESH_MS = 15000
@@ -83,49 +84,18 @@ export default function InboxCard({ onChange }: { onChange: () => void }) {
               </a>
               。
             </p>
-            {status.missing.length > 0 && (
-              <>
-                <p className="mt-3 font-semibold">
-                  以前處理過，但不在這台電腦的影片
-                </p>
-                <p className="text-muted">
-                  可能刪除或取消過，所以不會自動再分析。如果是另一台電腦分析的，先按「同步」。
-                </p>
-                <ul className="mt-1">
-                  {status.missing.map((video) => (
-                    <li key={video.id} className="flex items-center gap-2">
-                      <a
-                        href={video.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="min-w-0 flex-1 font-semibold text-accent"
+            <ul className="mt-2 max-h-96 divide-y divide-line overflow-y-auto">
+              {status.videos.map((video) => (
+                <li key={video.id} className="flex items-center gap-2 py-2">
+                  <div className="min-w-0 flex-1">
+                    {video.state === 'ready' ? (
+                      <Link
+                        to={`/v/${video.id}`}
+                        className="font-semibold text-accent"
                       >
                         {video.title}
-                      </a>
-                      <button
-                        type="button"
-                        disabled={busy}
-                        className={`shrink-0 ${QUIET_BUTTON}`}
-                        onClick={() =>
-                          void run(async () => {
-                            await submitVideo(video.url)
-                            return getInbox()
-                          })
-                        }
-                      >
-                        重新分析
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-            {status.skipped.length > 0 && (
-              <>
-                <p className="mt-3 font-semibold">沒有自動處理的影片</p>
-                <ul className="mt-1 space-y-2">
-                  {status.skipped.map((video) => (
-                    <li key={video.id}>
+                      </Link>
+                    ) : (
                       <a
                         href={video.url}
                         target="_blank"
@@ -134,12 +104,33 @@ export default function InboxCard({ onChange }: { onChange: () => void }) {
                       >
                         {video.title}
                       </a>
-                      <p className="text-muted">{video.error}</p>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
+                    )}
+                    <p
+                      className={`break-words ${
+                        video.state === 'failed' ? 'text-danger' : 'text-muted'
+                      }`}
+                    >
+                      {videoState(video)}
+                    </p>
+                  </div>
+                  {(video.state === 'failed' || video.state === 'missing') && (
+                    <button
+                      type="button"
+                      disabled={busy}
+                      className={`shrink-0 ${QUIET_BUTTON}`}
+                      onClick={() =>
+                        void run(async () => {
+                          await submitVideo(video.url)
+                          return getInbox()
+                        })
+                      }
+                    >
+                      重新分析
+                    </button>
+                  )}
+                </li>
+              ))}
+            </ul>
             <div className="mt-2 -ml-3">
               <button
                 type="button"
