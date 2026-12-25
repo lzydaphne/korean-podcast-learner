@@ -243,9 +243,11 @@ A YouTube playlist is the inbox:
 
 While the app runs, it reads the playlist every five minutes and analyzes
 the new videos one at a time, at most five a day (`DAILY_LIMIT` in
-`inbox.py`) to spare the Claude quota. A video that a shutdown cut off goes
-on after the next start. A video that you delete in the app does not come
-back. Videos that cannot be embedded are listed in the same place. Connect
+`inbox.py`) to spare the Claude quota. The card tells how many videos the
+playlist had at the last look, and lists those that were handled before but
+are not on this computer, with a button to analyze them again. A video that
+a shutdown cut off goes on after the next start. A video that you delete in
+the app does not come back by itself. Videos that cannot be embedded are listed in the same place. Connect
 the playlist on one computer only: two would analyze the same videos. As
 with any video, the finished analysis is pushed to GitHub.
 

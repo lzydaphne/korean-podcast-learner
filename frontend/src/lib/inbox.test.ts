@@ -1,4 +1,4 @@
-import { inboxMessage } from './inbox'
+import { inboxChecked, inboxMessage } from './inbox'
 
 const status = {
   playlist: 'PL1',
@@ -8,6 +8,9 @@ const status = {
   limit_reached: false,
   error: '',
   skipped: [],
+  total: 3,
+  checked_at: 1,
+  missing: [],
 }
 
 describe('inboxMessage', () => {
@@ -26,6 +29,15 @@ describe('inboxMessage', () => {
   it('puts a failure first', () => {
     expect(inboxMessage({ ...status, waiting: 3, error: '讀不到' })).toBe(
       '讀不到',
+    )
+  })
+})
+
+describe('inboxChecked', () => {
+  it('tells how many videos the playlist had, so that one can be missed', () => {
+    expect(inboxChecked(status)).toMatch(/^\d\d:\d\d 檢查時，清單裡有 3 部影片。$/)
+    expect(inboxChecked({ ...status, total: null })).toBe(
+      '還沒讀到清單的內容。',
     )
   })
 })

@@ -84,10 +84,18 @@ def test_deleted_video_does_not_come_back(tmp_path):
     settle(pipeline)
     inbox.connect(PLAYLIST)
 
+    assert inbox.check()["missing"] == []
+
     pipeline.delete(IDS[0])
-    inbox.check()
+    status = inbox.check()
 
     assert stored(pipeline) == set()
+    # The UI says so, and the user can ask for it again.
+    assert status["total"] == 1
+    assert [video["id"] for video in status["missing"]] == IDS[:1]
+    pipeline.submit(status["missing"][0]["url"])
+    assert inbox.status()["missing"] == []
+    settle(pipeline)
 
 
 def test_cancelled_video_does_not_come_back(tmp_path):
