@@ -33,10 +33,11 @@ def is_available():
     return all(importlib.util.find_spec(name) for name in ("cv2", "rapidocr"))
 
 
-def read(video_path, on_progress=None):
+def read(video_path, on_progress=None, engine=None):
     """Return the subtitles in the picture as segments.
 
     :param on_progress: Called with a fraction between 0 and 1.
+    :param engine: From ``create_engine``. The default uses the CPU.
     """
     import cv2
 
@@ -46,7 +47,7 @@ def read(video_path, on_progress=None):
         total = capture.get(cv2.CAP_PROP_FRAME_COUNT)
         if not capture.isOpened() or not rate:
             raise errors.PipelineError("無法讀取影片畫面。")
-        engine = _engine()
+        engine = engine or create_engine()
         samples = []
         index = 0
         while capture.grab():
@@ -61,7 +62,11 @@ def read(video_path, on_progress=None):
     return merge_samples(samples)
 
 
-def _engine():
+def create_engine(params=None):
+    """Return the text reader.
+
+    :param params: More RapidOCR parameters.
+    """
     import rapidocr
 
     return rapidocr.RapidOCR(params={
@@ -73,6 +78,7 @@ def _engine():
         "Rec.lang_type": rapidocr.LangRec.KOREAN,
         "Rec.ocr_version": rapidocr.OCRVersion.PPOCRV5,
         "Rec.model_type": rapidocr.ModelType.MOBILE,
+        **(params or {}),
     })
 
 

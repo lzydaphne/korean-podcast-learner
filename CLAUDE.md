@@ -35,6 +35,8 @@ installation.
   runner with `make pyinstall PYEXTRAS=dev,whisper`.
 - The Makefile uses the Python in `.venv/` when it exists (`bin/python`, or
   `Scripts/python.exe` on Windows), else `python3` (`python` on Windows).
+- `make screen-remote SCREEN_SSH=host` -- prepare the GPU of an SSH host to
+  read the subtitles in the picture.
 - `make npminstall` -- `npm install` in `frontend/`.
 
 **Run**
@@ -87,7 +89,8 @@ frontend/
 - `pipeline.py` runs one video at a time on a background thread:
   `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper
   on Apple Silicon, faster-whisper elsewhere) -> `screen.py` (subtitles in
-  the picture, optional) -> `proofread.py`
+  the picture, optional; `remote_screen.py` runs it on the GPU of an SSH
+  host) -> `proofread.py`
   -> `analysis.py` (chunks, one `claude.py` call per chunk) -> `store.py`
   (JSON files under `data/`).
 - `korean.py` (kiwipiepy) decides which words get a vocabulary entry. The

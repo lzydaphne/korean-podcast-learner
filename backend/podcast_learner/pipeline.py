@@ -12,6 +12,7 @@ from podcast_learner import claude
 from podcast_learner import errors
 from podcast_learner import proofread
 from podcast_learner import publish as publish_module
+from podcast_learner import remote_screen
 from podcast_learner import screen as screen_module
 from podcast_learner import store as store_module
 from podcast_learner import transcribe
@@ -60,8 +61,12 @@ class Pipeline:
         self._transcriber = transcriber
         self._runner = runner or functools.partial(
             claude.run_json, settings=settings)
-        if screen_reader is None and screen_module.is_available():
-            screen_reader = screen_module.read
+        if screen_reader is None:
+            if screen_module.is_available():
+                screen_reader = screen_module.read
+            if settings.screen_ssh:
+                screen_reader = remote_screen.with_fallback(
+                    settings.screen_ssh, screen_reader)
         self._screen_reader = screen_reader
         self._executor = concurrent.futures.ThreadPoolExecutor(max_workers=1)
         # A download for a finished video must not wait behind an analysis.

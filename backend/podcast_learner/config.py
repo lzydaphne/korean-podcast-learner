@@ -22,6 +22,8 @@ class Settings:
     claude_keep_api_key: bool = False
     whisper_model: str = dataclasses.field(
         default_factory=transcribe.default_model)
+    # An SSH host whose GPU reads the subtitles in the picture.
+    screen_ssh: str = ""
     # Commit and push the data of each finished or deleted video.
     auto_push: bool = False
     # Pull new commits, of the app itself too, while no video is processed.
@@ -43,6 +45,7 @@ def load():
             "PODCAST_LEARNER_CLAUDE_KEEP_API_KEY", "") == "1",
         whisper_model=env.get(
             "PODCAST_LEARNER_WHISPER_MODEL", transcribe.default_model()),
+        screen_ssh=env.get("PODCAST_LEARNER_SCREEN_SSH", "").strip(),
         auto_push=env.get("PODCAST_LEARNER_AUTO_PUSH", "1") == "1",
         auto_pull=env.get("PODCAST_LEARNER_AUTO_PULL", "1") == "1",
     )

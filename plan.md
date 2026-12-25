@@ -74,6 +74,11 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      afterwards. RapidOCR reads the lower part twice a second, and only
      centered Korean text of one size counts, which leaves out logos and
      chats. The result is `work/screen.json`.
+   - With `PODCAST_LEARNER_SCREEN_SSH`, the GPU of another computer reads the
+     picture (`remote_screen.py`). `ssh` carries the sources of
+     `screen_worker.py` and `screen.py` in its command and the video on
+     standard input, so the host keeps only a virtual environment. Any
+     failure falls back to this computer.
    - `is_dialogue` compares both texts. When 70% of the speech is on the
      screen and 70% of the screen is spoken, the subtitles become the
      transcript (`transcript_source` is `screen`) and Whisper only fills the
