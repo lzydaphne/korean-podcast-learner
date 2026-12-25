@@ -236,11 +236,11 @@ function StarredCard({
   speak = false,
 }: CardProps) {
   return (
-    <li className="rounded-2xl bg-card p-4">
-      <div className="flex items-start gap-3">
+    <li className="rounded-2xl bg-card px-3.5 pt-3">
+      <div className="flex items-start gap-2">
         <div className="min-w-0 flex-1">
-          <p className="flex flex-wrap items-center gap-x-2">
-            <span lang="ko" className="text-xl font-bold">
+          <p className="flex flex-wrap items-center gap-x-1.5">
+            <span lang="ko" className="text-lg leading-snug font-bold">
               {name}
             </span>
             {notes.filter(Boolean).map((note) => (
@@ -250,16 +250,19 @@ function StarredCard({
             ))}
             <LevelBadge level={card.level} />
           </p>
-          <p className="mt-1 font-semibold">{card.meaning}</p>
+          <p className="font-semibold">{card.meaning}</p>
         </div>
         {speak && <SpeakButton text={name} label="朗讀單字" />}
         <CardStar list={list} id={card.id} />
       </div>
-      <PlaceList
-        summary={`出現在 ${card.videos.length} 部影片，共 ${card.count} 次`}
-        places={card.videos}
-        titles={titles}
-      />
+      {/* Its line is tall enough to tap, so it needs no space around it. */}
+      <div className="-mt-2">
+        <PlaceList
+          summary={`出現在 ${card.videos.length} 部影片，共 ${card.count} 次`}
+          places={card.videos}
+          titles={titles}
+        />
+      </div>
     </li>
   )
 }
