@@ -247,9 +247,9 @@ the new videos one at a time, at most five a day (`DAILY_LIMIT` in
 playlist with what became of each. One that failed, or that was handled before
 but is not on this computer, has a button to analyze it again. A video that
 a shutdown cut off goes on after the next start. A video that you delete in
-the app does not come back by itself. Videos that cannot be embedded are listed in the same place. Connect
-the playlist on one computer only: two would analyze the same videos. As
-with any video, the finished analysis is pushed to GitHub.
+the app does not come back by itself. Connect the playlist on one computer
+only: two would analyze the same videos. As with any video, the finished
+analysis is pushed to GitHub.
 
 `make autostart` starts the app at every login, without a terminal, on macOS
 and Windows. Stop a running `make run` first. Run it again after moving the
