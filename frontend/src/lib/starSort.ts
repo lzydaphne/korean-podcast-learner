@@ -1,14 +1,13 @@
 import { LEVELS } from '../types/video'
 import type { Level } from '../types/video'
 
-export type StarSort = 'newest' | 'oldest' | 'count' | 'level' | 'name'
+export type StarSort = 'newest' | 'oldest' | 'count' | 'level'
 
 export const STAR_SORTS: { value: StarSort; label: string }[] = [
   { value: 'newest', label: '最近加星號' },
   { value: 'oldest', label: '最早加星號' },
   { value: 'count', label: '依出現次數' },
   { value: 'level', label: '依難度' },
-  { value: 'name', label: '依韓文字母' },
 ]
 
 const KEY = 'star-sort'
@@ -44,7 +43,6 @@ export function sortStarred<T extends Card>(
   cards: T[],
   stars: ReadonlySet<string>,
   sort: StarSort,
-  name: (card: T) => string,
 ): T[] {
   const byId = new Map(cards.map((card) => [card.id, card]))
   const oldest = [...stars].flatMap((id) => byId.get(id) ?? [])
@@ -60,9 +58,6 @@ export function sortStarred<T extends Card>(
     return newest.sort(
       (a, b) => LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level),
     )
-  }
-  if (sort === 'name') {
-    return newest.sort((a, b) => name(a).localeCompare(name(b), 'ko'))
   }
   return newest
 }

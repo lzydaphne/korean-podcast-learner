@@ -54,8 +54,8 @@ The star on a word or grammar card keeps it in **星號卡片** (starred cards),
 which gathers the cards of all videos. A card that other videos use too says
 so, with links to each place. Grammar matches when its pattern is written
 the same, apart from spaces. The cards can be sorted by when they got their
-star, by how often they appear, by level, or alphabetically, and the browser
-remembers the choice. The browser keeps the stars; **連接 Haru** on
+star, by how often they appear, or by level, and the browser remembers the
+choice. The browser keeps the stars; **連接 Haru** on
 that page keeps them the same on all devices. Haru asks you to sign in once
 for each browser, and gives the site a key that can only read and change the
 stars and add cards. Haru asks for confirmation only when this app runs on
