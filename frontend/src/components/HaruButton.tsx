@@ -2,12 +2,13 @@ import { useEffect, useRef, useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
 import {
   haruAvailable,
-  haruLink,
   saveToHaru,
   type CardVideo,
   type HaruCard,
 } from '../lib/haru'
+import { addToHaru } from '../lib/haruAccount'
 import { READ_ONLY } from '../lib/site'
+import { haruKey } from '../lib/starSync'
 import type { ReadyVideo } from '../types/video'
 
 interface Props {
@@ -26,40 +27,21 @@ const MISSING =
 const NOTE_MS = 5000
 
 /**
- * Save to Haru. The extension answers only pages on this computer or its
- * network, so the hosted copy opens Haru with the card instead.
+ * Save to Haru without leaving the page. The extension answers only pages on
+ * this computer or its network. Elsewhere, and so on a phone, the card goes
+ * to the Haru account.
  */
 export default function HaruButton(props: Props) {
   if (props.text !== undefined && !/[가-힣]/.test(props.text)) {
     return null
   }
-  return READ_ONLY ? <OpenButton {...props} /> : <SaveButton {...props} />
+  return <SaveButton {...props} />
 }
 
 function useCard(build: Props['card']) {
   const video = useOutletContext<ReadyVideo | undefined>()
   return () =>
     build(video ?? { url: location.href, vocabulary: [], grammar: [] })
-}
-
-function OpenButton({ card, label }: Props) {
-  const build = useCard(card)
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      title={label}
-      className="inline-flex min-h-9 shrink-0 items-center gap-0.5 rounded-full border border-line px-2.5 text-xs text-muted hover:border-accent hover:bg-accent-soft hover:text-accent"
-      onClick={(event) => {
-        event.stopPropagation()
-        // Built on the click: a page has hundreds of these. The name makes
-        // the next card reuse the same tab.
-        window.open(haruLink(build()), 'haru')
-      }}
-    >
-      <span aria-hidden="true">＋ Haru</span>
-    </button>
-  )
 }
 
 function SaveButton({ card, label }: Props) {
@@ -82,8 +64,12 @@ function SaveButton({ card, label }: Props) {
   async function save() {
     setState('saving')
     try {
-      if (!(await haruAvailable())) {
-        report('error', MISSING)
+      if (READ_ONLY || !(await haruAvailable())) {
+        if (!READ_ONLY && !haruKey()) {
+          report('error', MISSING)
+        } else if (await addToHaru([build()])) {
+          report('saved', '已收藏到 Haru')
+        }
         return
       }
       const result = await saveToHaru([build()])

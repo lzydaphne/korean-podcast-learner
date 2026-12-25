@@ -256,19 +256,26 @@ test('starred cards are kept, with the videos that share them', async ({
   await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
   await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeVisible()
 
-  // Both go to Haru in one link, with their full explanations.
-  await page.evaluate(() => {
-    window.open = (url) => {
-      Object.assign(window, { opened: String(url) })
-      return null
-    }
-  })
+  // Both go to Haru at once, with their full explanations.
+  await page.evaluate(() => localStorage.setItem('haru-stars-token', 'key'))
+  await page.route('**/.netlify/functions/podcast-stars**', (route) =>
+    route.fulfill({
+      headers: {
+        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Headers': 'Authorization, Content-Type',
+      },
+      json: { saved: 2 },
+    }),
+  )
   const send = page.getByRole('button', { name: /加到 Haru/ })
   await expect(send).toHaveText('加到 Haru（2 張）')
+  const request = page.waitForRequest(
+    (each) => each.method() === 'POST' && each.url().endsWith('?mode=add'),
+  )
   await send.click()
-  const opened = new URL(await page.evaluate<string>('window.opened'))
-  const sent = JSON.parse(decodeURIComponent(opened.hash.slice(5)))
-  expect(opened.origin).toBe('https://haruharukorean.netlify.app')
+  const sent = (await request).postDataJSON().cards
+  await expect(page.getByText('已收藏到 Haru。')).toBeVisible()
+  await page.evaluate(() => localStorage.removeItem('haru-stars-token'))
   expect(sent).toMatchObject([
     {
       kind: 'vocabulary',

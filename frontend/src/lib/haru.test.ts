@@ -4,8 +4,6 @@ import {
   sentenceCard,
   sourceAt,
   vocabCard,
-  haruLink,
-  linkBatches,
 } from './haru'
 
 const URL = 'https://www.youtube.com/watch?v=abcdefghijk'
@@ -89,23 +87,6 @@ describe('cards', () => {
       korean: '날씨가 좋다', chinese: '天氣很好', notes: '例句：좋다',
       kind: 'sentence', source: URL,
     })
-  })
-
-  it('links to Haru with the whole card after the #', () => {
-    const card = exampleCard({ ko: '50% #할인 & 더', zh: '折扣' }, '할인', URL)
-    const link = new globalThis.URL(haruLink(card))
-    expect(link.search).toBe('')
-    expect(link.hash.startsWith('#add=')).toBe(true)
-    expect(JSON.parse(decodeURIComponent(link.hash.slice(5)))).toEqual(card)
-  })
-
-  it('puts at most 100 cards in one link', () => {
-    const card = exampleCard({ ko: '안녕', zh: '你好' }, '안녕', URL)
-    const sizes = (count: number) =>
-      linkBatches(Array(count).fill(card)).map((batch) => batch.length)
-    expect(sizes(0)).toEqual([])
-    expect(sizes(100)).toEqual([100])
-    expect(sizes(201)).toEqual([100, 100, 1])
   })
 
   it('saves a grammar pattern as a grammar card', () => {

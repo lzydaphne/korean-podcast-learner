@@ -3,8 +3,8 @@ import { readSet, replaceSet, subscribe } from './storedSet'
 
 /**
  * Keeps the starred cards the same on all devices, in the Haru account.
- * Haru hands this site a key for the stars only, never its session. The
- * stars also stay in the browser, so that they work without a connection.
+ * Haru hands this site a key for the stars and for adding cards, never its
+ * session, and the key reads no cards. The stars also stay in the browser, so that they work without a connection.
  */
 
 /** The starred cards: words by id, grammar by `grammarKey`. */
@@ -19,7 +19,7 @@ const TOKEN = 'haru-stars-token'
 const CODE = 'haru-stars-code'
 const TIMES = 'star-times'
 const RETURN = '#haru-stars='
-const SYNC_URL = `${HARU_URL}.netlify/functions/podcast-stars`
+export const SYNC_URL = `${HARU_URL}.netlify/functions/podcast-stars`
 /** Waits for more changes before it sends them. */
 const SETTLE_MS = 1500
 const RETRY_MS = [3000, 10_000, 30_000]
@@ -196,20 +196,29 @@ async function sync(): Promise<void> {
   }
 }
 
-/** Open Haru, where the viewer confirms and comes back with a key. */
-export function connectStars() {
+/** The key of the Haru account, once this browser is connected. */
+export const haruKey = () => localStorage.getItem(TOKEN)
+
+/**
+ * Open Haru, which sends the viewer back to `path` with a key. It asks for a
+ * sign-in when there is none, and confirms only a copy on a private address.
+ */
+export function connectHaru(path: string) {
   // Not randomUUID: a page from another computer at home has no HTTPS.
   const bytes = crypto.getRandomValues(new Uint8Array(16))
   const code = [...bytes].map((byte) => byte.toString(16)).join('').padEnd(16, '0')
   localStorage.setItem(CODE, code)
   const request = {
-    back: `${location.origin}${import.meta.env.BASE_URL}stars`,
+    back: `${location.origin}${path}`,
     state: code,
   }
   location.href = `${HARU_URL}#podcast=${encodeURIComponent(
     JSON.stringify(request),
   )}`
 }
+
+export const connectStars = () =>
+  connectHaru(`${import.meta.env.BASE_URL}stars`)
 
 /** Stop on this device. The stars stay here and in the account. */
 export function disconnectStars() {
