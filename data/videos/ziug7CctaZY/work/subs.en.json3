@@ -1,0 +1,457 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5350,
+    "dDurationMs": 4683,
+    "segs": [ {
+      "utf8": "Hello, everyone! How have you been?"
+    } ]
+  }, {
+    "tStartMs": 10033,
+    "dDurationMs": 7133,
+    "segs": [ {
+      "utf8": "When you first started learning Korean, did you know about formal and informal speech?"
+    } ]
+  }, {
+    "tStartMs": 17166,
+    "dDurationMs": 6567,
+    "segs": [ {
+      "utf8": "Sometimes, I have unexpected moments while teaching Korean."
+    } ]
+  }, {
+    "tStartMs": 23733,
+    "dDurationMs": 8183,
+    "segs": [ {
+      "utf8": "It happens when a student suddenly uses informal words like “안녕” or “고마워.”"
+    } ]
+  }, {
+    "tStartMs": 31916,
+    "dDurationMs": 9334,
+    "segs": [ {
+      "utf8": "Of course, I understand since they're learning Korean but it still surprises me when I suddenly hear informal speech."
+    } ]
+  }, {
+    "tStartMs": 41250,
+    "dDurationMs": 8650,
+    "segs": [ {
+      "utf8": "In Korean, the way you speak changes depending on the relationship and the situation."
+    } ]
+  }, {
+    "tStartMs": 49900,
+    "dDurationMs": 8100,
+    "segs": [ {
+      "utf8": "So it’s important to choose the right tone based on who you're talking to and where you are."
+    } ]
+  }, {
+    "tStartMs": 58000,
+    "dDurationMs": 7816,
+    "segs": [ {
+      "utf8": "So today, let’s talk about formal and informal speech in Korean."
+    } ]
+  }, {
+    "tStartMs": 65816,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "First, when do you use formal speech, and when can you use informal speech?"
+    } ]
+  }, {
+    "tStartMs": 72016,
+    "dDurationMs": 9817,
+    "segs": [ {
+      "utf8": "Formal language is used when meeting someone for the first time, with people older than you, or in most professional settings."
+    } ]
+  }, {
+    "tStartMs": 81833,
+    "dDurationMs": 7667,
+    "segs": [ {
+      "utf8": "Informal speech is okay with family, friends, someone you’re dating, or people younger than you."
+    } ]
+  }, {
+    "tStartMs": 89500,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "But can you use informal speech just because someone is younger than you?"
+    } ]
+  }, {
+    "tStartMs": 95050,
+    "dDurationMs": 8066,
+    "segs": [ {
+      "utf8": "No, you should still speak formally when meeting someone for the first time, even if they’re younger."
+    } ]
+  }, {
+    "tStartMs": 103116,
+    "dDurationMs": 7584,
+    "segs": [ {
+      "utf8": "Even if someone looks younger, using informal language right away can make you seem rude."
+    } ]
+  }, {
+    "tStartMs": 110700,
+    "dDurationMs": 10966,
+    "segs": [ {
+      "utf8": "Once you get closer, it’s polite to ask, “Shall we speak casually?” or “Is it okay if I use informal speech?”"
+    } ]
+  }, {
+    "tStartMs": 121666,
+    "dDurationMs": 5567,
+    "segs": [ {
+      "utf8": "On the other hand, if the other person is speaking casually but you keep using formal speech,"
+    } ]
+  }, {
+    "tStartMs": 127233,
+    "dDurationMs": 6183,
+    "segs": [ {
+      "utf8": "it might make them feel like you're keeping your distance."
+    } ]
+  }, {
+    "tStartMs": 133416,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "Now, shall we take a closer look at formal speech?"
+    } ]
+  }, {
+    "tStartMs": 138016,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "There are mainly two types of formal speech."
+    } ]
+  }, {
+    "tStartMs": 142466,
+    "dDurationMs": 9400,
+    "segs": [ {
+      "utf8": "First, there’s '해요체' which is soft, polite, and commonly used in everyday life."
+    } ]
+  }, {
+    "tStartMs": 151866,
+    "dDurationMs": 6384,
+    "segs": [ {
+      "utf8": "Some people think of it as 'semi-formal' and assume it’s not very respectful,"
+    } ]
+  }, {
+    "tStartMs": 158250,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "but it’s still considered polite and respectful speech."
+    } ]
+  }, {
+    "tStartMs": 162950,
+    "dDurationMs": 7100,
+    "segs": [ {
+      "utf8": "In '해요체' sentences typically end with '아요/어요/여요'."
+    } ]
+  }, {
+    "tStartMs": 170050,
+    "dDurationMs": 7350,
+    "segs": [ {
+      "utf8": "You can use it in daily life, school, or with colleagues at work."
+    } ]
+  }, {
+    "tStartMs": 177400,
+    "dDurationMs": 3716,
+    "segs": [ {
+      "utf8": "Since it’s the most common in everyday situations,"
+    } ]
+  }, {
+    "tStartMs": 181116,
+    "dDurationMs": 6017,
+    "segs": [ {
+      "utf8": "it’s usually the first form of formal speech learners study."
+    } ]
+  }, {
+    "tStartMs": 187133,
+    "dDurationMs": 2967,
+    "segs": [ {
+      "utf8": "Next, we have '하십시오체'"
+    } ]
+  }, {
+    "tStartMs": 190100,
+    "dDurationMs": 6850,
+    "segs": [ {
+      "utf8": "This is the most formal and respectful tone in Korean."
+    } ]
+  }, {
+    "tStartMs": 196950,
+    "dDurationMs": 8733,
+    "segs": [ {
+      "utf8": "It’s mainly used for presentations, public speaking, news, or reporting at work."
+    } ]
+  }, {
+    "tStartMs": 205683,
+    "dDurationMs": 5617,
+    "segs": [ {
+      "utf8": "It ends with forms like ‘습니다, 습니까’,"
+    } ]
+  }, {
+    "tStartMs": 211300,
+    "dDurationMs": 5233,
+    "segs": [ {
+      "utf8": "which sound very clear, direct, and formal."
+    } ]
+  }, {
+    "tStartMs": 216533,
+    "dDurationMs": 9317,
+    "segs": [ {
+      "utf8": "For example, you might say, “The meeting starts at 3,” or “What are you doing now?” in a formal tone."
+    } ]
+  }, {
+    "tStartMs": 225850,
+    "dDurationMs": 5900,
+    "segs": [ {
+      "utf8": "You might not use this tone often in everyday conversation,"
+    } ]
+  }, {
+    "tStartMs": 231750,
+    "dDurationMs": 9966,
+    "segs": [ {
+      "utf8": "but you’ll hear it in polite greetings like “Thank you,” “I’m sorry,” or “Nice to meet you.”"
+    } ]
+  }, {
+    "tStartMs": 241716,
+    "dDurationMs": 6550,
+    "segs": [ {
+      "utf8": "But there’s something to be careful about when using '하십시오체'"
+    } ]
+  }, {
+    "tStartMs": 248266,
+    "dDurationMs": 9267,
+    "segs": [ {
+      "utf8": "It’s when you’re making a suggestion using forms like '읍시다 (Let’s do ~)'."
+    } ]
+  }, {
+    "tStartMs": 257533,
+    "dDurationMs": 10483,
+    "segs": [ {
+      "utf8": "It’s fine to say, “Let’s go” or “Let’s have a meeting” to coworkers or friends."
+    } ]
+  }, {
+    "tStartMs": 268016,
+    "dDurationMs": 7984,
+    "segs": [ {
+      "utf8": "But if you say it to your boss, teacher, or someone older, it might sound disrespectful."
+    } ]
+  }, {
+    "tStartMs": 276000,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "So what should you say in those situations?"
+    } ]
+  }, {
+    "tStartMs": 281200,
+    "dDurationMs": 7333,
+    "segs": [ {
+      "utf8": "Instead of saying “합시다(Let’s do it)” it’s better to ask, “How about we do this?” or “Would you like to do this?”"
+    } ]
+  }, {
+    "tStartMs": 288533,
+    "dDurationMs": 9717,
+    "segs": [ {
+      "utf8": "You can also say, “Would it be okay if we do it this way?”which sounds much more polite."
+    } ]
+  }, {
+    "tStartMs": 298250,
+    "dDurationMs": 5066,
+    "segs": [ {
+      "utf8": "Now let’s compare ‘해요체’ and ‘하십시오체’."
+    } ]
+  }, {
+    "tStartMs": 303316,
+    "dDurationMs": 8050,
+    "segs": [ {
+      "utf8": "Both are considered formal speech, they show respect to the listener."
+    } ]
+  }, {
+    "tStartMs": 311366,
+    "dDurationMs": 5534,
+    "segs": [ {
+      "utf8": "But '해요체' sounds softer and more natural,"
+    } ]
+  }, {
+    "tStartMs": 316900,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "while '하십시오체' feels more formal and highly respectful."
+    } ]
+  }, {
+    "tStartMs": 322600,
+    "dDurationMs": 10883,
+    "segs": [ {
+      "utf8": "For example, “Nice to meet you” in 해요체 sounds warmer than in 하십시오체."
+    } ]
+  }, {
+    "tStartMs": 333483,
+    "dDurationMs": 6767,
+    "segs": [ {
+      "utf8": "If you're learning Korean, I recommend using '해요체' in everyday situations."
+    } ]
+  }, {
+    "tStartMs": 340250,
+    "dDurationMs": 7850,
+    "segs": [ {
+      "utf8": "But if you’re at work or in a formal setting and others are speaking in 하십시오체,"
+    } ]
+  }, {
+    "tStartMs": 348100,
+    "dDurationMs": 5533,
+    "segs": [ {
+      "utf8": "it’s more polite and natural to match their tone."
+    } ]
+  }, {
+    "tStartMs": 353633,
+    "dDurationMs": 3667,
+    "segs": [ {
+      "utf8": "There’s also something called “honorific language” in Korean."
+    } ]
+  }, {
+    "tStartMs": 357300,
+    "dDurationMs": 9050,
+    "segs": [ {
+      "utf8": "This is when the subject of the sentence deserves respect, so we use special verbs or words."
+    } ]
+  }, {
+    "tStartMs": 366350,
+    "dDurationMs": 8133,
+    "segs": [ {
+      "utf8": "For example, instead of saying “어머니가 자요” we say “어머니가 주무세요” with an honorific verb."
+    } ]
+  }, {
+    "tStartMs": 374483,
+    "dDurationMs": 12117,
+    "segs": [ {
+      "utf8": "Words like “eat” become “드시다,” “be” becomes “계시다,” and “home” becomes “댁.” Each has an honorific form."
+    } ]
+  }, {
+    "tStartMs": 386600,
+    "dDurationMs": 4133,
+    "segs": [ {
+      "utf8": "Now let’s talk about informal speech."
+    } ]
+  }, {
+    "tStartMs": 390733,
+    "dDurationMs": 8150,
+    "segs": [ {
+      "utf8": "Informal speech is used in close relationships or once you’ve become familiar with someone."
+    } ]
+  }, {
+    "tStartMs": 398883,
+    "dDurationMs": 6950,
+    "segs": [ {
+      "utf8": "As I said earlier, just because someone is younger doesn’t mean you can automatically speak informally."
+    } ]
+  }, {
+    "tStartMs": 405833,
+    "dDurationMs": 4567,
+    "segs": [ {
+      "utf8": "It’s better to ask and switch once you're closer."
+    } ]
+  }, {
+    "tStartMs": 410400,
+    "dDurationMs": 8433,
+    "segs": [ {
+      "utf8": "Informal sentences end with casual endings like “뭐 해?” or “밥 먹었어?” no polite '요' at the end."
+    } ]
+  }, {
+    "tStartMs": 418833,
+    "dDurationMs": 6033,
+    "segs": [ {
+      "utf8": "You can also add '니' or '지' like in “자니?” or “맞지?”"
+    } ]
+  }, {
+    "tStartMs": 424866,
+    "dDurationMs": 8417,
+    "segs": [ {
+      "utf8": "Informal speech sounds short, simple, and more relaxed."
+    } ]
+  }, {
+    "tStartMs": 433283,
+    "dDurationMs": 9483,
+    "segs": [ {
+      "utf8": "When asking questions informally, if you end with '니' like “밥 먹었니?(Did you eat?)” it feels soft and kind."
+    } ]
+  }, {
+    "tStartMs": 442766,
+    "dDurationMs": 7534,
+    "segs": [ {
+      "utf8": "But if you say “밥 먹었냐?(Did you eat?)” ending with ‘냐’ it can sound harsh or blunt."
+    } ]
+  }, {
+    "tStartMs": 450300,
+    "dDurationMs": 8950,
+    "segs": [ {
+      "utf8": "‘냐’ can come across as cold or even irritated like you're scolding someone."
+    } ]
+  }, {
+    "tStartMs": 459250,
+    "dDurationMs": 7933,
+    "segs": [ {
+      "utf8": "So in daily conversations, it’s more natural to ask “뭐 먹어?(What are you eating?)” or"
+    } ]
+  }, {
+    "tStartMs": 467183,
+    "dDurationMs": 5967,
+    "segs": [ {
+      "utf8": "if you want to sound gentler, you can say “뭐 먹니?(What are you eating?)” with '니'."
+    } ]
+  }, {
+    "tStartMs": 473150,
+    "dDurationMs": 6683,
+    "segs": [ {
+      "utf8": "So, how was today’s episode about formal and informal speech in Korean?"
+    } ]
+  }, {
+    "tStartMs": 479833,
+    "dDurationMs": 8600,
+    "segs": [ {
+      "utf8": "In Korean, the way you speak reflects your respect for others, your relationship, and even the mood of the situation."
+    } ]
+  }, {
+    "tStartMs": 488433,
+    "dDurationMs": 7217,
+    "segs": [ {
+      "utf8": "That’s why we say this isn’t just grammar, it’s part of Korean culture."
+    } ]
+  }, {
+    "tStartMs": 495650,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "Have you ever used formal or informal speech incorrectly?"
+    } ]
+  }, {
+    "tStartMs": 501850,
+    "dDurationMs": 5933,
+    "segs": [ {
+      "utf8": "Or maybe you started using informal speech too soon and felt awkward?"
+    } ]
+  }, {
+    "tStartMs": 507783,
+    "dDurationMs": 6117,
+    "segs": [ {
+      "utf8": "If you have questions about formal or informal Korean, feel free to leave a comment!"
+    } ]
+  }, {
+    "tStartMs": 513900,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "Thanks for listening to my podcast today~"
+    } ]
+  }, {
+    "tStartMs": 518200,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "See you next time!"
+    } ]
+  }, {
+    "tStartMs": 520566,
+    "dDurationMs": 1834,
+    "segs": [ {
+      "utf8": "Bye~"
+    } ]
+  } ]
+}
