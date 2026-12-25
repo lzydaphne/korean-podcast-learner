@@ -27,6 +27,7 @@ MODULES = ("errors", "screen")
 SETUP = b"""
 set -e
 umask 077
+export PIP_NO_CACHE_DIR=1
 mkdir -p "$HOME/.podcast-learner"
 cd "$HOME/.podcast-learner"
 [ -x venv/bin/pip ] || python3 -m venv --clear venv

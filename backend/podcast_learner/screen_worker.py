@@ -9,6 +9,7 @@ times, then ``segments``.
 
 import json
 import os
+import pathlib
 import shutil
 import subprocess
 import sys
@@ -56,6 +57,9 @@ def gpu_engine():
 
     os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
     os.environ["CUDA_VISIBLE_DEVICES"] = pick_gpu()
+    # All that stays on the host is in this folder.
+    os.environ["CUDA_CACHE_PATH"] = str(
+        pathlib.Path.home() / ".podcast-learner" / "cuda-cache")
     onnxruntime.preload_dlls()
     engine = screen.create_engine(GPU_PARAMS)
 
