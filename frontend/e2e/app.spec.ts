@@ -26,6 +26,9 @@ const INBOX = {
   limit_reached: false,
   error: '',
   skipped: [],
+  total: null as number | null,
+  checked_at: 0,
+  missing: [] as object[],
 }
 
 const VIDEO = {
@@ -517,6 +520,11 @@ test('a playlist brings videos from the phone', async ({ page }) => {
     inbox = {
       ...inbox,
       waiting: 0,
+      total: 3,
+      checked_at: 1_766_600_000,
+      missing: [
+        { id: 'y', title: '지운 영상', url: 'https://youtu.be/y' },
+      ],
       skipped: [
         { id: 'x', title: '막힌 영상', url: 'https://youtu.be/x', error: '不能嵌入' },
       ] as never[],
@@ -537,6 +545,22 @@ test('a playlist brings videos from the phone', async ({ page }) => {
   await page.getByRole('button', { name: '立即檢查' }).click()
   await expect(page.getByRole('link', { name: '막힌 영상' })).toBeVisible()
   expect(checks).toBe(1)
+  await expect(page.getByText('清單裡有 3 部影片')).toBeVisible()
+
+  // A video that was deleted before says so, and can be asked for again.
+  const submitted: string[] = []
+  await page.route('**/api/videos', (route) => {
+    if (route.request().method() !== 'POST') {
+      return route.fallback()
+    }
+    submitted.push((route.request().postDataJSON() as { url: string }).url)
+    inbox = { ...inbox, missing: [] }
+    return route.fulfill({ json: { ...META, id: 'y', status: 'queued' } })
+  })
+  await page.screenshot({ path: 'test-results/inbox.png', fullPage: true })
+  await page.getByRole('button', { name: '重新分析' }).click()
+  await expect(page.getByRole('link', { name: '지운 영상' })).toBeHidden()
+  expect(submitted).toEqual(['https://youtu.be/y'])
   const width = await page.evaluate(() => document.documentElement.scrollWidth)
   expect(width).toBe(375)
 
