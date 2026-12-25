@@ -200,6 +200,9 @@ data/videos/<video id>/
   stays on the user's computer: it needs the Claude Code login and Whisper,
   and YouTube often refuses downloads from cloud hosts.
 - Logic that does not need rendering lives in `src/lib/` with Vitest tests.
+- Without the extension, a card goes to a waiting list in the Haru account,
+  with the key that syncs the stars. The key adds cards but reads none. Haru
+  moves the cards into its library when it is open (`src/lib/haruAccount.ts`).
 
 ## Open Decisions
 
@@ -210,7 +213,5 @@ data/videos/<video id>/
   flashcard datasets.
 - Storage: JSON files are enough for one user. Move to SQLite if the app
   needs queries across videos.
-- Haru: the hosted copy could be served under the address of the Haru site,
-  and then save cards to its library without the extension.
 
 <!-- vim: set ft=markdown ff=unix fenc=utf8 et sw=2 ts=2 sts=2 tw=79: -->

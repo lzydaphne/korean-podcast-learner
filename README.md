@@ -54,13 +54,13 @@ The star on a word or grammar card keeps it in **星號卡片** (starred cards),
 which gathers the cards of all videos. A card that other videos use too says
 so, with links to each place. Grammar matches when its pattern is written
 the same, apart from spaces. The browser keeps the stars; **連接 Haru** on
-that page keeps them the same on all devices. Haru asks you to sign in
-and confirm, once for each browser, and gives the site a key that can only
-read and change the stars. Changes show on another device when the page is
-opened or shown again. This needs Haru 1.33. **加到 Haru** on
-that page sends all starred cards at once: Haru lists them, you confirm, and
-it skips the words and grammar that it has. This needs Haru 1.32 but no
-extension.
+that page keeps them the same on all devices. Haru asks you to sign in once
+for each browser, and gives the site a key that can only read and change the
+stars and add cards. Haru asks for confirmation only when this app runs on
+your own computer. Changes show on another device when the page is
+opened or shown again. **加到 Haru** on that page saves all starred cards at
+once, and Haru skips the words and grammar that it has. This needs Haru 1.35
+but no extension.
 
 You can then learn in two ways:
 
@@ -100,8 +100,10 @@ and patterns, and a link to its moment in the video. The extension talks to the 
 extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
 
 The hosted copy, and so a phone, needs no extension: its **＋ Haru** button
-opens the Haru site with the card, and you confirm it there. This needs Haru
-1.25 or later.
+saves the card to the Haru account with that key, and the page stays open.
+Haru shows the card the next time it is opened. The first card in a browser
+goes to Haru to get the key, comes back by itself, and is then saved. This
+needs Haru 1.35. The code is in `src/lib/haruAccount.ts`.
 
 See `plan.md` for the design.
 

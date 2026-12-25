@@ -14,7 +14,7 @@ import {
   STARRED_WORDS,
   useStoredSet,
 } from '../hooks/useStoredSet'
-import { haruLink, linkBatches } from '../lib/haru'
+import { addToHaru } from '../lib/haruAccount'
 import type { CommonGrammar, CommonWord } from '../lib/words'
 
 /**
@@ -108,12 +108,28 @@ function HaruBatch({
   grammar?: CommonGrammar[]
 }) {
   const { cards, error } = useHaruCards(words, grammar)
-  const batches = linkBatches(cards ?? [])
+  const [saving, setSaving] = useState(false)
+  const [message, setMessage] = useState('')
+
+  async function save() {
+    setSaving(true)
+    setMessage('')
+    try {
+      if (!(await addToHaru(cards ?? []))) {
+        return // The page leaves for Haru.
+      }
+      setMessage('已收藏到 Haru。')
+    } catch (reason) {
+      setMessage(reason instanceof Error ? reason.message : '收藏失敗')
+    }
+    setSaving(false)
+  }
+
   return (
     <section className="mt-3 rounded-2xl bg-card p-4">
       <p className="font-bold">把星號卡片加到 Haru 複習</p>
       <p className="mt-1 text-sm text-muted">
-        會打開 Haru 讓你確認。已經收藏過的單字和文法會略過。
+        按一下就會存進 Haru。已經收藏過的單字和文法會略過。
       </p>
       {error && (
         <p role="alert" className="mt-2 text-sm text-danger">
@@ -123,19 +139,21 @@ function HaruBatch({
       {!cards && !error && (
         <p className="mt-3 text-sm text-muted">準備卡片中…</p>
       )}
-      <div className="mt-3 flex flex-wrap gap-2">
-        {batches.map((batch, index) => (
-          <button
-            key={index}
-            type="button"
-            className="min-h-11 rounded-xl bg-fill px-4 text-sm font-semibold text-white"
-            onClick={() => window.open(haruLink(batch), 'haru')}
-          >
-            {batches.length > 1 && `第 ${index + 1} 批：`}加到 Haru（
-            {batch.length} 張）
-          </button>
-        ))}
-      </div>
+      {!!cards?.length && (
+        <button
+          type="button"
+          disabled={saving}
+          className="mt-3 min-h-11 rounded-xl bg-fill px-4 text-sm font-semibold text-white disabled:opacity-60"
+          onClick={() => void save()}
+        >
+          {saving ? '收藏中…' : `加到 Haru（${cards.length} 張）`}
+        </button>
+      )}
+      {message && (
+        <p role="status" className="mt-2 text-sm">
+          {message}
+        </p>
+      )}
     </section>
   )
 }

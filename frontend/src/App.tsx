@@ -1,4 +1,5 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import HaruNotice from './components/HaruNotice'
 import HomePage from './pages/HomePage'
 import StarsPage from './pages/StarsPage'
 import StudyPage from './pages/StudyPage'
@@ -20,6 +21,7 @@ export default function App() {
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <HaruNotice />
     </BrowserRouter>
   )
 }

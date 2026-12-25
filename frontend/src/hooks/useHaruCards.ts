@@ -10,8 +10,7 @@ const isKorean = (card: HaruCard) => /[가-힣]/.test(card.korean)
 
 /**
  * The Haru cards of words and grammar, with the explanation and moment of
- * the first video that has each. Null until they are loaded: the button
- * must open Haru during the click, or the browser blocks it.
+ * the first video that has each. Null until they are loaded.
  */
 export function useHaruCards(words?: CommonWord[], grammar?: CommonGrammar[]) {
   const [cards, setCards] = useState<HaruCard[] | null>(null)
