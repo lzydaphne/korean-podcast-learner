@@ -1,0 +1,1825 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 600,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "I’ve come to Jongno 5-ga station."
+    } ]
+  }, {
+    "tStartMs": 3570,
+    "dDurationMs": 3336,
+    "segs": [ {
+      "utf8": "This is where Gwangjang Market is."
+    } ]
+  }, {
+    "tStartMs": 6906,
+    "dDurationMs": 5239,
+    "segs": [ {
+      "utf8": "Gwangjang Market is one of Korea’s traditional markets."
+    } ]
+  }, {
+    "tStartMs": 12145,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "We just need to go to Exit 8."
+    } ]
+  }, {
+    "tStartMs": 15482,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Exit 8. We go to the right here."
+    } ]
+  }, {
+    "tStartMs": 28328,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Gwangjang Market is famous"
+    } ]
+  }, {
+    "tStartMs": 30497,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "for having a lot of different things to eat."
+    } ]
+  }, {
+    "tStartMs": 33533,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "It’s actually almost two o’clock right now,"
+    } ]
+  }, {
+    "tStartMs": 37170,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "but I haven’t eaten lunch."
+    } ]
+  }, {
+    "tStartMs": 39439,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "I’m going to look around"
+    } ]
+  }, {
+    "tStartMs": 41775,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "and find some tasty things to eat."
+    } ]
+  }, {
+    "tStartMs": 49649,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "When you come out Exit 8 and walk straight,"
+    } ]
+  }, {
+    "tStartMs": 53119,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "you see the market entrance right away."
+    } ]
+  }, {
+    "tStartMs": 56289,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "It already smells delicious."
+    } ]
+  }, {
+    "tStartMs": 59426,
+    "dDurationMs": 4237,
+    "segs": [ {
+      "utf8": "Wow. It’s a weekday but there are a ton of people already."
+    } ]
+  }, {
+    "tStartMs": 63663,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "This is a hotteok place right at the entrance."
+    } ]
+  }, {
+    "tStartMs": 66966,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "The line is this long already."
+    } ]
+  }, {
+    "tStartMs": 70103,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "I’m going to head inside now."
+    } ]
+  }, {
+    "tStartMs": 74574,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "(It’s really big and busy with people.)"
+    } ]
+  }, {
+    "tStartMs": 78211,
+    "dDurationMs": 4504,
+    "segs": [ {
+      "utf8": "I purposefully avoided lunch time,"
+    } ]
+  }, {
+    "tStartMs": 82715,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "but there are still so many people."
+    } ]
+  }, {
+    "tStartMs": 85585,
+    "dDurationMs": 3971,
+    "segs": [ {
+      "utf8": "I think this place is already a famous tourist spot."
+    } ]
+  }, {
+    "tStartMs": 90323,
+    "dDurationMs": 8442,
+    "segs": [ {
+      "utf8": "There are more tourists from other countries than Koreans."
+    } ]
+  }, {
+    "tStartMs": 101201,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "(There are signs like this in the middle.)"
+    } ]
+  }, {
+    "tStartMs": 106973,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "(You can eat sitting down like this.)"
+    } ]
+  }, {
+    "tStartMs": 111478,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Hello. / Welcome."
+    } ]
+  }, {
+    "tStartMs": 114147,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "How much for tteok-bokki and gimbap?"
+    } ]
+  }, {
+    "tStartMs": 116449,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "3,000 won for one person."
+    } ]
+  }, {
+    "tStartMs": 118852,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Should I look at this menu? / Yes."
+    } ]
+  }, {
+    "tStartMs": 124224,
+    "dDurationMs": 2802,
+    "segs": [ {
+      "utf8": "I’ll have the set for one person."
+    } ]
+  }, {
+    "tStartMs": 127026,
+    "dDurationMs": 2103,
+    "segs": [ {
+      "utf8": "Eomuk (fish cake)"
+    } ]
+  }, {
+    "tStartMs": 129129,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "Jokbal (Pig's feet)"
+    } ]
+  }, {
+    "tStartMs": 130897,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "Dakbal (Chicken feet)"
+    } ]
+  }, {
+    "tStartMs": 132499,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "Sundae (Korean Sausage)"
+    } ]
+  }, {
+    "tStartMs": 134267,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Tteok-bokki (Stir-fried Rice Cake)"
+    } ]
+  }, {
+    "tStartMs": 136636,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "Gimbap"
+    } ]
+  }, {
+    "tStartMs": 137871,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Here you go. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 145145,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "I ordered one set for one person."
+    } ]
+  }, {
+    "tStartMs": 147480,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "Gimbap and tteok-bokki."
+    } ]
+  }, {
+    "tStartMs": 150283,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Do you dip the gimbap in this sauce?"
+    } ]
+  }, {
+    "tStartMs": 152652,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "Yes, you dip it in the sauce."
+    } ]
+  }, {
+    "tStartMs": 154888,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "Okay. / Is it your first time?"
+    } ]
+  }, {
+    "tStartMs": 156656,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "What is this sauce?"
+    } ]
+  }, {
+    "tStartMs": 158525,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "Mustard sauce. / Oh, mustard sauce."
+    } ]
+  }, {
+    "tStartMs": 167167,
+    "dDurationMs": 6339,
+    "segs": [ {
+      "utf8": "It’s longer and smaller than regular gimbap."
+    } ]
+  }, {
+    "tStartMs": 173506,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Time to try the tteok-bokki."
+    } ]
+  }, {
+    "tStartMs": 176876,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Looks like it’ll be spicy."
+    } ]
+  }, {
+    "tStartMs": 178611,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "The rice cakes are really big."
+    } ]
+  }, {
+    "tStartMs": 187053,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "The tteok- bokki is really good."
+    } ]
+  }, {
+    "tStartMs": 188821,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "It’s super chewy."
+    } ]
+  }, {
+    "tStartMs": 191591,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "Could you move over this much? Five people are…"
+    } ]
+  }, {
+    "tStartMs": 193826,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "Next to me?"
+    } ]
+  }, {
+    "tStartMs": 200066,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "And the gimbap is really tasty"
+    } ]
+  }, {
+    "tStartMs": 202769,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "when you dip it in the tteok-bokki sauce."
+    } ]
+  }, {
+    "tStartMs": 206139,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "Move over this much more. / Should I move a bit more?"
+    } ]
+  }, {
+    "tStartMs": 209576,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "Sorry. / Sorry."
+    } ]
+  }, {
+    "tStartMs": 210910,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Excuse me."
+    } ]
+  }, {
+    "tStartMs": 212178,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "That’s okay."
+    } ]
+  }, {
+    "tStartMs": 213580,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "Excuse me. / Thanks."
+    } ]
+  }, {
+    "tStartMs": 215748,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "I made some space."
+    } ]
+  }, {
+    "tStartMs": 217317,
+    "dDurationMs": 4671,
+    "segs": [ {
+      "utf8": "A few Japanese tourists just came."
+    } ]
+  }, {
+    "tStartMs": 223223,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "I’m not great with spicy food and I really like sweet things,"
+    } ]
+  }, {
+    "tStartMs": 226893,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "and this is sweet and not too spicy,"
+    } ]
+  }, {
+    "tStartMs": 230129,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "so it’s really well suited to my taste."
+    } ]
+  }, {
+    "tStartMs": 235768,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "Super chewy."
+    } ]
+  }, {
+    "tStartMs": 237670,
+    "dDurationMs": 5272,
+    "segs": [ {
+      "utf8": "I know a tiny bit of Japanese. Should I talk to them?"
+    } ]
+  }, {
+    "tStartMs": 244577,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Are you Japanese?"
+    } ]
+  }, {
+    "tStartMs": 246079,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "I am Japanese. Japanese."
+    } ]
+  }, {
+    "tStartMs": 248014,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "I’m Korean. / Korean."
+    } ]
+  }, {
+    "tStartMs": 251384,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "You’re handsome."
+    } ]
+  }, {
+    "tStartMs": 252585,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Like, uh, BTS."
+    } ]
+  }, {
+    "tStartMs": 255755,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "You look like BTS."
+    } ]
+  }, {
+    "tStartMs": 256856,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 259392,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "I’m a gyopo."
+    } ]
+  }, {
+    "tStartMs": 260493,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "Gyopo? / Gyopo."
+    } ]
+  }, {
+    "tStartMs": 262262,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "You’re a gyopo?"
+    } ]
+  }, {
+    "tStartMs": 263830,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "I don’t know much Korean."
+    } ]
+  }, {
+    "tStartMs": 265932,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Korean."
+    } ]
+  }, {
+    "tStartMs": 267433,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "Your father…"
+    } ]
+  }, {
+    "tStartMs": 268568,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "My father is Korean."
+    } ]
+  }, {
+    "tStartMs": 271871,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "My grandfather, grandfather. / Your grandfather."
+    } ]
+  }, {
+    "tStartMs": 274574,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "You don’t know 할배?"
+    } ]
+  }, {
+    "tStartMs": 277076,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "My grandfather and my father."
+    } ]
+  }, {
+    "tStartMs": 279646,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "My grandfather is Korean"
+    } ]
+  }, {
+    "tStartMs": 282148,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "and my father is Korean,"
+    } ]
+  }, {
+    "tStartMs": 283816,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "so I’m a gyopo."
+    } ]
+  }, {
+    "tStartMs": 284951,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "You’re a gyopo?"
+    } ]
+  }, {
+    "tStartMs": 286085,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "Does you… do you understand Korean?"
+    } ]
+  }, {
+    "tStartMs": 289322,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "I mostly don’t know Korean."
+    } ]
+  }, {
+    "tStartMs": 291591,
+    "dDurationMs": 3336,
+    "segs": [ {
+      "utf8": "I only know a little Korean."
+    } ]
+  }, {
+    "tStartMs": 294927,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "A little Japanese."
+    } ]
+  }, {
+    "tStartMs": 296529,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "We’re the same, the same."
+    } ]
+  }, {
+    "tStartMs": 298631,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Japan…do you like Japan?"
+    } ]
+  }, {
+    "tStartMs": 301601,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "I like it."
+    } ]
+  }, {
+    "tStartMs": 303670,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "It’s hard. (I thought he meant Japanese)"
+    } ]
+  }, {
+    "tStartMs": 306205,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "It’s hard."
+    } ]
+  }, {
+    "tStartMs": 307407,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "It’s hard, it’s hard."
+    } ]
+  }, {
+    "tStartMs": 308474,
+    "dDurationMs": 5105,
+    "segs": [ {
+      "utf8": "But I study Japanese."
+    } ]
+  }, {
+    "tStartMs": 314414,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Have a fun trip."
+    } ]
+  }, {
+    "tStartMs": 317817,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 320019,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Are you a YouTuber?"
+    } ]
+  }, {
+    "tStartMs": 321487,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 322588,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "He says he's a YouTuber!"
+    } ]
+  }, {
+    "tStartMs": 325024,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "A YouTuber."
+    } ]
+  }, {
+    "tStartMs": 330930,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "I’d like to pay now."
+    } ]
+  }, {
+    "tStartMs": 332465,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Do you take card?"
+    } ]
+  }, {
+    "tStartMs": 333766,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "You don’t?"
+    } ]
+  }, {
+    "tStartMs": 335601,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "Ah, bank transfer?"
+    } ]
+  }, {
+    "tStartMs": 337837,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Can I have that plate?"
+    } ]
+  }, {
+    "tStartMs": 340340,
+    "dDurationMs": 2268,
+    "segs": [ {
+      "utf8": "How much is it? / 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 343276,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Okay, I sent it."
+    } ]
+  }, {
+    "tStartMs": 344844,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 345445,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Bye. / Bye."
+    } ]
+  }, {
+    "tStartMs": 347714,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "Goodbye! / Goodbye!"
+    } ]
+  }, {
+    "tStartMs": 350783,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "I talked to the Japanese people beside me,"
+    } ]
+  }, {
+    "tStartMs": 354420,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "but my Japanese skills are still lacking,"
+    } ]
+  }, {
+    "tStartMs": 357323,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "so I couldn’t understand much."
+    } ]
+  }, {
+    "tStartMs": 359425,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Still a success!"
+    } ]
+  }, {
+    "tStartMs": 361527,
+    "dDurationMs": 5339,
+    "segs": [ {
+      "utf8": "Simple conversations are easier than you think, even without much vocabulary."
+    } ]
+  }, {
+    "tStartMs": 366866,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "Speak confidently like me!"
+    } ]
+  }, {
+    "tStartMs": 369736,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "(Keep studying! You can do it!) \nI’m going to go eat something else now."
+    } ]
+  }, {
+    "tStartMs": 373106,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "In this traditional Korean market,"
+    } ]
+  }, {
+    "tStartMs": 375675,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "all of a sudden, there’s a bagel shop."
+    } ]
+  }, {
+    "tStartMs": 380179,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Salted butter rolls."
+    } ]
+  }, {
+    "tStartMs": 381914,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Bagels."
+    } ]
+  }, {
+    "tStartMs": 383349,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "But you can eat that kind of thing elsewhere too."
+    } ]
+  }, {
+    "tStartMs": 386085,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "Today I’m mainly going to look for things you can eat"
+    } ]
+  }, {
+    "tStartMs": 389522,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "at a traditional market."
+    } ]
+  }, {
+    "tStartMs": 391724,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Hi. / Hello. This is dakgangjeong."
+    } ]
+  }, {
+    "tStartMs": 394093,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Dakgangjeong."
+    } ]
+  }, {
+    "tStartMs": 395795,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "One of the non-spicy ones, please."
+    } ]
+  }, {
+    "tStartMs": 398164,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 399565,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "You can throw out the receipt. / Okay."
+    } ]
+  }, {
+    "tStartMs": 401367,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 403302,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Can I eat here? / Sure."
+    } ]
+  }, {
+    "tStartMs": 406205,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "The second dish is dakgangjeong."
+    } ]
+  }, {
+    "tStartMs": 409375,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "They had spicy and non-spicy options,"
+    } ]
+  }, {
+    "tStartMs": 411477,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "so I bought the non-spicy one."
+    } ]
+  }, {
+    "tStartMs": 422355,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "It isn’t warm,"
+    } ]
+  }, {
+    "tStartMs": 424457,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "but dakgeongjeong is good cool, too."
+    } ]
+  }, {
+    "tStartMs": 426959,
+    "dDurationMs": 3304,
+    "segs": [ {
+      "utf8": "Sometimes it’s better when it’s cool."
+    } ]
+  }, {
+    "tStartMs": 434400,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "I like it better cool."
+    } ]
+  }, {
+    "tStartMs": 436969,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "What is this green thing?"
+    } ]
+  }, {
+    "tStartMs": 439272,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "Pumpkin seed. / Pumpkin seed."
+    } ]
+  }, {
+    "tStartMs": 441641,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "It has pumpkin seed, almonds, and sesame"
+    } ]
+  }, {
+    "tStartMs": 445178,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "sprinkled on top like this."
+    } ]
+  }, {
+    "tStartMs": 449282,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "What time does the market open?"
+    } ]
+  }, {
+    "tStartMs": 451551,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "It usually opens"
+    } ]
+  }, {
+    "tStartMs": 453920,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "at around 9 a.m. and we open at 10."
+    } ]
+  }, {
+    "tStartMs": 457924,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Gangjeong has a much better texture when it’s cool."
+    } ]
+  }, {
+    "tStartMs": 460760,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "I think it’s better cooled too."
+    } ]
+  }, {
+    "tStartMs": 462995,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "If you have a bag,"
+    } ]
+  }, {
+    "tStartMs": 465731,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "could you pack this up?"
+    } ]
+  }, {
+    "tStartMs": 470102,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "I’ll just take it like this."
+    } ]
+  }, {
+    "tStartMs": 472472,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "You’re taking it like that? / Yes."
+    } ]
+  }, {
+    "tStartMs": 473940,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "I have a bag."
+    } ]
+  }, {
+    "tStartMs": 475908,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Thank you. / You’re welcome."
+    } ]
+  }, {
+    "tStartMs": 477710,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "I’m a bit thirsty, so I should drink something."
+    } ]
+  }, {
+    "tStartMs": 480480,
+    "dDurationMs": 2902,
+    "segs": [ {
+      "utf8": "They happen to sell fresh fruit juice here"
+    } ]
+  }, {
+    "tStartMs": 483382,
+    "dDurationMs": 5272,
+    "segs": [ {
+      "utf8": "so I’m going to have a cup of juice."
+    } ]
+  }, {
+    "tStartMs": 488654,
+    "dDurationMs": 2937,
+    "segs": [ {
+      "utf8": "What should I drink? There are a lot of different fruits."
+    } ]
+  }, {
+    "tStartMs": 491591,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "(Thinking)"
+    } ]
+  }, {
+    "tStartMs": 494260,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Hello. / Hello."
+    } ]
+  }, {
+    "tStartMs": 495428,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "One cup of sikhye(sweet rice punch), please. / Okay."
+    } ]
+  }, {
+    "tStartMs": 498364,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "I’ll put this here for a second. / Okay."
+    } ]
+  }, {
+    "tStartMs": 499999,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 500833,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "I sent 2,000 won. / Thank you. Enjoy."
+    } ]
+  }, {
+    "tStartMs": 503135,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 506138,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "I was going to get fruit juice,"
+    } ]
+  }, {
+    "tStartMs": 508074,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "but they had sikhye, so I bought sikhye."
+    } ]
+  }, {
+    "tStartMs": 510643,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "Sikhye is a traditional Korean drink."
+    } ]
+  }, {
+    "tStartMs": 513446,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "If you look closely,"
+    } ]
+  }, {
+    "tStartMs": 515581,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "there are grains of rice floating around"
+    } ]
+  }, {
+    "tStartMs": 519018,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "and the flavor is very…"
+    } ]
+  }, {
+    "tStartMs": 522121,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "sweet."
+    } ]
+  }, {
+    "tStartMs": 526425,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "(You have to stir well to get the rice.)"
+    } ]
+  }, {
+    "tStartMs": 528961,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "It tastes really good after going to the sauna."
+    } ]
+  }, {
+    "tStartMs": 534133,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "Guys, you can have fruit juice in any country,"
+    } ]
+  }, {
+    "tStartMs": 537837,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "so make sure to try sikhye when you come to Korea."
+    } ]
+  }, {
+    "tStartMs": 542174,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "What else can I eat? I’m a bit full."
+    } ]
+  }, {
+    "tStartMs": 548214,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Hello. / Hi."
+    } ]
+  }, {
+    "tStartMs": 550550,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "One 10-won bread, please. / 3,000 won."
+    } ]
+  }, {
+    "tStartMs": 552385,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Do you take card? / Yes."
+    } ]
+  }, {
+    "tStartMs": 558257,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "They start making it when you order,"
+    } ]
+  }, {
+    "tStartMs": 561093,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "so it takes around 4 to 5 minutes."
+    } ]
+  }, {
+    "tStartMs": 564163,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "So I’m waiting in front of the shop."
+    } ]
+  }, {
+    "tStartMs": 567333,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "The weather is really nice"
+    } ]
+  }, {
+    "tStartMs": 584984,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Bye. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 588054,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "If you look, this bread looks like a 10-won coin."
+    } ]
+  }, {
+    "tStartMs": 592158,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "I think that’s why they call it 10-won bread."
+    } ]
+  }, {
+    "tStartMs": 594760,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Shall we?"
+    } ]
+  }, {
+    "tStartMs": 598531,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "It has cheese inside."
+    } ]
+  }, {
+    "tStartMs": 603235,
+    "dDurationMs": 2837,
+    "segs": [ {
+      "utf8": "They only have the cheese kind."
+    } ]
+  }, {
+    "tStartMs": 606706,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "The flavor isn’t super special. Just like…"
+    } ]
+  }, {
+    "tStartMs": 609308,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "like cheese bread?"
+    } ]
+  }, {
+    "tStartMs": 611243,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "I’m not good at describing flavors,"
+    } ]
+  }, {
+    "tStartMs": 614447,
+    "dDurationMs": 6473,
+    "segs": [ {
+      "utf8": "so I might not be the most suited for this kind of video."
+    } ]
+  }, {
+    "tStartMs": 620920,
+    "dDurationMs": 4137,
+    "segs": [ {
+      "utf8": "This is the first time I’ve bought only street food like this."
+    } ]
+  }, {
+    "tStartMs": 625057,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Whew, I finished it."
+    } ]
+  }, {
+    "tStartMs": 628961,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "First the bagel place earlier,"
+    } ]
+  }, {
+    "tStartMs": 630696,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "and now there’s a pastry pizza shop here."
+    } ]
+  }, {
+    "tStartMs": 633933,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "There’s more than just Korean food here,"
+    } ]
+  }, {
+    "tStartMs": 637136,
+    "dDurationMs": 4538,
+    "segs": [ {
+      "utf8": "so if Korean food isn’t for you,"
+    } ]
+  }, {
+    "tStartMs": 641674,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "you can look for and eat that kind of thing."
+    } ]
+  }, {
+    "tStartMs": 645211,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "There’s pie here too."
+    } ]
+  }, {
+    "tStartMs": 649448,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Sample."
+    } ]
+  }, {
+    "tStartMs": 651784,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "You can try it too,"
+    } ]
+  }, {
+    "tStartMs": 653919,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "but I’m full now."
+    } ]
+  }, {
+    "tStartMs": 655454,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "I’ll be going back to the office in a bit."
+    } ]
+  }, {
+    "tStartMs": 658424,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "But I think it would be nice to buy the tastiest thing"
+    } ]
+  }, {
+    "tStartMs": 661794,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "I had today as I leave,"
+    } ]
+  }, {
+    "tStartMs": 663496,
+    "dDurationMs": 2802,
+    "segs": [ {
+      "utf8": "so I’m going to buy tteok-bokki."
+    } ]
+  }, {
+    "tStartMs": 666298,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "I really enjoyed it earlier."
+    } ]
+  }, {
+    "tStartMs": 668668,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "But I don’t know how many people will be in the office,"
+    } ]
+  }, {
+    "tStartMs": 672405,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "and it might be dinner time by the time I get back,"
+    } ]
+  }, {
+    "tStartMs": 676175,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "so I won’t get a lot."
+    } ]
+  }, {
+    "tStartMs": 677743,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "I’m going to buy just 4 portions."
+    } ]
+  }, {
+    "tStartMs": 681814,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Can I have 5 orders to go, please?"
+    } ]
+  }, {
+    "tStartMs": 685184,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "Should I do them separately? Or all at once?"
+    } ]
+  }, {
+    "tStartMs": 687420,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "All at once."
+    } ]
+  }, {
+    "tStartMs": 689555,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Sure. However you want."
+    } ]
+  }, {
+    "tStartMs": 691724,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "How much is it? 15,000 won?"
+    } ]
+  }, {
+    "tStartMs": 694794,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "I sent it."
+    } ]
+  }, {
+    "tStartMs": 696495,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Are you going far? / Sorry?"
+    } ]
+  }, {
+    "tStartMs": 698497,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "Are you going far? / Yes."
+    } ]
+  }, {
+    "tStartMs": 700566,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "Thank you. / Bye."
+    } ]
+  }, {
+    "tStartMs": 703769,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "I got 5 orders of tteok-bokki."
+    } ]
+  }, {
+    "tStartMs": 706005,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "I hope everyone enjoys it."
+    } ]
+  }, {
+    "tStartMs": 707707,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Did I get too much?"
+    } ]
+  }, {
+    "tStartMs": 708908,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Whatever, I’ll just take some home."
+    } ]
+  }, {
+    "tStartMs": 710710,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 712578,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "What’s the difference between this and this?"
+    } ]
+  }, {
+    "tStartMs": 715314,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "This is nokdu bindae-tteok(mung bean pancake) and this is gogi wanja(pan-fried meatball)."
+    } ]
+  }, {
+    "tStartMs": 718350,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "How much for one pancake? / 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 720986,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Can I get some to go? / Yes."
+    } ]
+  }, {
+    "tStartMs": 723322,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "I’ll have one mung bean pancake. / No problem."
+    } ]
+  }, {
+    "tStartMs": 726826,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Do you take card? / Yes, we do."
+    } ]
+  }, {
+    "tStartMs": 728694,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "Pay inside. / Okay."
+    } ]
+  }, {
+    "tStartMs": 731263,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "Just one pancake? / Yes."
+    } ]
+  }, {
+    "tStartMs": 733165,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "You can throw out the receipt. / Okay."
+    } ]
+  }, {
+    "tStartMs": 737937,
+    "dDurationMs": 5772,
+    "segs": [ {
+      "utf8": "There are lots of colorful pancakes."
+    } ]
+  }, {
+    "tStartMs": 743709,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "What about chopsticks? / How many chopsticks?"
+    } ]
+  }, {
+    "tStartMs": 746212,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Just one pair. / One pair of chopsticks."
+    } ]
+  }, {
+    "tStartMs": 748748,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 750449,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 752651,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 754286,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "One susu-bukkumi(pan-fried millet rice cake), please. / Will you eat it?"
+    } ]
+  }, {
+    "tStartMs": 757189,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Sorry? / Are you going to eat it now?"
+    } ]
+  }, {
+    "tStartMs": 758691,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 761026,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "Do you take card? / Yes."
+    } ]
+  }, {
+    "tStartMs": 763796,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Thank you. / The red bean inside isn’t sweet,"
+    } ]
+  }, {
+    "tStartMs": 766065,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "so eat it with rice syrup."
+    } ]
+  }, {
+    "tStartMs": 767500,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 768667,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "This is called susu-bukkumi."
+    } ]
+  }, {
+    "tStartMs": 770369,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "It’s my first time having it."
+    } ]
+  }, {
+    "tStartMs": 775508,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "There’s red bean inside."
+    } ]
+  }, {
+    "tStartMs": 779245,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "This is ssal-jocheong(rice syrup).\n/ Right."
+    } ]
+  }, {
+    "tStartMs": 780813,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "It’ll taste better if you put it on top. / This?"
+    } ]
+  }, {
+    "tStartMs": 782481,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 783182,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "If you eat it plain, there’s a lot of red bean flavor."
+    } ]
+  }, {
+    "tStartMs": 786752,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "She says it’s better with this."
+    } ]
+  }, {
+    "tStartMs": 793993,
+    "dDurationMs": 3336,
+    "segs": [ {
+      "utf8": "It’s much better with the rice syrup."
+    } ]
+  }, {
+    "tStartMs": 797329,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Totally crispy-outside-soft-inside."
+    } ]
+  }, {
+    "tStartMs": 799431,
+    "dDurationMs": 3671,
+    "segs": [ {
+      "utf8": "Crispy on the outside and soft on the inside."
+    } ]
+  }, {
+    "tStartMs": 803102,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "The kind of flavor I think my parents would like."
+    } ]
+  }, {
+    "tStartMs": 808073,
+    "dDurationMs": 3771,
+    "segs": [ {
+      "utf8": "Has this snack been around for a long time?"
+    } ]
+  }, {
+    "tStartMs": 811844,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Made with sticky rice when we were little."
+    } ]
+  }, {
+    "tStartMs": 814814,
+    "dDurationMs": 3436,
+    "segs": [ {
+      "utf8": "You had it when you were little? / Yep."
+    } ]
+  }, {
+    "tStartMs": 818250,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Do you have a garbage can?"
+    } ]
+  }, {
+    "tStartMs": 820619,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "Yes. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 821921,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "Thank you. / Bye."
+    } ]
+  }, {
+    "tStartMs": 825658,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "I’m going back to the office now."
+    } ]
+  }, {
+    "tStartMs": 828527,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "Wow. Today I really felt respect for people that do mukbang."
+    } ]
+  }, {
+    "tStartMs": 832731,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "I didn’t even eat that much,"
+    } ]
+  }, {
+    "tStartMs": 835267,
+    "dDurationMs": 4939,
+    "segs": [ {
+      "utf8": "but I’m too full to keep filming."
+    } ]
+  }, {
+    "tStartMs": 840206,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "I still enjoyed it, though."
+    } ]
+  }, {
+    "tStartMs": 843142,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "Now Jongo 5-ga Station to Hongdae University Station."
+    } ]
+  }, {
+    "tStartMs": 847146,
+    "dDurationMs": 3503,
+    "segs": [ {
+      "utf8": "I arrived at Hongdae University station and now I’m going to the office."
+    } ]
+  }, {
+    "tStartMs": 850649,
+    "dDurationMs": 4338,
+    "segs": [ {
+      "utf8": "In my bag is tteok-bokki and a mung bean pancake."
+    } ]
+  }, {
+    "tStartMs": 854987,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "I bought them for my coworkers. (I swear…lol)"
+    } ]
+  }, {
+    "tStartMs": 857590,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "In any case, if you enjoyed today’s video"
+    } ]
+  }, {
+    "tStartMs": 860125,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "and it helped you with your Korean studies,"
+    } ]
+  }, {
+    "tStartMs": 862928,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "press “Like” and leave lots of comments."
+    } ]
+  }, {
+    "tStartMs": 865497,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "And if there’s somewhere you’d like me to go next time,"
+    } ]
+  }, {
+    "tStartMs": 868701,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "let me know."
+    } ]
+  }, {
+    "tStartMs": 870002,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "That’s all for today’s video."
+    } ]
+  }, {
+    "tStartMs": 872504,
+    "dDurationMs": 1736,
+    "segs": [ {
+      "utf8": "Bye."
+    } ]
+  }, {
+    "tStartMs": 874240,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Came to the office!"
+    } ]
+  }, {
+    "tStartMs": 876876,
+    "dDurationMs": 1267,
+    "segs": [ {
+      "utf8": "Have some tteok-bokki~"
+    } ]
+  }, {
+    "tStartMs": 878143,
+    "dDurationMs": 735,
+    "segs": [ {
+      "utf8": "Sure!"
+    } ]
+  }, {
+    "tStartMs": 878878,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 879612,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "So why did you bring this?"
+    } ]
+  }, {
+    "tStartMs": 880646,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "I went and filmed here today. I did a shoot."
+    } ]
+  }, {
+    "tStartMs": 883983,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "I went all brave,"
+    } ]
+  }, {
+    "tStartMs": 885784,
+    "dDurationMs": 3304,
+    "segs": [ {
+      "utf8": "like, “I’m gonna show a bunch of different foods,”"
+    } ]
+  }, {
+    "tStartMs": 889088,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "but I got full after eating just a few things."
+    } ]
+  }, {
+    "tStartMs": 891123,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 892191,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Did you have raw beef? The raw beef is famous there."
+    } ]
+  }, {
+    "tStartMs": 894693,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 895828,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "Someone’s going again."
+    } ]
+  }, {
+    "tStartMs": 896962,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "You had no info at all."
+    } ]
+  }, {
+    "tStartMs": 898530,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "My research wasn’t enough..."
+    } ]
+  } ]
+}
