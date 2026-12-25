@@ -181,6 +181,29 @@ make pyinstall PYEXTRAS=dev,whisper
 
 The first transcription downloads the model (about 1.6 GB).
 
+#### Use the GPU of another computer
+
+The speech recognition can run on a Linux computer with an NVIDIA GPU that
+you reach with SSH. Your key must log in without a password prompt
+(`ssh -o BatchMode=yes <host> true` prints nothing). Prepare the host once:
+
+```bash
+make whisper-remote WHISPER_SSH=<host>
+```
+
+`<host>` is a name from `~/.ssh/config`. The command installs
+faster-whisper, its CUDA libraries, and the model into `~/.podcast-learner`
+there (about 5 GB, no root needed; delete the folder to undo it) and tries
+the GPU. Then set `PODCAST_LEARNER_WHISPER_SSH` to the same name, on Windows
+with `setx PODCAST_LEARNER_WHISPER_SSH <host>`, open a new terminal, and
+start the app again (`make autostart` too, if you use it).
+
+For each video the backend sends only the sound over SSH and gets the text
+back. No audio stays on the host. It takes the GPU with the most free memory
+and leaves a full one alone. When the host cannot do it, this computer
+transcribes as before, and the log says why. The other steps, also the
+reading of subtitles in the picture, stay on this computer.
+
 To also read the Korean subtitles in the picture of such a video, add the
 `screen` extra (RapidOCR). It downloads the picture of the video (deleted
 afterwards) and takes about a third of the length of the video:
@@ -324,6 +347,7 @@ The backend reads these environment variables:
 | `PODCAST_LEARNER_CLAUDE_TIMEOUT` | `900` | Seconds for one call |
 | `PODCAST_LEARNER_CLAUDE_KEEP_API_KEY` | unset | Set to `1` to pass `ANTHROPIC_API_KEY` to Claude Code |
 | `PODCAST_LEARNER_WHISPER_MODEL` | `mlx-community/whisper-large-v3-turbo` on Apple Silicon, else `large-v3-turbo` | Whisper model (MLX or faster-whisper) |
+| `PODCAST_LEARNER_WHISPER_SSH` | unset | SSH host whose GPU runs Whisper (see [above](#use-the-gpu-of-another-computer)) |
 | `PODCAST_LEARNER_AUTO_PUSH` | `1` | Set to `0` to stop committing and pushing videos |
 | `PODCAST_LEARNER_AUTO_PULL` | `1` | Set to `0` to stop pulling new videos and code |
 

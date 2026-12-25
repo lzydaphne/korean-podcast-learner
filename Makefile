@@ -37,7 +37,7 @@ default: help
 
 .PHONY: help
 help:
-	@echo "Backend:  pyinstall serve pytest flake8"
+	@echo "Backend:  pyinstall whisper-remote serve pytest flake8"
 	@echo "Frontend: npminstall dev build site vitest e2e eslint tsc"
 	@echo "Both:     install run autostart autostart-off test lint checktws"
 
@@ -49,6 +49,12 @@ install: pyinstall npminstall
 .PHONY: pyinstall
 pyinstall:
 	$(PYTHON) -m pip install -e "$(BACKEND)[$(PYEXTRAS)]"
+
+# Prepare the GPU of another computer for the speech recognition:
+# make whisper-remote WHISPER_SSH=<host of ~/.ssh/config>
+.PHONY: whisper-remote
+whisper-remote:
+	$(PYTHON) -m podcast_learner.remote_whisper $(WHISPER_SSH)
 
 .PHONY: npminstall
 npminstall:

@@ -49,7 +49,7 @@ class Pipeline:
     """
 
     def __init__(self, store, settings, source=youtube,
-                 transcriber=transcribe.transcribe, runner=None,
+                 transcriber=None, runner=None,
                  screen_reader=None,
                  publisher=None, puller=publish_module.pull,
                  syncer=publish_module.sync,
@@ -57,7 +57,8 @@ class Pipeline:
         self.store = store
         self._settings = settings
         self.source = source
-        self._transcriber = transcriber
+        self._transcriber = transcriber or functools.partial(
+            transcribe.transcribe, ssh_host=settings.whisper_ssh)
         self._runner = runner or functools.partial(
             claude.run_json, settings=settings)
         if screen_reader is None and screen_module.is_available():

@@ -35,6 +35,8 @@ installation.
   runner with `make pyinstall PYEXTRAS=dev,whisper`.
 - The Makefile uses the Python in `.venv/` when it exists (`bin/python`, or
   `Scripts/python.exe` on Windows), else `python3` (`python` on Windows).
+- `make whisper-remote WHISPER_SSH=host` -- prepare the GPU of an SSH host
+  for Whisper.
 - `make npminstall` -- `npm install` in `frontend/`.
 
 **Run**
@@ -86,7 +88,8 @@ frontend/
 - HTTP routes are mounted under `/api` (`app.py`).
 - `pipeline.py` runs one video at a time on a background thread:
   `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper
-  on Apple Silicon, faster-whisper elsewhere) -> `screen.py` (subtitles in
+  on Apple Silicon, faster-whisper elsewhere, or `remote_whisper.py` for
+  the GPU of an SSH host) -> `screen.py` (subtitles in
   the picture, optional) -> `proofread.py`
   -> `analysis.py` (chunks, one `claude.py` call per chunk) -> `store.py`
   (JSON files under `data/`).

@@ -64,6 +64,11 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      deleted afterwards.
      Word timestamps are on: without them a line after a pause can start
      ten seconds early.
+   - With `PODCAST_LEARNER_WHISPER_SSH`, the GPU of another computer does it
+     (`remote_whisper.py`). `ssh` carries the source of `whisper_worker.py`
+     in its command and the sound on standard input, so the host keeps only
+     a virtual environment and the model. Any failure falls back to this
+     computer.
    - YouTube auto-generated captions are not the transcript. They have no
      punctuation and no sentence boundaries, so Whisper gives better lines
      to study. They do help to proofread it.
