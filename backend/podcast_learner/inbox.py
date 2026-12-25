@@ -5,7 +5,6 @@ runs this backend reads the playlist, so the phone needs no login here and
 the computer may be off at that moment.
 """
 
-import datetime
 import logging
 import threading
 import time
@@ -17,9 +16,6 @@ _LOG = logging.getLogger(__name__)
 _IDLE_SECONDS = 300
 _WAITING_SECONDS = 60
 _ATTEMPTS = 3
-# An analysis spends the Claude quota of the user, and a playlist can hold
-# hundreds of videos.
-DAILY_LIMIT = 5
 
 
 class Inbox:
@@ -29,13 +25,11 @@ class Inbox:
     user connected the playlist works on it.
 
     :param path: JSON file with the state.
-    :param today: Function returning the current date.
     """
 
-    def __init__(self, pipeline, path, today=datetime.date.today):
+    def __init__(self, pipeline, path):
         self._pipeline = pipeline
         self._path = path
-        self._today = today
         self._lock = threading.RLock()
         self._wake = threading.Event()
         self._stopped = False
@@ -72,8 +66,6 @@ class Inbox:
             "title": state["title"],
             "waiting": self._waiting,
             "checked_at": self._checked_at,
-            "limit": DAILY_LIMIT,
-            "limit_reached": self._started_today(state) >= DAILY_LIMIT,
             "error": self._error,
             "videos": [
                 {"id": video["id"], "title": video["title"],
@@ -189,9 +181,6 @@ class Inbox:
 
     def _submit_next(self, state, pending):
         for video in pending:
-            started = self._started_today(state)
-            if started >= DAILY_LIMIT and not video["interrupted"]:
-                return
             try:
                 self._pipeline.submit(
                     self._pipeline.source.watch_url(video["id"]))
@@ -202,16 +191,7 @@ class Inbox:
                 self._fail(state, video, exc, video["attempts"] + 1)
                 continue
             self._remember(state, video)
-            if not video["interrupted"]:
-                state["started"] = {
-                    "day": self._today().isoformat(), "count": started + 1}
             return
-
-    def _started_today(self, state):
-        started = state["started"]
-        if started["day"] != self._today().isoformat():
-            return 0
-        return started["count"]
 
     @staticmethod
     def _remember(state, video):
@@ -227,7 +207,6 @@ class Inbox:
     def _load(self):
         return {
             "playlist": "", "title": "", "seen": {},
-            "started": {"day": "", "count": 0},
             **(store_module.read_json(self._path) or {})}
 
     def _save(self, state):

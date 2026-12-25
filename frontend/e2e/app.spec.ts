@@ -22,8 +22,6 @@ const INBOX = {
   playlist: '',
   title: '',
   waiting: 0,
-  limit: 5,
-  limit_reached: false,
   error: '',
   checked_at: 0,
   videos: [] as object[],

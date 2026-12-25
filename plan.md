@@ -163,7 +163,7 @@ data/videos/<video id>/
   Windows reaches every process of the console.
 
 - `inbox.py` reads one unlisted YouTube playlist on a background thread and
-  submits its new videos: one at a time, at most five a day. The state is
+  submits its new videos: one at a time, with no daily limit. The state is
   in `data/inbox.json`, which git ignores, so only the computer where the
   playlist was connected works on it. Before submitting, it skips the
   videos that are already on GitHub. `recover` marks a video that a restart
