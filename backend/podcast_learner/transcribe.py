@@ -1,9 +1,8 @@
-"""Korean speech-to-text with Whisper.
+"""Local Korean speech-to-text with Whisper.
 
 A Mac with Apple Silicon runs MLX Whisper. Windows, Linux, and Intel Macs
 run faster-whisper, on an NVIDIA GPU when CUDA works and on the CPU
-otherwise. With an SSH host, its GPU does the work, and this computer only
-when that fails.
+otherwise.
 """
 
 import importlib.util
@@ -14,7 +13,6 @@ import platform
 import sys
 
 from podcast_learner import errors
-from podcast_learner import remote_whisper
 
 _LOG = logging.getLogger(__name__)
 
@@ -30,32 +28,13 @@ def default_model():
     return MLX_MODEL if uses_mlx() else FASTER_MODEL
 
 
-def transcribe(audio_path, model, ssh_host=""):
+def transcribe(audio_path, model):
     """Return the transcript segments of an audio file.
 
     :param audio_path: Any file that ffmpeg can decode.
     :param model: An MLX Whisper repository on Apple Silicon, else a
         faster-whisper model name or repository.
-    :param ssh_host: The computer whose GPU to use, see ``remote_whisper``.
     """
-    if not ssh_host:
-        return _transcribe_here(audio_path, model)
-    try:
-        # The host runs faster-whisper, which cannot load an MLX model.
-        return remote_whisper.transcribe(
-            ssh_host, audio_path, FASTER_MODEL if uses_mlx() else model)
-    except remote_whisper.RemoteError as exc:
-        _LOG.warning("Whisper on %s failed, using this computer: %s",
-                     ssh_host, exc)
-        try:
-            return _transcribe_here(audio_path, model)
-        except errors.PipelineError as local:
-            raise errors.PipelineError(
-                f"遠端主機 {ssh_host} 的語音辨識失敗（{exc}），"
-                f"改用本機也不行：{local}") from exc
-
-
-def _transcribe_here(audio_path, model):
     if uses_mlx():
         return _transcribe_mlx(audio_path, model)
     return _transcribe_faster(audio_path, model)

@@ -64,11 +64,6 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      deleted afterwards.
      Word timestamps are on: without them a line after a pause can start
      ten seconds early.
-   - With `PODCAST_LEARNER_WHISPER_SSH`, the GPU of another computer does it
-     (`remote_whisper.py`). `ssh` carries the source of `whisper_worker.py`
-     in its command and the sound on standard input, so the host keeps only
-     a virtual environment and the model. Any failure falls back to this
-     computer.
    - YouTube auto-generated captions are not the transcript. They have no
      punctuation and no sentence boundaries, so Whisper gives better lines
      to study. They do help to proofread it.
@@ -79,6 +74,11 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      afterwards. RapidOCR reads the lower part twice a second, and only
      centered Korean text of one size counts, which leaves out logos and
      chats. The result is `work/screen.json`.
+   - With `PODCAST_LEARNER_SCREEN_SSH`, the GPU of another computer reads the
+     picture (`remote_screen.py`). `ssh` carries the sources of
+     `screen_worker.py` and `screen.py` in its command and the video on
+     standard input, so the host keeps only a virtual environment. Any
+     failure falls back to this computer.
    - `is_dialogue` compares both texts. When 70% of the speech is on the
      screen and 70% of the screen is spoken, the subtitles become the
      transcript (`transcript_source` is `screen`) and Whisper only fills the
