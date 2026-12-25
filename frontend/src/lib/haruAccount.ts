@@ -5,7 +5,7 @@ import { connectHaru, haruKey, SYNC_URL } from './starSync'
  * Saves cards straight to the Haru account, with the key of the stars. The
  * viewer stays on the page; Haru takes the cards the next time it is open.
  * Without a key, one trip to Haru gets it, and the cards are saved on return.
- * Needs Haru 1.34.
+ * Needs Haru 1.35.
  */
 
 const PENDING = 'haru-pending-cards'

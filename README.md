@@ -59,7 +59,7 @@ for each browser, and gives the site a key that can only read and change the
 stars and add cards. Haru asks for confirmation only when this app runs on
 your own computer. Changes show on another device when the page is
 opened or shown again. **加到 Haru** on that page saves all starred cards at
-once, and Haru skips the words and grammar that it has. This needs Haru 1.34
+once, and Haru skips the words and grammar that it has. This needs Haru 1.35
 but no extension.
 
 You can then learn in two ways:
@@ -103,7 +103,7 @@ The hosted copy, and so a phone, needs no extension: its **＋ Haru** button
 saves the card to the Haru account with that key, and the page stays open.
 Haru shows the card the next time it is opened. The first card in a browser
 goes to Haru to get the key, comes back by itself, and is then saved. This
-needs Haru 1.34. The code is in `src/lib/haruAccount.ts`.
+needs Haru 1.35. The code is in `src/lib/haruAccount.ts`.
 
 See `plan.md` for the design.
 
