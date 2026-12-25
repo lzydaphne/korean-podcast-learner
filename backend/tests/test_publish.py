@@ -1,9 +1,15 @@
 import subprocess
 
+from fastapi.testclient import TestClient
 import pytest
 
+from podcast_learner import app as app_module
+from podcast_learner import config
 from podcast_learner import errors
+from podcast_learner import pipeline as pipeline_module
 from podcast_learner import publish
+from podcast_learner import store as store_module
+from podcast_learner import update
 
 
 def git(cwd, *args):
@@ -274,5 +280,103 @@ def test_sync_needs_an_upstream_branch(repo):
 
     with pytest.raises(errors.PipelineError, match="沒有對應的 GitHub 分支"):
         publish.sync(videos(work), [])
+
+
+def commit(work, name, text="new\n"):
+    path = work / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text)
+    git(work, "add", "--", name)
+    git(work, "commit", "--quiet", "-m", f"Change {name}")
+
+
+def test_update_brings_new_code_and_then_rests(repo, second):
+    work, _ = repo
+    assert not publish.has_update(videos(second))
+    commit(work, "app.py")
+    git(work, "push", "--quiet")
+
+    assert publish.has_update(videos(second))
+    publish.apply_update(videos(second))
+
+    assert (second / "app.py").read_text() == "new\n"
+    assert not publish.has_update(videos(second))
+
+
+def test_update_keeps_a_commit_that_is_not_pushed(repo, second):
+    work, remote = repo
+    commit(work, "app.py")
+    git(work, "push", "--quiet")
+    commit(second, "mine.txt")
+
+    assert publish.has_update(videos(second))
+    publish.apply_update(videos(second))
+
+    assert (second / "app.py").read_text() == "new\n"
+    assert git(second, "log", "--format=%s", "@{upstream}..") == (
+        "Change mine.txt")
+    assert "mine.txt" not in git(remote, "log", "--format=%s", "main")
+
+
+@pytest.mark.parametrize("ahead", [False, True])
+def test_update_does_not_touch_unsaved_work(repo, second, ahead):
+    work, _ = repo
+    commit(work, "app.py")
+    git(work, "push", "--quiet")
+    if ahead:
+        commit(second, "mine.txt")
+    (second / "app.py").write_text("editing\n")
+    before = git(second, "rev-parse", "HEAD")
+
+    assert publish.has_update(videos(second))
+    with pytest.raises(errors.PipelineError, match="還沒同步的修改"):
+        publish.apply_update(videos(second))
+
+    assert (second / "app.py").read_text() == "editing\n"
+    assert git(second, "rev-parse", "HEAD") == before
+    assert git(second, "stash", "list") == ""
+
+
+def test_update_with_new_packages_is_left_to_the_user(repo, second):
+    work, _ = repo
+    commit(work, "frontend/package-lock.json")
+    git(work, "push", "--quiet")
+
+    with pytest.raises(errors.PipelineError, match="make install"):
+        publish.has_update(videos(second))
+
+
+def test_update_waits_for_a_running_analysis(repo, second):
+    work, _ = repo
+    commit(work, "app.py")
+    git(work, "push", "--quiet")
+    data = second / "data"
+    pipeline = pipeline_module.Pipeline(
+        store_module.Store(data), config.Settings(data_dir=data))
+
+    pipeline._active.add("running")
+    assert not pipeline.update()
+    assert (second / "app.py").read_text() == "print('hi')\n"
+
+    pipeline._active.clear()
+    assert pipeline.update()
+    assert (second / "app.py").read_text() == "new\n"
+
+
+def test_api_tells_why_the_update_failed(repo, second):
+    work, remote = repo
+    data = second / "data"
+    pipeline = pipeline_module.Pipeline(
+        store_module.Store(data), config.Settings(data_dir=data))
+    updater = update.Updater(pipeline)
+    client = TestClient(app_module.create_app(pipeline, updater=updater))
+    remote.rename(remote.with_name("gone"))
+
+    updater.check()
+    assert "無法連線" in client.get("/api/update").json()["error"]
+
+    remote.with_name("gone").rename(remote)
+    updater.check()
+    assert client.get("/api/update").json() == {"error": ""}
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

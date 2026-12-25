@@ -110,6 +110,9 @@ async function mockBackend(page: Page) {
   await page.route('**/api/inbox', (route) =>
     route.fulfill({ json: INBOX }),
   )
+  await page.route('**/api/update', (route) =>
+    route.fulfill({ json: { error: '' } }),
+  )
   await page.route('**/api/videos/abcdefghijk', (route) =>
     route.fulfill({ json: VIDEO }),
   )
@@ -1184,4 +1187,14 @@ test('keeps the stars the same on two devices through Haru', async ({
   await phone.goto('/stars#haru-stars=other.code')
   await expect(phone.getByRole('button', { name: '連接 Haru' })).toBeVisible()
   await expect(phone).toHaveURL(/\/stars$/)
+})
+
+test('the home page says why the app did not update itself', async ({
+  page,
+}) => {
+  await page.route('**/api/update', (route) =>
+    route.fulfill({ json: { error: '新版本需要安裝套件。' } }),
+  )
+  await page.goto('/')
+  await expect(page.getByText('自動更新：新版本需要安裝套件。')).toBeVisible()
 })

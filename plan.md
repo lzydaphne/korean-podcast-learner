@@ -155,6 +155,13 @@ data/videos/<video id>/
   read, because the metadata travels between computers and the video file
   does not.
 
+- `update.py` pulls the branch every five minutes on the publishing thread,
+  while nothing is processed: fast-forward, or a rebase when there are local
+  commits, never with a stash and never with a push. It refuses a version
+  that changes the package files. `scripts/run.py` restarts the backend when
+  its code changed. It does not use the reloader of uvicorn, whose Ctrl-C on
+  Windows reaches every process of the console.
+
 - `inbox.py` reads one unlisted YouTube playlist on a background thread and
   submits its new videos: one at a time, at most five a day. The state is
   in `data/inbox.json`, which git ignores, so only the computer where the

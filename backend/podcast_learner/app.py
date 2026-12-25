@@ -11,6 +11,7 @@ from podcast_learner import errors
 from podcast_learner import inbox as inbox_module
 from podcast_learner import pipeline as pipeline_module
 from podcast_learner import store as store_module
+from podcast_learner import update
 
 
 class SubmitRequest(pydantic.BaseModel):
@@ -36,19 +37,23 @@ def _refusal(exc):
         status_code=400, content={"detail": str(exc), "code": exc.code})
 
 
-def create_app(pipeline=None, inbox=None):
+def create_app(pipeline=None, inbox=None, updater=None):
     """Return the application.
 
     :param pipeline: A ``pipeline.Pipeline``. The default one stores data
         under the configured data directory.
     :param inbox: An ``inbox.Inbox``. The default one keeps its state
         beside the videos of the pipeline.
+    :param updater: An ``update.Updater``. Without one, the app updates
+        itself only when it uses the default pipeline.
     """
     if pipeline is None:
         settings = config.load()
         pipeline = pipeline_module.Pipeline(
             store_module.Store(settings.data_dir), settings)
         pipeline.recover()
+        if settings.auto_pull:
+            updater = update.Updater(pipeline)
     store = pipeline.store
     if inbox is None:
         inbox = inbox_module.Inbox(
@@ -85,6 +90,10 @@ def create_app(pipeline=None, inbox=None):
             return pipeline.sync()
         except errors.PipelineError as exc:
             return _refusal(exc)
+
+    @router.get("/update")
+    def get_update():
+        return updater.status() if updater else {"error": ""}
 
     @router.get("/inbox")
     def get_inbox():
@@ -169,8 +178,12 @@ def create_app(pipeline=None, inbox=None):
     @contextlib.asynccontextmanager
     async def lifespan(_app):
         inbox.start()
+        if updater:
+            updater.start()
         yield
         inbox.stop()
+        if updater:
+            updater.stop()
 
     app = FastAPI(title="Korean Podcast Learner", lifespan=lifespan)
     app.include_router(router)

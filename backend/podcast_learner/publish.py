@@ -13,6 +13,9 @@ from podcast_learner import errors
 
 _LOG = logging.getLogger(__name__)
 _TIMEOUT = 120
+# Changes in these need an install, which a pull does not do.
+_PACKAGE_FILES = (":/backend/pyproject.toml", ":/frontend/package.json",
+                  ":/frontend/package-lock.json")
 
 
 def _git(cwd, *args):
@@ -31,9 +34,7 @@ def publish(folder, message):
     :returns: True when the commit reached the remote.
     """
     # A deleted folder cannot be the working directory of git.
-    cwd = folder if folder.is_dir() else folder.parent
-    while not cwd.is_dir():
-        cwd = cwd.parent
+    cwd = _existing(folder)
     try:
         return _publish(cwd, folder, message)
     except (OSError, subprocess.SubprocessError):
@@ -146,9 +147,7 @@ def sync(videos_dir, ready_ids):
 
 
 def _sync(videos_dir, ready_ids):
-    cwd = videos_dir
-    while not cwd.is_dir():
-        cwd = cwd.parent
+    cwd = _existing(videos_dir)
     if _git(cwd, "rev-parse", "--show-toplevel").returncode != 0:
         raise errors.PipelineError("資料夾不在 git repository 裡，無法同步。")
     if _git(cwd, "rev-parse", "--verify", "--quiet",
@@ -184,6 +183,52 @@ def _sync(videos_dir, ready_ids):
     return {"pulled": pulled, "pushed": pushed}
 
 
+def has_update(videos_dir):
+    """Fetch, and tell whether GitHub has commits that are not here.
+
+    :raises errors.PipelineError: when the app cannot install them by
+        itself, with a message for the UI.
+    """
+    cwd = _existing(videos_dir)
+    if _git(cwd, "rev-parse", "--verify", "--quiet",
+            "@{upstream}").returncode != 0:
+        return False
+    if _git(cwd, "fetch", "--quiet").returncode != 0:
+        raise errors.PipelineError("無法連線到 GitHub，稍後會再試。")
+    if not _count(cwd, "HEAD..@{upstream}"):
+        return False
+    packages = _git(cwd, "diff", "--name-only", "HEAD...@{upstream}", "--",
+                    *_PACKAGE_FILES)
+    _check(packages, "git diff")
+    if packages.stdout.strip():
+        raise errors.PipelineError(
+            "新版本需要安裝套件。請關掉程式，執行 git pull 和 make install，"
+            "再重新啟動。")
+    return True
+
+
+def apply_update(videos_dir):
+    """Move the branch to what ``has_update`` fetched.
+
+    Nobody watches this, so git refuses instead of stashing the changes of
+    the user, and nothing is pushed.
+
+    :raises errors.PipelineError: with a message for the UI.
+    """
+    cwd = _existing(videos_dir)
+    if _count(cwd, "@{upstream}..HEAD"):
+        result = _git(cwd, "rebase", "--quiet", "--no-autostash",
+                      "@{upstream}")
+        if result.returncode != 0:
+            _git(cwd, "rebase", "--abort")
+    else:
+        result = _git(cwd, "merge", "--quiet", "--ff-only", "@{upstream}")
+    if result.returncode != 0:
+        raise errors.PipelineError(
+            "這台電腦有還沒同步的修改，沒有自動更新。請按「⇅ 同步」。\n"
+            f"{_tail(result)}")
+
+
 def remote_ids(videos_dir):
     """Return the ids of the videos on the remote branch.
 
@@ -202,6 +247,13 @@ def remote_ids(videos_dir):
         return set()
     return {line.strip("/").split("/")[-1]
             for line in listing.stdout.splitlines()}
+
+
+def _existing(folder):
+    """Return ``folder`` or its nearest parent that exists."""
+    while not folder.is_dir():
+        folder = folder.parent
+    return folder
 
 
 def _count(cwd, revisions):

@@ -24,6 +24,8 @@ class Settings:
         default_factory=transcribe.default_model)
     # Commit and push the data of each finished or deleted video.
     auto_push: bool = False
+    # Pull new commits, of the app itself too, while no video is processed.
+    auto_pull: bool = False
 
 
 def load():
@@ -42,6 +44,7 @@ def load():
         whisper_model=env.get(
             "PODCAST_LEARNER_WHISPER_MODEL", transcribe.default_model()),
         auto_push=env.get("PODCAST_LEARNER_AUTO_PUSH", "1") == "1",
+        auto_pull=env.get("PODCAST_LEARNER_AUTO_PULL", "1") == "1",
     )
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

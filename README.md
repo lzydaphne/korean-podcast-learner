@@ -268,11 +268,17 @@ PC, on the same branch. The **⇅ 同步** button on the home page then:
 3. pushes.
 
 Press it on the computer that analyzed a video, then on the other one.
-Downloaded video files stay on the computer that downloaded them. A
-pull that brings code changes restarts the backend (it runs with
-`--reload`), so the page may report a lost connection once; reload it. If
+Downloaded video files stay on the computer that downloaded them. If
 both computers changed the same file, the sync stops, leaves the
 repository as it was, and asks you to run `git pull` yourself.
+
+The app also pulls by itself: at the start and then every five minutes, on
+the checked-out branch, for videos and new code alike. It waits while a video
+is processed. It pushes nothing, and it never overwrites or stashes your own
+changes. When it cannot update, the home page says why, for example when a
+new version needs `make install`. New code restarts the backend, so the page
+may report a lost connection once. Set `PODCAST_LEARNER_AUTO_PULL=0` to turn
+it off.
 
 To take the version on GitHub of one video only, without touching the
 rest, use the **⟳ 從 GitHub 更新** button at the top of that video. It
@@ -315,6 +321,7 @@ The backend reads these environment variables:
 | `PODCAST_LEARNER_CLAUDE_KEEP_API_KEY` | unset | Set to `1` to pass `ANTHROPIC_API_KEY` to Claude Code |
 | `PODCAST_LEARNER_WHISPER_MODEL` | `mlx-community/whisper-large-v3-turbo` on Apple Silicon, else `large-v3-turbo` | Whisper model (MLX or faster-whisper) |
 | `PODCAST_LEARNER_AUTO_PUSH` | `1` | Set to `0` to stop committing and pushing videos |
+| `PODCAST_LEARNER_AUTO_PULL` | `1` | Set to `0` to stop pulling new videos and code |
 
 By default the backend removes `ANTHROPIC_API_KEY` from the environment of
 `claude -p`, so Claude Code uses its own login (your subscription) and not

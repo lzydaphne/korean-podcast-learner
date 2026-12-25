@@ -6,6 +6,7 @@ import FolderDialog from '../components/FolderDialog'
 import FolderNav from '../components/FolderNav'
 import HaruLink from '../components/HaruLink'
 import InboxCard from '../components/InboxCard'
+import UpdateNotice from '../components/UpdateNotice'
 import VideoCard from '../components/VideoCard'
 import {
   deleteVideo,
@@ -249,6 +250,7 @@ export default function HomePage() {
             </form>
           )}
           {!READ_ONLY && <InboxCard onChange={() => void refresh()} />}
+          {!READ_ONLY && <UpdateNotice />}
           {error && (
             <p role="alert" className="mt-3 text-sm font-semibold text-danger">
               {error}

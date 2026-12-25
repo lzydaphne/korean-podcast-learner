@@ -142,6 +142,27 @@ class Pipeline:
             "removed": len(before - after),
         }
 
+    def update(self):
+        """Pull the app and the videos from GitHub, unless work is running.
+
+        New code restarts the server, which would cut an analysis off.
+
+        :raises errors.PipelineError: with a message for the user.
+        :returns: Whether something was pulled.
+        """
+        def run():
+            videos_dir = self.store.videos_dir()
+            if not publish_module.has_update(videos_dir):
+                return False
+            # The lock keeps a new video out until the files are written.
+            with self._lock:
+                if self._active:
+                    return False
+                publish_module.apply_update(videos_dir)
+            return True
+
+        return self._publishing.submit(run).result()
+
     def cancel(self, video_id):
         """Remove a video that is queued or being analyzed.
 

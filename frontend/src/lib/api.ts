@@ -154,6 +154,11 @@ export function checkInbox(): Promise<InboxStatus> {
   return request('/api/inbox/check', { method: 'POST' })
 }
 
+/** Why this copy could not pull the newest version, or an empty text. */
+export function getUpdateError(): Promise<string> {
+  return request<{ error: string }>('/api/update').then(({ error }) => error)
+}
+
 /** Exchange the finished videos with GitHub: commit, pull, and push. */
 export function syncVideos(): Promise<SyncResult> {
   return request('/api/sync', { method: 'POST' })

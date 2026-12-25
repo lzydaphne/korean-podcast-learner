@@ -2,7 +2,9 @@
 
 ``make run`` uses this on Windows, where make runs recipes with cmd.exe and
 the shell version of the target does not work. Ctrl-C stops both servers,
-and so does either one exiting.
+and so does either one exiting. New code restarts the backend. The reloader
+of uvicorn is not used for that: on Windows it sends a Ctrl-C, which reaches
+this script and the frontend too.
 
 Usage: run.py PYTHON APP BACKEND_HOST BACKEND_PORT HOST
 """
@@ -47,6 +49,34 @@ def stop(process):
         process.kill()
 
 
+def code_state():
+    """Return a value that changes with the code of the backend."""
+    return {path: path.stat().st_mtime_ns
+            for path in (ROOT / "backend" / "podcast_learner").glob("*.py")}
+
+
+class Watcher:
+    """Tell when the code has changed and git is done with it."""
+
+    def __init__(self, state=code_state):
+        self._state = state
+        self._running = self._last = state()
+
+    def changed(self):
+        try:
+            state = self._state()
+        except FileNotFoundError:
+            # git replaces a file by removing it first.
+            return False
+        settled = state == self._last
+        self._last = state
+        if (not settled or state == self._running
+                or (ROOT / ".git" / "index.lock").exists()):
+            return False
+        self._running = state
+        return True
+
+
 def main(argv):
     python, app, backend_host, backend_port, host = argv
     # npm is npm.cmd on Windows, which only a full path starts.
@@ -56,10 +86,14 @@ def main(argv):
     backend = ROOT / "backend"
     env = {**os.environ, "PYTHONPATH": str(backend)}
 
+    def start_backend():
+        return start([python, "-m", "uvicorn", app,
+                      "--host", backend_host, "--port", backend_port],
+                     cwd=backend, env=env)
+
+    watcher = Watcher()
     servers = [
-        start([python, "-m", "uvicorn", app, "--reload",
-               "--host", backend_host, "--port", backend_port],
-              cwd=backend, env=env),
+        start_backend(),
         start([npm, "run", "dev", "--", "--host", host],
               cwd=ROOT / "frontend"),
     ]
@@ -68,6 +102,9 @@ def main(argv):
     try:
         while all(server.poll() is None for server in servers):
             time.sleep(1)
+            if watcher.changed():
+                stop(servers[0])
+                servers[0] = start_backend()
     except KeyboardInterrupt:
         pass
     finally:
