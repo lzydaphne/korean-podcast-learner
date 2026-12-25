@@ -166,4 +166,27 @@ def test_proofread_removes_only_a_line_that_youtube_did_not_hear(tmp_path):
     assert without == segments
     assert result == segments[1:]
 
+
+def test_proofread_removes_text_of_the_picture_that_nobody_says(tmp_path):
+    segments = segments_of("드디어 도착한 맛집", "우산을 챙겼어요.")
+    runner = fakes.FakeRunner(corrections={0: "", 1: ""})
+
+    result = proofread.proofread(
+        "題", segments, runner, tmp_path,
+        {"whisper": [cue(1.0, "우산을 챙겼어요")]},
+        system=proofread.SCREEN_SYSTEM)
+
+    assert result == segments[1:]
+
+
+def test_proofread_accepts_a_rewrite_that_is_on_the_screen(tmp_path):
+    segments = segments_of("이것은 전혀 다른 문장이에요.")
+    runner = fakes.FakeRunner(corrections={0: "피자를 만들어서 왔어요."})
+
+    result = proofread.proofread(
+        "題", segments, runner, tmp_path,
+        {"screen": [cue(0.0, "피자를 만들어서 왔어요")]})
+
+    assert result[0]["text"] == "피자를 만들어서 왔어요."
+
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

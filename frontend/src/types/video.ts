@@ -72,7 +72,7 @@ export interface VideoMeta {
   stage: string
   progress: number
   error: string
-  transcript_source?: 'youtube' | 'whisper'
+  transcript_source?: 'youtube' | 'whisper' | 'screen'
   counts?: { segments: number; vocabulary: number; grammar: number }
   /** The name of its folder. Missing or '' is no folder. */
   folder?: string

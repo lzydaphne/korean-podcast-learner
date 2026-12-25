@@ -15,6 +15,10 @@ Paste the link of a Korean YouTube video. The backend then:
    errors of the Whisper transcript. It compares each part with YouTube's
    automatic Korean captions and with uploaded subtitles in another
    language (English, Japanese, or Chinese first), when the video has them.
+   Many Korean videos draw their subtitles into the picture instead. With
+   the `screen` extra, the backend reads them: when they show every line,
+   they become the transcript and Whisper fills the gaps, else (effect
+   captions of a variety show) they only help to correct it.
 2. Translates every line to Traditional Chinese with Claude Code
    (`claude -p`).
 3. Lists the vocabulary (pronunciation, the hanja of Sino-Korean words,
@@ -165,6 +169,14 @@ make pyinstall PYEXTRAS=dev,whisper
 ```
 
 The first transcription downloads the model (about 1.6 GB).
+
+To also read the Korean subtitles in the picture of such a video, add the
+`screen` extra (RapidOCR). It downloads the picture of the video (deleted
+afterwards) and takes about a third of the length of the video:
+
+```bash
+make pyinstall PYEXTRAS=dev,whisper,screen
+```
 
 ### Development
 

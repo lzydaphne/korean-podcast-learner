@@ -12,6 +12,7 @@ from podcast_learner import claude
 from podcast_learner import errors
 from podcast_learner import proofread
 from podcast_learner import publish as publish_module
+from podcast_learner import screen as screen_module
 from podcast_learner import store as store_module
 from podcast_learner import transcribe
 from podcast_learner import transcript
@@ -33,6 +34,9 @@ class Pipeline:
         segments.
     :param runner: ``runner(prompt, system, schema)`` for the proofreading
         and the analysis. The default runs ``claude -p``.
+    :param screen_reader: ``screen_reader(video_path, on_progress)``
+        returning the subtitles in the picture as segments. The default
+        needs the ``screen`` extra and is left out without it.
     :param publisher: ``publisher(folder, message)`` for the data of a
         finished or deleted video. The default commits and pushes with git
         when ``settings.auto_push`` is on.
@@ -46,6 +50,7 @@ class Pipeline:
 
     def __init__(self, store, settings, source=youtube,
                  transcriber=transcribe.transcribe, runner=None,
+                 screen_reader=None,
                  publisher=None, puller=publish_module.pull,
                  syncer=publish_module.sync,
                  remote_lister=publish_module.remote_ids):
@@ -55,6 +60,9 @@ class Pipeline:
         self._transcriber = transcriber
         self._runner = runner or functools.partial(
             claude.run_json, settings=settings)
+        if screen_reader is None and screen_module.is_available():
+            screen_reader = screen_module.read
+        self._screen_reader = screen_reader
         self._executor = concurrent.futures.ThreadPoolExecutor(max_workers=1)
         # A download for a finished video must not wait behind an analysis.
         self._downloads = concurrent.futures.ThreadPoolExecutor(
@@ -366,12 +374,21 @@ class Pipeline:
             update(progress=done / total)
 
         if transcript_source == "whisper":
-            update(stage="proofread", progress=0)
+            screen = self._screen(video_id, work_dir, update)
             captions = self._captions(video_id, tracks, work_dir)
+            system = proofread.SYSTEM
+            if screen_module.is_dialogue(screen, segments):
+                captions["whisper"] = segments
+                segments = screen_module.fill_gaps(screen, segments)
+                system = proofread.SCREEN_SYSTEM
+                update(transcript_source="screen")
+            elif screen:
+                captions["screen"] = screen
+            update(stage="proofread", progress=0)
             segments = proofread.proofread(
                 title, segments, self._runner,
                 work_dir / "proofread", captions, on_progress=on_progress,
-                workers=self._settings.claude_workers)
+                workers=self._settings.claude_workers, system=system)
 
         update(stage="analyze", progress=0)
         content = analysis.analyze(
@@ -382,6 +399,46 @@ class Pipeline:
             status="ready", stage="done", progress=1,
             counts={key: len(value) for key, value in content.items()})
         self.publish(video_id, f"Add the analysis of {title}")
+
+    def _screen(self, video_id, work_dir, update):
+        """Return the subtitles in the picture of a video.
+
+        They only help, so a picture that cannot be read gives none.
+        """
+        saved_path = work_dir / "screen.json"
+        saved = store_module.read_json(saved_path)
+        if saved is not None:
+            return saved
+        if self._screen_reader is None:
+            return []
+
+        update(stage="screen", progress=0)
+        last = 0
+
+        def on_progress(fraction):
+            nonlocal last
+            if fraction - last >= 0.02:
+                last = fraction
+                update(progress=fraction)
+
+        video_path = self.store.video_path(video_id)
+        picture_path = None
+        try:
+            if not video_path.is_file():
+                video_path = picture_path = self.source.download_picture(
+                    video_id, work_dir)
+            screen = transcript.clean(
+                self._screen_reader(video_path, on_progress))
+        except _Cancelled:
+            raise
+        except Exception as exc:
+            _LOG.warning("no text in the picture of %s: %s", video_id, exc)
+            return []
+        finally:
+            if picture_path is not None:
+                picture_path.unlink(missing_ok=True)
+        store_module.write_json(saved_path, screen)
+        return screen
 
     def _captions(self, video_id, tracks, work_dir):
         """Return the caption tracks to proofread against.

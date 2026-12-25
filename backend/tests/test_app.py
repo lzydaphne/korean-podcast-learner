@@ -17,12 +17,13 @@ URL = f"https://www.youtube.com/watch?v={fakes.VIDEO_ID}"
 
 
 def make_client(tmp_path, source=None, runner=None, publisher=None,
-                puller=None, syncer=None):
+                puller=None, syncer=None, screen_reader=None):
     pipeline = pipeline_module.Pipeline(
         store_module.Store(tmp_path), config.Settings(data_dir=tmp_path),
         source=source or fakes.FakeSource(),
         transcriber=fakes.fake_transcriber,
         runner=runner or fakes.FakeRunner(), publisher=publisher,
+        screen_reader=screen_reader or fakes.no_screen_text,
         puller=puller or (lambda folder: False),
         syncer=syncer or (lambda videos_dir, ready: {
             "pulled": 0, "pushed": 0}))
@@ -115,6 +116,58 @@ def test_captions_that_cannot_be_fetched_do_not_stop_a_video(tmp_path):
     assert video["status"] == "ready"
     assert "auto" not in prompts[0]
     assert prompts[0]["reference"] == [{"t": 0.0, "text": "I like dogs"}]
+
+
+def screen_shows(*texts):
+    def read(video_path, on_progress):
+        assert video_path.read_bytes() == fakes.VIDEO_BYTES
+        on_progress(0.5)
+        return [
+            {"start": index * 2.0, "end": index * 2.0 + 2, "text": text}
+            for index, text in enumerate(texts)]
+    return read
+
+
+def test_subtitles_in_the_picture_replace_the_transcription(tmp_path):
+    source = fakes.FakeSource(subtitle_lang=None)
+    client = make_client(
+        tmp_path, source=source, screen_reader=screen_shows("게를 좋아해요!"))
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    assert video["transcript_source"] == "screen"
+    assert [s["ko"] for s in video["segments"]] == ["게를 좋아해요!"]
+    work = tmp_path / "videos" / fakes.VIDEO_ID / "work"
+    assert list(work.glob("video.*")) == []
+
+
+def test_other_text_in_the_picture_only_helps_to_proofread(tmp_path):
+    client = make_client(
+        tmp_path, source=fakes.FakeSource(subtitle_lang=None),
+        screen_reader=screen_shows("개를 좋아해요.", "드디어 도착한 맛있는 식당"))
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    assert video["transcript_source"] == "whisper"
+    assert [s["ko"] for s in video["segments"]] == ["개를 좋아해요."]
+
+
+def test_a_picture_that_cannot_be_read_does_not_stop_a_video(tmp_path):
+    def broken(video_path, on_progress):
+        raise RuntimeError("boom")
+
+    source = fakes.FakeSource(subtitle_lang=None)
+    client = make_client(tmp_path, source=source, screen_reader=broken)
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    assert video["status"] == "ready"
+    assert video["transcript_source"] == "whisper"
+    work = tmp_path / "videos" / fakes.VIDEO_ID / "work"
+    assert list(work.glob("video.*")) == []
 
 
 def test_uploaded_subtitles_are_not_proofread(tmp_path):

@@ -7,7 +7,8 @@ const STAGES: Record<string, string> = {
   subtitles: '下載韓文字幕',
   audio: '下載音訊',
   transcribe: '本機語音辨識中（Whisper）',
-  proofread: '校對語音辨識的逐字稿',
+  screen: '讀取畫面上的韓文字幕',
+  proofread: '校對韓文逐字稿',
   analyze: '翻譯並整理單字與文法',
   done: '完成',
 }
@@ -28,7 +29,7 @@ export function deleteQuestion(
 
 /** Whether the stage reports how far along it is. */
 export function hasProgress(meta: Pick<VideoMeta, 'stage'>): boolean {
-  return ['video', 'proofread', 'analyze'].includes(meta.stage)
+  return ['video', 'screen', 'proofread', 'analyze'].includes(meta.stage)
 }
 
 /** Describe what the backend is doing with a video, in Chinese. */

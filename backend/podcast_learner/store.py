@@ -6,8 +6,10 @@ import pathlib
 import re
 import shutil
 import threading
+import time
 
 VIDEO_ID_RE = re.compile(r"[A-Za-z0-9_-]{11}")
+_ATTEMPTS = 20
 
 
 class Store:
@@ -91,10 +93,24 @@ def write_json(path, data):
     _write(pathlib.Path(path), data)
 
 
+def _when_free(action):
+    """Run a file operation again while another thread has the file.
+
+    Windows refuses to replace a file that is being read, and to open one
+    that is being replaced.
+    """
+    for _ in range(_ATTEMPTS - 1):
+        try:
+            return action()
+        except PermissionError:
+            time.sleep(0.02)
+    return action()
+
+
 def _read(path):
     try:
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
+        return json.loads(
+            _when_free(lambda: path.read_text(encoding="utf-8")))
     except (FileNotFoundError, NotADirectoryError, json.JSONDecodeError):
         return None
 
@@ -105,6 +121,6 @@ def _write(path, data):
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False)
     # A reader must never see a half-written file.
-    os.replace(tmp, path)
+    _when_free(lambda: os.replace(tmp, path))
 
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:

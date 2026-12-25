@@ -68,7 +68,21 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
      punctuation and no sentence boundaries, so Whisper gives better lines
      to study. They do help to proofread it.
    - The cleaned transcript is saved, so a retry never transcribes twice.
-3. **Proofreading** (Whisper transcripts only, `proofread.py`). Whisper
+   - **Subtitles in the picture** (`screen.py`, the `screen` extra). Many
+     Korean videos draw their subtitles into the picture and have no track.
+     After Whisper, the picture is downloaded at 720p at most and deleted
+     afterwards. RapidOCR reads the lower part twice a second, and only
+     centered Korean text of one size counts, which leaves out logos and
+     chats. The result is `work/screen.json`.
+   - `is_dialogue` compares both texts. When 70% of the speech is on the
+     screen and 70% of the screen is spoken, the subtitles become the
+     transcript (`transcript_source` is `screen`) and Whisper only fills the
+     parts without a subtitle. In a test against uploaded subtitles this had
+     far fewer errors than a proofread Whisper transcript. Below that, the
+     text is one more track for the proofreading.
+   - Without the extra, or when the picture cannot be read, the video goes on
+     with Whisper alone.
+3. **Proofreading** (not for uploaded subtitles, `proofread.py`). Whisper
    picks wrong homophones and misspells names. Claude reads the transcript
    in chunks and returns only the lines that have a clear recognition
    error. Spoken style is kept. Each chunk carries two more tracks of the
@@ -79,7 +93,9 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
    line is a rewrite, so it is ignored unless `auto` has the same words. An
    empty correction removes a line that Whisper invented, only when `auto`
    does not have it. The timing never changes. Uploaded subtitles are not
-   proofread.
+   proofread. Lines read from the picture have their own prompt
+   (`SCREEN_SYSTEM`): it repairs misread letters and missing spaces, and
+   removes effect captions that neither `whisper` nor `auto` heard.
 4. **Tokens.** Kiwi (kiwipiepy) splits every line into morphemes. A token
    is a word between spaces (어절), with the punctuation around it split
    off; a word that holds two content words (한국어공부를) is split in two.
@@ -111,7 +127,7 @@ data/videos/<video id>/
                   local_video, video_download, folder
   content.json    segments, vocabulary, grammar
   video.mp4       the downloaded video, only when the viewer asked for it
-  work/           transcript.json, proofread/ and chunks/ (cached Claude results)
+  work/           transcript.json, screen.json, proofread/ and chunks/ (cached Claude results)
 ```
 
 - Segment: `id`, `start`, `end`, `ko`, `zh`, `tokens`, `grammar` (ids).

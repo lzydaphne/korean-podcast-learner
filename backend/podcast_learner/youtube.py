@@ -4,6 +4,7 @@ import json
 import pathlib
 import re
 import shutil
+import time
 import urllib.parse
 
 import yt_dlp
@@ -16,6 +17,10 @@ _VIDEO_FORMAT = (
     "bv*[height<=720][vcodec^=avc1]+ba[ext=m4a]/"
     "b[height<=720][ext=mp4]/bv*[height<=720]+ba/b[height<=720]/b")
 
+# The picture alone, for reading the subtitles in it.
+_PICTURE_FORMAT = (
+    "bv*[height<=720][vcodec^=avc1]/bv*[height<=720]/b[height<=720]")
+
 # Translations that help to proofread, the most common one first.
 _REFERENCE_LANGUAGES = ("en", "ja", "zh")
 
@@ -23,6 +28,10 @@ _PLAYLIST_RE = re.compile(r"PL[A-Za-z0-9_-]{10,60}")
 _ID_RE = re.compile(r"[A-Za-z0-9_-]{11}")
 _PATH_PREFIXES = ("shorts", "embed", "live", "v")
 _QUIET = {"quiet": True, "no_warnings": True, "noprogress": True}
+# YouTube refuses a download now and then (HTTP 403). A new request gets
+# another address, which works.
+_DOWNLOAD_ATTEMPTS = 3
+_RETRY_SECONDS = 2
 # YouTube answers the embed page only when an embedding site is named.
 _EMBED_REFERER = "http://127.0.0.1:5173/"
 _EMBED_STATUS_RE = re.compile(
@@ -207,6 +216,19 @@ def download_subtitles(video_id, lang, dest_dir, automatic=False):
         return json.load(f)
 
 
+def _download(video_id, options):
+    """Download one stream and return its path."""
+    for attempt in range(1, _DOWNLOAD_ATTEMPTS + 1):
+        try:
+            with yt_dlp.YoutubeDL(options) as ydl:
+                info = ydl.extract_info(watch_url(video_id), download=True)
+                return pathlib.Path(ydl.prepare_filename(info))
+        except yt_dlp.utils.DownloadError:
+            if attempt == _DOWNLOAD_ATTEMPTS:
+                raise
+            time.sleep(_RETRY_SECONDS)
+
+
 def download_audio(video_id, dest_dir):
     """Download the audio track and return its path."""
     dest_dir = pathlib.Path(dest_dir)
@@ -216,11 +238,26 @@ def download_audio(video_id, dest_dir):
         "outtmpl": str(dest_dir / "audio.%(ext)s"),
     }
     try:
-        with yt_dlp.YoutubeDL(options) as ydl:
-            info = ydl.extract_info(watch_url(video_id), download=True)
-            return pathlib.Path(ydl.prepare_filename(info))
+        return _download(video_id, options)
     except yt_dlp.utils.DownloadError as exc:
         raise errors.PipelineError(f"無法下載音訊：{exc}") from exc
+
+
+def download_picture(video_id, dest_dir):
+    """Download the video without its sound and return its path.
+
+    The name starts with ``video.``, which git ignores.
+    """
+    dest_dir = pathlib.Path(dest_dir)
+    options = {
+        **_QUIET,
+        "format": _PICTURE_FORMAT,
+        "outtmpl": str(dest_dir / "video.picture.%(ext)s"),
+    }
+    try:
+        return _download(video_id, options)
+    except yt_dlp.utils.DownloadError as exc:
+        raise errors.PipelineError(f"無法下載影片畫面：{exc}") from exc
 
 
 def download_video(video_id, dest_dir, on_progress=None):

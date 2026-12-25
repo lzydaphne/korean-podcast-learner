@@ -27,6 +27,7 @@ class FakeSource:
         self.video_downloads = 0
         self.video_fails = False
         self.audio_downloads = 0
+        self.picture_downloads = 0
         self.playlist = []
         self.playlist_fails = False
 
@@ -73,6 +74,12 @@ class FakeSource:
         path.write_bytes(b"")
         return path
 
+    def download_picture(self, video_id, dest_dir):
+        self.picture_downloads += 1
+        path = dest_dir / "video.picture.mp4"
+        path.write_bytes(VIDEO_BYTES)
+        return path
+
     def download_video(self, video_id, dest_dir, on_progress=None):
         self.video_downloads += 1
         if self.video_fails:
@@ -86,6 +93,10 @@ class FakeSource:
 
 def fake_transcriber(audio_path, model):
     return [{"start": 0.0, "end": 2.0, "text": " 개를 좋아해요."}]
+
+
+def no_screen_text(video_path, on_progress):
+    return []
 
 
 class FakeRunner:

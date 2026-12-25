@@ -6,7 +6,10 @@ describe('stageLabel', () => {
       '翻譯並整理單字與文法（25%）',
     )
     expect(stageLabel({ stage: 'proofread', progress: 0.5 })).toBe(
-      '校對語音辨識的逐字稿（50%）',
+      '校對韓文逐字稿（50%）',
+    )
+    expect(stageLabel({ stage: 'screen', progress: 0.3 })).toBe(
+      '讀取畫面上的韓文字幕（30%）',
     )
     expect(stageLabel({ stage: 'video', progress: 0.1 })).toBe(
       '下載影片到本機（10%）',

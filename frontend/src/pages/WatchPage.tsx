@@ -665,6 +665,8 @@ export default function WatchPage() {
           {download.local && ' 這部影片播放的是下載到本機的檔案。'}
           {video.transcript_source === 'whisper' &&
             ' 這部影片的韓文字幕由本機語音辨識產生，可能有錯字。'}
+          {video.transcript_source === 'screen' &&
+            ' 這部影片的韓文字幕從影片畫面讀取，可能有錯字。'}
         </p>
       </div>
 

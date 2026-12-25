@@ -86,7 +86,8 @@ frontend/
 - HTTP routes are mounted under `/api` (`app.py`).
 - `pipeline.py` runs one video at a time on a background thread:
   `youtube.py` (yt-dlp) -> `transcript.py` or `transcribe.py` (mlx-whisper
-  on Apple Silicon, faster-whisper elsewhere)
+  on Apple Silicon, faster-whisper elsewhere) -> `screen.py` (subtitles in
+  the picture, optional) -> `proofread.py`
   -> `analysis.py` (chunks, one `claude.py` call per chunk) -> `store.py`
   (JSON files under `data/`).
 - `korean.py` (kiwipiepy) decides which words get a vocabulary entry. The
@@ -94,7 +95,7 @@ frontend/
   a subtitle links to its explanation.
 - The pipeline takes its YouTube source, transcriber, and Claude runner as
   arguments. Tests pass fakes (`backend/tests/fakes.py`); they never call
-  the network, Whisper, or Claude.
+  the network, Whisper, OCR, or Claude.
 - `publish.py` commits and pushes each finished video, and `sync` behind
   `POST /api/sync` also pulls, so a Mac and a Windows PC share videos.
 - `inbox.py` submits the new videos of a YouTube playlist, so that a phone

@@ -107,4 +107,28 @@ def test_auto_lang_is_never_a_machine_translation(info, expected):
 def test_reference_lang_is_an_uploaded_translation(languages, expected):
     assert youtube._reference_lang(languages) == expected
 
+
+@pytest.mark.parametrize("download", [
+    youtube.download_audio, youtube.download_picture])
+@pytest.mark.parametrize("refusals, works", [(2, True), (3, False)])
+def test_a_refused_download_is_tried_again(
+        monkeypatch, tmp_path, download, refusals, works):
+    calls = []
+
+    def extract_info(self, url, download):
+        calls.append(url)
+        if len(calls) <= refusals:
+            raise yt_dlp.utils.DownloadError("HTTP Error 403: Forbidden")
+        return {"id": "dQw4w9WgXcQ", "title": "영상", "ext": "webm"}
+
+    monkeypatch.setattr(yt_dlp.YoutubeDL, "extract_info", extract_info)
+    monkeypatch.setattr(youtube, "_RETRY_SECONDS", 0)
+
+    if works:
+        assert download("dQw4w9WgXcQ", tmp_path).suffix == ".webm"
+    else:
+        with pytest.raises(errors.PipelineError, match="無法下載"):
+            download("dQw4w9WgXcQ", tmp_path)
+    assert len(calls) == 3
+
 # vim: set ff=unix fenc=utf8 et sw=4 ts=4 sts=4 tw=79:
