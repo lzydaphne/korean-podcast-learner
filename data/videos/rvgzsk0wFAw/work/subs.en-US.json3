@@ -1,0 +1,1537 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "Everyone, where am I right now?"
+    } ]
+  }, {
+    "tStartMs": 4420,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "I’m at Seoul Station right now"
+    } ]
+  }, {
+    "tStartMs": 7870,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "I’m going to take the train"
+    } ]
+  }, {
+    "tStartMs": 10450,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "Today, I’m moving"
+    } ]
+  }, {
+    "tStartMs": 13160,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "I’m moving to Busan"
+    } ]
+  }, {
+    "tStartMs": 15990,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "I don’t have much stuff for someone who’s moving, right?"
+    } ]
+  }, {
+    "tStartMs": 19370,
+    "dDurationMs": 6270,
+    "segs": [ {
+      "utf8": "I’ve already shipped all my stuff ahead of time"
+    } ]
+  }, {
+    "tStartMs": 25640,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "Today, this bag,"
+    } ]
+  }, {
+    "tStartMs": 27690,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "I’m moving with only this bag,"
+    } ]
+  }, {
+    "tStartMs": 29220,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "and one small luggage"
+    } ]
+  }, {
+    "tStartMs": 33910,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "Today isn’t the weekend, it’s a weekday"
+    } ]
+  }, {
+    "tStartMs": 38080,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "But even on weekdays, there are a lot of people at the train station"
+    } ]
+  }, {
+    "tStartMs": 43040,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "There are so many people like this"
+    } ]
+  }, {
+    "tStartMs": 45760,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "I’m a little hungry, so I’m going to go to the bakery,"
+    } ]
+  }, {
+    "tStartMs": 49770,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "and get some bread,"
+    } ]
+  }, {
+    "tStartMs": 53210,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "and also get a cup of coffee"
+    } ]
+  }, {
+    "tStartMs": 55740,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "At Seoul Station, there’s a bakery that I really like"
+    } ]
+  }, {
+    "tStartMs": 61170,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "The bread from that bakery is really delicious,"
+    } ]
+  }, {
+    "tStartMs": 64740,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "so whenever I come to Seoul Station, I buy that bread"
+    } ]
+  }, {
+    "tStartMs": 69340,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "So I’ll go to the bakery,"
+    } ]
+  }, {
+    "tStartMs": 71120,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "buy the bread first, and then head to catch the train"
+    } ]
+  }, {
+    "tStartMs": 75720,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "At Seoul Station,"
+    } ]
+  }, {
+    "tStartMs": 77520,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "there are places where you can eat hamburgers like this,"
+    } ]
+  }, {
+    "tStartMs": 82080,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "and there are also bakeries where you can buy bread"
+    } ]
+  }, {
+    "tStartMs": 86770,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "And if you want to buy drinks"
+    } ]
+  }, {
+    "tStartMs": 89030,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "or anything else you might need,"
+    } ]
+  }, {
+    "tStartMs": 92580,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "there’s a convenience store, too"
+    } ]
+  }, {
+    "tStartMs": 94900,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "There’s a place where you can leave your luggage like this,"
+    } ]
+  }, {
+    "tStartMs": 99910,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "so you store your suitcase for a moment"
+    } ]
+  }, {
+    "tStartMs": 103800,
+    "dDurationMs": 12250,
+    "segs": [ {
+      "utf8": "and then go in to buy bread"
+    } ]
+  }, {
+    "tStartMs": 116050,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "I got on the train"
+    } ]
+  }, {
+    "tStartMs": 119070,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "I fold down the tray table"
+    } ]
+  }, {
+    "tStartMs": 122180,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "I put the coffee on the table"
+    } ]
+  }, {
+    "tStartMs": 127940,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "I take the bread out of my bag"
+    } ]
+  }, {
+    "tStartMs": 133960,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "I sat by the window"
+    } ]
+  }, {
+    "tStartMs": 138110,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "When I take a plane,"
+    } ]
+  }, {
+    "tStartMs": 140100,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I prefer a seat in the aisle,"
+    } ]
+  }, {
+    "tStartMs": 143100,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "but when I take a train,"
+    } ]
+  }, {
+    "tStartMs": 144860,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "I prefer a seat by the window more"
+    } ]
+  }, {
+    "tStartMs": 148230,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "Why do I like the window seat more?"
+    } ]
+  }, {
+    "tStartMs": 152450,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "Guess!"
+    } ]
+  }, {
+    "tStartMs": 154160,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "I work on the train"
+    } ]
+  }, {
+    "tStartMs": 157540,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "I work on my laptop"
+    } ]
+  }, {
+    "tStartMs": 160770,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "The person next to me is also working"
+    } ]
+  }, {
+    "tStartMs": 165600,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "A broadcast is coming on in Japanese"
+    } ]
+  }, {
+    "tStartMs": 169600,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "This train is headed to Busan"
+    } ]
+  }, {
+    "tStartMs": 173730,
+    "dDurationMs": 6140,
+    "segs": [ {
+      "utf8": "My students told me to be careful of zombies"
+    } ]
+  }, {
+    "tStartMs": 179870,
+    "dDurationMs": 10230,
+    "segs": [ {
+      "utf8": "But luckily, I didn't run into any zombies"
+    } ]
+  }, {
+    "tStartMs": 190100,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "I open an umbrella"
+    } ]
+  }, {
+    "tStartMs": 192420,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "I use my umbrella"
+    } ]
+  }, {
+    "tStartMs": 195080,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "I’m holding an umbrella"
+    } ]
+  }, {
+    "tStartMs": 199360,
+    "dDurationMs": 6430,
+    "segs": [ {
+      "utf8": "I pull my suitcase"
+    } ]
+  }, {
+    "tStartMs": 205790,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "I can see the bus stop"
+    } ]
+  }, {
+    "tStartMs": 209180,
+    "dDurationMs": 8290,
+    "segs": [ {
+      "utf8": "I’m waiting for the bus at the bus stop"
+    } ]
+  }, {
+    "tStartMs": 217470,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "It wasn’t a good idea to get on the bus"
+    } ]
+  }, {
+    "tStartMs": 220960,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "with a suitcase"
+    } ]
+  }, {
+    "tStartMs": 225600,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "While passing by, I saw an interesting sign"
+    } ]
+  }, {
+    "tStartMs": 230240,
+    "dDurationMs": 6140,
+    "segs": [ {
+      "utf8": "How spicy is the spiciest tteokbokki in the world?"
+    } ]
+  }, {
+    "tStartMs": 236380,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "I’m curious"
+    } ]
+  }, {
+    "tStartMs": 237700,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "I’ve just arrived at my new place"
+    } ]
+  }, {
+    "tStartMs": 241670,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "The way here was a bit tough"
+    } ]
+  }, {
+    "tStartMs": 245020,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "Moving on a rainy day isn’t easy"
+    } ]
+  }, {
+    "tStartMs": 249830,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "I have so many things to do right now"
+    } ]
+  }, {
+    "tStartMs": 253610,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "I have to clean and organize the house"
+    } ]
+  }, {
+    "tStartMs": 258070,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "So many packages have arrived"
+    } ]
+  }, {
+    "tStartMs": 261060,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "I need to open all these boxes"
+    } ]
+  }, {
+    "tStartMs": 265300,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "and organize the items inside"
+    } ]
+  }, {
+    "tStartMs": 269710,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "But right now I don’t have any cleaning supplies"
+    } ]
+  }, {
+    "tStartMs": 274460,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "or household items"
+    } ]
+  }, {
+    "tStartMs": 277260,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "So I’m going to go to Daiso,"
+    } ]
+  }, {
+    "tStartMs": 280370,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "buy what I need,"
+    } ]
+  }, {
+    "tStartMs": 282940,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "come home,"
+    } ]
+  }, {
+    "tStartMs": 284740,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "and start organizing"
+    } ]
+  }, {
+    "tStartMs": 287970,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "But there’s something more important"
+    } ]
+  }, {
+    "tStartMs": 291090,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I’m so hungry"
+    } ]
+  }, {
+    "tStartMs": 294090,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Earlier, I ate one bread on the train,"
+    } ]
+  }, {
+    "tStartMs": 298610,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "and I still haven’t eaten anything else"
+    } ]
+  }, {
+    "tStartMs": 302170,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "So I’m going to the restaurant,"
+    } ]
+  }, {
+    "tStartMs": 304700,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "and have dinner first, then come back"
+    } ]
+  }, {
+    "tStartMs": 308010,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "Let’s go together"
+    } ]
+  }, {
+    "tStartMs": 309630,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "It isn’t raining right now"
+    } ]
+  }, {
+    "tStartMs": 312260,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "The rain has stopped"
+    } ]
+  }, {
+    "tStartMs": 314380,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "The rain has stopped"
+    } ]
+  }, {
+    "tStartMs": 316630,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "I’m walking to Daiso right now,"
+    } ]
+  }, {
+    "tStartMs": 320840,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "but it’s already getting dark"
+    } ]
+  }, {
+    "tStartMs": 323890,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "I left early in the morning from Seoul,"
+    } ]
+  }, {
+    "tStartMs": 328800,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "but it’s already dark"
+    } ]
+  }, {
+    "tStartMs": 331290,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "It’s only 6 o’clock yet,"
+    } ]
+  }, {
+    "tStartMs": 333680,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "and since it’s winter these days,"
+    } ]
+  }, {
+    "tStartMs": 336370,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "it seems like it gets dark pretty quickly"
+    } ]
+  }, {
+    "tStartMs": 339560,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "I’ve arrived at Daiso"
+    } ]
+  }, {
+    "tStartMs": 343140,
+    "dDurationMs": 6590,
+    "segs": [ {
+      "utf8": "I’m shopping with a big shopping basket"
+    } ]
+  }, {
+    "tStartMs": 349730,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "I’m going up to the second floor"
+    } ]
+  }, {
+    "tStartMs": 352260,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "I walk up the stairs"
+    } ]
+  }, {
+    "tStartMs": 356130,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "Toilet paper is 3,000 won for six"
+    } ]
+  }, {
+    "tStartMs": 361470,
+    "dDurationMs": 5350,
+    "segs": [ {
+      "utf8": "I’m also buying slippers for the bathroom"
+    } ]
+  }, {
+    "tStartMs": 366820,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "White, gray, blue, pink, and so on."
+    } ]
+  }, {
+    "tStartMs": 372320,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "There are many different colors"
+    } ]
+  }, {
+    "tStartMs": 375940,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "But they’re all so ugly that"
+    } ]
+  }, {
+    "tStartMs": 379550,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "nothing really appeals to me"
+    } ]
+  }, {
+    "tStartMs": 382880,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "They’re all so ugly"
+    } ]
+  }, {
+    "tStartMs": 387620,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "I picked slippers with a picture of a puppy on them"
+    } ]
+  }, {
+    "tStartMs": 392740,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "It looks just like our dog at home"
+    } ]
+  }, {
+    "tStartMs": 396860,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "For dish soap, I pick the cheapest one"
+    } ]
+  }, {
+    "tStartMs": 401310,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "it’s 1,000 won, It’s really cheap, right?"
+    } ]
+  }, {
+    "tStartMs": 405600,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "At Daiso, there aren’t any items that cost more than 5,000 won"
+    } ]
+  }, {
+    "tStartMs": 410890,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "I bought only a few things I needed at Daiso"
+    } ]
+  }, {
+    "tStartMs": 415670,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "I actually bought quite a lot"
+    } ]
+  }, {
+    "tStartMs": 418160,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "But I think something else will probably be needed again anyway,"
+    } ]
+  }, {
+    "tStartMs": 423210,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "so I’ll have to come back tomorrow"
+    } ]
+  }, {
+    "tStartMs": 426250,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "I was thinking about what to eat tonight,"
+    } ]
+  }, {
+    "tStartMs": 431720,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "and I decided to have jajangmyeon"
+    } ]
+  }, {
+    "tStartMs": 434760,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "In Korea, there’s a tradition of eating jajangmyeon"
+    } ]
+  }, {
+    "tStartMs": 437720,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "on the day you move"
+    } ]
+  }, {
+    "tStartMs": 441640,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "I usually don’t eat jajangmyeon very often"
+    } ]
+  }, {
+    "tStartMs": 446580,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "It’s so delicious, but it’s heavy and oily,"
+    } ]
+  }, {
+    "tStartMs": 451270,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "so I don’t eat it very often"
+    } ]
+  }, {
+    "tStartMs": 453350,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "But today I suddenly craved some jajangmyeon,"
+    } ]
+  }, {
+    "tStartMs": 457500,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "so I found a restaurant nearby"
+    } ]
+  }, {
+    "tStartMs": 461390,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "So I’m walking over there right now"
+    } ]
+  }, {
+    "tStartMs": 465610,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "They sell a one-person set here,"
+    } ]
+  }, {
+    "tStartMs": 469600,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "so it seems really perfect for me to eat alone"
+    } ]
+  }, {
+    "tStartMs": 474780,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "I sat at the bar table"
+    } ]
+  }, {
+    "tStartMs": 477890,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "The menu is varied"
+    } ]
+  }, {
+    "tStartMs": 482400,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "I eat alone,"
+    } ]
+  }, {
+    "tStartMs": 484930,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "so I choose a one-person set"
+    } ]
+  }, {
+    "tStartMs": 489150,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "Right now, I’m ordering at the restaurant"
+    } ]
+  }, {
+    "tStartMs": 493030,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "and waiting for my food"
+    } ]
+  }, {
+    "tStartMs": 496420,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "There are tables here"
+    } ]
+  }, {
+    "tStartMs": 498120,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "where you can eat by yourself,"
+    } ]
+  }, {
+    "tStartMs": 503450,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "so people like me who have solo meals"
+    } ]
+  }, {
+    "tStartMs": 506110,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "can eat comfortably too"
+    } ]
+  }, {
+    "tStartMs": 509310,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "Side dishes come out first"
+    } ]
+  }, {
+    "tStartMs": 513470,
+    "dDurationMs": 6690,
+    "segs": [ {
+      "utf8": "I pour water into a paper cup"
+    } ]
+  }, {
+    "tStartMs": 520160,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "The jajangmyeon looks so delicious"
+    } ]
+  }, {
+    "tStartMs": 523970,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "There’s an egg on top,"
+    } ]
+  }, {
+    "tStartMs": 527140,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "and I really like a soft-boiled egg"
+    } ]
+  }, {
+    "tStartMs": 531680,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "How do you eat eggs?"
+    } ]
+  }, {
+    "tStartMs": 536170,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "Soft-boiled? Hard-boiled?"
+    } ]
+  }, {
+    "tStartMs": 538880,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "Or do you eat it raw?"
+    } ]
+  }, {
+    "tStartMs": 542910,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "The sweet and sour pork is ready too"
+    } ]
+  }, {
+    "tStartMs": 545730,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "Have you all tried this?"
+    } ]
+  }, {
+    "tStartMs": 548960,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "I mix"
+    } ]
+  }, {
+    "tStartMs": 550590,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "I mix the jajangmyeon"
+    } ]
+  }, {
+    "tStartMs": 553250,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "I dip the tangsuyuk in the sauce"
+    } ]
+  }, {
+    "tStartMs": 556670,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "I dip it in the sauce and eat"
+    } ]
+  }, {
+    "tStartMs": 560420,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "There was too much, so I left some"
+    } ]
+  }, {
+    "tStartMs": 564160,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "There is a lot of food,"
+    } ]
+  }, {
+    "tStartMs": 566300,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "so I couldn’t finish it all and left some"
+    } ]
+  }, {
+    "tStartMs": 570140,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "I finished my meal,"
+    } ]
+  }, {
+    "tStartMs": 572400,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "and then went home"
+    } ]
+  }, {
+    "tStartMs": 574820,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "It’s already so late right now"
+    } ]
+  }, {
+    "tStartMs": 579030,
+    "dDurationMs": 5710,
+    "segs": [ {
+      "utf8": "I haven’t even started packing my things"
+    } ]
+  }, {
+    "tStartMs": 584740,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "I want to finish it today,"
+    } ]
+  }, {
+    "tStartMs": 588260,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "but I think I’ll probably have to stay up all night"
+    } ]
+  }, {
+    "tStartMs": 591350,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "There are so many things piled up right now"
+    } ]
+  }, {
+    "tStartMs": 595110,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "There are boxes stacked here too,"
+    } ]
+  }, {
+    "tStartMs": 598060,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "and there are boxes stacked right in the entrance like this"
+    } ]
+  }, {
+    "tStartMs": 602720,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "I need to get all of this organized"
+    } ]
+  }, {
+    "tStartMs": 605820,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "Most people usually use a moving company"
+    } ]
+  }, {
+    "tStartMs": 609020,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "when they move"
+    } ]
+  }, {
+    "tStartMs": 612830,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "But it’s too expensive"
+    } ]
+  }, {
+    "tStartMs": 615210,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "I’m moving from Seoul to Busan"
+    } ]
+  }, {
+    "tStartMs": 620000,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "From Seoul to Busan"
+    } ]
+  }, {
+    "tStartMs": 622400,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "takes more than five hours by car"
+    } ]
+  }, {
+    "tStartMs": 627040,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "It’s so far that it takes a long time,"
+    } ]
+  }, {
+    "tStartMs": 631330,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "so I moved by myself"
+    } ]
+  }, {
+    "tStartMs": 634220,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "That’s why it’s more expensive"
+    } ]
+  }, {
+    "tStartMs": 636670,
+    "dDurationMs": 5540,
+    "segs": [ {
+      "utf8": "And since I don’t have any furniture or appliances,"
+    } ]
+  }, {
+    "tStartMs": 642210,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "I was able to move on my own"
+    } ]
+  }, {
+    "tStartMs": 645790,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "Because I found an apartment with full options"
+    } ]
+  }, {
+    "tStartMs": 650690,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "Do you know what a full-options apartment is?"
+    } ]
+  }, {
+    "tStartMs": 654240,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "A full-options apartment"
+    } ]
+  }, {
+    "tStartMs": 657060,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "refers to a home that already has appliances"
+    } ]
+  }, {
+    "tStartMs": 660290,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "like a washing machine,"
+    } ]
+  }, {
+    "tStartMs": 664900,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "microwave, refrigerator, bed, or TV"
+    } ]
+  }, {
+    "tStartMs": 667810,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "things like that are included in the house"
+    } ]
+  }, {
+    "tStartMs": 672160,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "In Korea, this kind of fully equipped studio or apartment"
+    } ]
+  }, {
+    "tStartMs": 675490,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "is really common"
+    } ]
+  }, {
+    "tStartMs": 679100,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "Does your country have something like this too?"
+    } ]
+  }, {
+    "tStartMs": 682530,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "Where are you right now?"
+    } ]
+  }, {
+    "tStartMs": 686180,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "You’re in the closet, inside the closet"
+    } ]
+  }, {
+    "tStartMs": 690730,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "I’m going to disinfect the closet and wipe it clean"
+    } ]
+  }, {
+    "tStartMs": 696260,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "I spray the disinfectant like this"
+    } ]
+  }, {
+    "tStartMs": 699620,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "I spray it, then wipe it"
+    } ]
+  }, {
+    "tStartMs": 702370,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "I really like things to be clean"
+    } ]
+  }, {
+    "tStartMs": 705920,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "It’s the first day moving into this house,"
+    } ]
+  }, {
+    "tStartMs": 709090,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "so I want to clean everything thoroughly and get organized"
+    } ]
+  }, {
+    "tStartMs": 712900,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "There’s a little dust buildup right now"
+    } ]
+  }, {
+    "tStartMs": 716640,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "So we need to disinfect and wipe it down like this"
+    } ]
+  }, {
+    "tStartMs": 722240,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "Everyone, I’ve finished cleaning to a certain extent"
+    } ]
+  }, {
+    "tStartMs": 727100,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "I'm feeling so tired"
+    } ]
+  }, {
+    "tStartMs": 730590,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "and it's so hot that my face turned red"
+    } ]
+  }, {
+    "tStartMs": 733440,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "Can you see it?"
+    } ]
+  }, {
+    "tStartMs": 734210,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "My cheeks are a little red"
+    } ]
+  }, {
+    "tStartMs": 738400,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "Even though it’s so cold out,"
+    } ]
+  }, {
+    "tStartMs": 740740,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "because I’m working so hard cleaning,"
+    } ]
+  }, {
+    "tStartMs": 743970,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "it's really hot"
+    } ]
+  }, {
+    "tStartMs": 745060,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "I think I’m starting to sweat a little now"
+    } ]
+  }, {
+    "tStartMs": 748770,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "I’m going to start organizing now"
+    } ]
+  }, {
+    "tStartMs": 752380,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "I’ll take my things out of this box,"
+    } ]
+  }, {
+    "tStartMs": 756350,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "put the clothes in the closet,"
+    } ]
+  }, {
+    "tStartMs": 758910,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "and put my things in the storage cabinet"
+    } ]
+  }, {
+    "tStartMs": 763100,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I want to finish quickly and take a shower"
+    } ]
+  }, {
+    "tStartMs": 766180,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "It’s already almost midnight"
+    } ]
+  }, {
+    "tStartMs": 769920,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "I don’t think I’ll be able to sleep tonight"
+    } ]
+  }, {
+    "tStartMs": 774210,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "I want to finish moving today"
+    } ]
+  }, {
+    "tStartMs": 778430,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "Maybe wanting to finish the whole move in just one day"
+    } ]
+  }, {
+    "tStartMs": 783230,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "was a little too ambitious"
+    } ]
+  }, {
+    "tStartMs": 785600,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "I mop the floor clean"
+    } ]
+  }, {
+    "tStartMs": 791620,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "Finally, I’ve almost finished organizing everything"
+    } ]
+  }, {
+    "tStartMs": 795330,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "There’s still a little left,"
+    } ]
+  }, {
+    "tStartMs": 797470,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "but I’ve almost finished everything"
+    } ]
+  }, {
+    "tStartMs": 799740,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "I’m so exhausted,"
+    } ]
+  }, {
+    "tStartMs": 802020,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "so I’m going to have a snack"
+    } ]
+  }, {
+    "tStartMs": 804860,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "and rest for a bit"
+    } ]
+  }, {
+    "tStartMs": 807010,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "There’s a convenience store right in front of my house,"
+    } ]
+  }, {
+    "tStartMs": 809780,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "so I went out for a moment and came back"
+    } ]
+  }, {
+    "tStartMs": 812830,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "I wanted to get some fresh air too,"
+    } ]
+  }, {
+    "tStartMs": 815330,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "I was really craving something sweet, so…"
+    } ]
+  }, {
+    "tStartMs": 817880,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "I wanted to eat some snacks"
+    } ]
+  }, {
+    "tStartMs": 820350,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Because I work so much,"
+    } ]
+  }, {
+    "tStartMs": 822500,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "I’m so exhausted, I need a sugar boost"
+    } ]
+  }, {
+    "tStartMs": 825440,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "I’m going to eat this snack"
+    } ]
+  }, {
+    "tStartMs": 828930,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "These snacks are pretty popular"
+    } ]
+  }, {
+    "tStartMs": 832610,
+    "dDurationMs": 8220,
+    "segs": [ {
+      "utf8": "I really like this snack too"
+    } ]
+  }, {
+    "tStartMs": 840830,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "And I'm sitting on the floor like this"
+    } ]
+  }, {
+    "tStartMs": 845280,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "Why am I sitting on the floor?"
+    } ]
+  }, {
+    "tStartMs": 849310,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "I ordered a desk and a chair,"
+    } ]
+  }, {
+    "tStartMs": 853630,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "but I haven't been able to assemble them yet"
+    } ]
+  }, {
+    "tStartMs": 857090,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "I have to work and"
+    } ]
+  }, {
+    "tStartMs": 859520,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "I also have to eat,"
+    } ]
+  }, {
+    "tStartMs": 861760,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "so I think I should assemble the desk"
+    } ]
+  }, {
+    "tStartMs": 864610,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "and the chair as quickly as possible"
+    } ]
+  }, {
+    "tStartMs": 868480,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "But I'm just too exhausted today"
+    } ]
+  }, {
+    "tStartMs": 871260,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "But I’m quite used to sitting on the floor like this"
+    } ]
+  }, {
+    "tStartMs": 877090,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "This is really comfortable for me"
+    } ]
+  }, {
+    "tStartMs": 880030,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "Sometimes, sitting on the floor"
+    } ]
+  }, {
+    "tStartMs": 882940,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "is more comfortable than sitting in a chair"
+    } ]
+  }, {
+    "tStartMs": 886940,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "I think Korean people are used to"
+    } ]
+  }, {
+    "tStartMs": 888350,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "sitting on the floor"
+    } ]
+  }, {
+    "tStartMs": 892290,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "What about you?"
+    } ]
+  }, {
+    "tStartMs": 894110,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "Do you always sit in chairs?"
+    } ]
+  }, {
+    "tStartMs": 896930,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "Or do you like sitting on the floor like I do?"
+    } ]
+  }, {
+    "tStartMs": 901090,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "While watching my video today,"
+    } ]
+  }, {
+    "tStartMs": 904740,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "what new expressions did you learn?"
+    } ]
+  }, {
+    "tStartMs": 908540,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "You find my videos a little easier,"
+    } ]
+  }, {
+    "tStartMs": 911620,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "or are they difficult?"
+    } ]
+  }, {
+    "tStartMs": 914300,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "To make videos that help you learn Korean,"
+    } ]
+  }, {
+    "tStartMs": 919770,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "I put a lot of thought into what I create"
+    } ]
+  }, {
+    "tStartMs": 923100,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "So please let me know"
+    } ]
+  }, {
+    "tStartMs": 925600,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "And since I’m going to live in Busan from now on,"
+    } ]
+  }, {
+    "tStartMs": 930370,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "I want to show you all a lot of everyday life in Busan too"
+    } ]
+  }, {
+    "tStartMs": 936450,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "Then we’ll see each other again in the next video"
+    } ]
+  } ]
+}
