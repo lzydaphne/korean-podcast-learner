@@ -53,7 +53,11 @@ more videos, those of the most videos first, with links to each place.
 The star on a word or grammar card keeps it in **星號卡片** (starred cards),
 which gathers the cards of all videos. A card that other videos use too says
 so, with links to each place. Grammar matches when its pattern is written
-the same, apart from spaces. The browser keeps the stars. **加到 Haru** on
+the same, apart from spaces. The browser keeps the stars; **連接 Haru** on
+that page keeps them the same on all devices. Haru asks you to sign in
+and confirm, once for each browser, and gives the site a key that can only
+read and change the stars. Changes show on another device when the page is
+opened or shown again. This needs Haru 1.33. **加到 Haru** on
 that page sends all starred cards at once: Haru lists them, you confirm, and
 it skips the words and grammar that it has. This needs Haru 1.32 but no
 extension.

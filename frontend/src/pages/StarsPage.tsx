@@ -6,6 +6,7 @@ import Icon from '../components/Icon'
 import LevelBadge from '../components/LevelBadge'
 import PlaceList from '../components/PlaceList'
 import SpeakButton from '../components/SpeakButton'
+import StarSync from '../components/StarSync'
 import { useCards } from '../hooks/useCards'
 import { useHaruCards } from '../hooks/useHaruCards'
 import {
@@ -24,8 +25,10 @@ export default function StarsPage() {
   const { index, error } = useCards()
   const [starredWords] = useStoredSet(STARRED_WORDS)
   const [starredGrammar] = useStoredSet(STARRED_GRAMMAR)
-  const [shownWords] = useState(starredWords)
-  const [shownGrammar] = useState(starredGrammar)
+  // A removed star stays listed until the page is left. Those that arrive
+  // from another device are added.
+  const shownWords = useSeen(starredWords)
+  const shownGrammar = useSeen(starredGrammar)
 
   const words = index?.cards.words.filter(({ id }) => shownWords.has(id))
   const grammar = index?.cards.grammar.filter(({ id }) => shownGrammar.has(id))
@@ -63,6 +66,7 @@ export default function StarsPage() {
           grammar={grammar?.filter(({ id }) => starredGrammar.has(id))}
         />
       )}
+      <StarSync />
       {index && !!words?.length && (
         <Section title={`單字 ${words.length}`}>
           {words.map((word) => (
@@ -90,12 +94,6 @@ export default function StarsPage() {
             />
           ))}
         </Section>
-      )}
-      {index && (
-        <p className="mt-6 text-sm text-muted">
-          星號只存在這個瀏覽器，手機和電腦不會同步。加到 Haru
-          並登入後，兩邊都能複習。
-        </p>
       )}
     </main>
   )
@@ -140,6 +138,17 @@ function HaruBatch({
       </div>
     </section>
   )
+}
+
+/** Everything that was in the set while the page is open. */
+function useSeen(items: ReadonlySet<string>): ReadonlySet<string> {
+  const [seen, setSeen] = useState(items)
+  if ([...items].some((item) => !seen.has(item))) {
+    const all = new Set([...seen, ...items])
+    setSeen(all)
+    return all
+  }
+  return seen
 }
 
 function Section({

@@ -1058,3 +1058,88 @@ test.describe('on a phone', () => {
     await expect(page.getByTestId('player')).toBeInViewport({ ratio: 0.9 })
   })
 })
+
+test('keeps the stars the same on two devices through Haru', async ({
+  browser,
+}) => {
+  // Haru confirms at once, and its storage keeps the latest change.
+  const kept: Record<string, Record<string, number>> = {}
+  let online = true
+  const open = async () => {
+    const context = await browser.newContext()
+    const page = await context.newPage()
+    await mockBackend(page)
+    await page.route('https://haruharukorean.netlify.app/', (route) =>
+      route.fulfill({
+        contentType: 'text/html',
+        body: `<script>
+          const { back, state } = JSON.parse(
+            decodeURIComponent(location.hash.slice(9)))
+          location.href = back + '#haru-stars=key.' + state
+        </script>`,
+      }),
+    )
+    await page.route('**/.netlify/functions/podcast-stars**', (route) => {
+      const headers = {
+        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Headers': 'Authorization, Content-Type',
+      }
+      if (!online) {
+        return route.abort()
+      }
+      if (route.request().method() === 'OPTIONS') {
+        return route.fulfill({ status: 204, headers })
+      }
+      const { lists } = route.request().postDataJSON() ?? { lists: {} }
+      for (const [name, items] of Object.entries<Record<string, number>>(
+        lists,
+      )) {
+        kept[name] ??= {}
+        for (const [id, at] of Object.entries(items)) {
+          if (Math.abs(at) > Math.abs(kept[name][id] ?? 0)) {
+            kept[name][id] = at
+          }
+        }
+      }
+      return route.fulfill({ headers, json: { lists: kept } })
+    })
+    return page
+  }
+  const star = (page: Page) =>
+    page.getByRole('button', { name: '加上星號' }).first()
+
+  const phone = await open()
+  await phone.goto('/v/abcdefghijk/study')
+  await star(phone).click()
+  await phone.goto('/stars')
+  await phone.getByRole('button', { name: '連接 Haru' }).click()
+  await expect(phone.getByText('星號已同步')).toBeVisible()
+  await expect(phone).toHaveURL(/\/stars$/)
+
+  const computer = await open()
+  await computer.goto('/stars')
+  await expect(computer.getByText('還沒有星號卡片')).toBeVisible()
+  await computer.getByRole('button', { name: '連接 Haru' }).click()
+  await expect(star(computer)).toHaveAttribute('aria-pressed', 'true')
+  await expect(
+    computer.getByRole('button', { name: /加到 Haru/ }),
+  ).toBeVisible()
+
+  // Taken off without a connection: it goes out later, and stays off.
+  online = false
+  await star(computer).click()
+  await expect(computer.getByText('暫時無法同步')).toBeVisible()
+  online = true
+  await expect(computer.getByText('星號已同步')).toBeVisible()
+  await phone.reload()
+  await expect(star(phone)).toHaveAttribute('aria-pressed', 'false')
+  await phone.reload()
+  await expect(phone.getByText('還沒有星號卡片')).toBeVisible()
+
+  // A key that this site did not ask for is refused.
+  await phone.getByRole('button', { name: '停止同步' }).click()
+  await phone.goto('about:blank')
+  await phone.goto('/stars#haru-stars=other.code')
+  await expect(phone.getByRole('button', { name: '連接 Haru' })).toBeVisible()
+  await expect(phone).toHaveURL(/\/stars$/)
+})

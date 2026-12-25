@@ -4,9 +4,7 @@ import { changeSet, readSet, subscribe } from '../lib/storedSet'
 /** The words marked as known. Their ids are the same in every video. */
 export const KNOWN_WORDS = 'known-words'
 
-/** The starred cards: words by id, grammar by `grammarKey`. */
-export const STARRED_WORDS = 'starred-words'
-export const STARRED_GRAMMAR = 'starred-grammar'
+export { STARRED_GRAMMAR, STARRED_WORDS } from '../lib/starSync'
 
 /** A set that survives a reload and is shared by all components. */
 export function useStoredSet(key: string) {

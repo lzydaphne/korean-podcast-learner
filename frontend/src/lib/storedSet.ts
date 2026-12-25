@@ -55,6 +55,18 @@ export function changeSet(key: string, item: string, present: boolean) {
   listeners.forEach((listener) => listener())
 }
 
+/** Replace the whole set, as when other devices changed it. */
+export function replaceSet(key: string, items: Iterable<string>) {
+  const next = new Set(items)
+  const old = readSet(key)
+  if (next.size === old.size && [...next].every((item) => old.has(item))) {
+    return
+  }
+  cache.set(key, next)
+  localStorage.setItem(key, JSON.stringify([...next]))
+  listeners.forEach((listener) => listener())
+}
+
 function onStorage(event: StorageEvent) {
   if (event.key === null) {
     cache.clear()
