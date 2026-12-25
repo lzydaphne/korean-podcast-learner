@@ -24,11 +24,6 @@ import {
 import type { StarSort } from '../lib/starSort'
 import type { CommonGrammar, CommonWord } from '../lib/words'
 
-const wordName = ({ word }: CommonWord) => word
-// The dash and brackets of -(으)면 say nothing about its place.
-const patternName = ({ pattern }: CommonGrammar) =>
-  pattern.replace(/[^\p{L}]/gu, '')
-
 /**
  * The starred cards of all videos. A card stays until the page is left, so
  * a star that was removed by mistake can be put back.
@@ -44,10 +39,9 @@ export default function StarsPage() {
 
   const [sort, setSort] = useState(loadStarSort)
 
-  const words =
-    index && sortStarred(index.cards.words, shownWords, sort, wordName)
+  const words = index && sortStarred(index.cards.words, shownWords, sort)
   const grammar =
-    index && sortStarred(index.cards.grammar, shownGrammar, sort, patternName)
+    index && sortStarred(index.cards.grammar, shownGrammar, sort)
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-5 sm:py-8">
