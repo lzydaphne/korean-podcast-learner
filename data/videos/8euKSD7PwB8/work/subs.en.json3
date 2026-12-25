@@ -1,0 +1,307 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 5316,
+    "dDurationMs": 2517,
+    "segs": [ {
+      "utf8": "Hello everyone~"
+    } ]
+  }, {
+    "tStartMs": 7833,
+    "dDurationMs": 6633,
+    "segs": [ {
+      "utf8": "While studying Korean, what kind of phrases have you heard a lot?"
+    } ]
+  }, {
+    "tStartMs": 14466,
+    "dDurationMs": 5517,
+    "segs": [ {
+      "utf8": "You’ve probably heard the phrase “괜찮아요” many times."
+    } ]
+  }, {
+    "tStartMs": 19983,
+    "dDurationMs": 10100,
+    "segs": [ {
+      "utf8": "If you live in Korea or talk with Korean people, you’ll realize that they use this phrase really often."
+    } ]
+  }, {
+    "tStartMs": 30083,
+    "dDurationMs": 7717,
+    "segs": [ {
+      "utf8": "And an interesting thing is that the meaning changes a lot depending on the situation."
+    } ]
+  }, {
+    "tStartMs": 37800,
+    "dDurationMs": 11300,
+    "segs": [ {
+      "utf8": "So today, let’s take a look at the six representative meanings of the expression “괜찮아요” that Koreans use very often!"
+    } ]
+  }, {
+    "tStartMs": 49100,
+    "dDurationMs": 6666,
+    "segs": [ {
+      "utf8": "The first and most basic meaning is “There’s no problem.”"
+    } ]
+  }, {
+    "tStartMs": 55766,
+    "dDurationMs": 8550,
+    "segs": [ {
+      "utf8": "When someone falls or gets hurt, or when they look unwell, we ask, “Are you okay?”"
+    } ]
+  }, {
+    "tStartMs": 64316,
+    "dDurationMs": 11084,
+    "segs": [ {
+      "utf8": "If the other person says, “Yes, I’m okay,” it means “I’m not hurt,” “There’s no problem,” “I’m not sick.”"
+    } ]
+  }, {
+    "tStartMs": 75400,
+    "dDurationMs": 6600,
+    "segs": [ {
+      "utf8": "Literally, it means there’s no serious problem with the body or mind."
+    } ]
+  }, {
+    "tStartMs": 82000,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "This is the most basic and commonly used situation."
+    } ]
+  }, {
+    "tStartMs": 86800,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "The second meaning is to refuse politely."
+    } ]
+  }, {
+    "tStartMs": 90250,
+    "dDurationMs": 9733,
+    "segs": [ {
+      "utf8": "When someone offers you food or says they’ll help you, you might not need it or want it."
+    } ]
+  }, {
+    "tStartMs": 99983,
+    "dDurationMs": 7283,
+    "segs": [ {
+      "utf8": "In that case, if you just say “No, I don’t want it,” it may sound a bit rude."
+    } ]
+  }, {
+    "tStartMs": 107266,
+    "dDurationMs": 10034,
+    "segs": [ {
+      "utf8": "Koreans often say “괜찮아요” to refuse more softly and politely in such situations."
+    } ]
+  }, {
+    "tStartMs": 117300,
+    "dDurationMs": 12316,
+    "segs": [ {
+      "utf8": "For example, if someone asks, “Would you like some more?” and you don’t want to eat more, you can say “괜찮아요” to politely refuse."
+    } ]
+  }, {
+    "tStartMs": 129616,
+    "dDurationMs": 7200,
+    "segs": [ {
+      "utf8": "This expression feels like “I don’t need it,” or “I appreciate it, but I’ll pass.”"
+    } ]
+  }, {
+    "tStartMs": 136816,
+    "dDurationMs": 8484,
+    "segs": [ {
+      "utf8": "It’s used to politely decline while still appreciating the other person’s kindness."
+    } ]
+  }, {
+    "tStartMs": 145300,
+    "dDurationMs": 7083,
+    "segs": [ {
+      "utf8": "The third meaning is “Don’t worry about it, it’s okay.”"
+    } ]
+  }, {
+    "tStartMs": 152383,
+    "dDurationMs": 7000,
+    "segs": [ {
+      "utf8": "Sometimes, someone apologizes because they think they made a mistake or caused trouble."
+    } ]
+  }, {
+    "tStartMs": 159383,
+    "dDurationMs": 9867,
+    "segs": [ {
+      "utf8": "If you say “괜찮아요” at that moment, it means “I’m okay, so don’t worry too much.”"
+    } ]
+  }, {
+    "tStartMs": 169250,
+    "dDurationMs": 8183,
+    "segs": [ {
+      "utf8": "This expression is a warm way to make the other person feel comfortable."
+    } ]
+  }, {
+    "tStartMs": 177433,
+    "dDurationMs": 8800,
+    "segs": [ {
+      "utf8": "So people often say “괜찮아요, 신경 쓰지 마세요” or “정말 괜찮아요.”"
+    } ]
+  }, {
+    "tStartMs": 186233,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "It carries the meaning of consideration and reassurance."
+    } ]
+  }, {
+    "tStartMs": 191883,
+    "dDurationMs": 5433,
+    "segs": [ {
+      "utf8": "The fourth meaning is to accept or give permission."
+    } ]
+  }, {
+    "tStartMs": 197316,
+    "dDurationMs": 8167,
+    "segs": [ {
+      "utf8": "When someone asks, “May I sit here?” or “Can I start now?”"
+    } ]
+  }, {
+    "tStartMs": 205483,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "If you think it’s okay, you can say, “네, 괜찮아요.”"
+    } ]
+  }, {
+    "tStartMs": 211333,
+    "dDurationMs": 5967,
+    "segs": [ {
+      "utf8": "In this case, “괜찮아요” means “It’s fine,” “You can.”"
+    } ]
+  }, {
+    "tStartMs": 217300,
+    "dDurationMs": 12900,
+    "segs": [ {
+      "utf8": "Saying “허락합니다(I permit you)” sounds too formal, so in daily life, people naturally say \"네, 괜찮아요.”"
+    } ]
+  }, {
+    "tStartMs": 230200,
+    "dDurationMs": 7916,
+    "segs": [ {
+      "utf8": "When using it this way, saying it in a slightly bright and positive tone sounds more natural."
+    } ]
+  }, {
+    "tStartMs": 238116,
+    "dDurationMs": 9750,
+    "segs": [ {
+      "utf8": "The fifth meaning is when you’re actually not okay, but you don’t want to worry others."
+    } ]
+  }, {
+    "tStartMs": 247866,
+    "dDurationMs": 10367,
+    "segs": [ {
+      "utf8": "Inside, you might feel hurt or struggling, but sometimes you don’t want to express it because it might burden the other person."
+    } ]
+  }, {
+    "tStartMs": 258233,
+    "dDurationMs": 8367,
+    "segs": [ {
+      "utf8": "At those times, people sometimes say “괜찮아요” to hide their true feelings."
+    } ]
+  }, {
+    "tStartMs": 266600,
+    "dDurationMs": 10233,
+    "segs": [ {
+      "utf8": "And some people say “Yes, I’m okay” when they don’t want to explain their feelings in detail."
+    } ]
+  }, {
+    "tStartMs": 276833,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "So sometimes you need to understand the true meaning through the situation, facial expression, and tone."
+    } ]
+  }, {
+    "tStartMs": 284833,
+    "dDurationMs": 9500,
+    "segs": [ {
+      "utf8": "The sixth and final meaning is an evaluation like “It’s not bad, it’s just okay.”"
+    } ]
+  }, {
+    "tStartMs": 294333,
+    "dDurationMs": 12583,
+    "segs": [ {
+      "utf8": "For example, when you watched a movie that wasn’t super fun, but also not terrible, you can say, “The movie was okay.”"
+    } ]
+  }, {
+    "tStartMs": 306916,
+    "dDurationMs": 9117,
+    "segs": [ {
+      "utf8": "This expression is a soft, neutral positive response—neither full praise nor criticism."
+    } ]
+  }, {
+    "tStartMs": 316033,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "Often, it means “It wasn’t bad, it was pretty okay.”"
+    } ]
+  }, {
+    "tStartMs": 322933,
+    "dDurationMs": 4417,
+    "segs": [ {
+      "utf8": "Koreans use this kind of expression a lot."
+    } ]
+  }, {
+    "tStartMs": 327350,
+    "dDurationMs": 16183,
+    "segs": [ {
+      "utf8": "Because instead of saying directly, “It wasn’t good,” or “It was not bad but not good,” this kind of relaxed expression sounds more natural."
+    } ]
+  }, {
+    "tStartMs": 343533,
+    "dDurationMs": 11367,
+    "segs": [ {
+      "utf8": "Actually, the expression “괜찮아요” depends more on the speaker’s facial expression, voice, situation, and relationship than just the word itself."
+    } ]
+  }, {
+    "tStartMs": 354900,
+    "dDurationMs": 10250,
+    "segs": [ {
+      "utf8": "So rather than memorizing the meanings, it’s better to listen, watch, and use it often to get a feel for it."
+    } ]
+  }, {
+    "tStartMs": 365150,
+    "dDurationMs": 11083,
+    "segs": [ {
+      "utf8": "After listening to today’s podcast, when you study or watch Korean content, try to notice how people use “괜찮아요”!"
+    } ]
+  }, {
+    "tStartMs": 376233,
+    "dDurationMs": 10467,
+    "segs": [ {
+      "utf8": "Think about whether it means someone is really okay, being considerate, giving permission, or politely refusing!"
+    } ]
+  }, {
+    "tStartMs": 386700,
+    "dDurationMs": 10050,
+    "segs": [ {
+      "utf8": "If you keep listening and thinking that way, you’ll naturally be able to use “괜찮아요” in many situations too."
+    } ]
+  }, {
+    "tStartMs": 396750,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "How was it, learning the six meanings of “괜찮아요” today?"
+    } ]
+  }, {
+    "tStartMs": 403150,
+    "dDurationMs": 4266,
+    "segs": [ {
+      "utf8": "Thank you for listening to my podcast today."
+    } ]
+  }, {
+    "tStartMs": 407416,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "See you next time~ Goodbye!"
+    } ]
+  } ]
+}
