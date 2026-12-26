@@ -1,0 +1,1759 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 6845,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "[ae:scenes]\n[aespa Disney Holiday Special Behind the Scenes]"
+    } ]
+  }, {
+    "tStartMs": 11072,
+    "dDurationMs": 1823,
+    "segs": [ {
+      "utf8": "[Walt Disney World, Orlando]"
+    } ]
+  }, {
+    "tStartMs": 13973,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "[Christmas spirit everywhere]"
+    } ]
+  }, {
+    "tStartMs": 17039,
+    "dDurationMs": 2565,
+    "segs": [ {
+      "utf8": "[Town Square Theater's entrance sparkles]"
+    } ]
+  }, {
+    "tStartMs": 19972,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "(Heart fluttering)\nWe’re here at Walt Disney World in Orlando"
+    } ]
+  }, {
+    "tStartMs": 24039,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "Today, we’ll be singing"
+    } ]
+  }, {
+    "tStartMs": 25206,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "[A treat for the ears, guaranteed]\n\"Jingle Bell Rock\""
+    } ]
+  }, {
+    "tStartMs": 26506,
+    "dDurationMs": 1265,
+    "segs": [ {
+      "utf8": "\"KISS N TELL (English Ver.)\""
+    } ]
+  }, {
+    "tStartMs": 27772,
+    "dDurationMs": 2399,
+    "segs": [ {
+      "utf8": "and \"Santa Baby\""
+    } ]
+  }, {
+    "tStartMs": 30172,
+    "dDurationMs": 1133,
+    "segs": [ {
+      "utf8": "(C’mon over here, y’all)"
+    } ]
+  }, {
+    "tStartMs": 31472,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "(Blonde elf WINTER appears)"
+    } ]
+  }, {
+    "tStartMs": 33139,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "- Is that so?\n- Over here"
+    } ]
+  }, {
+    "tStartMs": 34739,
+    "dDurationMs": 932,
+    "segs": [ {
+      "utf8": "Yes"
+    } ]
+  }, {
+    "tStartMs": 35672,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "- That’s right\n- And we will!"
+    } ]
+  }, {
+    "tStartMs": 36672,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "Yes"
+    } ]
+  }, {
+    "tStartMs": 37472,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "(Thinking)\nUm"
+    } ]
+  }, {
+    "tStartMs": 39472,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "\"Jingle Bell Rock\" has choreography now!"
+    } ]
+  }, {
+    "tStartMs": 41472,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "(Eyes darting around)\n(Choreography loading)"
+    } ]
+  }, {
+    "tStartMs": 42341,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "Seven, eight"
+    } ]
+  }, {
+    "tStartMs": 43206,
+    "dDurationMs": 1065,
+    "segs": [ {
+      "utf8": "[\"Jingle Bell Rock\"]"
+    } ]
+  }, {
+    "tStartMs": 44272,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "[The dance machine briefly malfunctions]"
+    } ]
+  }, {
+    "tStartMs": 47672,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "[Back to normal operation]"
+    } ]
+  }, {
+    "tStartMs": 50439,
+    "dDurationMs": 2154,
+    "segs": [ {
+      "utf8": "(Even the preview is perfectly in sync)"
+    } ]
+  }, {
+    "tStartMs": 53939,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "And later, we’re going to have fun\nat Disney World"
+    } ]
+  }, {
+    "tStartMs": 56973,
+    "dDurationMs": 498,
+    "segs": [ {
+      "utf8": "(Yay)"
+    } ]
+  }, {
+    "tStartMs": 57472,
+    "dDurationMs": 1097,
+    "segs": [ {
+      "utf8": "[Hyped up just thinking about it]\nYeah!"
+    } ]
+  }, {
+    "tStartMs": 58570,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "We’re wearing matching outfits today"
+    } ]
+  }, {
+    "tStartMs": 61072,
+    "dDurationMs": 832,
+    "segs": [ {
+      "utf8": "Did you bring yours?"
+    } ]
+  }, {
+    "tStartMs": 61906,
+    "dDurationMs": 1365,
+    "segs": [ {
+      "utf8": "Of course"
+    } ]
+  }, {
+    "tStartMs": 63272,
+    "dDurationMs": 1732,
+    "segs": [ {
+      "utf8": "[Disney World tour, coming right up]"
+    } ]
+  }, {
+    "tStartMs": 65005,
+    "dDurationMs": 2101,
+    "segs": [ {
+      "utf8": "We came in matching outfits"
+    } ]
+  }, {
+    "tStartMs": 67106,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "We’re gonna have fun in our matching outfits"
+    } ]
+  }, {
+    "tStartMs": 68439,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "[All set and determined to have fun]\nWe’re going to have a great time"
+    } ]
+  }, {
+    "tStartMs": 70239,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "But first, we’re off to perform"
+    } ]
+  }, {
+    "tStartMs": 72239,
+    "dDurationMs": 565,
+    "segs": [ {
+      "utf8": "Here we go"
+    } ]
+  }, {
+    "tStartMs": 72805,
+    "dDurationMs": 1077,
+    "segs": [ {
+      "utf8": "(See you later)\nBye"
+    } ]
+  }, {
+    "tStartMs": 73884,
+    "dDurationMs": 1188,
+    "segs": [ {
+      "utf8": "Bye"
+    } ]
+  }, {
+    "tStartMs": 76072,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "[NINGNING\u0026GISELLE, peekaboo]"
+    } ]
+  }, {
+    "tStartMs": 78505,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "(Let's go)"
+    } ]
+  }, {
+    "tStartMs": 79305,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "(Let's go)"
+    } ]
+  }, {
+    "tStartMs": 80539,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "[Best friend vibes, even from behind]"
+    } ]
+  }, {
+    "tStartMs": 83539,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "I got all cute"
+    } ]
+  }, {
+    "tStartMs": 85372,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "to match Disney World"
+    } ]
+  }, {
+    "tStartMs": 88072,
+    "dDurationMs": 3457,
+    "segs": [ {
+      "utf8": "(Hair check)\nBecause this is probably the only time"
+    } ]
+  }, {
+    "tStartMs": 91529,
+    "dDurationMs": 2043,
+    "segs": [ {
+      "utf8": "(Disney-exclusive outfit)\nI'll ever do this"
+    } ]
+  }, {
+    "tStartMs": 93572,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "(No way)\n[Maknae NINGNING is cute just by existing]"
+    } ]
+  }, {
+    "tStartMs": 95672,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "[Up on their feet for a choreography check]"
+    } ]
+  }, {
+    "tStartMs": 99883,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "(Peeking at what KARINA’s up to)"
+    } ]
+  }, {
+    "tStartMs": 102472,
+    "dDurationMs": 1132,
+    "segs": [ {
+      "utf8": "Walk over, then"
+    } ]
+  }, {
+    "tStartMs": 103606,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "[Carefully going over the blocking]"
+    } ]
+  }, {
+    "tStartMs": 106202,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "[Body wave]"
+    } ]
+  }, {
+    "tStartMs": 107206,
+    "dDurationMs": 832,
+    "segs": [ {
+      "utf8": "[Wiggle, wiggle]"
+    } ]
+  }, {
+    "tStartMs": 108039,
+    "dDurationMs": 732,
+    "segs": [ {
+      "utf8": "Bam bam bam"
+    } ]
+  }, {
+    "tStartMs": 108772,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "(Giggle)\n[Extra playful today]"
+    } ]
+  }, {
+    "tStartMs": 110839,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "I want to do this move"
+    } ]
+  }, {
+    "tStartMs": 112006,
+    "dDurationMs": 1132,
+    "segs": [ {
+      "utf8": "American style"
+    } ]
+  }, {
+    "tStartMs": 113405,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "Oh, yeah"
+    } ]
+  }, {
+    "tStartMs": 114252,
+    "dDurationMs": 1986,
+    "segs": [ {
+      "utf8": "[They’re in the US, so why not go bolder?]"
+    } ]
+  }, {
+    "tStartMs": 116798,
+    "dDurationMs": 876,
+    "segs": [ {
+      "utf8": "(Mom would be shocked)"
+    } ]
+  }, {
+    "tStartMs": 118205,
+    "dDurationMs": 1519,
+    "segs": [ {
+      "utf8": "(Is that really my daughter?)"
+    } ]
+  }, {
+    "tStartMs": 121453,
+    "dDurationMs": 2152,
+    "segs": [ {
+      "utf8": "[This is where they’ll give\ntheir first performance at Disney World]"
+    } ]
+  }, {
+    "tStartMs": 124076,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "(Hard at work, swinging those arms)"
+    } ]
+  }, {
+    "tStartMs": 125177,
+    "dDurationMs": 1627,
+    "segs": [ {
+      "utf8": "[Checking mics and in-ears before rehearsal]"
+    } ]
+  }, {
+    "tStartMs": 126989,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "Aaah"
+    } ]
+  }, {
+    "tStartMs": 127925,
+    "dDurationMs": 513,
+    "segs": [ {
+      "utf8": "Aaah"
+    } ]
+  }, {
+    "tStartMs": 128439,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "Oh, there’s reverb all of a sudden"
+    } ]
+  }, {
+    "tStartMs": 129972,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "Right? Haha"
+    } ]
+  }, {
+    "tStartMs": 131305,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "Mix and a-mingle"
+    } ]
+  }, {
+    "tStartMs": 133106,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "[Waiting for the cue]\nNow?"
+    } ]
+  }, {
+    "tStartMs": 135553,
+    "dDurationMs": 5706,
+    "segs": [ {
+      "utf8": "[Starting off with WINTER’s sweet vocals]"
+    } ]
+  }, {
+    "tStartMs": 141806,
+    "dDurationMs": 3465,
+    "segs": [ {
+      "utf8": "[GISELLE and NINGNING, here they come]"
+    } ]
+  }, {
+    "tStartMs": 145639,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "(Santa's in the house)"
+    } ]
+  }, {
+    "tStartMs": 152117,
+    "dDurationMs": 3554,
+    "segs": [ {
+      "utf8": "[All of aespa\njingling those bells just right]"
+    } ]
+  }, {
+    "tStartMs": 157255,
+    "dDurationMs": 3483,
+    "segs": [ {
+      "utf8": "MERRY CHRISTMAS"
+    } ]
+  }, {
+    "tStartMs": 161205,
+    "dDurationMs": 3299,
+    "segs": [ {
+      "utf8": "[Rehearsal successfully completed]"
+    } ]
+  }, {
+    "tStartMs": 164839,
+    "dDurationMs": 1832,
+    "segs": [ {
+      "utf8": "(Hi, MY)"
+    } ]
+  }, {
+    "tStartMs": 166672,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "(We’ll do our best!)"
+    } ]
+  }, {
+    "tStartMs": 168472,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "[Filming for \"Jingle Bell Rock\" begins]"
+    } ]
+  }, {
+    "tStartMs": 179139,
+    "dDurationMs": 1232,
+    "segs": [ {
+      "utf8": "(NINGNING\u0026GISELLE’s body wave time)"
+    } ]
+  }, {
+    "tStartMs": 193032,
+    "dDurationMs": 5041,
+    "segs": [ {
+      "utf8": "[The first carol performance ends in cheers]\nMERRY CHRISTMAS"
+    } ]
+  }, {
+    "tStartMs": 199039,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "Where are we right now? Two, three"
+    } ]
+  }, {
+    "tStartMs": 200972,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "[Not in sync]"
+    } ]
+  }, {
+    "tStartMs": 202972,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(Heehee)"
+    } ]
+  }, {
+    "tStartMs": 204505,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "Two, three"
+    } ]
+  }, {
+    "tStartMs": 205106,
+    "dDurationMs": 1432,
+    "segs": [ {
+      "utf8": "DISNEY WORLD"
+    } ]
+  }, {
+    "tStartMs": 206539,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "[KARINA\u0026WINTER SYNK IN]"
+    } ]
+  }, {
+    "tStartMs": 208206,
+    "dDurationMs": 2565,
+    "segs": [ {
+      "utf8": "We’re here to ride\nGuardians of the Galaxy: Cosmic Rewind"
+    } ]
+  }, {
+    "tStartMs": 211139,
+    "dDurationMs": 532,
+    "segs": [ {
+      "utf8": "It’s fast!"
+    } ]
+  }, {
+    "tStartMs": 211672,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "Did you see how you're supposed to ride it?"
+    } ]
+  }, {
+    "tStartMs": 213306,
+    "dDurationMs": 832,
+    "segs": [ {
+      "utf8": "(Nope)"
+    } ]
+  }, {
+    "tStartMs": 214472,
+    "dDurationMs": 2165,
+    "segs": [ {
+      "utf8": "But I heard it’s not that scary"
+    } ]
+  }, {
+    "tStartMs": 217172,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "[So excited, they forgot to show the OOTD]\nOh right, OOTD, OOTD"
+    } ]
+  }, {
+    "tStartMs": 220143,
+    "dDurationMs": 2629,
+    "segs": [ {
+      "utf8": "(Coy)\n[Plaid twin look for Christmas]"
+    } ]
+  }, {
+    "tStartMs": 222772,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "(So chic!)\n[Even their pants match]"
+    } ]
+  }, {
+    "tStartMs": 225336,
+    "dDurationMs": 1178,
+    "segs": [ {
+      "utf8": "(Bold)\nLet’s go!"
+    } ]
+  }, {
+    "tStartMs": 226972,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "(Heart pounding)\n[First time riding Guardians of the Galaxy]"
+    } ]
+  }, {
+    "tStartMs": 229873,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "Here we gooo!"
+    } ]
+  }, {
+    "tStartMs": 232072,
+    "dDurationMs": 666,
+    "segs": [ {
+      "utf8": "Guardians of the Gal..."
+    } ]
+  }, {
+    "tStartMs": 232739,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "(A sudden takeoff right from the start)\nHere we go!"
+    } ]
+  }, {
+    "tStartMs": 234605,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "(Gasp)"
+    } ]
+  }, {
+    "tStartMs": 235339,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "(Super nervous) (Super excited)\nLET'S GO"
+    } ]
+  }, {
+    "tStartMs": 237581,
+    "dDurationMs": 2924,
+    "segs": [ {
+      "utf8": "(Into the vast universe)"
+    } ]
+  }, {
+    "tStartMs": 240506,
+    "dDurationMs": 1165,
+    "segs": [ {
+      "utf8": "Whoa, whoa, whoa"
+    } ]
+  }, {
+    "tStartMs": 241672,
+    "dDurationMs": 2147,
+    "segs": [ {
+      "utf8": "It’s space!"
+    } ]
+  }, {
+    "tStartMs": 244072,
+    "dDurationMs": 1732,
+    "segs": [ {
+      "utf8": "(WINTER’s here) (And KARINA’s here)\nIt’s barely moving"
+    } ]
+  }, {
+    "tStartMs": 245972,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "- Whoaaa\n- Huh? What? Where are we going?"
+    } ]
+  }, {
+    "tStartMs": 248305,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "Huh?"
+    } ]
+  }, {
+    "tStartMs": 249505,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "(Suddenly going in reverse)\nAhhh!!!"
+    } ]
+  }, {
+    "tStartMs": 251839,
+    "dDurationMs": 2732,
+    "segs": [ {
+      "utf8": "[Unexpected reverse sends everyone screaming]\nEeek!!!"
+    } ]
+  }, {
+    "tStartMs": 255338,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "(Where does this black hole end?)"
+    } ]
+  }, {
+    "tStartMs": 257972,
+    "dDurationMs": 1998,
+    "segs": [ {
+      "utf8": "(Save WINTER)"
+    } ]
+  }, {
+    "tStartMs": 260839,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "(Save the camera too)"
+    } ]
+  }, {
+    "tStartMs": 263039,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "[Tossed around but back safe and sound]"
+    } ]
+  }, {
+    "tStartMs": 265138,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "- Oh, that was so fun!!!\n- Whew"
+    } ]
+  }, {
+    "tStartMs": 266905,
+    "dDurationMs": 1033,
+    "segs": [ {
+      "utf8": "- So fun!!!\n- Oh wow"
+    } ]
+  }, {
+    "tStartMs": 267939,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "Wow"
+    } ]
+  }, {
+    "tStartMs": 271772,
+    "dDurationMs": 2265,
+    "segs": [ {
+      "utf8": "- One more time?\n- Huh?"
+    } ]
+  }, {
+    "tStartMs": 274173,
+    "dDurationMs": 2498,
+    "segs": [ {
+      "utf8": "[The end of a thrilling space trip!]"
+    } ]
+  }, {
+    "tStartMs": 277039,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "I feel like throwing up"
+    } ]
+  }, {
+    "tStartMs": 279005,
+    "dDurationMs": 1033,
+    "segs": [ {
+      "utf8": "[Battery drained]"
+    } ]
+  }, {
+    "tStartMs": 280573,
+    "dDurationMs": 1765,
+    "segs": [ {
+      "utf8": "WINTER"
+    } ]
+  }, {
+    "tStartMs": 282339,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "(WINTER the puppy is having a blast)\nloved it, so she went to ride it again"
+    } ]
+  }, {
+    "tStartMs": 284305,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "It was fun for me too"
+    } ]
+  }, {
+    "tStartMs": 285806,
+    "dDurationMs": 2299,
+    "segs": [ {
+      "utf8": "but if I ride it again"
+    } ]
+  }, {
+    "tStartMs": 288473,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "I think I’ll throw up"
+    } ]
+  }, {
+    "tStartMs": 289772,
+    "dDurationMs": 1066,
+    "segs": [ {
+      "utf8": "[KARINA clocked out early]"
+    } ]
+  }, {
+    "tStartMs": 291172,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "(Unnecessarily dramatic)"
+    } ]
+  }, {
+    "tStartMs": 292372,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "Now it’s round two\nof Guardians of the Galaxy"
+    } ]
+  }, {
+    "tStartMs": 296139,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "KARINA is sitting this one out"
+    } ]
+  }, {
+    "tStartMs": 299238,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "[KARINA\u0026WINTER, briefly separated]\nAs for me"
+    } ]
+  }, {
+    "tStartMs": 300805,
+    "dDurationMs": 1798,
+    "segs": [ {
+      "utf8": "(No matter what)\nI have to ride it one more time"
+    } ]
+  }, {
+    "tStartMs": 304005,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "Something this fun"
+    } ]
+  }, {
+    "tStartMs": 306306,
+    "dDurationMs": 1444,
+    "segs": [ {
+      "utf8": "can’t be ridden just once"
+    } ]
+  }, {
+    "tStartMs": 308344,
+    "dDurationMs": 1294,
+    "segs": [ {
+      "utf8": "[Brave puppy]"
+    } ]
+  }, {
+    "tStartMs": 309639,
+    "dDurationMs": 966,
+    "segs": [ {
+      "utf8": "I’m so excited!"
+    } ]
+  }, {
+    "tStartMs": 310606,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "(Bouncy) (Bouncy)"
+    } ]
+  }, {
+    "tStartMs": 314572,
+    "dDurationMs": 2188,
+    "segs": [ {
+      "utf8": "[Off to ride it again at last]\nOh, here I go!"
+    } ]
+  }, {
+    "tStartMs": 317405,
+    "dDurationMs": 699,
+    "segs": [ {
+      "utf8": "But my hair..."
+    } ]
+  }, {
+    "tStartMs": 318105,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "(Ruffled)"
+    } ]
+  }, {
+    "tStartMs": 319839,
+    "dDurationMs": 1499,
+    "segs": [ {
+      "utf8": "It’s like Pponyo’s"
+    } ]
+  }, {
+    "tStartMs": 321583,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "[Can't hide that she's Pponyo’s mom]"
+    } ]
+  }, {
+    "tStartMs": 323905,
+    "dDurationMs": 678,
+    "segs": [ {
+      "utf8": "By the way, is the camera okay?"
+    } ]
+  }, {
+    "tStartMs": 324584,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "Can you ride without dropping it?"
+    } ]
+  }, {
+    "tStartMs": 326338,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "I’ll try not to drop it"
+    } ]
+  }, {
+    "tStartMs": 327871,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "[With a promise to protect the camera,\nshe’s ready to ride solo]"
+    } ]
+  }, {
+    "tStartMs": 331605,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "[WINTER sets off for round two alone]\nIt's here"
+    } ]
+  }, {
+    "tStartMs": 335339,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "(Heart pounding)"
+    } ]
+  }, {
+    "tStartMs": 336255,
+    "dDurationMs": 2231,
+    "segs": [ {
+      "utf8": "Thump, thump, thump, thump, thump"
+    } ]
+  }, {
+    "tStartMs": 339339,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "[Second time, twice the excitement]"
+    } ]
+  }, {
+    "tStartMs": 346100,
+    "dDurationMs": 638,
+    "segs": [ {
+      "utf8": "[The Guardians of the Galaxy ride departs]"
+    } ]
+  }, {
+    "tStartMs": 346739,
+    "dDurationMs": 1707,
+    "segs": [ {
+      "utf8": "(Yay)\nWhooo"
+    } ]
+  }, {
+    "tStartMs": 349639,
+    "dDurationMs": 1232,
+    "segs": [ {
+      "utf8": "(Click)"
+    } ]
+  }, {
+    "tStartMs": 351973,
+    "dDurationMs": 4198,
+    "segs": [ {
+      "utf8": "(Perfectly at ease)\n[A Guardians of the Galaxy veteran hits different]"
+    } ]
+  }, {
+    "tStartMs": 356172,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "[Meanwhile, KARINA]"
+    } ]
+  }, {
+    "tStartMs": 358039,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "I wonder when she’ll be back"
+    } ]
+  }, {
+    "tStartMs": 360239,
+    "dDurationMs": 2799,
+    "segs": [ {
+      "utf8": "[Grooving while waiting for WINTER]"
+    } ]
+  }, {
+    "tStartMs": 363539,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(Come onnn)"
+    } ]
+  }, {
+    "tStartMs": 365239,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "She’s not here yet"
+    } ]
+  }, {
+    "tStartMs": 366339,
+    "dDurationMs": 1832,
+    "segs": [ {
+      "utf8": "(When is she coming?)"
+    } ]
+  }, {
+    "tStartMs": 368306,
+    "dDurationMs": 3565,
+    "segs": [ {
+      "utf8": "I don’t see our WINTER"
+    } ]
+  }, {
+    "tStartMs": 371872,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "(Meanwhile, WINTER is)"
+    } ]
+  }, {
+    "tStartMs": 373872,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "[having the time of her life]"
+    } ]
+  }, {
+    "tStartMs": 375672,
+    "dDurationMs": 1165,
+    "segs": [ {
+      "utf8": "(Hahaha)"
+    } ]
+  }, {
+    "tStartMs": 377439,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "Whooo"
+    } ]
+  }, {
+    "tStartMs": 378539,
+    "dDurationMs": 1233,
+    "segs": [ {
+      "utf8": "This is so fun"
+    } ]
+  }, {
+    "tStartMs": 379772,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "[Her energy's maxed out, even solo]"
+    } ]
+  }, {
+    "tStartMs": 380972,
+    "dDurationMs": 2299,
+    "segs": [ {
+      "utf8": "(Lost in the moment)"
+    } ]
+  }, {
+    "tStartMs": 383273,
+    "dDurationMs": 532,
+    "segs": [ {
+      "utf8": "(Peeking again)"
+    } ]
+  }, {
+    "tStartMs": 383805,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "What if she’s not coming?!"
+    } ]
+  }, {
+    "tStartMs": 385306,
+    "dDurationMs": 3265,
+    "segs": [ {
+      "utf8": "(KARINA\u0026WINTER separation anxiety kicking in)"
+    } ]
+  }, {
+    "tStartMs": 388573,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "When are you cominggg"
+    } ]
+  }, {
+    "tStartMs": 390573,
+    "dDurationMs": 1407,
+    "segs": [ {
+      "utf8": "[Anxiously waiting]"
+    } ]
+  }, {
+    "tStartMs": 392239,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "I have a feeling she’ll be here soon"
+    } ]
+  }, {
+    "tStartMs": 394139,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "(Ride coming in)"
+    } ]
+  }, {
+    "tStartMs": 395906,
+    "dDurationMs": 3132,
+    "segs": [ {
+      "utf8": "[Left as Pponyo’s mom, back as Pponyo]"
+    } ]
+  }, {
+    "tStartMs": 399372,
+    "dDurationMs": 1865,
+    "segs": [ {
+      "utf8": "[Standing tall]\nShe’s here, our WINTER’s here"
+    } ]
+  }, {
+    "tStartMs": 401239,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "(WINTER’s confident walk)\n(Strut, strut)"
+    } ]
+  }, {
+    "tStartMs": 404739,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(A proud and safe return)"
+    } ]
+  }, {
+    "tStartMs": 406305,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "I did it"
+    } ]
+  }, {
+    "tStartMs": 408740,
+    "dDurationMs": 1598,
+    "segs": [ {
+      "utf8": "[Waiting for the next stop]"
+    } ]
+  }, {
+    "tStartMs": 410339,
+    "dDurationMs": 866,
+    "segs": [ {
+      "utf8": "(Standing blankly)"
+    } ]
+  }, {
+    "tStartMs": 411206,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "(Scratch)\n[Belting out \"Frozen\" songs in line]"
+    } ]
+  }, {
+    "tStartMs": 413706,
+    "dDurationMs": 1232,
+    "segs": [ {
+      "utf8": "(Playfully patting her face)"
+    } ]
+  }, {
+    "tStartMs": 416206,
+    "dDurationMs": 999,
+    "segs": [ {
+      "utf8": "[In full Elsa mode. Let it go]"
+    } ]
+  }, {
+    "tStartMs": 417205,
+    "dDurationMs": 1019,
+    "segs": [ {
+      "utf8": "Let it go"
+    } ]
+  }, {
+    "tStartMs": 418640,
+    "dDurationMs": 1125,
+    "segs": [ {
+      "utf8": "Let it go"
+    } ]
+  }, {
+    "tStartMs": 420493,
+    "dDurationMs": 1246,
+    "segs": [ {
+      "utf8": "I am one with the wind and sky"
+    } ]
+  }, {
+    "tStartMs": 421739,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(No plans of stopping the antics)"
+    } ]
+  }, {
+    "tStartMs": 422906,
+    "dDurationMs": 4732,
+    "segs": [ {
+      "utf8": "[Elsa KARINA can’t be stopped]\nLet it go"
+    } ]
+  }, {
+    "tStartMs": 428072,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "(Stop)"
+    } ]
+  }, {
+    "tStartMs": 429739,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "[Time to really enjoy \"Frozen\"]"
+    } ]
+  }, {
+    "tStartMs": 432979,
+    "dDurationMs": 3459,
+    "segs": [ {
+      "utf8": "[Meeting Elsa in person]\n(Welcome to My world)"
+    } ]
+  }, {
+    "tStartMs": 436439,
+    "dDurationMs": 3132,
+    "segs": [ {
+      "utf8": "- What, what, what?\n- Eeek!!!"
+    } ]
+  }, {
+    "tStartMs": 439572,
+    "dDurationMs": 4466,
+    "segs": [ {
+      "utf8": "(Never let your guard down, even here)\nThat scared me"
+    } ]
+  }, {
+    "tStartMs": 444039,
+    "dDurationMs": 8499,
+    "segs": [ {
+      "utf8": "[Still, a happy time with Queen Elsa]\nHere I stand in the light of day"
+    } ]
+  }, {
+    "tStartMs": 452578,
+    "dDurationMs": 1988,
+    "segs": [ {
+      "utf8": "(Way too into it)\nLet the storm rage on"
+    } ]
+  }, {
+    "tStartMs": 454567,
+    "dDurationMs": 3586,
+    "segs": [ {
+      "utf8": "[After an amazing \"Frozen\" sing-along]"
+    } ]
+  }, {
+    "tStartMs": 458772,
+    "dDurationMs": 1621,
+    "segs": [ {
+      "utf8": "[AVATARS]\nAre we doing that?"
+    } ]
+  }, {
+    "tStartMs": 460394,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "Am I going to look like that too?"
+    } ]
+  }, {
+    "tStartMs": 461306,
+    "dDurationMs": 2265,
+    "segs": [ {
+      "utf8": "[KARINA\u0026WINTER here to become Na'vi avatars]"
+    } ]
+  }, {
+    "tStartMs": 464072,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "[Na’vi transformation loading]"
+    } ]
+  }, {
+    "tStartMs": 465605,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "(Wiggle, wiggle)"
+    } ]
+  }, {
+    "tStartMs": 468172,
+    "dDurationMs": 3235,
+    "segs": [ {
+      "utf8": "(Creak, creak)"
+    } ]
+  }, {
+    "tStartMs": 471407,
+    "dDurationMs": 3332,
+    "segs": [ {
+      "utf8": "(Two people clearly having a blast)\n[Can you find ae-KARINA and ae-WINTER?]"
+    } ]
+  }, {
+    "tStartMs": 474744,
+    "dDurationMs": 2529,
+    "segs": [ {
+      "utf8": "(Groove, groove)\n(Wiggle, wiggle)"
+    } ]
+  }, {
+    "tStartMs": 477273,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "[nævis, calling]\n[Two thrilled Na’vi]"
+    } ]
+  }, {
+    "tStartMs": 480625,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "(ae-KARINA) (ae-WINTER)\nAVATAR"
+    } ]
+  }, {
+    "tStartMs": 482706,
+    "dDurationMs": 3398,
+    "segs": [ {
+      "utf8": "MAKE SOME NOISE"
+    } ]
+  }, {
+    "tStartMs": 486939,
+    "dDurationMs": 3765,
+    "segs": [ {
+      "utf8": "[All geared up, even with 3D goggles]"
+    } ]
+  }, {
+    "tStartMs": 491473,
+    "dDurationMs": 2865,
+    "segs": [ {
+      "utf8": "(Determined)\n[Let’s go become real avatars]"
+    } ]
+  }, {
+    "tStartMs": 494338,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "- Ahhh\n- Whoa!!!"
+    } ]
+  }, {
+    "tStartMs": 495806,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "[Screaming their way through \"Avatar\"]\nEeeek"
+    } ]
+  }, {
+    "tStartMs": 497172,
+    "dDurationMs": 1098,
+    "segs": [ {
+      "utf8": "[After having a blast on “Avatar” too]"
+    } ]
+  }, {
+    "tStartMs": 498305,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "(Twin look photo time)\n[Snapping a photo outside]"
+    } ]
+  }, {
+    "tStartMs": 502939,
+    "dDurationMs": 1498,
+    "segs": [ {
+      "utf8": "(Selfies are a must too)"
+    } ]
+  }, {
+    "tStartMs": 504772,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "[Off to the next stop with a happy skip]"
+    } ]
+  }, {
+    "tStartMs": 507839,
+    "dDurationMs": 1765,
+    "segs": [ {
+      "utf8": "(What’s this?)"
+    } ]
+  }, {
+    "tStartMs": 509605,
+    "dDurationMs": 1732,
+    "segs": [ {
+      "utf8": "[They spot a dizzying roller coaster]"
+    } ]
+  }, {
+    "tStartMs": 511338,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "(Whoa)"
+    } ]
+  }, {
+    "tStartMs": 512939,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "(Now this looks fun)"
+    } ]
+  }, {
+    "tStartMs": 515406,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "[TRON, Disney World’s top-tier ride]"
+    } ]
+  }, {
+    "tStartMs": 517805,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "Well, we’ll manage once we’re on, right?"
+    } ]
+  }, {
+    "tStartMs": 520472,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "I can’t ride this one twice"
+    } ]
+  }, {
+    "tStartMs": 523573,
+    "dDurationMs": 766,
+    "segs": [ {
+      "utf8": "Okay"
+    } ]
+  }, {
+    "tStartMs": 524339,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "Oh, I don’t think I can ride this twice"
+    } ]
+  }, {
+    "tStartMs": 526405,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "[WINTER, a bit more scared than before]\nIt looks scary"
+    } ]
+  }, {
+    "tStartMs": 528906,
+    "dDurationMs": 1932,
+    "segs": [ {
+      "utf8": "(Comin’ through)\n(Full throttle)"
+    } ]
+  }, {
+    "tStartMs": 530839,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(Jaw drops)"
+    } ]
+  }, {
+    "tStartMs": 533306,
+    "dDurationMs": 2165,
+    "segs": [ {
+      "utf8": "(This is it)\nSo cool"
+    } ]
+  }, {
+    "tStartMs": 535472,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "I want to sit in the very front"
+    } ]
+  }, {
+    "tStartMs": 537005,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "(In the front?)"
+    } ]
+  }, {
+    "tStartMs": 539306,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "(On board)\n[Truly enjoying it in the front row]"
+    } ]
+  }, {
+    "tStartMs": 543844,
+    "dDurationMs": 3493,
+    "segs": [ {
+      "utf8": "[Night falls on Disney World]"
+    } ]
+  }, {
+    "tStartMs": 547443,
+    "dDurationMs": 2494,
+    "segs": [ {
+      "utf8": "[Where is aespa standing?]"
+    } ]
+  }, {
+    "tStartMs": 549939,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "[At Cinderella Castle]"
+    } ]
+  }, {
+    "tStartMs": 552855,
+    "dDurationMs": 3016,
+    "segs": [ {
+      "utf8": "[Surprise! It’s the Fairy Godmother]"
+    } ]
+  }, {
+    "tStartMs": 555873,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "(Sending the Fairy Godmother hearts)"
+    } ]
+  }, {
+    "tStartMs": 558627,
+    "dDurationMs": 2744,
+    "segs": [ {
+      "utf8": "(Come on in, dears)\nBibbidi-Bobbidi-Boo"
+    } ]
+  }, {
+    "tStartMs": 561805,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "Thank you, Fairy Godmother!"
+    } ]
+  }, {
+    "tStartMs": 563604,
+    "dDurationMs": 3501,
+    "segs": [ {
+      "utf8": "[The aespa princesses enter Cinderella Castle]"
+    } ]
+  }, {
+    "tStartMs": 567572,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "[The nighttime performance shoot begins]"
+    } ]
+  }, {
+    "tStartMs": 570239,
+    "dDurationMs": 2599,
+    "segs": [ {
+      "utf8": "[Princess NINGNING on a white horse]"
+    } ]
+  }, {
+    "tStartMs": 572839,
+    "dDurationMs": 2866,
+    "segs": [ {
+      "utf8": "[Sleeping Beauty KARINA on a white horse]"
+    } ]
+  }, {
+    "tStartMs": 575706,
+    "dDurationMs": 1132,
+    "segs": [ {
+      "utf8": "(Leaning in lightly)"
+    } ]
+  }, {
+    "tStartMs": 576839,
+    "dDurationMs": 3499,
+    "segs": [ {
+      "utf8": "(Peek)\n(KARINA, who just woke up)"
+    } ]
+  }, {
+    "tStartMs": 580385,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "[Filming \"Santa Baby\" on the carousel]"
+    } ]
+  }, {
+    "tStartMs": 587358,
+    "dDurationMs": 5547,
+    "segs": [ {
+      "utf8": "[Riding the carousel to deliver\na gift of a performance to MY]"
+    } ]
+  }, {
+    "tStartMs": 603206,
+    "dDurationMs": 3965,
+    "segs": [ {
+      "utf8": "[\"Santa Baby\" is a wrap too]"
+    } ]
+  }, {
+    "tStartMs": 607171,
+    "dDurationMs": 2824,
+    "segs": [ {
+      "utf8": "(Now all that’s left is)\n[Practicing \"KISS N TELL (English Ver.)\"]"
+    } ]
+  }, {
+    "tStartMs": 610194,
+    "dDurationMs": 884,
+    "segs": [ {
+      "utf8": "(Singing her heart out)"
+    } ]
+  }, {
+    "tStartMs": 611935,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "[The one next to her joins in naturally]"
+    } ]
+  }, {
+    "tStartMs": 613555,
+    "dDurationMs": 2245,
+    "segs": [ {
+      "utf8": "We can say? You can say?"
+    } ]
+  }, {
+    "tStartMs": 615800,
+    "dDurationMs": 1632,
+    "segs": [ {
+      "utf8": "[Double-checking the confusing parts]"
+    } ]
+  }, {
+    "tStartMs": 617433,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "(What were the lyrics again?)"
+    } ]
+  }, {
+    "tStartMs": 620016,
+    "dDurationMs": 2917,
+    "segs": [ {
+      "utf8": "[Their first \"KISS N TELL (English Ver.)\"]\nThe lyrics are... so hard... (Mouthing the words)"
+    } ]
+  }, {
+    "tStartMs": 622933,
+    "dDurationMs": 1999,
+    "segs": [ {
+      "utf8": "[Using her phone as a lifeline]"
+    } ]
+  }, {
+    "tStartMs": 624933,
+    "dDurationMs": 1233,
+    "segs": [ {
+      "utf8": "(Oops, caught)"
+    } ]
+  }, {
+    "tStartMs": 626255,
+    "dDurationMs": 5486,
+    "segs": [ {
+      "utf8": "(Practice is the only way)\n[Learning the lyrics over and over]"
+    } ]
+  }, {
+    "tStartMs": 634967,
+    "dDurationMs": 1925,
+    "segs": [ {
+      "utf8": "(Along with the carousel)"
+    } ]
+  }, {
+    "tStartMs": 636893,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "[\"KISS N TELL (English Ver.)\"\nrehearsal begins]"
+    } ]
+  }, {
+    "tStartMs": 642000,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "[In perfect sync with the dancers too]"
+    } ]
+  }, {
+    "tStartMs": 647000,
+    "dDurationMs": 1232,
+    "segs": [ {
+      "utf8": "(Swaying gently)"
+    } ]
+  }, {
+    "tStartMs": 650019,
+    "dDurationMs": 2947,
+    "segs": [ {
+      "utf8": "[The human carousel is in motion]"
+    } ]
+  }, {
+    "tStartMs": 653079,
+    "dDurationMs": 1815,
+    "segs": [ {
+      "utf8": "[Visuals of a fairy-tale princess]"
+    } ]
+  }, {
+    "tStartMs": 656060,
+    "dDurationMs": 2372,
+    "segs": [ {
+      "utf8": "[Dazzling even at night]"
+    } ]
+  }, {
+    "tStartMs": 663552,
+    "dDurationMs": 2647,
+    "segs": [ {
+      "utf8": "HAPPY HOLIDAYS"
+    } ]
+  }, {
+    "tStartMs": 667064,
+    "dDurationMs": 501,
+    "segs": [ {
+      "utf8": "(Giggle)"
+    } ]
+  }, {
+    "tStartMs": 667566,
+    "dDurationMs": 3066,
+    "segs": [ {
+      "utf8": "[Laughing as soon as rehearsal ends]"
+    } ]
+  }, {
+    "tStartMs": 670633,
+    "dDurationMs": 1148,
+    "segs": [ {
+      "utf8": "My mic keeps slipping off"
+    } ]
+  }, {
+    "tStartMs": 671782,
+    "dDurationMs": 1191,
+    "segs": [ {
+      "utf8": "(The second they hear \"cut\")\nThat was so funny"
+    } ]
+  }, {
+    "tStartMs": 672974,
+    "dDurationMs": 1191,
+    "segs": [ {
+      "utf8": "[Huddled up and chatting]\nIt keeps falling off!"
+    } ]
+  }, {
+    "tStartMs": 674700,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "You messed up, I messed up"
+    } ]
+  }, {
+    "tStartMs": 676000,
+    "dDurationMs": 832,
+    "segs": [ {
+      "utf8": "(Bop, bop)\n(Chitter-chatter)"
+    } ]
+  }, {
+    "tStartMs": 676833,
+    "dDurationMs": 1732,
+    "segs": [ {
+      "utf8": "(Creak, creak)\nNINGNING did too"
+    } ]
+  }, {
+    "tStartMs": 678566,
+    "dDurationMs": 3266,
+    "segs": [ {
+      "utf8": "[Everyone made a little mistake]"
+    } ]
+  }, {
+    "tStartMs": 682533,
+    "dDurationMs": 3966,
+    "segs": [ {
+      "utf8": "(Japanese version)\nI almost sang \"ゆっくりでいい\""
+    } ]
+  }, {
+    "tStartMs": 686500,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "[Last-minute practice, smooth and steady]"
+    } ]
+  }, {
+    "tStartMs": 688600,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "(Determined)"
+    } ]
+  }, {
+    "tStartMs": 690500,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "(Rehearsal’s over)\n[It’s finally showtime!]"
+    } ]
+  }, {
+    "tStartMs": 697862,
+    "dDurationMs": 2225,
+    "segs": [ {
+      "utf8": "[A perfect performance,\nright down to the fireworks]"
+    } ]
+  }, {
+    "tStartMs": 713700,
+    "dDurationMs": 4365,
+    "segs": [ {
+      "utf8": "[The shoot ends with a dazzling finale]"
+    } ]
+  }, {
+    "tStartMs": 718135,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "HAPPY HOLIDAYS"
+    } ]
+  }, {
+    "tStartMs": 722109,
+    "dDurationMs": 2157,
+    "segs": [ {
+      "utf8": "[The holiday performance shoot is a wrap]"
+    } ]
+  }, {
+    "tStartMs": 724267,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "(All lined up in a row)\nToday"
+    } ]
+  }, {
+    "tStartMs": 726434,
+    "dDurationMs": 3665,
+    "segs": [ {
+      "utf8": "we filmed our Christmas performances\nat Disney World"
+    } ]
+  }, {
+    "tStartMs": 730099,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "It was really fun"
+    } ]
+  }, {
+    "tStartMs": 733133,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "(So honest, it’s even cuter)\nand pretty tiring too"
+    } ]
+  }, {
+    "tStartMs": 735567,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "So please look forward to it"
+    } ]
+  }, {
+    "tStartMs": 737433,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "and give it lots of love"
+    } ]
+  }, {
+    "tStartMs": 738967,
+    "dDurationMs": 1399,
+    "segs": [ {
+      "utf8": "(Byeee)\nThank you"
+    } ]
+  }, {
+    "tStartMs": 740367,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "[Merry Christmas to MY too]"
+    } ]
+  } ]
+}
