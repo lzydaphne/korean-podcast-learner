@@ -1,0 +1,1327 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 2255,
+    "dDurationMs": 686,
+    "segs": [ {
+      "utf8": "어!"
+    } ]
+  }, {
+    "tStartMs": 2942,
+    "dDurationMs": 1447,
+    "segs": [ {
+      "utf8": "선배님 안녕하십니까?"
+    } ]
+  }, {
+    "tStartMs": 8315,
+    "dDurationMs": 774,
+    "segs": [ {
+      "utf8": "뭐지?"
+    } ]
+  }, {
+    "tStartMs": 10025,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "어 왜 내 인사 안 받으시지...?"
+    } ]
+  }, {
+    "tStartMs": 13093,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "내가 뭐 잘못했나?"
+    } ]
+  }, {
+    "tStartMs": 15015,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "아 나 싫어하나?"
+    } ]
+  }, {
+    "tStartMs": 15957,
+    "dDurationMs": 1338,
+    "segs": [ {
+      "utf8": "날 왜 싫어하시지?"
+    } ]
+  }, {
+    "tStartMs": 18029,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "아 뭐지...?"
+    } ]
+  }, {
+    "tStartMs": 22881,
+    "dDurationMs": 884,
+    "segs": [ {
+      "utf8": "안녕하세요"
+    } ]
+  }, {
+    "tStartMs": 25779,
+    "dDurationMs": 1719,
+    "segs": [ {
+      "utf8": "X신 인사를 안 받아"
+    } ]
+  }, {
+    "tStartMs": 27755,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "응 인사를 안 받아"
+    } ]
+  }, {
+    "tStartMs": 29915,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "인사를 안 받고 그냥 지나가더라니까?"
+    } ]
+  }, {
+    "tStartMs": 32475,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "아냐 없어"
+    } ]
+  }, {
+    "tStartMs": 33842,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "그래서 내가 처음부터 끝까지 카톡을 다 다시 봤어...!"
+    } ]
+  }, {
+    "tStartMs": 37352,
+    "dDurationMs": 2283,
+    "segs": [ {
+      "utf8": "하... 진짜 나한테 무슨 문제가 있나?"
+    } ]
+  }, {
+    "tStartMs": 39905,
+    "dDurationMs": 2208,
+    "segs": [ {
+      "utf8": "나 진짜 너무 신경 쓰여...!"
+    } ]
+  }, {
+    "tStartMs": 42114,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "아 너무 신경 쓰여"
+    } ]
+  }, {
+    "tStartMs": 44182,
+    "dDurationMs": 2263,
+    "segs": [ {
+      "utf8": "맨날 해주던 걸 오늘만 안 해주니까..."
+    } ]
+  }, {
+    "tStartMs": 47145,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "그치?"
+    } ]
+  }, {
+    "tStartMs": 48067,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "내가 신경 쓰이면 전화라도 한 번 해보는 게 낫겠지?"
+    } ]
+  }, {
+    "tStartMs": 50684,
+    "dDurationMs": 2371,
+    "segs": [ {
+      "utf8": "아... 알겠어 어 끊어"
+    } ]
+  }, {
+    "tStartMs": 56139,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "아..."
+    } ]
+  }, {
+    "tStartMs": 60003,
+    "dDurationMs": 1223,
+    "segs": [ {
+      "utf8": "네 구내식당이죠?"
+    } ]
+  }, {
+    "tStartMs": 61227,
+    "dDurationMs": 2292,
+    "segs": [ {
+      "utf8": "식단표 업데이트가 안 돼가지고요"
+    } ]
+  }, {
+    "tStartMs": 65882,
+    "dDurationMs": 995,
+    "segs": [ {
+      "utf8": "야 규남아"
+    } ]
+  }, {
+    "tStartMs": 66878,
+    "dDurationMs": 857,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 68195,
+    "dDurationMs": 2316,
+    "segs": [ {
+      "utf8": "너 효원 선배한테 뭐 잘못한 거 있어?"
+    } ]
+  }, {
+    "tStartMs": 70645,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "어? 왜?"
+    } ]
+  }, {
+    "tStartMs": 72275,
+    "dDurationMs": 1921,
+    "segs": [ {
+      "utf8": "그 선배가 너 싸가지 없다 그랬대"
+    } ]
+  }, {
+    "tStartMs": 74197,
+    "dDurationMs": 718,
+    "segs": [ {
+      "utf8": "나?!"
+    } ]
+  }, {
+    "tStartMs": 75145,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "왜 누가 그래?"
+    } ]
+  }, {
+    "tStartMs": 76585,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "그거는 나도 몰라"
+    } ]
+  }, {
+    "tStartMs": 79276,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "아 어떡해..."
+    } ]
+  }, {
+    "tStartMs": 80815,
+    "dDurationMs": 2012,
+    "segs": [ {
+      "utf8": "아 나 뭐 잘못한 거 맞나 봐!"
+    } ]
+  }, {
+    "tStartMs": 82828,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "나 뭐 잘못했지?"
+    } ]
+  }, {
+    "tStartMs": 83740,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "아 진짜 어떡해!"
+    } ]
+  }, {
+    "tStartMs": 85039,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "아 나 어떡해...!"
+    } ]
+  }, {
+    "tStartMs": 86890,
+    "dDurationMs": 695,
+    "segs": [ {
+      "utf8": "규남 씨"
+    } ]
+  }, {
+    "tStartMs": 88005,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 88885,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "윤대리님한테 뭐 잘못했어요?"
+    } ]
+  }, {
+    "tStartMs": 90895,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "저요?"
+    } ]
+  }, {
+    "tStartMs": 91876,
+    "dDurationMs": 563,
+    "segs": [ {
+      "utf8": "왜요?"
+    } ]
+  }, {
+    "tStartMs": 92440,
+    "dDurationMs": 2773,
+    "segs": [ {
+      "utf8": "아침부터 오자마자 규남 씨가 어쩌고저쩌고 계속 얘기하던데"
+    } ]
+  }, {
+    "tStartMs": 96499,
+    "dDurationMs": 1258,
+    "segs": [ {
+      "utf8": "뭐 한두 번이에요?"
+    } ]
+  }, {
+    "tStartMs": 98486,
+    "dDurationMs": 696,
+    "segs": [ {
+      "utf8": "아 맞다 오늘 회식이래요"
+    } ]
+  }, {
+    "tStartMs": 99183,
+    "dDurationMs": 1583,
+    "segs": [ {
+      "utf8": "어떡해...!"
+    } ]
+  }, {
+    "tStartMs": 100767,
+    "dDurationMs": 3338,
+    "segs": [ {
+      "utf8": "아! 진짜 어떡해...!"
+    } ]
+  }, {
+    "tStartMs": 104435,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "회식 끝나고"
+    } ]
+  }, {
+    "tStartMs": 105351,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "언제 집 가서 언제 씻고 언제 자..."
+    } ]
+  }, {
+    "tStartMs": 108071,
+    "dDurationMs": 1634,
+    "segs": [ {
+      "utf8": "어떡해...!"
+    } ]
+  }, {
+    "tStartMs": 110403,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "어떡해"
+    } ]
+  }, {
+    "tStartMs": 115415,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "규남아"
+    } ]
+  }, {
+    "tStartMs": 117140,
+    "dDurationMs": 626,
+    "segs": [ {
+      "utf8": "네..."
+    } ]
+  }, {
+    "tStartMs": 117767,
+    "dDurationMs": 2158,
+    "segs": [ {
+      "utf8": "네가 지금 여기 왜 있는 거 같아?"
+    } ]
+  }, {
+    "tStartMs": 121125,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "잘 모르겠습니다 선배님..."
+    } ]
+  }, {
+    "tStartMs": 123391,
+    "dDurationMs": 826,
+    "segs": [ {
+      "utf8": "몰라?"
+    } ]
+  }, {
+    "tStartMs": 126415,
+    "dDurationMs": 2465,
+    "segs": [ {
+      "utf8": "너 어제 9시 수업 갈 때 엘리베이터 탔지?"
+    } ]
+  }, {
+    "tStartMs": 130579,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "네, 선배님"
+    } ]
+  }, {
+    "tStartMs": 131409,
+    "dDurationMs": 2079,
+    "segs": [ {
+      "utf8": "너 나 뛰어오는 거 봤는데 왜 안 잡아줬어?"
+    } ]
+  }, {
+    "tStartMs": 134530,
+    "dDurationMs": 545,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 135405,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "어 저 못 봤습니다..."
+    } ]
+  }, {
+    "tStartMs": 136985,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "못 봤다고?"
+    } ]
+  }, {
+    "tStartMs": 138905,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "너 나랑 눈 마주쳤잖아"
+    } ]
+  }, {
+    "tStartMs": 140439,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 141249,
+    "dDurationMs": 1539,
+    "segs": [ {
+      "utf8": "저 진짜 진짜 못 봤습니다...!"
+    } ]
+  }, {
+    "tStartMs": 142789,
+    "dDurationMs": 2086,
+    "segs": [ {
+      "utf8": "그럼 내가 거짓말하고 있다는 거네?"
+    } ]
+  }, {
+    "tStartMs": 145470,
+    "dDurationMs": 1092,
+    "segs": [ {
+      "utf8": "너는 못 봤는데"
+    } ]
+  }, {
+    "tStartMs": 146563,
+    "dDurationMs": 2382,
+    "segs": [ {
+      "utf8": "내가 봤다고 거짓말하고 있다는 거네"
+    } ]
+  }, {
+    "tStartMs": 149099,
+    "dDurationMs": 1154,
+    "segs": [ {
+      "utf8": "아니 그게 아니라요..."
+    } ]
+  }, {
+    "tStartMs": 150254,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "그게 아니야?"
+    } ]
+  }, {
+    "tStartMs": 151705,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "그럼 일부러 그랬다는 거네?"
+    } ]
+  }, {
+    "tStartMs": 153511,
+    "dDurationMs": 2281,
+    "segs": [ {
+      "utf8": "나 지각해서 F 받으라고 일부러 그랬다는 거네?"
+    } ]
+  }, {
+    "tStartMs": 157022,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "아닙니다..."
+    } ]
+  }, {
+    "tStartMs": 157925,
+    "dDurationMs": 580,
+    "segs": [ {
+      "utf8": "아니야?"
+    } ]
+  }, {
+    "tStartMs": 159735,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "그럼 내가 틀렸다는 거네?"
+    } ]
+  }, {
+    "tStartMs": 161855,
+    "dDurationMs": 1512,
+    "segs": [ {
+      "utf8": "아 말을 해봐!"
+    } ]
+  }, {
+    "tStartMs": 164020,
+    "dDurationMs": 1079,
+    "segs": [ {
+      "utf8": "아... 아닙니다"
+    } ]
+  }, {
+    "tStartMs": 165678,
+    "dDurationMs": 876,
+    "segs": [ {
+      "utf8": "야"
+    } ]
+  }, {
+    "tStartMs": 168123,
+    "dDurationMs": 1007,
+    "segs": [ {
+      "utf8": "아 왜 울어?"
+    } ]
+  }, {
+    "tStartMs": 172912,
+    "dDurationMs": 2455,
+    "segs": [ {
+      "utf8": "저는 선배님 좋아하는데..."
+    } ]
+  }, {
+    "tStartMs": 175781,
+    "dDurationMs": 2363,
+    "segs": [ {
+      "utf8": "선배님이 저 싫어하게 될까봐..."
+    } ]
+  }, {
+    "tStartMs": 180347,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "죄송합니다 선배님...!"
+    } ]
+  }, {
+    "tStartMs": 182435,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "아 울지 마 나 너 안 싫어해"
+    } ]
+  }, {
+    "tStartMs": 185805,
+    "dDurationMs": 992,
+    "segs": [ {
+      "utf8": "울지 마"
+    } ]
+  }, {
+    "tStartMs": 189255,
+    "dDurationMs": 1917,
+    "segs": [ {
+      "utf8": "죄송합니다...!"
+    } ]
+  }, {
+    "tStartMs": 191173,
+    "dDurationMs": 748,
+    "segs": [ {
+      "utf8": "아 됐어"
+    } ]
+  }, {
+    "tStartMs": 192354,
+    "dDurationMs": 683,
+    "segs": [ {
+      "utf8": "가 봐"
+    } ]
+  }, {
+    "tStartMs": 193158,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "네!"
+    } ]
+  }, {
+    "tStartMs": 196437,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "내 말 듣고 있어?!"
+    } ]
+  }, {
+    "tStartMs": 198567,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "네 듣고 있습니다 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 200201,
+    "dDurationMs": 1024,
+    "segs": [ {
+      "utf8": "그래 누가!"
+    } ]
+  }, {
+    "tStartMs": 201346,
+    "dDurationMs": 1631,
+    "segs": [ {
+      "utf8": "누가 업무 지시를 그렇게..."
+    } ]
+  }, {
+    "tStartMs": 202978,
+    "dDurationMs": 717,
+    "segs": [ {
+      "utf8": "하라고 했다고 그래?"
+    } ]
+  }, {
+    "tStartMs": 203696,
+    "dDurationMs": 1636,
+    "segs": [ {
+      "utf8": "난 그렇게 말한 적이 없는데...!"
+    } ]
+  }, {
+    "tStartMs": 205333,
+    "dDurationMs": 836,
+    "segs": [ {
+      "utf8": "네 맞습니다"
+    } ]
+  }, {
+    "tStartMs": 206170,
+    "dDurationMs": 575,
+    "segs": [ {
+      "utf8": "아니...!"
+    } ]
+  }, {
+    "tStartMs": 206746,
+    "dDurationMs": 2051,
+    "segs": [ {
+      "utf8": "진짜로 어디 가서 그렇게 얘기하지 마요"
+    } ]
+  }, {
+    "tStartMs": 208798,
+    "dDurationMs": 1598,
+    "segs": [ {
+      "utf8": "내가 시켜서 그렇게 한 거라고"
+    } ]
+  }, {
+    "tStartMs": 210397,
+    "dDurationMs": 1498,
+    "segs": [ {
+      "utf8": "네 진짜 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 212576,
+    "dDurationMs": 1003,
+    "segs": [ {
+      "utf8": "누... 누가 보면"
+    } ]
+  }, {
+    "tStartMs": 213580,
+    "dDurationMs": 2295,
+    "segs": [ {
+      "utf8": "내가 거짓말 하는 줄 알 거 아니야!"
+    } ]
+  }, {
+    "tStartMs": 216305,
+    "dDurationMs": 687,
+    "segs": [ {
+      "utf8": "네..."
+    } ]
+  }, {
+    "tStartMs": 217951,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "제대로 좀 해요"
+    } ]
+  }, {
+    "tStartMs": 219107,
+    "dDurationMs": 739,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 220091,
+    "dDurationMs": 1352,
+    "segs": [ {
+      "utf8": "진짜 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 222591,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "X신아"
+    } ]
+  }, {
+    "tStartMs": 226516,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "네 여보세요?"
+    } ]
+  }, {
+    "tStartMs": 227616,
+    "dDurationMs": 1052,
+    "segs": [ {
+      "utf8": "어 여보세요?"
+    } ]
+  }, {
+    "tStartMs": 228669,
+    "dDurationMs": 983,
+    "segs": [ {
+      "utf8": "야 김규남!"
+    } ]
+  }, {
+    "tStartMs": 229653,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "어 왜?"
+    } ]
+  }, {
+    "tStartMs": 230555,
+    "dDurationMs": 1957,
+    "segs": [ {
+      "utf8": "야야 오늘 저녁에 술 한잔 할래?"
+    } ]
+  }, {
+    "tStartMs": 232513,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "어 나 낮부터 약속 있는데?"
+    } ]
+  }, {
+    "tStartMs": 234342,
+    "dDurationMs": 824,
+    "segs": [ {
+      "utf8": "아 그래?"
+    } ]
+  }, {
+    "tStartMs": 235167,
+    "dDurationMs": 2052,
+    "segs": [ {
+      "utf8": "동아리 선배들이랑 우리 동기들이랑 해가지고"
+    } ]
+  }, {
+    "tStartMs": 237220,
+    "dDurationMs": 1716,
+    "segs": [ {
+      "utf8": "한 20명 다 같이 모일 건데"
+    } ]
+  }, {
+    "tStartMs": 239696,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "20명?"
+    } ]
+  }, {
+    "tStartMs": 240636,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "몇 시 부터인데?"
+    } ]
+  }, {
+    "tStartMs": 241667,
+    "dDurationMs": 2229,
+    "segs": [ {
+      "utf8": "7시긴 한데 너 안 되면 다음에 와!"
+    } ]
+  }, {
+    "tStartMs": 245416,
+    "dDurationMs": 1378,
+    "segs": [ {
+      "utf8": "아 나 갈래...!"
+    } ]
+  }, {
+    "tStartMs": 246795,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "너 약속 있다며 올 수 있어?"
+    } ]
+  }, {
+    "tStartMs": 248455,
+    "dDurationMs": 1392,
+    "segs": [ {
+      "utf8": "어 늦더라도 갈게"
+    } ]
+  }, {
+    "tStartMs": 249848,
+    "dDurationMs": 1218,
+    "segs": [ {
+      "utf8": "나만 빠지는 거 싫어!"
+    } ]
+  }, {
+    "tStartMs": 251067,
+    "dDurationMs": 1338,
+    "segs": [ {
+      "utf8": "나만 좀 빠지면 안 되냐...?"
+    } ]
+  }, {
+    "tStartMs": 252406,
+    "dDurationMs": 691,
+    "segs": [ {
+      "utf8": "야"
+    } ]
+  }, {
+    "tStartMs": 253098,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "네가 이 날 된다 그래서 그때로 잡은 거 아니야!"
+    } ]
+  }, {
+    "tStartMs": 255749,
+    "dDurationMs": 922,
+    "segs": [ {
+      "utf8": "아..."
+    } ]
+  }, {
+    "tStartMs": 257235,
+    "dDurationMs": 1022,
+    "segs": [ {
+      "utf8": "너네 다 올 거야?"
+    } ]
+  }, {
+    "tStartMs": 258257,
+    "dDurationMs": 796,
+    "segs": [ {
+      "utf8": "어"
+    } ]
+  }, {
+    "tStartMs": 259053,
+    "dDurationMs": 913,
+    "segs": [ {
+      "utf8": "우리 다 갈 거야"
+    } ]
+  }, {
+    "tStartMs": 260416,
+    "dDurationMs": 589,
+    "segs": [ {
+      "utf8": "그래?"
+    } ]
+  }, {
+    "tStartMs": 261766,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "그럼 오랜만에 셋이서 뭉치겠네..."
+    } ]
+  }, {
+    "tStartMs": 264106,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "알겠어 갈게"
+    } ]
+  }, {
+    "tStartMs": 267846,
+    "dDurationMs": 842,
+    "segs": [ {
+      "utf8": "아..."
+    } ]
+  }, {
+    "tStartMs": 268806,
+    "dDurationMs": 938,
+    "segs": [ {
+      "utf8": "가야지"
+    } ]
+  }, {
+    "tStartMs": 270018,
+    "dDurationMs": 1192,
+    "segs": [ {
+      "utf8": "셋이서 모인다는데"
+    } ]
+  }, {
+    "tStartMs": 274987,
+    "dDurationMs": 988,
+    "segs": [ {
+      "utf8": "김규남"
+    } ]
+  }, {
+    "tStartMs": 279029,
+    "dDurationMs": 1397,
+    "segs": [ {
+      "utf8": "안녕하십니까 선배님..."
+    } ]
+  }, {
+    "tStartMs": 281048,
+    "dDurationMs": 1652,
+    "segs": [ {
+      "utf8": "뭔 선배야 오글거려"
+    } ]
+  }, {
+    "tStartMs": 282716,
+    "dDurationMs": 1219,
+    "segs": [ {
+      "utf8": "그냥 언니라고 해"
+    } ]
+  }, {
+    "tStartMs": 285106,
+    "dDurationMs": 649,
+    "segs": [ {
+      "utf8": "네...!"
+    } ]
+  }, {
+    "tStartMs": 285756,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "솔직히 내가 아까 했던 말들"
+    } ]
+  }, {
+    "tStartMs": 287226,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "다 진심 아닌 거 알지?"
+    } ]
+  }, {
+    "tStartMs": 289536,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "네 알아요"
+    } ]
+  }, {
+    "tStartMs": 290318,
+    "dDurationMs": 2109,
+    "segs": [ {
+      "utf8": "진짜로 너 잘 되라고 해준 말이야"
+    } ]
+  }, {
+    "tStartMs": 292428,
+    "dDurationMs": 1088,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 293517,
+    "dDurationMs": 1499,
+    "segs": [ {
+      "utf8": "네 진짜 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 295017,
+    "dDurationMs": 1361,
+    "segs": [ {
+      "utf8": "나는 진짜로"
+    } ]
+  }, {
+    "tStartMs": 296379,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "그런 거 전혀 신경 안 쓰거든?"
+    } ]
+  }, {
+    "tStartMs": 297781,
+    "dDurationMs": 1031,
+    "segs": [ {
+      "utf8": "진짜 상관없고?"
+    } ]
+  }, {
+    "tStartMs": 299119,
+    "dDurationMs": 1304,
+    "segs": [ {
+      "utf8": "근데 네가 나 말고"
+    } ]
+  }, {
+    "tStartMs": 300424,
+    "dDurationMs": 912,
+    "segs": [ {
+      "utf8": "다른 선배한테 그러면"
+    } ]
+  }, {
+    "tStartMs": 301337,
+    "dDurationMs": 1548,
+    "segs": [ {
+      "utf8": "너 얼마나 많이 혼났을 거야"
+    } ]
+  }, {
+    "tStartMs": 302886,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "나 너 그거 생각해서 그런 거야"
+    } ]
+  }, {
+    "tStartMs": 304121,
+    "dDurationMs": 885,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 305286,
+    "dDurationMs": 2981,
+    "segs": [ {
+      "utf8": "네 저 근데 진짜 선배님이 말씀 안 해주셨으면"
+    } ]
+  }, {
+    "tStartMs": 308268,
+    "dDurationMs": 878,
+    "segs": [ {
+      "utf8": "진짜 몰랐을 거예요"
+    } ]
+  }, {
+    "tStartMs": 310174,
+    "dDurationMs": 1585,
+    "segs": [ {
+      "utf8": "아 진짜로 나 때는"
+    } ]
+  }, {
+    "tStartMs": 311760,
+    "dDurationMs": 1906,
+    "segs": [ {
+      "utf8": "나 엘베 타면 앞에 아무도 없어도"
+    } ]
+  }, {
+    "tStartMs": 313667,
+    "dDurationMs": 1629,
+    "segs": [ {
+      "utf8": "열림 버튼 10초 동안 누르고 있었어"
+    } ]
+  }, {
+    "tStartMs": 315297,
+    "dDurationMs": 866,
+    "segs": [ {
+      "utf8": "누구 올까봐"
+    } ]
+  }, {
+    "tStartMs": 316164,
+    "dDurationMs": 1012,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 317916,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "아 그럼 저도 앞으로 그렇게 하겠습니다!"
+    } ]
+  }, {
+    "tStartMs": 319886,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "그렇게까지 하라는 건 아니고"
+    } ]
+  }, {
+    "tStartMs": 321477,
+    "dDurationMs": 658,
+    "segs": [ {
+      "utf8": "그냥"
+    } ]
+  }, {
+    "tStartMs": 322318,
+    "dDurationMs": 997,
+    "segs": [ {
+      "utf8": "기본만 하라고"
+    } ]
+  }, {
+    "tStartMs": 323316,
+    "dDurationMs": 824,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 324141,
+    "dDurationMs": 1463,
+    "segs": [ {
+      "utf8": "네 감사합니다"
+    } ]
+  }, {
+    "tStartMs": 325605,
+    "dDurationMs": 2514,
+    "segs": [ {
+      "utf8": "너 진짜 다른 선배였으면 큰일 났어"
+    } ]
+  }, {
+    "tStartMs": 328120,
+    "dDurationMs": 855,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 328976,
+    "dDurationMs": 1292,
+    "segs": [ {
+      "utf8": "내 말 뭔 말인지 알죠?"
+    } ]
+  }, {
+    "tStartMs": 330269,
+    "dDurationMs": 817,
+    "segs": [ {
+      "utf8": "에?"
+    } ]
+  }, {
+    "tStartMs": 332148,
+    "dDurationMs": 943,
+    "segs": [ {
+      "utf8": "아 뭐 아무리"
+    } ]
+  }, {
+    "tStartMs": 333092,
+    "dDurationMs": 914,
+    "segs": [ {
+      "utf8": "그래 뭐 아무리"
+    } ]
+  }, {
+    "tStartMs": 334007,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "내가 뭐 실수로 그렇게 지시를 했다 하더라도"
+    } ]
+  }, {
+    "tStartMs": 336477,
+    "dDurationMs": 879,
+    "segs": [ {
+      "utf8": "본인이!"
+    } ]
+  }, {
+    "tStartMs": 337357,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "이렇게 제대로!"
+    } ]
+  }, {
+    "tStartMs": 338138,
+    "dDurationMs": 2149,
+    "segs": [ {
+      "utf8": "판단을 하고 처리를 했었어야지"
+    } ]
+  }, {
+    "tStartMs": 341949,
+    "dDurationMs": 717,
+    "segs": [ {
+      "utf8": "대리님"
+    } ]
+  }, {
+    "tStartMs": 343496,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "죄송한데 한마디만 해도 될까요?"
+    } ]
+  }, {
+    "tStartMs": 346506,
+    "dDurationMs": 610,
+    "segs": [ {
+      "utf8": "뭐요?"
+    } ]
+  }, {
+    "tStartMs": 348186,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "제가 이번 건 그렇게 진행하면 안 된다고"
+    } ]
+  }, {
+    "tStartMs": 350689,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "몇 번이나 말씀드렸는데"
+    } ]
+  }, {
+    "tStartMs": 352358,
+    "dDurationMs": 2334,
+    "segs": [ {
+      "utf8": "대리님이 저한테 일 하루 이틀 하냐면서"
+    } ]
+  }, {
+    "tStartMs": 354693,
+    "dDurationMs": 1893,
+    "segs": [ {
+      "utf8": "대리님 말대로 하라고 시키셨잖아요"
+    } ]
+  }, {
+    "tStartMs": 357206,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "뭐? 내가 언제?"
+    } ]
+  }, {
+    "tStartMs": 360839,
+    "dDurationMs": 1927,
+    "segs": [ {
+      "utf8": "메신저 기록 있는데 보여드릴까요?"
+    } ]
+  }, {
+    "tStartMs": 362767,
+    "dDurationMs": 2027,
+    "segs": [ {
+      "utf8": "아니면 회사 사람들 다 볼 수 있게 뽑아가지고"
+    } ]
+  }, {
+    "tStartMs": 364795,
+    "dDurationMs": 1141,
+    "segs": [ {
+      "utf8": "벽에다 붙여놓을까요?"
+    } ]
+  }, {
+    "tStartMs": 366778,
+    "dDurationMs": 698,
+    "segs": [ {
+      "utf8": "뭐?"
+    } ]
+  }, {
+    "tStartMs": 367477,
+    "dDurationMs": 889,
+    "segs": [ {
+      "utf8": "아 대리님..."
+    } ]
+  }, {
+    "tStartMs": 369362,
+    "dDurationMs": 1357,
+    "segs": [ {
+      "utf8": "아니 나이 차이도 얼마 안 나잖아"
+    } ]
+  }, {
+    "tStartMs": 370720,
+    "dDurationMs": 657,
+    "segs": [ {
+      "utf8": "태용아"
+    } ]
+  }, {
+    "tStartMs": 371761,
+    "dDurationMs": 660,
+    "segs": [ {
+      "utf8": "야"
+    } ]
+  }, {
+    "tStartMs": 372856,
+    "dDurationMs": 626,
+    "segs": [ {
+      "utf8": "너"
+    } ]
+  }, {
+    "tStartMs": 373679,
+    "dDurationMs": 805,
+    "segs": [ {
+      "utf8": "너 뭐하는 거야?"
+    } ]
+  }, {
+    "tStartMs": 374485,
+    "dDurationMs": 2061,
+    "segs": [ {
+      "utf8": "내 이름에 네 실수 묻히지 마"
+    } ]
+  }, {
+    "tStartMs": 377243,
+    "dDurationMs": 1427,
+    "segs": [ {
+      "utf8": "한 번만 더 이딴 식으로 하면"
+    } ]
+  }, {
+    "tStartMs": 378671,
+    "dDurationMs": 1346,
+    "segs": [ {
+      "utf8": "인사팀에 다 까발린다"
+    } ]
+  }, {
+    "tStartMs": 384094,
+    "dDurationMs": 952,
+    "segs": [ {
+      "utf8": "뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 385626,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "내 말 뭔 말인지 알지?"
+    } ]
+  }, {
+    "tStartMs": 388626,
+    "dDurationMs": 513,
+    "segs": [ {
+      "utf8": "네?"
+    } ]
+  }, {
+    "tStartMs": 389140,
+    "dDurationMs": 2056,
+    "segs": [ {
+      "utf8": "내 말 알아들었냐고 규남 씨"
+    } ]
+  }, {
+    "tStartMs": 391966,
+    "dDurationMs": 1539,
+    "segs": [ {
+      "utf8": "네 잘 알아들었습니다"
+    } ]
+  }, {
+    "tStartMs": 393506,
+    "dDurationMs": 2445,
+    "segs": [ {
+      "utf8": "내가 진짜 규남 씨 생각해서"
+    } ]
+  }, {
+    "tStartMs": 395952,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "이렇게 얘기해주는 거야"
+    } ]
+  }, {
+    "tStartMs": 396843,
+    "dDurationMs": 1272,
+    "segs": [ {
+      "utf8": "이건 진짜 새겨들어야 돼"
+    } ]
+  }, {
+    "tStartMs": 398116,
+    "dDurationMs": 1408,
+    "segs": [ {
+      "utf8": "네 진짜 죄송합니다"
+    } ]
+  }, {
+    "tStartMs": 399525,
+    "dDurationMs": 2513,
+    "segs": [ {
+      "utf8": "그래 아니 이렇게 잘 알아듣네"
+    } ]
+  }, {
+    "tStartMs": 402039,
+    "dDurationMs": 1403,
+    "segs": [ {
+      "utf8": "우리 잘 통하잖아요"
+    } ]
+  }, {
+    "tStartMs": 403576,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "나 때는!"
+    } ]
+  }, {
+    "tStartMs": 404916,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "우리가 알아서 다 했지"
+    } ]
+  }, {
+    "tStartMs": 406083,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "이렇게 친절하게 얘기해주는 사람이"
+    } ]
+  }, {
+    "tStartMs": 408154,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "없었어"
+    } ]
+  }, {
+    "tStartMs": 409156,
+    "dDurationMs": 787,
+    "segs": [ {
+      "utf8": "네 네 맞습니다"
+    } ]
+  }, {
+    "tStartMs": 409944,
+    "dDurationMs": 982,
+    "segs": [ {
+      "utf8": "내 말 뭔 말인지 알죠?"
+    } ]
+  }, {
+    "tStartMs": 411326,
+    "dDurationMs": 1247,
+    "segs": [ {
+      "utf8": "네 잘 알고 있습니다"
+    } ]
+  }, {
+    "tStartMs": 412983,
+    "dDurationMs": 783,
+    "segs": [ {
+      "utf8": "화이팅 해봅시다"
+    } ]
+  }, {
+    "tStartMs": 414336,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 415856,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "감사합니다"
+    } ]
+  } ]
+}
