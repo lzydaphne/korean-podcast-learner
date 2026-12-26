@@ -118,7 +118,9 @@ def _run_faster(faster_whisper, audio_path, model, device):
         model, device=device,
         compute_type="int8" if device == "cpu" else "default")
     segments, _ = whisper.transcribe(
-        str(audio_path), language="ko", vad_filter=True,
+        str(audio_path), language="ko",
+        # The filter takes speech over loud music for silence.
+        vad_filter=False,
         condition_on_previous_text=False, word_timestamps=True)
     return [
         {"start": seg.start, "end": seg.end, "text": seg.text}

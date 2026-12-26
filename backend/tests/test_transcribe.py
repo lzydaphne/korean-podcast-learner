@@ -20,6 +20,7 @@ class FakeWhisperModel:
 
     def transcribe(self, audio, **options):
         assert options["language"] == "ko"
+        assert options["vad_filter"] is False
 
         def segments():
             if self.device in self.failing:
