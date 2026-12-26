@@ -202,7 +202,8 @@ make screen-remote SCREEN_SSH=<host>
 
 `<host>` is a name from `~/.ssh/config`. The command installs RapidOCR and
 the CUDA libraries into `~/.podcast-learner` there (3.5 GB, no root needed;
-delete the folder to undo it) and tries the GPU. Then set
+delete the folder to undo it) and tries the GPU. You may move that folder to
+`~/<any folder>/podcast-learner`; the backend finds it there. Then set
 `PODCAST_LEARNER_SCREEN_SSH` to the same name, on Windows with
 `setx PODCAST_LEARNER_SCREEN_SSH <host>`, open a new terminal, and start the
 app again (`make autostart` too, if you use it).

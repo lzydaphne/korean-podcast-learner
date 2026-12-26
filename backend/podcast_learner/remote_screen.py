@@ -19,22 +19,28 @@ import zlib
 _LOG = logging.getLogger(__name__)
 
 TIMEOUT = 2 * 3600
-# Everything on the host is in ~/.podcast-learner.
-PYTHON = "~/.podcast-learner/venv/bin/python"
+# Everything on the host is in ~/.podcast-learner. The user may move that
+# folder to ~/<any folder>/podcast-learner.
+_FOLDER = (
+    "$(sh -c 'for d in ~/.podcast-learner ~/*/podcast-learner; do "
+    'if [ -x "$d/venv/bin/python" ]; then echo "$d"; exit; fi; done; '
+    "echo ~/.podcast-learner')")
+PYTHON = f'"{_FOLDER}/venv/bin/python"'
 # In the order in which they import each other.
 MODULES = ("errors", "screen")
 # ONNX Runtime 1.27 moved to CUDA 13, which needs a driver of 2025.
-SETUP = b"""
+SETUP = f"""
 set -e
 umask 077
 export PIP_NO_CACHE_DIR=1
-mkdir -p "$HOME/.podcast-learner"
-cd "$HOME/.podcast-learner"
+folder="{_FOLDER}"
+mkdir -p "$folder"
+cd "$folder"
 [ -x venv/bin/pip ] || python3 -m venv --clear venv
 venv/bin/python -m pip install --upgrade pip
 venv/bin/python -m pip install --upgrade 'rapidocr>=3.10' \\
     'opencv-python-headless>=4.10' 'onnxruntime-gpu[cuda,cudnn]>=1.20,<1.27'
-"""
+""".encode("ascii")
 _BOOTSTRAP = """
 import sys, types
 package = sys.modules["podcast_learner"] = types.ModuleType("podcast_learner")

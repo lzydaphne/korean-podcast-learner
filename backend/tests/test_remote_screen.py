@@ -125,6 +125,22 @@ def test_sources_survive_the_shell_of_the_host(tmp_path):
     assert "the best has 900" in done.stderr
 
 
+@pytest.mark.skipif(os.name == "nt", reason="the host runs a POSIX shell")
+@pytest.mark.parametrize("folder", [
+    ".podcast-learner", "work/podcast-learner", "my work/podcast-learner"])
+def test_folder_on_the_host_may_be_moved(tmp_path, folder):
+    python = tmp_path / folder / "venv" / "bin" / "python"
+    python.parent.mkdir(parents=True)
+    python.write_text('#!/bin/sh\necho "$0"\n')
+    python.chmod(0o755)
+
+    done = subprocess.run(
+        ["/bin/sh", "-c", remote_screen.PYTHON], capture_output=True,
+        text=True, env={"PATH": os.environ["PATH"], "HOME": str(tmp_path)})
+
+    assert done.stdout.strip() == str(python)
+
+
 def _gpus(monkeypatch, listing):
     monkeypatch.setattr(
         screen_worker.subprocess, "run",

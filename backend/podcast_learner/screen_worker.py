@@ -57,9 +57,9 @@ def gpu_engine():
 
     os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
     os.environ["CUDA_VISIBLE_DEVICES"] = pick_gpu()
-    # All that stays on the host is in this folder.
+    # All that stays on the host is in the folder of the environment.
     os.environ["CUDA_CACHE_PATH"] = str(
-        pathlib.Path.home() / ".podcast-learner" / "cuda-cache")
+        pathlib.Path(sys.prefix).parent / "cuda-cache")
     onnxruntime.preload_dlls()
     engine = screen.create_engine(GPU_PARAMS)
 
