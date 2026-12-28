@@ -1,0 +1,2467 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "Hello. / Yes. Welcome."
+    } ]
+  }, {
+    "tStartMs": 2535,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "This (fish-shaped bread) is for you."
+    } ]
+  }, {
+    "tStartMs": 3436,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "Wow! / Oh, really? Wow! Thank you!!!"
+    } ]
+  }, {
+    "tStartMs": 5005,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "(Happy dance)"
+    } ]
+  }, {
+    "tStartMs": 6539,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Five."
+    } ]
+  }, {
+    "tStartMs": 7240,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 8141,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 9376,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "One?"
+    } ]
+  }, {
+    "tStartMs": 11244,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "TTMIK teachers...?"
+    } ]
+  }, {
+    "tStartMs": 12379,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "One, two, three."
+    } ]
+  }, {
+    "tStartMs": 13813,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Excuse me. Is tteokbokki spicy?"
+    } ]
+  }, {
+    "tStartMs": 15682,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "It’s not spicy."
+    } ]
+  }, {
+    "tStartMs": 16950,
+    "dDurationMs": 3336,
+    "segs": [ {
+      "utf8": "Alright, I've arrived at Hongdae station."
+    } ]
+  }, {
+    "tStartMs": 20286,
+    "dDurationMs": 5606,
+    "segs": [ {
+      "utf8": "Today, I'm going to try some street food in Hongdae."
+    } ]
+  }, {
+    "tStartMs": 25892,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "But today, I'm not alone."
+    } ]
+  }, {
+    "tStartMs": 28628,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Right beside me!"
+    } ]
+  }, {
+    "tStartMs": 30830,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "Ta-da! / Huh? Seung-wan!"
+    } ]
+  }, {
+    "tStartMs": 32599,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "Hello!"
+    } ]
+  }, {
+    "tStartMs": 33633,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "(An Oscar nominee)"
+    } ]
+  }, {
+    "tStartMs": 34934,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "I'm here with Yeji today."
+    } ]
+  }, {
+    "tStartMs": 37437,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "How do you feel today? Are you a bit excited?"
+    } ]
+  }, {
+    "tStartMs": 40507,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "Yes, I'm so excited. Because I haven't eaten much"
+    } ]
+  }, {
+    "tStartMs": 44210,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "for this shooting. So, I'm really hungry now."
+    } ]
+  }, {
+    "tStartMs": 48915,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "(Moving quickly due to hunger)"
+    } ]
+  }, {
+    "tStartMs": 52252,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Are you going to pay for everything?"
+    } ]
+  }, {
+    "tStartMs": 55088,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": " No."
+    } ]
+  }, {
+    "tStartMs": 55955,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "Huh?"
+    } ]
+  }, {
+    "tStartMs": 56689,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "I didn't bring my wallet."
+    } ]
+  }, {
+    "tStartMs": 58658,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "Ah..."
+    } ]
+  }, {
+    "tStartMs": 59692,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "These days you can transfer money with your phone."
+    } ]
+  }, {
+    "tStartMs": 62962,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "Ah... haha."
+    } ]
+  }, {
+    "tStartMs": 63897,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 64964,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "You brought your phone, right? / Yes..."
+    } ]
+  }, {
+    "tStartMs": 68301,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "This is the food alley you're talking about, right?"
+    } ]
+  }, {
+    "tStartMs": 71404,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "That's correct."
+    } ]
+  }, {
+    "tStartMs": 72906,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "I heard there's a lot to eat here."
+    } ]
+  }, {
+    "tStartMs": 74974,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "Yes!!!"
+    } ]
+  }, {
+    "tStartMs": 78111,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "Let’s eat whatever we see right away. / This!"
+    } ]
+  }, {
+    "tStartMs": 81714,
+    "dDurationMs": 735,
+    "segs": [ {
+      "utf8": "What is it?"
+    } ]
+  }, {
+    "tStartMs": 82449,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "Chicken skewers! / Ah, okay!"
+    } ]
+  }, {
+    "tStartMs": 84517,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "Hello. / Yes. Welcome."
+    } ]
+  }, {
+    "tStartMs": 87120,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Is there one type of chicken skewer?"
+    } ]
+  }, {
+    "tStartMs": 90023,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "We have barbecue, seasoned, spicy, and cheese."
+    } ]
+  }, {
+    "tStartMs": 92392,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Shall we start with one cheese skewer? / Yes."
+    } ]
+  }, {
+    "tStartMs": 95028,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Do you take cards? / You can pay by bank transfer."
+    } ]
+  }, {
+    "tStartMs": 98531,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Wow... Cheese!"
+    } ]
+  }, {
+    "tStartMs": 100700,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "How much is it? / 4,000 won."
+    } ]
+  }, {
+    "tStartMs": 104604,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Here you go."
+    } ]
+  }, {
+    "tStartMs": 108274,
+    "dDurationMs": 4605,
+    "segs": [ {
+      "utf8": "There are various flavors, but why did you order just one?"
+    } ]
+  }, {
+    "tStartMs": 112879,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "To save room for other food."
+    } ]
+  }, {
+    "tStartMs": 115315,
+    "dDurationMs": 4838,
+    "segs": [ {
+      "utf8": "This is our first food, if we eat too much here, we won't be able to eat other things."
+    } ]
+  }, {
+    "tStartMs": 120153,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Right."
+    } ]
+  }, {
+    "tStartMs": 122188,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Thank you. / It's hot."
+    } ]
+  }, {
+    "tStartMs": 123990,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "Oh, it's hot!"
+    } ]
+  }, {
+    "tStartMs": 127594,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Hmm!"
+    } ]
+  }, {
+    "tStartMs": 130363,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "It's not too hot."
+    } ]
+  }, {
+    "tStartMs": 131798,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "It's delicious."
+    } ]
+  }, {
+    "tStartMs": 132866,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "Is it good? / Yes."
+    } ]
+  }, {
+    "tStartMs": 136269,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "Isn't it spicy?"
+    } ]
+  }, {
+    "tStartMs": 137303,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "It's not spicy."
+    } ]
+  }, {
+    "tStartMs": 138404,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "I think we made an excellent choice for our first meal."
+    } ]
+  }, {
+    "tStartMs": 142041,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "It’s so good. It's been a while since I had chicken skewers"
+    } ]
+  }, {
+    "tStartMs": 145545,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "it's really good."
+    } ]
+  }, {
+    "tStartMs": 148114,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "That was a leek, right? What you just had? / Yes."
+    } ]
+  }, {
+    "tStartMs": 150750,
+    "dDurationMs": 3404,
+    "segs": [ {
+      "utf8": "There's one piece of chicken and a leek."
+    } ]
+  }, {
+    "tStartMs": 154154,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "It tastes best when eaten with leeks for sure. / Right."
+    } ]
+  }, {
+    "tStartMs": 157891,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "I have a question,"
+    } ]
+  }, {
+    "tStartMs": 159859,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Are you eating it all by yourself?"
+    } ]
+  }, {
+    "tStartMs": 161728,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "LOL"
+    } ]
+  }, {
+    "tStartMs": 162962,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Or do I also get to eat some?"
+    } ]
+  }, {
+    "tStartMs": 164964,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "Eat. Eat. LOL"
+    } ]
+  }, {
+    "tStartMs": 168401,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "It's red so it looks spicy,"
+    } ]
+  }, {
+    "tStartMs": 171838,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "but it's not."
+    } ]
+  }, {
+    "tStartMs": 173806,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "It's sweet"
+    } ]
+  }, {
+    "tStartMs": 175141,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "and slightly spicy,"
+    } ]
+  }, {
+    "tStartMs": 177076,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "Sauce exactly how I like it."
+    } ]
+  }, {
+    "tStartMs": 180046,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Good. Next food!"
+    } ]
+  }, {
+    "tStartMs": 181581,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Let's rate it."
+    } ]
+  }, {
+    "tStartMs": 183983,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "On a scale of five..."
+    } ]
+  }, {
+    "tStartMs": 186186,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 187053,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "Two."
+    } ]
+  }, {
+    "tStartMs": 187620,
+    "dDurationMs": 668,
+    "segs": [ {
+      "utf8": "Three."
+    } ]
+  }, {
+    "tStartMs": 188288,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "Five! / Three!"
+    } ]
+  }, {
+    "tStartMs": 189455,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "Five?"
+    } ]
+  }, {
+    "tStartMs": 190623,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "I think I could eat like 5 of these."
+    } ]
+  }, {
+    "tStartMs": 192725,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Isn't that too generous?"
+    } ]
+  }, {
+    "tStartMs": 194160,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "It was just perfect for me. It was really delicious."
+    } ]
+  }, {
+    "tStartMs": 196095,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 197330,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "I gave it a 3 as a standard,"
+    } ]
+  }, {
+    "tStartMs": 199566,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "to rate the next food based off of this chicken skewer."
+    } ]
+  }, {
+    "tStartMs": 203803,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "The first one was really great. Right? / Yes."
+    } ]
+  }, {
+    "tStartMs": 207273,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Let's eat 10-won bread!"
+    } ]
+  }, {
+    "tStartMs": 209075,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "10-won bread? / Yes. Let's eat 10-won bread."
+    } ]
+  }, {
+    "tStartMs": 211344,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Is it here? / Yes. "
+    } ]
+  }, {
+    "tStartMs": 214147,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "The street looks like this,"
+    } ]
+  }, {
+    "tStartMs": 216249,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "and it's not very wide."
+    } ]
+  }, {
+    "tStartMs": 219586,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "But I've had 10-won bread at Gwangjang Market."
+    } ]
+  }, {
+    "tStartMs": 224157,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Really? Then eat it again."
+    } ]
+  }, {
+    "tStartMs": 226693,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 228628,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "This!"
+    } ]
+  }, {
+    "tStartMs": 230029,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Didn't you say you're going to eat 10-won bread? / No, no. I changed my mind."
+    } ]
+  }, {
+    "tStartMs": 233499,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Sausage hotteok? / No, this one."
+    } ]
+  }, {
+    "tStartMs": 235935,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Ah, egg bread."
+    } ]
+  }, {
+    "tStartMs": 237503,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "But I want to eat hotteok too, so what should we do?   "
+    } ]
+  }, {
+    "tStartMs": 239472,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "How about one hotteok and one egg bread?"
+    } ]
+  }, {
+    "tStartMs": 242575,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "But I also want to try the sweet potato mousse fish-shaped bread."
+    } ]
+  }, {
+    "tStartMs": 245845,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "But it seems like we'll be getting full here."
+    } ]
+  }, {
+    "tStartMs": 247947,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "Ah, really? Okay."
+    } ]
+  }, {
+    "tStartMs": 249282,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "One bacon cheese egg bread and one honey hotteok, please."
+    } ]
+  }, {
+    "tStartMs": 254187,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Let me help you with the payment."
+    } ]
+  }, {
+    "tStartMs": 257523,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "This (fish-shaped bread) is for you."
+    } ]
+  }, {
+    "tStartMs": 259125,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Wow! / Oh, really? Wow! Thank you!!!"
+    } ]
+  }, {
+    "tStartMs": 260760,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "The hotteok will take a little time."
+    } ]
+  }, {
+    "tStartMs": 262562,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "Thank you! / Awesome!"
+    } ]
+  }, {
+    "tStartMs": 263930,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "(Happy dance)"
+    } ]
+  }, {
+    "tStartMs": 267500,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "So good."
+    } ]
+  }, {
+    "tStartMs": 268835,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "This is my first time trying fish-shaped bread with sweet potato mousse."
+    } ]
+  }, {
+    "tStartMs": 272605,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Usually, it's filled with red bean paste."
+    } ]
+  }, {
+    "tStartMs": 274807,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Or choux cream."
+    } ]
+  }, {
+    "tStartMs": 276442,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "But this one has sweet potato mousse."
+    } ]
+  }, {
+    "tStartMs": 278411,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Wow... that must be delicious."
+    } ]
+  }, {
+    "tStartMs": 280046,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "It's really good."
+    } ]
+  }, {
+    "tStartMs": 280980,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "And there's a lot inside."
+    } ]
+  }, {
+    "tStartMs": 284550,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Feel free to drizzle some ketchup on it to suit your taste."
+    } ]
+  }, {
+    "tStartMs": 286886,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Want some ketchup?"
+    } ]
+  }, {
+    "tStartMs": 288054,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Ketchup... I don't mind."
+    } ]
+  }, {
+    "tStartMs": 290823,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "Why are you pouring so much when you said you'd only wanted a little?"
+    } ]
+  }, {
+    "tStartMs": 292859,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "I only poured it on top."
+    } ]
+  }, {
+    "tStartMs": 296529,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "It's really good."
+    } ]
+  }, {
+    "tStartMs": 298097,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Tastes like fried eggs."
+    } ]
+  }, {
+    "tStartMs": 300800,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "The ketchup makes it taste even more like fried eggs."
+    } ]
+  }, {
+    "tStartMs": 305638,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "The hotteok is really hot. / Is it?"
+    } ]
+  }, {
+    "tStartMs": 307373,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 310176,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "It's hot."
+    } ]
+  }, {
+    "tStartMs": 312645,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 313746,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "She's so kind."
+    } ]
+  }, {
+    "tStartMs": 315315,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "What does it taste like?"
+    } ]
+  }, {
+    "tStartMs": 317016,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "It tastes like egg, bread, and ketchup."
+    } ]
+  }, {
+    "tStartMs": 321721,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "(Describing taste) You're really bad at it!"
+    } ]
+  }, {
+    "tStartMs": 323890,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "But the weather is a bit chilly,"
+    } ]
+  }, {
+    "tStartMs": 327126,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "So it's perfect to eat this warm food outside right now."
+    } ]
+  }, {
+    "tStartMs": 331230,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "Right."
+    } ]
+  }, {
+    "tStartMs": 332498,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "Now the hotteok!"
+    } ]
+  }, {
+    "tStartMs": 333700,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "But it's a bit different from the hotteok I know."
+    } ]
+  }, {
+    "tStartMs": 337537,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "I've never seen one this thick before. / Me neither."
+    } ]
+  }, {
+    "tStartMs": 340473,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "Usually, they are bigger and flatter. / Yes."
+    } ]
+  }, {
+    "tStartMs": 345311,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "But she said it's really hot."
+    } ]
+  }, {
+    "tStartMs": 348815,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "The outside has cooled down a bit now."
+    } ]
+  }, {
+    "tStartMs": 351084,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "It's very crispy."
+    } ]
+  }, {
+    "tStartMs": 353019,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "But it has evolved a lot."
+    } ]
+  }, {
+    "tStartMs": 355722,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "It's not the hotteok I knew."
+    } ]
+  }, {
+    "tStartMs": 358124,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "Inside the hotteok, there's melted sugar"
+    } ]
+  }, {
+    "tStartMs": 361461,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "and cinnamon powder."
+    } ]
+  }, {
+    "tStartMs": 362729,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "So it's very sweet."
+    } ]
+  }, {
+    "tStartMs": 364731,
+    "dDurationMs": 5505,
+    "segs": [ {
+      "utf8": "The cinnamon powder keeps it from being too heavy to eat."
+    } ]
+  }, {
+    "tStartMs": 370236,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Can you taste the cinnamon now? / Yes."
+    } ]
+  }, {
+    "tStartMs": 373005,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "People who don't like cinnamon might not like hotteok."
+    } ]
+  }, {
+    "tStartMs": 376442,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "RIght."
+    } ]
+  }, {
+    "tStartMs": 377243,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "What percent full is your stomach now?"
+    } ]
+  }, {
+    "tStartMs": 379645,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "40%?"
+    } ]
+  }, {
+    "tStartMs": 380646,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Already?"
+    } ]
+  }, {
+    "tStartMs": 382448,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Try this part."
+    } ]
+  }, {
+    "tStartMs": 386486,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "There's honey here"
+    } ]
+  }, {
+    "tStartMs": 388654,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "and this part is hot."
+    } ]
+  }, {
+    "tStartMs": 390957,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "It might burn your tongue."
+    } ]
+  }, {
+    "tStartMs": 393259,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "It was good, right?"
+    } ]
+  }, {
+    "tStartMs": 394627,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 395328,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "How would you rate it?"
+    } ]
+  }, {
+    "tStartMs": 396562,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Let's move a bit away from the store to rate."
+    } ]
+  }, {
+    "tStartMs": 399198,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "For fairness."
+    } ]
+  }, {
+    "tStartMs": 400967,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "Hotteok, egg bread, fish-shaped bread. How would you rate for these three?"
+    } ]
+  }, {
+    "tStartMs": 405405,
+    "dDurationMs": 2802,
+    "segs": [ {
+      "utf8": "We had the fish-shaped bread first. So let's start with it."
+    } ]
+  }, {
+    "tStartMs": 408207,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Sounds good."
+    } ]
+  }, {
+    "tStartMs": 408908,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "One, two, three!"
+    } ]
+  }, {
+    "tStartMs": 410109,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Five."
+    } ]
+  }, {
+    "tStartMs": 411344,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 412111,
+    "dDurationMs": 768,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 413346,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "One?"
+    } ]
+  }, {
+    "tStartMs": 415748,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Fish-shaped bread wasn't really my style."
+    } ]
+  }, {
+    "tStartMs": 417450,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "It was so good for me."
+    } ]
+  }, {
+    "tStartMs": 418551,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "I think it can't be better than that."
+    } ]
+  }, {
+    "tStartMs": 422054,
+    "dDurationMs": 2103,
+    "segs": [ {
+      "utf8": "I mean, how can fish-shaped bread be better than that?"
+    } ]
+  }, {
+    "tStartMs": 424157,
+    "dDurationMs": 4304,
+    "segs": [ {
+      "utf8": "Come on, red bean and cream are much better."
+    } ]
+  }, {
+    "tStartMs": 428461,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 429195,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "For me, it was good."
+    } ]
+  }, {
+    "tStartMs": 430563,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 432565,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Excuse me."
+    } ]
+  }, {
+    "tStartMs": 434367,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "TTMIK teachers...?"
+    } ]
+  }, {
+    "tStartMs": 435535,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Right."
+    } ]
+  }, {
+    "tStartMs": 437103,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Hi."
+    } ]
+  }, {
+    "tStartMs": 438871,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "I studied Korean watching your YouTube..."
+    } ]
+  }, {
+    "tStartMs": 442108,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "Oh, did you? / Thank you."
+    } ]
+  }, {
+    "tStartMs": 445812,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "I came here for a trip. / Ah, really?"
+    } ]
+  }, {
+    "tStartMs": 447713,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "Are you on a trip? / Yes."
+    } ]
+  }, {
+    "tStartMs": 449115,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "I can't believe this."
+    } ]
+  }, {
+    "tStartMs": 452552,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Where are you from?"
+    } ]
+  }, {
+    "tStartMs": 453820,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "New York City. I come from New York City."
+    } ]
+  }, {
+    "tStartMs": 456589,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "You came here from New York? / Yes."
+    } ]
+  }, {
+    "tStartMs": 457957,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 459258,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "Are you traveling in Seoul? / Yes."
+    } ]
+  }, {
+    "tStartMs": 462495,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "Yes, Hongdae. I'm in Seoul, and also..."
+    } ]
+  }, {
+    "tStartMs": 466566,
+    "dDurationMs": 6706,
+    "segs": [ {
+      "utf8": "Gwangju in Gyeonggi Province and Gwangju in Jeolla Province, and Daegu."
+    } ]
+  }, {
+    "tStartMs": 473272,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "You traveled quite far..."
+    } ]
+  }, {
+    "tStartMs": 475341,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "You've been to many places. / Yes."
+    } ]
+  }, {
+    "tStartMs": 478478,
+    "dDurationMs": 3269,
+    "segs": [ {
+      "utf8": "We were shooting a YouTube video just now. / Really?"
+    } ]
+  }, {
+    "tStartMs": 482482,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "Broadcast? Live? / Not live. Just a video."
+    } ]
+  }, {
+    "tStartMs": 486452,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "One, two, three."
+    } ]
+  }, {
+    "tStartMs": 490256,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Thank you for saying hello. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 493159,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "Goodbye. / Yes."
+    } ]
+  }, {
+    "tStartMs": 493726,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Good luck on your trip! / Enjoy your trip."
+    } ]
+  }, {
+    "tStartMs": 496262,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 497797,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Wow! Someone recognized us."
+    } ]
+  }, {
+    "tStartMs": 501267,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "One of the TTMIK learners recognized us."
+    } ]
+  }, {
+    "tStartMs": 504403,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "I'm so grateful. / His Korean was great."
+    } ]
+  }, {
+    "tStartMs": 508441,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Of course. He's studied with TTMIK."
+    } ]
+  }, {
+    "tStartMs": 510543,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "He even distinguishes Gwangju in Jeolla Province and Gwangju in Gyeonggi Province."
+    } ]
+  }, {
+    "tStartMs": 512812,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Exactly. That's exactly what you say."
+    } ]
+  }, {
+    "tStartMs": 515248,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Gwangju in Jeolla Province, Gwangju in Gyeonggi Province. / Right."
+    } ]
+  }, {
+    "tStartMs": 518017,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "His words were so accurate. / It was nice to meet him."
+    } ]
+  }, {
+    "tStartMs": 521220,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "If any of you happen to meet us on the street, please say hello."
+    } ]
+  }, {
+    "tStartMs": 524590,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Please say hello. We... / We'll be very happy."
+    } ]
+  }, {
+    "tStartMs": 527960,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "We're happy right now."
+    } ]
+  }, {
+    "tStartMs": 529996,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Alright. We should continue what we were doing."
+    } ]
+  }, {
+    "tStartMs": 531864,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "The three foods we just ate."
+    } ]
+  }, {
+    "tStartMs": 534534,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "Fish shaped-bread bread, egg bread, and hotteok."
+    } ]
+  }, {
+    "tStartMs": 538604,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "So, what was the second food?"
+    } ]
+  }, {
+    "tStartMs": 541107,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Egg bread."
+    } ]
+  }, {
+    "tStartMs": 543242,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "One, two, three!"
+    } ]
+  }, {
+    "tStartMs": 544710,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Three. / Three."
+    } ]
+  }, {
+    "tStartMs": 546178,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "I'm not a big fan of egg bread, actually."
+    } ]
+  }, {
+    "tStartMs": 548381,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Egg bread "
+    } ]
+  }, {
+    "tStartMs": 550116,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "looks really delicious,"
+    } ]
+  }, {
+    "tStartMs": 552218,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "and it smells good too,"
+    } ]
+  }, {
+    "tStartMs": 553920,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "but when you eat it,"
+    } ]
+  }, {
+    "tStartMs": 555955,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "it doesn't taste as rich as it smells. That's how I feel."
+    } ]
+  }, {
+    "tStartMs": 560960,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "If you like eggs, you might like it."
+    } ]
+  }, {
+    "tStartMs": 563829,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "Try it later."
+    } ]
+  }, {
+    "tStartMs": 565031,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "It's not that egg bread there was bad,"
+    } ]
+  }, {
+    "tStartMs": 567633,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "It just tasted like how egg bread usually tastes."
+    } ]
+  }, {
+    "tStartMs": 570102,
+    "dDurationMs": 5673,
+    "segs": [ {
+      "utf8": "Still, the fact that you can consume"
+    } ]
+  }, {
+    "tStartMs": 575775,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Next."
+    } ]
+  }, {
+    "tStartMs": 577043,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "What was it? / Hotteok."
+    } ]
+  }, {
+    "tStartMs": 579111,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "One Two Three!"
+    } ]
+  }, {
+    "tStartMs": 580613,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "4.5. / 5."
+    } ]
+  }, {
+    "tStartMs": 581781,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Oh, really? LOL / Yes."
+    } ]
+  }, {
+    "tStartMs": 583282,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "The chicken skewer is your first pick? LOL"
+    } ]
+  }, {
+    "tStartMs": 585518,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Why? The chicken skewer was really good."
+    } ]
+  }, {
+    "tStartMs": 587520,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "I really enjoyed the hotteok."
+    } ]
+  }, {
+    "tStartMs": 589488,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "I don't think any hotteok can be better than this."
+    } ]
+  }, {
+    "tStartMs": 593526,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "I enjoyed it too."
+    } ]
+  }, {
+    "tStartMs": 595027,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "But I'm taking off 0.5 because it was too hot."
+    } ]
+  }, {
+    "tStartMs": 597229,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "LOL"
+    } ]
+  }, {
+    "tStartMs": 598931,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "What? That's not fair."
+    } ]
+  }, {
+    "tStartMs": 600132,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "I burned my tongue."
+    } ]
+  }, {
+    "tStartMs": 601867,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "So, I took off 0.5."
+    } ]
+  }, {
+    "tStartMs": 603936,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "It was quite different from the hotteok I used to eat when I was young."
+    } ]
+  }, {
+    "tStartMs": 607807,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "But it felt upgraded."
+    } ]
+  }, {
+    "tStartMs": 609909,
+    "dDurationMs": 5105,
+    "segs": [ {
+      "utf8": "Really delicious, crispy, and sweet. I really want to eat it again."
+    } ]
+  }, {
+    "tStartMs": 615715,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "By the way, how full are you now?"
+    } ]
+  }, {
+    "tStartMs": 618417,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "Right now? About 50%?"
+    } ]
+  }, {
+    "tStartMs": 620720,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Okay. Then let's find the next food... / We need to eat quickly!"
+    } ]
+  }, {
+    "tStartMs": 623222,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Hurry up."
+    } ]
+  }, {
+    "tStartMs": 625191,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "The tanghulu you said you wanted to try earlier."
+    } ]
+  }, {
+    "tStartMs": 627059,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Should we try it now?"
+    } ]
+  }, {
+    "tStartMs": 628227,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Finally."
+    } ]
+  }, {
+    "tStartMs": 630062,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "Hello. / Hello."
+    } ]
+  }, {
+    "tStartMs": 632765,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "I want to try this."
+    } ]
+  }, {
+    "tStartMs": 634433,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "Strawberry plus fresh pineapple?"
+    } ]
+  }, {
+    "tStartMs": 637169,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "One? Yes?"
+    } ]
+  }, {
+    "tStartMs": 638471,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Yes. I'll help you with the payment."
+    } ]
+  }, {
+    "tStartMs": 640806,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "By the way, tanghulu is really trendy these days. / Yes, it's really popular."
+    } ]
+  }, {
+    "tStartMs": 644877,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "Enjoy your meal. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 647647,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "There are new tanghulu shops popping up here and there,"
+    } ]
+  }, {
+    "tStartMs": 651851,
+    "dDurationMs": 5438,
+    "segs": [ {
+      "utf8": "and when you look around the streets, you see a lot of people eating tanghulu."
+    } ]
+  }, {
+    "tStartMs": 657289,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "Shall we try it here?/ Sure."
+    } ]
+  }, {
+    "tStartMs": 662862,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "How does it taste?"
+    } ]
+  }, {
+    "tStartMs": 666599,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "I'm not good with sour things, but it's a bit sour."
+    } ]
+  }, {
+    "tStartMs": 669702,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "I've never seen anyone describe tanghulu as sour after trying it."
+    } ]
+  }, {
+    "tStartMs": 673639,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "It's really cold."
+    } ]
+  }, {
+    "tStartMs": 676342,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "My teeth really hurt."
+    } ]
+  }, {
+    "tStartMs": 678177,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "I'll just try the pineapple."
+    } ]
+  }, {
+    "tStartMs": 680846,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "How do you eat this?"
+    } ]
+  }, {
+    "tStartMs": 682214,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "Slowly lift the paper cup up."
+    } ]
+  }, {
+    "tStartMs": 687086,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "I can't do it."
+    } ]
+  }, {
+    "tStartMs": 691290,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "It's usually said to be sweet"
+    } ]
+  }, {
+    "tStartMs": 694326,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "it is sweet, but "
+    } ]
+  }, {
+    "tStartMs": 695961,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "I find it sour and cold."
+    } ]
+  }, {
+    "tStartMs": 698330,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "Try it."
+    } ]
+  }, {
+    "tStartMs": 705838,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Oh, it's cold."
+    } ]
+  }, {
+    "tStartMs": 707039,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "Right?"
+    } ]
+  }, {
+    "tStartMs": 708641,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "If you're curious about where you have cavities in your mouth,"
+    } ]
+  }, {
+    "tStartMs": 711777,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "you can eat this."
+    } ]
+  }, {
+    "tStartMs": 713279,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Are they there? / I think so."
+    } ]
+  }, {
+    "tStartMs": 715681,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I've had tanghulu many times before,"
+    } ]
+  }, {
+    "tStartMs": 718117,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "but this is the first time I've had it this cold."
+    } ]
+  }, {
+    "tStartMs": 720753,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "The previous ones I had were more delicious."
+    } ]
+  }, {
+    "tStartMs": 723723,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "Rating. / Rating?"
+    } ]
+  }, {
+    "tStartMs": 725758,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "One, two, three."
+    } ]
+  }, {
+    "tStartMs": 727626,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "One. / One point five."
+    } ]
+  }, {
+    "tStartMs": 729595,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "What would you have rated the regular ones?"
+    } ]
+  }, {
+    "tStartMs": 731530,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "Normally, I would have been at least a 3."
+    } ]
+  }, {
+    "tStartMs": 734200,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 735634,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "Okay, okay. Let's move on."
+    } ]
+  }, {
+    "tStartMs": 738471,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "Hongdae street got darker"
+    } ]
+  }, {
+    "tStartMs": 742575,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "There are many people busking here, right?"
+    } ]
+  }, {
+    "tStartMs": 745878,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "That's correct."
+    } ]
+  }, {
+    "tStartMs": 752551,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "This is the main street of Hongdae,"
+    } ]
+  }, {
+    "tStartMs": 756422,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "where tourists visit the most,"
+    } ]
+  }, {
+    "tStartMs": 759325,
+    "dDurationMs": 5038,
+    "segs": [ {
+      "utf8": "but it's the least visited place by Hongik University students."
+    } ]
+  }, {
+    "tStartMs": 765264,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "If you go this way, you'll find street food vendors, right?"
+    } ]
+  }, {
+    "tStartMs": 768901,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "That's correct."
+    } ]
+  }, {
+    "tStartMs": 770302,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "Near Hongdae Station exit 8 and exit 9,"
+    } ]
+  }, {
+    "tStartMs": 774740,
+    "dDurationMs": 5039,
+    "segs": [ {
+      "utf8": "there are many street food carts. Let's go there."
+    } ]
+  }, {
+    "tStartMs": 779779,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "Yes. They’re here, but can you eat more?"
+    } ]
+  }, {
+    "tStartMs": 783616,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "Yes, but this is the last round."
+    } ]
+  }, {
+    "tStartMs": 787353,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Every cart is crowded."
+    } ]
+  }, {
+    "tStartMs": 791857,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "Excuse me. Is tteokbokki spicy?"
+    } ]
+  }, {
+    "tStartMs": 794960,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "It’s not spicy. / Then..."
+    } ]
+  }, {
+    "tStartMs": 797830,
+    "dDurationMs": 4271,
+    "segs": [ {
+      "utf8": "One fish cake, one tteokbokki, one mini gimbap. How much is it in total?"
+    } ]
+  }, {
+    "tStartMs": 802101,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "8,500 won."
+    } ]
+  }, {
+    "tStartMs": 803602,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I’ll take one of each like that. / Okay."
+    } ]
+  }, {
+    "tStartMs": 806038,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Do you take cash?"
+    } ]
+  }, {
+    "tStartMs": 807673,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Oh! Do you take cards?"
+    } ]
+  }, {
+    "tStartMs": 809141,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "We don’t take cards. Cash or bank transfer?"
+    } ]
+  }, {
+    "tStartMs": 812278,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "I'll go with a bank transfer. / Okay."
+    } ]
+  }, {
+    "tStartMs": 815548,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "Wow..."
+    } ]
+  }, {
+    "tStartMs": 816715,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "I've never seen such big fish cakes before."
+    } ]
+  }, {
+    "tStartMs": 819018,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "That's right. Usually, there's just one piece of fish cake, but there seem to be two."
+    } ]
+  }, {
+    "tStartMs": 821921,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "This one has two pieces."
+    } ]
+  }, {
+    "tStartMs": 824890,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "These days, many places charge 1,000 won for one piece."
+    } ]
+  }, {
+    "tStartMs": 827493,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "Prices have gone up a lot, right?"
+    } ]
+  }, {
+    "tStartMs": 829328,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Look at the steam."
+    } ]
+  }, {
+    "tStartMs": 832097,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Do you know how to cool it down quickly?"
+    } ]
+  }, {
+    "tStartMs": 834366,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Just spin it like this. / Really?"
+    } ]
+  }, {
+    "tStartMs": 837269,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "You can handle hot food."
+    } ]
+  }, {
+    "tStartMs": 839271,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "It's a bit spicy."
+    } ]
+  }, {
+    "tStartMs": 841607,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "With the soy sauce like this..."
+    } ]
+  }, {
+    "tStartMs": 850516,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Mini gimbap."
+    } ]
+  }, {
+    "tStartMs": 851951,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "I get a craving for this from time to time."
+    } ]
+  }, {
+    "tStartMs": 854887,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "You should dip it in the tteok-bo-kki sauce."
+    } ]
+  }, {
+    "tStartMs": 865631,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "It's good."
+    } ]
+  }, {
+    "tStartMs": 867633,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Tteok-bo-kki is really tasty."
+    } ]
+  }, {
+    "tStartMs": 870569,
+    "dDurationMs": 4605,
+    "segs": [ {
+      "utf8": "This is my first time trying street food in Hongdae."
+    } ]
+  }, {
+    "tStartMs": 875441,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "You're eating it from the best place for sure."
+    } ]
+  }, {
+    "tStartMs": 878510,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "It's good, though. / You're eating it from the best place."
+    } ]
+  }, {
+    "tStartMs": 881614,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "Thank you. / Bye."
+    } ]
+  }, {
+    "tStartMs": 883215,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Yes. Thank you."
+    } ]
+  }, {
+    "tStartMs": 884984,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Welcome. / Hello."
+    } ]
+  }, {
+    "tStartMs": 887653,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "The mixed one for 3,000 won, please."
+    } ]
+  }, {
+    "tStartMs": 892091,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "Do you take cards? / You can pay by bank transfer."
+    } ]
+  }, {
+    "tStartMs": 895995,
+    "dDurationMs": 5138,
+    "segs": [ {
+      "utf8": "For the last food, we bought walnut bread and peanut bread takeout."
+    } ]
+  }, {
+    "tStartMs": 901133,
+    "dDurationMs": 3771,
+    "segs": [ {
+      "utf8": "Once we finish this, we might not have room for more, right?"
+    } ]
+  }, {
+    "tStartMs": 904904,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "But we had a lot, right?"
+    } ]
+  }, {
+    "tStartMs": 907373,
+    "dDurationMs": 4437,
+    "segs": [ {
+      "utf8": "Then, over there What's the name of that park again?"
+    } ]
+  }, {
+    "tStartMs": 911810,
+    "dDurationMs": 2837,
+    "segs": [ {
+      "utf8": "Gyeongui Line Forest Park?"
+    } ]
+  }, {
+    "tStartMs": 914647,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "Yes. Let's eat this there."
+    } ]
+  }, {
+    "tStartMs": 917716,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "Sounds good."
+    } ]
+  }, {
+    "tStartMs": 920052,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "We’ve sat down on a bench at Gyeongui Line Forest Park."
+    } ]
+  }, {
+    "tStartMs": 923923,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "It's already nighttime. / I know."
+    } ]
+  }, {
+    "tStartMs": 927326,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "This is the first time we've filmed at such a late hour."
+    } ]
+  }, {
+    "tStartMs": 929795,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "That's true."
+    } ]
+  }, {
+    "tStartMs": 931196,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "Shall we try our takeout?"
+    } ]
+  }, {
+    "tStartMs": 933032,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Sure."
+    } ]
+  }, {
+    "tStartMs": 934967,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Ta-da!"
+    } ]
+  }, {
+    "tStartMs": 936168,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Which one is the walnut bread and which one is the peanut cookie"
+    } ]
+  }, {
+    "tStartMs": 939538,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "You can tell at a glance, right?"
+    } ]
+  }, {
+    "tStartMs": 941407,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "This is the walnut bread, and this is the peanut bread."
+    } ]
+  }, {
+    "tStartMs": 945110,
+    "dDurationMs": 4138,
+    "segs": [ {
+      "utf8": "I'll try the walnut bread first."
+    } ]
+  }, {
+    "tStartMs": 949949,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Mmm!"
+    } ]
+  }, {
+    "tStartMs": 951717,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "I dropped some."
+    } ]
+  }, {
+    "tStartMs": 953953,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "You should eat it within 3 seconds."
+    } ]
+  }, {
+    "tStartMs": 956522,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "This is really unique."
+    } ]
+  }, {
+    "tStartMs": 958824,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "Originally, the inside should be– black."
+    } ]
+  }, {
+    "tStartMs": 962027,
+    "dDurationMs": 3037,
+    "segs": [ {
+      "utf8": "But it's white."
+    } ]
+  }, {
+    "tStartMs": 965064,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "But it tastes like red beans."
+    } ]
+  }, {
+    "tStartMs": 967266,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "The taste is the same."
+    } ]
+  }, {
+    "tStartMs": 969201,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "It's good."
+    } ]
+  }, {
+    "tStartMs": 971570,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "Then, I'll try the peanut bread."
+    } ]
+  }, {
+    "tStartMs": 976642,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Was there a peanut inside?"
+    } ]
+  }, {
+    "tStartMs": 978110,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "There is, do you want to see?"
+    } ]
+  }, {
+    "tStartMs": 979445,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "No... haha."
+    } ]
+  }, {
+    "tStartMs": 980679,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "It's got a peanut inside."
+    } ]
+  }, {
+    "tStartMs": 982948,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "By the way, it's going to get really cold starting next week."
+    } ]
+  }, {
+    "tStartMs": 985617,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "I love fall, but it's too short."
+    } ]
+  }, {
+    "tStartMs": 988487,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "That's true."
+    } ]
+  }, {
+    "tStartMs": 989555,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "Ginkgo trees are really beautiful in the fall,"
+    } ]
+  }, {
+    "tStartMs": 993525,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "but the ginkgo nuts fall to the ground,"
+    } ]
+  }, {
+    "tStartMs": 995961,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "so it stinks a bit here now, right?"
+    } ]
+  }, {
+    "tStartMs": 997496,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "That's right. LOL"
+    } ]
+  }, {
+    "tStartMs": 999231,
+    "dDurationMs": 3937,
+    "segs": [ {
+      "utf8": "Stepping on ginkgo nuts produces a very unpleasant smell, you know."
+    } ]
+  }, {
+    "tStartMs": 1003168,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "Right."
+    } ]
+  }, {
+    "tStartMs": 1004470,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "I stepped on them."
+    } ]
+  }, {
+    "tStartMs": 1005738,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "You stepped on them? / Yes."
+    } ]
+  }, {
+    "tStartMs": 1007339,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "This smell might be coming from me."
+    } ]
+  }, {
+    "tStartMs": 1010175,
+    "dDurationMs": 4972,
+    "segs": [ {
+      "utf8": "But today, walking around Hongdae like this,"
+    } ]
+  }, {
+    "tStartMs": 1015147,
+    "dDurationMs": 3937,
+    "segs": [ {
+      "utf8": "trying street food and filming,"
+    } ]
+  }, {
+    "tStartMs": 1019084,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "How was it?"
+    } ]
+  }, {
+    "tStartMs": 1021186,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "It was fun."
+    } ]
+  }, {
+    "tStartMs": 1022388,
+    "dDurationMs": 4971,
+    "segs": [ {
+      "utf8": "And surprisingly, I wasn’t as concerned with people’s stares as I thought I’d be. "
+    } ]
+  }, {
+    "tStartMs": 1027359,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Really? Do you want to try doing it alone?"
+    } ]
+  }, {
+    "tStartMs": 1029795,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "No."
+    } ]
+  }, {
+    "tStartMs": 1031163,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Really no, thank you."
+    } ]
+  }, {
+    "tStartMs": 1033298,
+    "dDurationMs": 3671,
+    "segs": [ {
+      "utf8": "So, everyone. Today, we tried street food in Hongdae."
+    } ]
+  }, {
+    "tStartMs": 1036969,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "How was it?"
+    } ]
+  }, {
+    "tStartMs": 1038404,
+    "dDurationMs": 4371,
+    "segs": [ {
+      "utf8": "Was there any street food you wanted to try the most?"
+    } ]
+  }, {
+    "tStartMs": 1042775,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "If there were, please let us know in the comments."
+    } ]
+  }, {
+    "tStartMs": 1045310,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "And if you enjoyed today's video,"
+    } ]
+  }, {
+    "tStartMs": 1047746,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "please be sure to like and leave a comment."
+    } ]
+  }, {
+    "tStartMs": 1050616,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Bye!"
+    } ]
+  } ]
+}
