@@ -1,0 +1,2911 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "여러분 메리 크리스마스! 예이!"
+    } ]
+  }, {
+    "tStartMs": 4510,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "이 팟캐스트가 올라가는 날이"
+    } ]
+  }, {
+    "tStartMs": 6440,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "딱 2026년 12월 25일 크리스마스더라고요."
+    } ]
+  }, {
+    "tStartMs": 10740,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "그래서 이번에는 저도 놓칠 수 없어서"
+    } ]
+  }, {
+    "tStartMs": 13390,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "크리스마스 특집 에피소드를 준비해 봤는데"
+    } ]
+  }, {
+    "tStartMs": 16880,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "여러분들은 크리스마스, 오늘 어떤 특별한 계획 있으신가요?"
+    } ]
+  }, {
+    "tStartMs": 21270,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "가족들하고 보내시는 분들도 있을 거고,"
+    } ]
+  }, {
+    "tStartMs": 24150,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "친구들이랑 보내는 분들도 있을 거고,"
+    } ]
+  }, {
+    "tStartMs": 26670,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "아니면 집에서 특별한 일 없이 보내시는 분들도 있을 거고,"
+    } ]
+  }, {
+    "tStartMs": 30740,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "혹은 크리스마스가 휴일이 아닌 나라에 계셔서"
+    } ]
+  }, {
+    "tStartMs": 34530,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "일하시는 분들도 분명히 있을 거라고 생각을 합니다."
+    } ]
+  }, {
+    "tStartMs": 37980,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "그렇게 다양한 모습으로 크리스마스를 보내고 계실 것 같은데,"
+    } ]
+  }, {
+    "tStartMs": 42640,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "저 역시 이번 크리스마스에 특별히 먹는 음식이라든가"
+    } ]
+  }, {
+    "tStartMs": 47480,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "특별히 하는 활동이 딱히 없어요."
+    } ]
+  }, {
+    "tStartMs": 50440,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "그도 그럴 것이 한국이 크리스마스 문화가"
+    } ]
+  }, {
+    "tStartMs": 54540,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "그렇게 특별한 게 있지 않거든요."
+    } ]
+  }, {
+    "tStartMs": 58160,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "제가 이번 팟캐스트를 준비해 보면서"
+    } ]
+  }, {
+    "tStartMs": 60690,
+    "dDurationMs": 4189,
+    "segs": [ {
+      "utf8": "한국의 크리스마스가 왜 특별히 먹는 음식이나"
+    } ]
+  }, {
+    "tStartMs": 64879,
+    "dDurationMs": 3041,
+    "segs": [ {
+      "utf8": "특별히 하는 게 없을까를 생각을 해봤는데"
+    } ]
+  }, {
+    "tStartMs": 67920,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "약간 한국의 크리스마스는 어린이날이랑 비슷한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 72920,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "어린이날."
+    } ]
+  }, {
+    "tStartMs": 74490,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "한국에는 5월 5일 어린이날이 있는데요."
+    } ]
+  }, {
+    "tStartMs": 77570,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "어린이날은 어린이들을 위한 날로서"
+    } ]
+  }, {
+    "tStartMs": 81090,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "부모님들이 우리 아이 잘 커줘서 고맙다 하는 마음을 담아서"
+    } ]
+  }, {
+    "tStartMs": 86190,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "선물을 주시기도 하고,"
+    } ]
+  }, {
+    "tStartMs": 88110,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "그리고 학교도 안 가고 너무너무 신나는 날이죠."
+    } ]
+  }, {
+    "tStartMs": 91120,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "근데 이 크리스마스가 저한테는 좀 어린이날이었던 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 97010,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "어린이 때는 산타클로스가 오늘 내 방에 찾아오겠지?"
+    } ]
+  }, {
+    "tStartMs": 102260,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "산타클로스한테 이번 겨울에 뭐 받고 싶다고 소원 빌지?"
+    } ]
+  }, {
+    "tStartMs": 106000,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "하는 그런 기대감도 있었고,"
+    } ]
+  }, {
+    "tStartMs": 108360,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "또 부모님이랑 가족들이랑 다 같이"
+    } ]
+  }, {
+    "tStartMs": 111600,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "트리 같은 것도 사가지고"
+    } ]
+  }, {
+    "tStartMs": 113760,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "같이 꾸미기도 하고 그랬던 기억이 나거든요."
+    } ]
+  }, {
+    "tStartMs": 117330,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "크리스마스 이벤트 하는 곳 찾아가기도 하고 했는데,"
+    } ]
+  }, {
+    "tStartMs": 122360,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "산타클로스가 이렇게 매번 선물을 주다가"
+    } ]
+  }, {
+    "tStartMs": 126020,
+    "dDurationMs": 4459,
+    "segs": [ {
+      "utf8": "언젠가부터 산타클로스가 저희 집에 안 오기 시작했어요."
+    } ]
+  }, {
+    "tStartMs": 130479,
+    "dDurationMs": 1651,
+    "segs": [ {
+      "utf8": "그게 언제부터냐면"
+    } ]
+  }, {
+    "tStartMs": 132130,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "산타클로스,"
+    } ]
+  }, {
+    "tStartMs": 133210,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "우리 집에 오던 산타클로스는 진짜 산타할아버지가 아니었구나를"
+    } ]
+  }, {
+    "tStartMs": 139250,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "알게 된 그 순간부터!"
+    } ]
+  }, {
+    "tStartMs": 141970,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "뭔가 그러고 한 1, 2년 있다가"
+    } ]
+  }, {
+    "tStartMs": 144780,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "크리스마스 선물이 없어졌던 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 147740,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "어디 갔죠?"
+    } ]
+  }, {
+    "tStartMs": 148260,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "저의 크리스마스 선물."
+    } ]
+  }, {
+    "tStartMs": 150300,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "그렇잖아요."
+    } ]
+  }, {
+    "tStartMs": 151480,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "학교 가서 \"크리스마스에 선물 주는 산타 너희 부모님이야.\""
+    } ]
+  }, {
+    "tStartMs": 157130,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "이런 이야기를 듣고 나서"
+    } ]
+  }, {
+    "tStartMs": 159130,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "부모님한테 \"뭐야, 그거 엄마 아빠예요?\" 하고"
+    } ]
+  }, {
+    "tStartMs": 162760,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "말을 하고 나서부터는"
+    } ]
+  }, {
+    "tStartMs": 165090,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "이제야 비밀을 알게 되었구나."
+    } ]
+  }, {
+    "tStartMs": 167480,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "이제는 그러면 안 챙겨줘도 되겠지 하고"
+    } ]
+  }, {
+    "tStartMs": 170280,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "그때부터는 크리스마스가 없어지는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 174190,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "이제 그러면 이렇게 남겨진"
+    } ]
+  }, {
+    "tStartMs": 175860,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "한국인 어른들은 크리스마스를 어떻게 보내야겠어요?"
+    } ]
+  }, {
+    "tStartMs": 179320,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "가족들이랑도 같이 크리스마스 때 특별한 활동 안 하고,"
+    } ]
+  }, {
+    "tStartMs": 183590,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "부모님도 이제 선물 안 주고,"
+    } ]
+  }, {
+    "tStartMs": 185650,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "나도 뭔가 선물을 주는 그런 문화가 없었고."
+    } ]
+  }, {
+    "tStartMs": 189160,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "그러면 뭘 하지?"
+    } ]
+  }, {
+    "tStartMs": 191120,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "TV를 틀면 크리스마스 특집 방송들이 나오고"
+    } ]
+  }, {
+    "tStartMs": 195790,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "크리스마스 관련된 영화들도 나오고 하는데"
+    } ]
+  }, {
+    "tStartMs": 198870,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "막 특별히 계획이 없어요."
+    } ]
+  }, {
+    "tStartMs": 200730,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "친구들이랑 놀아야 되나?"
+    } ]
+  }, {
+    "tStartMs": 202740,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "뭘 하고 놀아야 되지?"
+    } ]
+  }, {
+    "tStartMs": 204050,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "이런 고민들을 하게 되잖아요."
+    } ]
+  }, {
+    "tStartMs": 206290,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "그러다 보니까 이제 나랑 좀 특별한 거, 재밌는 거"
+    } ]
+  }, {
+    "tStartMs": 210560,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "같이 해줄 수 있는 사람을 찾다 보니까"
+    } ]
+  }, {
+    "tStartMs": 213570,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "연인이 되는 거죠."
+    } ]
+  }, {
+    "tStartMs": 215840,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "그래서 연인들이랑 보내는 모습이"
+    } ]
+  }, {
+    "tStartMs": 219340,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "한국에서는 크리스마스의 흔한 풍경으로 알려지게 된 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 224740,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "그러면 저는 이번 크리스마스에 뭘 했는지,"
+    } ]
+  }, {
+    "tStartMs": 227650,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "이 크리스마스를 즐기기 위해서 몇 가지를 좀 따라해 봤어요."
+    } ]
+  }, {
+    "tStartMs": 231540,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "우선은 당연히 캐럴 종종 듣고 있고요."
+    } ]
+  }, {
+    "tStartMs": 234740,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "그리고 뒤에 보시면 크지는 않지만"
+    } ]
+  }, {
+    "tStartMs": 237130,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "작은 트리를 하나 만들었단 말이죠."
+    } ]
+  }, {
+    "tStartMs": 239470,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "이런 거 하나 만들어서 좀 크리스마스 분위기도 느꼈고요."
+    } ]
+  }, {
+    "tStartMs": 243210,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "그리고 이번에는 태어나서 처음으로"
+    } ]
+  }, {
+    "tStartMs": 246240,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "크리스마스 마켓을 한 번 가봤습니다."
+    } ]
+  }, {
+    "tStartMs": 250200,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "서울에도 크리스마스 마켓이 몇 군데가 있거든요."
+    } ]
+  }, {
+    "tStartMs": 253470,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "혹시 궁금하신 분들은 제가 쇼츠로 만들어뒀으니까"
+    } ]
+  }, {
+    "tStartMs": 256900,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "그거 유튜브에서 확인하실 수가 있고요."
+    } ]
+  }, {
+    "tStartMs": 259890,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "아무튼 거기 다녀와서 좀 크리스마스 분위기도 느꼈어요."
+    } ]
+  }, {
+    "tStartMs": 263760,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "근데 이제 진짜 딱 크리스마스가 된 오늘,"
+    } ]
+  }, {
+    "tStartMs": 267510,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "저는 뭘 해야 되는지 그게 좀 모르겠는 거예요."
+    } ]
+  }, {
+    "tStartMs": 271380,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "그래서 이번 에피소드에서는"
+    } ]
+  }, {
+    "tStartMs": 273410,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "세계의 다양한 나라 중에서"
+    } ]
+  }, {
+    "tStartMs": 276470,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "크리스마스를 정말 정말 소중하게 생각하는 나라들이 있죠."
+    } ]
+  }, {
+    "tStartMs": 281240,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "그런 나라들은 어떻게 보내는지를 좀 보려고 해요."
+    } ]
+  }, {
+    "tStartMs": 284660,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "그래서 오늘은 디디의 한국 문화 팟캐스트가 아니라"
+    } ]
+  }, {
+    "tStartMs": 288830,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "디디의 세계 문화 팟캐스트로 한번 준비를 해봤습니다."
+    } ]
+  }, {
+    "tStartMs": 293540,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "세계 사람들은 크리스마스를 어떻게 보내고 있는지,"
+    } ]
+  }, {
+    "tStartMs": 296710,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "그리고 그중에서 내가 따라해 볼 만한 거는 뭐가 있는지"
+    } ]
+  }, {
+    "tStartMs": 300500,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "그런 것들을 한번 집중해서 들어주시면 재밌을 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 306150,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "그리고 이 에피소드 시작하기 전에 알려드릴 게,"
+    } ]
+  }, {
+    "tStartMs": 309340,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "지금 이야기하고 있는 이 에피소드로"
+    } ]
+  }, {
+    "tStartMs": 311770,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "좀 더 깊게 공부를 하고 싶다 하시는 분들이"
+    } ]
+  }, {
+    "tStartMs": 314320,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "있을 수 있을 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 315970,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "제가 이야기하고 있는 단어나 아니면 제가 말하는 속도에 맞춰서"
+    } ]
+  }, {
+    "tStartMs": 320600,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "쉐도잉 같은 거 해보고 싶다 하시는 분들도 있을 거고,"
+    } ]
+  }, {
+    "tStartMs": 324710,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "그런 분들이라면"
+    } ]
+  }, {
+    "tStartMs": 326290,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "Candyed 앱에서 저랑 같이"
+    } ]
+  }, {
+    "tStartMs": 329070,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "이 에피소드로 공부를 하실 수가 있어요."
+    } ]
+  }, {
+    "tStartMs": 332000,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "그러니까 궁금하신 분들은 아래 링크 확인해 주시면 되겠습니다."
+    } ]
+  }, {
+    "tStartMs": 337000,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "그러면 세계의 다양한 크리스마스 모습들"
+    } ]
+  }, {
+    "tStartMs": 340140,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "바로 얘기해 보겠습니다."
+    } ]
+  }, {
+    "tStartMs": 342190,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "재밌게 들어주세요."
+    } ]
+  }, {
+    "tStartMs": 353820,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "세계의 사람들은 어떻게 크리스마스를 보내고 있는지"
+    } ]
+  }, {
+    "tStartMs": 357630,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "바로 이야기를 해볼게요."
+    } ]
+  }, {
+    "tStartMs": 359150,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "우선 첫 번째로 이야기할 나라는"
+    } ]
+  }, {
+    "tStartMs": 362060,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "크리스마스를 가장 오랫동안 챙기는 나라가 있다고 해서"
+    } ]
+  }, {
+    "tStartMs": 367850,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "한번 찾아봤어요."
+    } ]
+  }, {
+    "tStartMs": 369640,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "여러분들은 어딜 것 같아요?"
+    } ]
+  }, {
+    "tStartMs": 370920,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "크리스마스를 가장 오랫동안 기념하는 나라 어딜까요?"
+    } ]
+  }, {
+    "tStartMs": 374840,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "그게 찾아보니까 필리핀."
+    } ]
+  }, {
+    "tStartMs": 377620,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "필리핀이 9월부터 크리스마스를 챙기기 시작을 한대요."
+    } ]
+  }, {
+    "tStartMs": 383090,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "9월."
+    } ]
+  }, {
+    "tStartMs": 383960,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "이게 왜 그러냐면"
+    } ]
+  }, {
+    "tStartMs": 384940,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "필리핀은 가톨릭 문화가 깊게 자리를 잡고 있는데요."
+    } ]
+  }, {
+    "tStartMs": 390000,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "Ber로 끝나는 달들을"
+    } ]
+  }, {
+    "tStartMs": 393630,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "크리스마스 시즌으로 생각을 한다고 해요."
+    } ]
+  }, {
+    "tStartMs": 397490,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "그래서 September, October, November, December인가요?"
+    } ]
+  }, {
+    "tStartMs": 401460,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "이렇게 Ber months라고 해가지고 이 네 달 동안"
+    } ]
+  }, {
+    "tStartMs": 406700,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "거리가 크리스마스 장식이고,"
+    } ]
+  }, {
+    "tStartMs": 409220,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "사람들끼리 크리스마스에 대해 이야기하고 캐럴도 듣고 그런다고 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 414980,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "근데 9월이라고 하면 한국에서는 엄청 덥거든요."
+    } ]
+  }, {
+    "tStartMs": 419430,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "여름이에요, 아직."
+    } ]
+  }, {
+    "tStartMs": 420650,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "근데 9월부터 크리스마스를 챙긴다고 하니까 되게 신기하고."
+    } ]
+  }, {
+    "tStartMs": 425180,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "어떤 것들을 하느냐를 보니까"
+    } ]
+  }, {
+    "tStartMs": 427610,
+    "dDurationMs": 6231,
+    "segs": [ {
+      "utf8": "대표적인 거는 별 모양의 크리스마스 장식이 있다고 해요."
+    } ]
+  }, {
+    "tStartMs": 433841,
+    "dDurationMs": 5919,
+    "segs": [ {
+      "utf8": "그래서 그 장식을 거리에 이렇게 예쁘게 꾸며놓는다라고 하고요."
+    } ]
+  }, {
+    "tStartMs": 439760,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "그리고 크리스마스가 다가오기 9일 전부터"
+    } ]
+  }, {
+    "tStartMs": 443330,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "미사를 매일매일 한다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 445700,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "미사는 거기에 가서"
+    } ]
+  }, {
+    "tStartMs": 448240,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "여러 가지 행사하는 거,"
+    } ]
+  }, {
+    "tStartMs": 450030,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "기도도 하고 말씀도 듣고 노래도 부르고 하는 그런 활동을"
+    } ]
+  }, {
+    "tStartMs": 455680,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "9일 동안 매일매일 한다고 하고,"
+    } ]
+  }, {
+    "tStartMs": 458410,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "여기서 또 맛있는 음식,"
+    } ]
+  }, {
+    "tStartMs": 460800,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "크리스마스에 먹는 음식이 있다고 하는데"
+    } ]
+  }, {
+    "tStartMs": 463510,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "비빙카라고 하는 쌀로 만든 떡이 있대요."
+    } ]
+  }, {
+    "tStartMs": 468020,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "한국의 떡이랑 비슷한 쫄깃쫄깃한 그런 디저트가 있는데"
+    } ]
+  }, {
+    "tStartMs": 473050,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "그거를 새벽에 이렇게 좀 춥게 기도 끝내고"
+    } ]
+  }, {
+    "tStartMs": 476740,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "딱 나왔을 때 앞에서 팔고 있다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 479600,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "그러면 그 따뜻한 떡을 먹고 하는 그런 문화가 있다고 하고요."
+    } ]
+  }, {
+    "tStartMs": 484600,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "그리고 크리스마스이브 날 밤에"
+    } ]
+  }, {
+    "tStartMs": 487160,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "가족들이랑 친구들이랑 다 모여가지고 파티를 한다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 491560,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "좀 특별한 큰 음식 만찬을 먹는데"
+    } ]
+  }, {
+    "tStartMs": 495340,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "그때 먹는 게 돼지 통구이 이런 것들을 먹는다고 하네요."
+    } ]
+  }, {
+    "tStartMs": 499410,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "돼지를 통째로 이렇게 그릴에 구워서"
+    } ]
+  }, {
+    "tStartMs": 502920,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "엄청 맛있게 먹는다고 하고."
+    } ]
+  }, {
+    "tStartMs": 505280,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "또 하몽! 하몽 유명하죠."
+    } ]
+  }, {
+    "tStartMs": 507770,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "햄인데 생 햄을 얇게 썰어가지고"
+    } ]
+  }, {
+    "tStartMs": 512360,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "빵에 올려 먹기도 하고"
+    } ]
+  }, {
+    "tStartMs": 514170,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "그냥 와인이랑 먹기도 하는 그거"
+    } ]
+  }, {
+    "tStartMs": 516900,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "또 많이 챙겨 먹는다라고 합니다."
+    } ]
+  }, {
+    "tStartMs": 520720,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "이렇게 4개월 동안 하는 크리스마스는"
+    } ]
+  }, {
+    "tStartMs": 523870,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "어떤 느낌일지 좀 궁금해집니다."
+    } ]
+  }, {
+    "tStartMs": 526860,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "그리고 저는 떡을 좋아하기 때문에"
+    } ]
+  }, {
+    "tStartMs": 529480,
+    "dDurationMs": 6580,
+    "segs": [ {
+      "utf8": "이렇게 미사 끝나고 먹는 그 새벽 공기와 함께 먹는 떡의 맛,"
+    } ]
+  }, {
+    "tStartMs": 536060,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "비빙카의 맛이 궁금하네요."
+    } ]
+  }, {
+    "tStartMs": 538640,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "이렇게 필리핀의 크리스마스가 있었고요."
+    } ]
+  }, {
+    "tStartMs": 542880,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "두 번째 나라는 크리스마스 마켓으로 유명한 나라입니다."
+    } ]
+  }, {
+    "tStartMs": 547410,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "어딜까요?"
+    } ]
+  }, {
+    "tStartMs": 548430,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "세계적으로 크리스마스 마켓이 가장 유명한 나라 어딜까요?"
+    } ]
+  }, {
+    "tStartMs": 552730,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "여러 가지 후보들이 있을 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 554680,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "제가 찾아봤을 때는 독일이 나왔습니다."
+    } ]
+  }, {
+    "tStartMs": 558790,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "세계적으로 유명한 뉘른베르크 크리스마스 마켓이라는 곳이 있고요."
+    } ]
+  }, {
+    "tStartMs": 564270,
+    "dDurationMs": 6170,
+    "segs": [ {
+      "utf8": "이 마켓을 제가 유튜브로 한번 찾아봤더니 너무 예쁘더라고요."
+    } ]
+  }, {
+    "tStartMs": 570440,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "제가 다녀온 크리스마스 마켓이랑 스케일이 달라요."
+    } ]
+  }, {
+    "tStartMs": 574120,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "차원이 달라요."
+    } ]
+  }, {
+    "tStartMs": 575430,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "나무로 이렇게 예쁘게 만들어진 그런 상점들이 있었고,"
+    } ]
+  }, {
+    "tStartMs": 580020,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "그리고 그 안에서도 엄청 다양한 물건들,"
+    } ]
+  }, {
+    "tStartMs": 583610,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "음식들 또 팔고 있더라고요."
+    } ]
+  }, {
+    "tStartMs": 586000,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "그중에서 제가 가장 먹어보고 싶었던 거는 독일의 소세지입니다."
+    } ]
+  }, {
+    "tStartMs": 590780,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "소세지가 진짜 맛있어 보여요."
+    } ]
+  }, {
+    "tStartMs": 593570,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "너무너무 통통하고 그 안에 있는 육즙이라고 하죠."
+    } ]
+  }, {
+    "tStartMs": 598780,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "그 주스가 너무너무 팡 터져 나올 것 같이 맛있게 생겨가지고"
+    } ]
+  }, {
+    "tStartMs": 604150,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "소세지가 너무 궁금했습니다."
+    } ]
+  }, {
+    "tStartMs": 606670,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "그리고 좀 유명한 크리스마스 음식이 독일에 찾아보니까"
+    } ]
+  }, {
+    "tStartMs": 611800,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "두 가지 정도 있는데"
+    } ]
+  }, {
+    "tStartMs": 613300,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "먼저 첫 번째가 글뤼바인이라고 하는 따뜻한 와인이에요."
+    } ]
+  }, {
+    "tStartMs": 619940,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "한국에서는 뱅쇼 이렇게 알려져 있는 음료인데"
+    } ]
+  }, {
+    "tStartMs": 624310,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "이게 알코올이 좀 어느 정도 들어가 있으면"
+    } ]
+  }, {
+    "tStartMs": 627900,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "글뤼바인이라고 부른다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 632520,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "따뜻한 빨간 와인, 레드 와인 안에"
+    } ]
+  }, {
+    "tStartMs": 635590,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "시나몬이나 여러 가지 향신료,"
+    } ]
+  }, {
+    "tStartMs": 638730,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "그리고 오렌지, 자몽 이런 거 넣어가지고 상큼하게 먹는,"
+    } ]
+  }, {
+    "tStartMs": 643440,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "따뜻하게 마시는 그런 와인이라고 하는데요."
+    } ]
+  }, {
+    "tStartMs": 647940,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "크리스마스 마켓 하면 가장 떠오르는 게 이 글뤼바인,"
+    } ]
+  }, {
+    "tStartMs": 652460,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "그리고 꼭 먹는 음식 중에 하나가 글뤼바인이라고 하네요."
+    } ]
+  }, {
+    "tStartMs": 657300,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "그래서 저도 이번에 글뤼바인 한번 먹어보고 싶다."
+    } ]
+  }, {
+    "tStartMs": 660960,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "이렇게 재료 같은 게 근처 마트에 있으면"
+    } ]
+  }, {
+    "tStartMs": 664300,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "한번 먹어보려고 하고요."
+    } ]
+  }, {
+    "tStartMs": 666560,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "술을 마시지 않는 사람들을 위한"
+    } ]
+  }, {
+    "tStartMs": 668980,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "킨더푼슈라고 하는 음료도 있다고 해요."
+    } ]
+  }, {
+    "tStartMs": 672380,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "이거는 뱅쇼 같은 거겠죠."
+    } ]
+  }, {
+    "tStartMs": 674560,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "알코올 다 날려서 먹는 그런 음료이지 않을까 합니다."
+    } ]
+  }, {
+    "tStartMs": 679740,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "이렇게 음료도 있었고,"
+    } ]
+  }, {
+    "tStartMs": 682040,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "그리고 또 한 가지가 슈톨렌이라고 하는 디저트예요."
+    } ]
+  }, {
+    "tStartMs": 686420,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "빵 디저트."
+    } ]
+  }, {
+    "tStartMs": 687640,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "이 슈톨렌을 보면 뭐라고 해야 되지?"
+    } ]
+  }, {
+    "tStartMs": 690320,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "한 손바닥 두 개 정도의 크기에 살짝 길쭉한 빵이고요."
+    } ]
+  }, {
+    "tStartMs": 696140,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "거기 위에 하얀색 파우더가 가득 발려 있습니다."
+    } ]
+  }, {
+    "tStartMs": 700520,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "그 안에는 건과일, 말린 과일이죠."
+    } ]
+  }, {
+    "tStartMs": 704240,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "건포도 아니면 건 크랜베리 이런 거"
+    } ]
+  }, {
+    "tStartMs": 708320,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "말린 거 들어있고 견과류도 들어있고"
+    } ]
+  }, {
+    "tStartMs": 711480,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "되게 달콤한 그런 빵이라고 해요."
+    } ]
+  }, {
+    "tStartMs": 714190,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "이 슈톨렌이 신기하게"
+    } ]
+  }, {
+    "tStartMs": 716180,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "한국에서 조금 유행하기 시작한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 719860,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "한 2, 3년 전부터"
+    } ]
+  }, {
+    "tStartMs": 722200,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "슈톨렌이 베이커리에 이렇게 크리스마스 시즌이 되면 나오더라고요."
+    } ]
+  }, {
+    "tStartMs": 727380,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "원래는 전혀 볼 수 없던 생소한 디저트였는데"
+    } ]
+  }, {
+    "tStartMs": 732700,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "하나둘씩 나오는 것 같아가지고"
+    } ]
+  }, {
+    "tStartMs": 734750,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "저도 슈톨렌 한번 먹어보고 싶습니다."
+    } ]
+  }, {
+    "tStartMs": 737520,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "근데 이 슈톨렌이 재밌는 거는 먹는 방법이 특이한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 743050,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "한국에는 알려진 게 어떤 거냐면"
+    } ]
+  }, {
+    "tStartMs": 745660,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "크리스마스를 기다리면서"
+    } ]
+  }, {
+    "tStartMs": 747810,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "한 조각씩 잘라서 매일매일 이렇게 먹는 빵이라고 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 754170,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "그래서 이렇게 커다란 덩어리가 있으면"
+    } ]
+  }, {
+    "tStartMs": 756570,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "그거를 12월 10일부터 한 조각씩 먹어가면서"
+    } ]
+  }, {
+    "tStartMs": 762750,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "카운트다운을 하는 그런 느낌으로 먹는 빵이라고"
+    } ]
+  }, {
+    "tStartMs": 766430,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "알려져 있거든요."
+    } ]
+  }, {
+    "tStartMs": 767940,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "근데 제가 이거를 또 찾아보니까"
+    } ]
+  }, {
+    "tStartMs": 769600,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "독일 역사 책 보면 오히려 반대라고 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 775150,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "이게 하나하나 기다리면서 먹는 게 아니라"
+    } ]
+  }, {
+    "tStartMs": 778930,
+    "dDurationMs": 7370,
+    "segs": [ {
+      "utf8": "\"크리스마스 전날까지는 절대로 이 슈톨렌을 잘라선 안 된다\"라는 그런 말이 있다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 786300,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "그래서 이렇게 기다리면서 드시는 분들도 있고,"
+    } ]
+  }, {
+    "tStartMs": 790650,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "또 전통적으로는 마지막 크리스마스까지 기다렸다가"
+    } ]
+  }, {
+    "tStartMs": 795500,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "크리스마스 날에 이렇게 딱 한 조각씩"
+    } ]
+  }, {
+    "tStartMs": 798000,
+    "dDurationMs": 5690,
+    "segs": [ {
+      "utf8": "썰어 먹기 시작한다 하시는 분들도 있다고 하네요."
+    } ]
+  }, {
+    "tStartMs": 803690,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "궁금하죠?"
+    } ]
+  }, {
+    "tStartMs": 804390,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "슈톨렌 안 드셔보신 분들은"
+    } ]
+  }, {
+    "tStartMs": 806800,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "근처에 혹은 인터넷에서 먹을 수 있는지"
+    } ]
+  }, {
+    "tStartMs": 809990,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "한번 찾아보셔도 좋을 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 813350,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "그러면 세 번째 나라 한번 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 816420,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "세 번째 나라는 제가 직접적으로,"
+    } ]
+  }, {
+    "tStartMs": 819420,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "제가 직접 \"와! 다른 나라에서는 크리스마스를 이렇게 소중히 생각하는구나!\" 하고"
+    } ]
+  }, {
+    "tStartMs": 825700,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "느낀 적이 있었던,"
+    } ]
+  }, {
+    "tStartMs": 827260,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "그런 경험이 있던 나라인데요."
+    } ]
+  }, {
+    "tStartMs": 829480,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "바로 영국입니다."
+    } ]
+  }, {
+    "tStartMs": 831250,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "영국."
+    } ]
+  }, {
+    "tStartMs": 832570,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "제 팟캐스트 좀 오래 들으셨던 분들은 아실 건데"
+    } ]
+  }, {
+    "tStartMs": 835990,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "제가 한때 영어에 굉장히 빠져 있고,"
+    } ]
+  }, {
+    "tStartMs": 839470,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "특히나 영국 문화에 빠져 있었던 시기가 있었다,"
+    } ]
+  }, {
+    "tStartMs": 843940,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "이런 거 들은 적이 있으신 분들 있을 것 같은데요."
+    } ]
+  }, {
+    "tStartMs": 847600,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "그때 영국 친구들이 몇 명 있었어요."
+    } ]
+  }, {
+    "tStartMs": 851140,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "펜팔이나 이런 거 하면서 만난 영국 친구들이 있었는데"
+    } ]
+  }, {
+    "tStartMs": 855170,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "크리스마스 때 난리가 나는 거예요."
+    } ]
+  }, {
+    "tStartMs": 858300,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "다들 \"크리스마스 스피릿!\" 이러면서"
+    } ]
+  }, {
+    "tStartMs": 861280,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "\"난 너한테 크리스마스 스피릿을 알려줘야 돼.\" 하면서"
+    } ]
+  }, {
+    "tStartMs": 864600,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "저한테 선물도 엄청 많이 주고,"
+    } ]
+  }, {
+    "tStartMs": 866740,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "\"트리도 이렇게 꾸몄어.\" 하면서 사진 맨날 보내주고 하면서"
+    } ]
+  }, {
+    "tStartMs": 871550,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "\"와! 크리스마스가 이렇게나 소중하구나!\" 하고 느꼈었거든요."
+    } ]
+  }, {
+    "tStartMs": 876710,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "그때 제가 한국에 한 1년 동안 와 있었던"
+    } ]
+  }, {
+    "tStartMs": 881320,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "영국인 친구가 있었는데"
+    } ]
+  }, {
+    "tStartMs": 883000,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "그 친구가 태어나서 처음으로"
+    } ]
+  }, {
+    "tStartMs": 886190,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "외국에서 크리스마스를 보내게 된 거예요."
+    } ]
+  }, {
+    "tStartMs": 889200,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "그러니까 이렇게나 크리스마스가 소중한 사람이"
+    } ]
+  }, {
+    "tStartMs": 892980,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "혼자 크리스마스를 보내려고 하면"
+    } ]
+  }, {
+    "tStartMs": 895350,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "좀 외롭겠다, 쓸쓸하겠다 이런 생각이 들어서"
+    } ]
+  }, {
+    "tStartMs": 899400,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "그때 민스 파이라고 하는 파이를"
+    } ]
+  }, {
+    "tStartMs": 903720,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "직접 만들어서 선물해 줬던 그런 귀여운 추억이 있습니다."
+    } ]
+  }, {
+    "tStartMs": 908070,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "민스 파이는 어떤 거냐면"
+    } ]
+  }, {
+    "tStartMs": 910230,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "약간 애플파이랑 비슷한 건데요."
+    } ]
+  }, {
+    "tStartMs": 913800,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "그냥 파이인데 동그란 모양에다가"
+    } ]
+  }, {
+    "tStartMs": 917000,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "가운데에 별 모양 페이스트리가 이렇게 붙어 있습니다."
+    } ]
+  }, {
+    "tStartMs": 921280,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "그래서 되게 귀여워요."
+    } ]
+  }, {
+    "tStartMs": 923000,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "그리고 그 안에는 럼 같은 술 들어가고"
+    } ]
+  }, {
+    "tStartMs": 927730,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "견과류 아니면 건과일,"
+    } ]
+  }, {
+    "tStartMs": 930810,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "아까 얘기했던 말린 과일들 이렇게 넣어가지고"
+    } ]
+  }, {
+    "tStartMs": 934010,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "먹는 달콤한 그런 디저트인데"
+    } ]
+  }, {
+    "tStartMs": 937070,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "그런 것도 직접 만들어 보고."
+    } ]
+  }, {
+    "tStartMs": 939320,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "그리고 터키 요리를 많이 먹죠."
+    } ]
+  }, {
+    "tStartMs": 942840,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "칠면조 요리."
+    } ]
+  }, {
+    "tStartMs": 944320,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "닭보다는 좀 커다란 그런 고기 요리도"
+    } ]
+  }, {
+    "tStartMs": 948180,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "많이 먹는 것 같고 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 951230,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "초콜릿도 많이 먹는 것 같고."
+    } ]
+  }, {
+    "tStartMs": 953030,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "그래서 이렇게 영국인들은 크리스마스를"
+    } ]
+  }, {
+    "tStartMs": 956040,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "진짜 소중하게 생각하는 사람들이 많구나 해서"
+    } ]
+  }, {
+    "tStartMs": 959360,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "또 찾아보니까 구글 있죠."
+    } ]
+  }, {
+    "tStartMs": 962280,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "구글에서 크리스마스를 제일 검색을 많이 한"
+    } ]
+  }, {
+    "tStartMs": 966600,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "나라가 어딘지를 보면 영국이라고 합니다."
+    } ]
+  }, {
+    "tStartMs": 970080,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "그만큼 크리스마스가 너무 소중해 보였어요."
+    } ]
+  }, {
+    "tStartMs": 974920,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "이런 조사도 있었어요."
+    } ]
+  }, {
+    "tStartMs": 976320,
+    "dDurationMs": 5740,
+    "segs": [ {
+      "utf8": "2025년 YouGov라는 곳에서 한 조사인데"
+    } ]
+  }, {
+    "tStartMs": 982060,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "실제로 영국인들이 크리스마스에 가장 좋아하는 게"
+    } ]
+  }, {
+    "tStartMs": 985480,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "뭔가 를 조사를 해봤대요."
+    } ]
+  }, {
+    "tStartMs": 987520,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "그랬더니 제일 높았던 게 59%"
+    } ]
+  }, {
+    "tStartMs": 991070,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "가족들과 함께 보내는 시간이었다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 994490,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "가족들이랑 좀 많이, 60% 이상"
+    } ]
+  }, {
+    "tStartMs": 998100,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "이렇게 보내고 싶어 하는 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 1000500,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "그다음으로는 음식과 음료,"
+    } ]
+  }, {
+    "tStartMs": 1003040,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "뭔가 먹는 거 이런 것들을 기대하는 것 같기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 1006820,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "또 크리스마스 분위기 이런 거 또 좋아한다고 하고."
+    } ]
+  }, {
+    "tStartMs": 1011730,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "이것도 있어요."
+    } ]
+  }, {
+    "tStartMs": 1012550,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "다른 사람에게 선물하기가 36%였다고 하고요."
+    } ]
+  }, {
+    "tStartMs": 1017350,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "선물 받는 거는 17%였다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1021610,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "그래서 보니까 선물을 받는 것보다는"
+    } ]
+  }, {
+    "tStartMs": 1024680,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "뭔가 이렇게 한 해 동안 고마웠던 사람들한테"
+    } ]
+  }, {
+    "tStartMs": 1028300,
+    "dDurationMs": 6530,
+    "segs": [ {
+      "utf8": "선물을 주는 그런 거에 좀 기쁨을 느끼는 날이지 않나 하는 생각이 들었어요."
+    } ]
+  }, {
+    "tStartMs": 1034830,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "그때 제가 민스 파이 줬던 친구가 영국으로 돌아가고 나서도"
+    } ]
+  }, {
+    "tStartMs": 1040660,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "한 2년 정도는 꾸준히 크리스마스 때마다"
+    } ]
+  }, {
+    "tStartMs": 1044120,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "저한테 선물을 보내줬었거든요."
+    } ]
+  }, {
+    "tStartMs": 1046200,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "저는 안 보내줬는데."
+    } ]
+  }, {
+    "tStartMs": 1048180,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "왜냐하면 크리스마스가 그렇게 특별한지"
+    } ]
+  }, {
+    "tStartMs": 1050640,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "저는 좀 못 느꼈기 때문에 안 보내줬는데"
+    } ]
+  }, {
+    "tStartMs": 1054040,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "매년 그렇게 보내줬었어가지고, 그래서였군."
+    } ]
+  }, {
+    "tStartMs": 1058610,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "크리스마스 선물 보내주는 거에 그렇게 즐거움을 느꼈구나."
+    } ]
+  }, {
+    "tStartMs": 1062830,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "그리고 마음이 정말 따뜻하다, 이렇게"
+    } ]
+  }, {
+    "tStartMs": 1065060,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "주는 거에 기쁨을 알다니 그런 생각이 듭니다."
+    } ]
+  }, {
+    "tStartMs": 1069400,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "크리스마스 스피릿이 느껴지나요?"
+    } ]
+  }, {
+    "tStartMs": 1071500,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "뭔가 크리스마스 영혼, 분위기 같은 게"
+    } ]
+  }, {
+    "tStartMs": 1074670,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "좀 느껴지는 것 같네요."
+    } ]
+  }, {
+    "tStartMs": 1076690,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "그리고 다음 나라는 이제 크리스마스 하면"
+    } ]
+  }, {
+    "tStartMs": 1079730,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "좀 빼놓을 수 없는 나라, 케빈의 나라인데요."
+    } ]
+  }, {
+    "tStartMs": 1083980,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "바로 미국입니다."
+    } ]
+  }, {
+    "tStartMs": 1085630,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "그렇죠."
+    } ]
+  }, {
+    "tStartMs": 1086450,
+    "dDurationMs": 6650,
+    "segs": [ {
+      "utf8": "한국어로는 영화 제목이 \u003c나 홀로 집에\u003e 라는 제목이 있는데"
+    } ]
+  }, {
+    "tStartMs": 1093100,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "영어로는 Home Alone이죠."
+    } ]
+  }, {
+    "tStartMs": 1095370,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "되게 유명한 영화가 있고"
+    } ]
+  }, {
+    "tStartMs": 1096990,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "그리고 한국도 그런데 영화로 크리스마스를 많이 봤단 말이에요."
+    } ]
+  }, {
+    "tStartMs": 1102210,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "이런 \u003c나 홀로 집에\u003e 도 있고"
+    } ]
+  }, {
+    "tStartMs": 1104350,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "저는 좀 기억에 남는 게"
+    } ]
+  }, {
+    "tStartMs": 1105850,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "\u003c캐치 미 이프 유 캔\u003e 이라는 영화가 있어요."
+    } ]
+  }, {
+    "tStartMs": 1110290,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "디카프리오 씨가 나오는 영화인데, 거기 마지막 장면인가?"
+    } ]
+  }, {
+    "tStartMs": 1114660,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "크리스마스 분위기가 느껴지는 장면이 있거든요."
+    } ]
+  }, {
+    "tStartMs": 1118270,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "거기를 보면 집들이 다 전구 달고"
+    } ]
+  }, {
+    "tStartMs": 1121740,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "엄청 크리스마스처럼 이렇게 꾸며놓고,"
+    } ]
+  }, {
+    "tStartMs": 1125300,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "그리고 커다란 양말 같은 거 집에 해놓고,"
+    } ]
+  }, {
+    "tStartMs": 1129920,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "벽난로, 뭔가 벽에서 이렇게 따뜻한 불 같은 거 나오고 있고"
+    } ]
+  }, {
+    "tStartMs": 1134720,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "사람들 다 코코아 같은 거, 핫초코 같은 거"
+    } ]
+  }, {
+    "tStartMs": 1138740,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "먹으면서 영화 보고 이런 장면들,"
+    } ]
+  }, {
+    "tStartMs": 1142490,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "미디어로 엄청 많이 봤기 때문에"
+    } ]
+  }, {
+    "tStartMs": 1145070,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "한국인들한테 가장 익숙한 서양의 크리스마스 모습일 것 같은데요."
+    } ]
+  }, {
+    "tStartMs": 1150210,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "궁금합니다."
+    } ]
+  }, {
+    "tStartMs": 1150940,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "미국에 계신 분들, 진짜로 이렇게 크리스마스 보내시나요?"
+    } ]
+  }, {
+    "tStartMs": 1154880,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "집 밖도 꾸미고 뭔가 이렇게 핫초코도 먹고 그러시나요?"
+    } ]
+  }, {
+    "tStartMs": 1160290,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "미국도 조사를 좀 찾아봤어요."
+    } ]
+  }, {
+    "tStartMs": 1162900,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "미국의 퓨 리서치 센터라는 곳에서"
+    } ]
+  }, {
+    "tStartMs": 1166640,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "2026년 연말 시즌에 계획 중인 거,"
+    } ]
+  }, {
+    "tStartMs": 1170540,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "가장 많이 계획을 한 게 뭐냐를 하니까"
+    } ]
+  }, {
+    "tStartMs": 1173850,
+    "dDurationMs": 6760,
+    "segs": [ {
+      "utf8": "친척이나 친구들 만나기, 가족들 만나기가 84%였다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1180610,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "영국처럼 미국도 친척들, 친구들, 가족들 이렇게"
+    } ]
+  }, {
+    "tStartMs": 1186040,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "만나는 게 있는 것 같고요."
+    } ]
+  }, {
+    "tStartMs": 1189250,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "그리고 다음으로 사람들이 가장 기대를 하는 게"
+    } ]
+  }, {
+    "tStartMs": 1193630,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "크리스마스 연말 영화 보기를 많이 꼽았다고 해요."
+    } ]
+  }, {
+    "tStartMs": 1198860,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "저는 이거가 좀 공감이 됐는데,"
+    } ]
+  }, {
+    "tStartMs": 1202660,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "주변에 미국에서 오신 분들을 보면"
+    } ]
+  }, {
+    "tStartMs": 1205890,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "뭔가 자기만의 어릴 적 애니메이션 같은 게 있는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1211720,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "어릴 적 크리스마스 때마다 봤던 애니메이션 같은 게"
+    } ]
+  }, {
+    "tStartMs": 1216580,
+    "dDurationMs": 7140,
+    "segs": [ {
+      "utf8": "있어가지고 그거를 매년 크리스마스 때마다 꺼내보는 그런 분들이"
+    } ]
+  }, {
+    "tStartMs": 1223720,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "좀 많은 것 같더라고요."
+    } ]
+  }, {
+    "tStartMs": 1225690,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "그러니까 새로 개봉한 영화가 아니라"
+    } ]
+  }, {
+    "tStartMs": 1228150,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "추억의 영화, 추억의 크리스마스 애니메이션 그런 거 보면서"
+    } ]
+  }, {
+    "tStartMs": 1233390,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "크리스마스 분위기를 느끼시는 것 같기도 하고."
+    } ]
+  }, {
+    "tStartMs": 1236580,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "또 많이 하시는 게 기부도 많이 한다고 하고"
+    } ]
+  }, {
+    "tStartMs": 1240190,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "종교 있으신 분들은"
+    } ]
+  }, {
+    "tStartMs": 1241840,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "종교 행사 참석하는 거 이렇게 있다라고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1246760,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "미국에도 맛있는 크리스마스 음식들이 많은데"
+    } ]
+  }, {
+    "tStartMs": 1250870,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "제가 따라해보고 싶었던 거는 이거였어요."
+    } ]
+  }, {
+    "tStartMs": 1253570,
+    "dDurationMs": 6350,
+    "segs": [ {
+      "utf8": "에그녹이라고 하는 계란 칵테일 같은 거거든요."
+    } ]
+  }, {
+    "tStartMs": 1259920,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "근데 이게 재미있는 게"
+    } ]
+  }, {
+    "tStartMs": 1261880,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "미국인들도 호불호가 나뉘는 음식이라고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1266260,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "한국에서도 민트초코 아니면"
+    } ]
+  }, {
+    "tStartMs": 1268830,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "파인애플 피자 같은 게 호불호, 싫어하는 사람, 좋아하는 사람이 확실히 나뉘거든요."
+    } ]
+  }, {
+    "tStartMs": 1274740,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "에그녹도 좋아한다고 한 사람이 55%,"
+    } ]
+  }, {
+    "tStartMs": 1278620,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "싫어한다고 한 사람이 33%였다고 할 정도로"
+    } ]
+  }, {
+    "tStartMs": 1283770,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "좋아하는 사람도 있고 싫어하는 사람도 있다고 하는데"
+    } ]
+  }, {
+    "tStartMs": 1286930,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "만드는 방법이 좀 왜 그런지 알 것 같더라고요."
+    } ]
+  }, {
+    "tStartMs": 1291270,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "왜냐하면 계란 노른자, 계란 노른자를,"
+    } ]
+  }, {
+    "tStartMs": 1295700,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "노란색 부분을 끓이거나 익히지 않고"
+    } ]
+  }, {
+    "tStartMs": 1300100,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "그냥 술이랑 우유에 이렇게 섞어가지고 부드럽게 마시는 그런 거더라고요."
+    } ]
+  }, {
+    "tStartMs": 1306260,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "그래서 뭔가 좀 미끌미끌 비릴 수도 있을 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 1310540,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "그 노른자 향이 날 수도 있을 것 같고 한데"
+    } ]
+  }, {
+    "tStartMs": 1313990,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "만드는 방법이 그렇게 어렵지 않은 것 같아가지고 저도 먹어보고"
+    } ]
+  }, {
+    "tStartMs": 1318650,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "호인지 불호인지 한번 해보고 싶다는 생각이 들었습니다."
+    } ]
+  }, {
+    "tStartMs": 1324120,
+    "dDurationMs": 6380,
+    "segs": [ {
+      "utf8": "그래서 이렇게 가족들과 보내는 나라들이 많구나 하는 것도"
+    } ]
+  }, {
+    "tStartMs": 1330500,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "알 수 있었어요."
+    } ]
+  }, {
+    "tStartMs": 1331720,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "이렇게 좀 크리스마스를 중요하게 여기는 세 군데를 봤는데"
+    } ]
+  }, {
+    "tStartMs": 1337610,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "이제 몇 가지 나라들을 조금 간단하게 이야기를 해볼게요."
+    } ]
+  }, {
+    "tStartMs": 1342500,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "먼저 한국에서 가까운 일본을 보면"
+    } ]
+  }, {
+    "tStartMs": 1345440,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "일본 크리스마스에는 KFC 치킨을 많이 먹는다라는 거"
+    } ]
+  }, {
+    "tStartMs": 1351400,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "혹시 들어보셨나요?"
+    } ]
+  }, {
+    "tStartMs": 1352790,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "KFC, 일본에서는 켄터키라고 부른다고 하는데"
+    } ]
+  }, {
+    "tStartMs": 1357970,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "KFC 치킨이 대표적인 크리스마스 음식이라고 해요."
+    } ]
+  }, {
+    "tStartMs": 1363460,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "그거는 일본에 살고 있는 다른 외국인들이"
+    } ]
+  }, {
+    "tStartMs": 1367610,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "옛날에 크리스마스를 기념해야 되는데"
+    } ]
+  }, {
+    "tStartMs": 1370590,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "칠면조가 없어, 터키가 없어, 뭐 어떻게 하지?"
+    } ]
+  }, {
+    "tStartMs": 1374120,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "하다가 KFC로 대체를 했는데 그걸 대신 먹었는데"
+    } ]
+  }, {
+    "tStartMs": 1379400,
+    "dDurationMs": 6770,
+    "segs": [ {
+      "utf8": "그게 이제 좀 계속해서 문화로 만들어졌다 하는 이야기도 있고."
+    } ]
+  }, {
+    "tStartMs": 1386170,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "아니면 KFC가 마케팅을 위해서"
+    } ]
+  }, {
+    "tStartMs": 1390680,
+    "dDurationMs": 6500,
+    "segs": [ {
+      "utf8": "\"크리스마스 데이입니다. 우리는 크리스마스에 KFC데이를 만들어서 먹읍시다.\" 하는"
+    } ]
+  }, {
+    "tStartMs": 1397180,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "그런 마케팅을 해서"
+    } ]
+  }, {
+    "tStartMs": 1399010,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "그게 성공을 해서 지금까지 먹는 사람들이 많다"
+    } ]
+  }, {
+    "tStartMs": 1402590,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "이런 이야기도 있었어요."
+    } ]
+  }, {
+    "tStartMs": 1404130,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "그래서 저도 일본 유튜브 보고 하면"
+    } ]
+  }, {
+    "tStartMs": 1407230,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "크리스마스 마켓 간 일본 분들 꼭"
+    } ]
+  }, {
+    "tStartMs": 1410620,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "그 닭다리, 구운 닭다리 그런 거 좀 많이 드시는 거"
+    } ]
+  }, {
+    "tStartMs": 1415020,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "볼 수 있었습니다."
+    } ]
+  }, {
+    "tStartMs": 1416770,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "그렇다고 하고요."
+    } ]
+  }, {
+    "tStartMs": 1417720,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "또 다음은 또 재미있었던 곳이 스웨덴의 크리스마스인데요."
+    } ]
+  }, {
+    "tStartMs": 1422690,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "스웨덴에서는 크리스마스 이브에 오후 3시부터"
+    } ]
+  }, {
+    "tStartMs": 1428290,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "도날드 덕 디즈니 애니메이션이 나온다고 해요."
+    } ]
+  }, {
+    "tStartMs": 1431870,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "도날드 덕."
+    } ]
+  }, {
+    "tStartMs": 1433140,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "그래서 그게 왜 그렇게 특별하지 했는데"
+    } ]
+  }, {
+    "tStartMs": 1436330,
+    "dDurationMs": 7050,
+    "segs": [ {
+      "utf8": "그날 도날드 덕 시청하는 사람 수가 300만 명 정도가 된다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1443380,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "그러니까 꼭 봐야 되는 거죠."
+    } ]
+  }, {
+    "tStartMs": 1444940,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "스웨덴 사람이라면"
+    } ]
+  }, {
+    "tStartMs": 1446210,
+    "dDurationMs": 9130,
+    "segs": [ {
+      "utf8": "크리스마스 이브 3시에 딱 TV 켜서 도날드 덕 디즈니 방송을 보는 그런 신기한 문화가 있다고 해요."
+    } ]
+  }, {
+    "tStartMs": 1455340,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "이것도 좀 어릴 때의 추억이 계속 이어져 오고 있는 게 아닌가 하는 생각도 들고요."
+    } ]
+  }, {
+    "tStartMs": 1462380,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "그다음은 아이슬란드 크리스마스인데요."
+    } ]
+  }, {
+    "tStartMs": 1465140,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "아이슬란드에서는 책이 중요하다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1469520,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "갑자기 책이?"
+    } ]
+  }, {
+    "tStartMs": 1472310,
+    "dDurationMs": 7150,
+    "segs": [ {
+      "utf8": "중요하고 크리스마스에는 책 홍수, 책 홍수가 내린다 이런 말도 있어서"
+    } ]
+  }, {
+    "tStartMs": 1479460,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "딱 그 크리스마스 시즌쯤에 새로 나오는 책들이 엄청 많대요."
+    } ]
+  }, {
+    "tStartMs": 1484690,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "그래서 그 새로 나온 책들을 연말에, 크리스마스에 선물로 주기도 하고,"
+    } ]
+  }, {
+    "tStartMs": 1489680,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "크리스마스 이브 날에는 그 선물 받은 책을 읽으면서 또 핫초코 먹으면서"
+    } ]
+  }, {
+    "tStartMs": 1497360,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "따뜻하게 밤을 보내는 문화가 있다라고 해요."
+    } ]
+  }, {
+    "tStartMs": 1502350,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "크리스마스에 책 읽기, 그것도 낭만이 있는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 1506460,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "뭔가 따뜻한 연말 느낌이 확실히 나는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1509600,
+    "dDurationMs": 6270,
+    "segs": [ {
+      "utf8": "근데 저는 책 선물을 태어나서 한 번도 받아본 적도 없고 해본 적도 없는 것 같거든요."
+    } ]
+  }, {
+    "tStartMs": 1515870,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "뭔가 평소에 책을 잘 안 읽어서 그런가?"
+    } ]
+  }, {
+    "tStartMs": 1518160,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "근데 좀 재밌어 보이거나 도움이 될 것 같은 책을"
+    } ]
+  }, {
+    "tStartMs": 1523030,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "골라서 선물해 주는 문화가 좀 낭만 있다,"
+    } ]
+  }, {
+    "tStartMs": 1527460,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "좀 약간 클래식한 그런 빈티지한 매력이 있는 것 같다 그런 생각이 드네요."
+    } ]
+  }, {
+    "tStartMs": 1533820,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "아날로그 같은 매력."
+    } ]
+  }, {
+    "tStartMs": 1536150,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "그리고 마지막으로는 호주의 크리스마스인데요."
+    } ]
+  }, {
+    "tStartMs": 1540080,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "호주는 날씨가 반대잖아요, 한국이랑."
+    } ]
+  }, {
+    "tStartMs": 1544240,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "그래서 한여름이란 말이죠."
+    } ]
+  }, {
+    "tStartMs": 1546580,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "해변가에서 바베큐 파티를 하기도 하고 그리고 아까 얘기했던"
+    } ]
+  }, {
+    "tStartMs": 1552110,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "터키, 칠면조 요리 같은 건 뜨거운 요리잖아요."
+    } ]
+  }, {
+    "tStartMs": 1555280,
+    "dDurationMs": 7720,
+    "segs": [ {
+      "utf8": "그래서 그거 대신에 시원한 해산물, 뭔가 시원한 새우, 차가운 새우나 굴 이런 거 먹으면서"
+    } ]
+  }, {
+    "tStartMs": 1563000,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "또 가족들이랑 시간을 보낸다라는 말도 있고."
+    } ]
+  }, {
+    "tStartMs": 1566780,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "제가 먹어보고 싶었던 거는 디저트인데,"
+    } ]
+  }, {
+    "tStartMs": 1569800,
+    "dDurationMs": 7130,
+    "segs": [ {
+      "utf8": "파블로바라고 하는 되게 달아 보이는 머랭 디저트가 있거든요."
+    } ]
+  }, {
+    "tStartMs": 1576930,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "그거를 또 크리스마스에 챙겨 먹는다고 하는데 먹을 게 많네요."
+    } ]
+  }, {
+    "tStartMs": 1581760,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "이렇게 보니까 전체적으로 달달한 디저트, 추워서 그럴까요?"
+    } ]
+  }, {
+    "tStartMs": 1587120,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "좀 달달한 디저트들을 많이 먹고 있는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 1592950,
+    "dDurationMs": 7270,
+    "segs": [ {
+      "utf8": "이렇게 세계의 크리스마스의 모습들에 대해서 좀 차근차근 설명을 해드려 봤는데 어떤가요?"
+    } ]
+  }, {
+    "tStartMs": 1600220,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "제가 이번에 좀 미처 다 설명하지 못했던 나라들이 있을 수 있어요."
+    } ]
+  }, {
+    "tStartMs": 1605590,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "\"디디 님, 어떻게 저희 나라를 빼실 수가 있나요?"
+    } ]
+  }, {
+    "tStartMs": 1609290,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "크리스마스를 얘기하는데.\" 하시는 분들도 있을 것 같거든요."
+    } ]
+  }, {
+    "tStartMs": 1612720,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "그런 분들은 아래에 댓글로"
+    } ]
+  }, {
+    "tStartMs": 1615320,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "\"디디 님, 우리나라 크리스마스 한번 봐주세요."
+    } ]
+  }, {
+    "tStartMs": 1618270,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "이런 거 있고요."
+    } ]
+  }, {
+    "tStartMs": 1619160,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "이거는 꼭 먹어야 돼요."
+    } ]
+  }, {
+    "tStartMs": 1620740,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "내년에 꼭 해보세요.\" 하는 추천 있으면 댓글로 많이 남겨주세요."
+    } ]
+  }, {
+    "tStartMs": 1624740,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "따라 해보려고 하고요."
+    } ]
+  }, {
+    "tStartMs": 1626230,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "저는 오늘 이야기해봤던 여기 여러 가지 음식이나 문화 중에"
+    } ]
+  }, {
+    "tStartMs": 1631640,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "따라 해볼 만한 것들 해보고 다음 에피소드나 다음 기회가 되면"
+    } ]
+  }, {
+    "tStartMs": 1637320,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "어땠는지 한번 이야기를 해보도록 하겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1641470,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "네, 그러면 여기까지"
+    } ]
+  }, {
+    "tStartMs": 1642990,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "세계의 크리스마스 풍경에 대한 이야기였습니다."
+    } ]
+  }, {
+    "tStartMs": 1652170,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "네, 오늘은 이렇게 여러분들과 함께"
+    } ]
+  }, {
+    "tStartMs": 1654970,
+    "dDurationMs": 5350,
+    "segs": [ {
+      "utf8": "다른 나라 사람들은 크리스마스를 어떻게 보내는지 한번 알아봤는데요."
+    } ]
+  }, {
+    "tStartMs": 1660320,
+    "dDurationMs": 6650,
+    "segs": [ {
+      "utf8": "이거를 쭉 보면서 든 생각은 크리스마스를 좀 아름답게 만들어주는 거,"
+    } ]
+  }, {
+    "tStartMs": 1666970,
+    "dDurationMs": 7960,
+    "segs": [ {
+      "utf8": "크리스마스를 특별하게 만들어주는 거는 어릴 적의 기억인 것 같다라는 생각이 들었어요."
+    } ]
+  }, {
+    "tStartMs": 1674930,
+    "dDurationMs": 7870,
+    "segs": [ {
+      "utf8": "제가 이번 팟캐스트를 준비하면서 알게 된 슈톨렌이라는 디저트를 먹어볼 수는 있지만,"
+    } ]
+  }, {
+    "tStartMs": 1682800,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "독일분들이 먹는 그 슈톨렌의 맛과 제가 이런 어릴 적의 추억 없이"
+    } ]
+  }, {
+    "tStartMs": 1688980,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "그냥 먹는 슈톨렌의 맛은 좀 다르지 않을까 하는 생각이 들었어요."
+    } ]
+  }, {
+    "tStartMs": 1694200,
+    "dDurationMs": 6310,
+    "segs": [ {
+      "utf8": "이걸 먹으면서 그동안 쌓아왔던 우리 가족들만의 문화를 느끼는 거니까"
+    } ]
+  }, {
+    "tStartMs": 1700510,
+    "dDurationMs": 5570,
+    "segs": [ {
+      "utf8": "그런 문화가 있는 크리스마스는 살짝 부럽기도 한데요."
+    } ]
+  }, {
+    "tStartMs": 1706080,
+    "dDurationMs": 7850,
+    "segs": [ {
+      "utf8": "그래도 알게 됐으니까 지금부터라도, 올해부터라도 꾸준히 뭔가를 하나씩 챙기기 시작하고"
+    } ]
+  }, {
+    "tStartMs": 1713930,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "나만의 크리스마스 전통을 만들면 이제 10년 후에는"
+    } ]
+  }, {
+    "tStartMs": 1718750,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "뭔가 어떤 디저트를 먹을 때마다 확실하게 크리스마스 느낌도 느끼고 그럴 수 있지 않을까 하는 생각에"
+    } ]
+  }, {
+    "tStartMs": 1726430,
+    "dDurationMs": 6310,
+    "segs": [ {
+      "utf8": "좀 아이디어를 얻기 위해 가지고 여러 크리스마스 모습들을 한번 찾아봤습니다."
+    } ]
+  }, {
+    "tStartMs": 1732740,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "여러분들도 이번 에피소드 들어보시면서"
+    } ]
+  }, {
+    "tStartMs": 1735710,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "좀 추운 곳에 계신다 하셨던 분들은 여러 가지 좀 따라 해보고"
+    } ]
+  }, {
+    "tStartMs": 1740290,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "조금은 더 따뜻한 크리스마스 보내셨으면 좋겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1744780,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "네, 그러면 이제 마지막으로 공지사항 드리고 마무리해보도록 하겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1749510,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "\u003c디디의 한국문화 팟캐스트\u003e 는"
+    } ]
+  }, {
+    "tStartMs": 1750950,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "패트리온 그리고 유튜브 멤버십 하고 있어요."
+    } ]
+  }, {
+    "tStartMs": 1753840,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "이 팟캐스트가 계속해서 좋은 팟캐스트 만들 수 있도록"
+    } ]
+  }, {
+    "tStartMs": 1756960,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "응원하고 싶다 하시는 분들은 아래에 링크 있으니까"
+    } ]
+  }, {
+    "tStartMs": 1761050,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "그거 눌러서 여러분들의 마음을 보내주실 수가 있습니다."
+    } ]
+  }, {
+    "tStartMs": 1764540,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "보내주신 마음 항상 정말 감사드립니다."
+    } ]
+  }, {
+    "tStartMs": 1767900,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "이번 에피소드가 2026년의 마지막 에피소드입니다."
+    } ]
+  }, {
+    "tStartMs": 1771710,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "와우! 시간이 너무 빠른데요."
+    } ]
+  }, {
+    "tStartMs": 1773980,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "올해도 저의 \u003c디디의 한국문화 팟캐스트\u003e 와"
+    } ]
+  }, {
+    "tStartMs": 1777270,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "저와 함께 한국어 공부 열심히 해주셔서 너무 감사드렸습니다."
+    } ]
+  }, {
+    "tStartMs": 1782000,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "이제 내년에도 더 재미있는 영상들, 팟캐스트 많이 만들려고 하니까"
+    } ]
+  }, {
+    "tStartMs": 1786600,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "잘 부탁드립니다."
+    } ]
+  }, {
+    "tStartMs": 1787760,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "그러면 여러분 미리 새해 복 많이 받으시고요."
+    } ]
+  }, {
+    "tStartMs": 1790950,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "오늘 즐거운 크리스마스 보내세요."
+    } ]
+  }, {
+    "tStartMs": 1793530,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "그럼 메리 크리스마스! 안녕!"
+    } ]
+  } ]
+}
