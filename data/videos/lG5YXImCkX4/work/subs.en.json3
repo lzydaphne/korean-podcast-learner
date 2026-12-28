@@ -1,0 +1,2821 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 440,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "Hello everyone."
+    } ]
+  }, {
+    "tStartMs": 1680,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "It’s Yu Seung-wan from Talk To Me In Korean."
+    } ]
+  }, {
+    "tStartMs": 3320,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I’m here at Seoul Station."
+    } ]
+  }, {
+    "tStartMs": 6400,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Today I’m going to none other than…"
+    } ]
+  }, {
+    "tStartMs": 9720,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "not these pigeons,"
+    } ]
+  }, {
+    "tStartMs": 12240,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "but that place. Do you see it?"
+    } ]
+  }, {
+    "tStartMs": 14640,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Let’s get going."
+    } ]
+  }, {
+    "tStartMs": 17600,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "How many people get on at once?"
+    } ]
+  }, {
+    "tStartMs": 19200,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "It’s so different from the screen."
+    } ]
+  }, {
+    "tStartMs": 21000,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "Wow. This is actually great."
+    } ]
+  }, {
+    "tStartMs": 22760,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "So their love, too, can..."
+    } ]
+  }, {
+    "tStartMs": 26120,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "Have I ever hung a padlock here?"
+    } ]
+  }, {
+    "tStartMs": 30600,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Wow, he takes good pictures.\nWow!"
+    } ]
+  }, {
+    "tStartMs": 32360,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Are they that good?\nThey’re really good."
+    } ]
+  }, {
+    "tStartMs": 34880,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "isn’t it different?"
+    } ]
+  }, {
+    "tStartMs": 37000,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Wow, look at this."
+    } ]
+  }, {
+    "tStartMs": 39640,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "Flowers."
+    } ]
+  }, {
+    "tStartMs": 41200,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Very pretty."
+    } ]
+  }, {
+    "tStartMs": 42560,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "Alright, it’s my first time."
+    } ]
+  }, {
+    "tStartMs": 45080,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "Come on."
+    } ]
+  }, {
+    "tStartMs": 47400,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "I’ve gotten off at Myeongdong Station."
+    } ]
+  }, {
+    "tStartMs": 49520,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I haven’t been to Myeongdong in a long time."
+    } ]
+  }, {
+    "tStartMs": 51520,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "When you hear “Myeongdong”"
+    } ]
+  }, {
+    "tStartMs": 53800,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "you think of somewhere with a lot of foreign tourists"
+    } ]
+  }, {
+    "tStartMs": 57800,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "and where things like food are expensive,"
+    } ]
+  }, {
+    "tStartMs": 59840,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "so I don’t come very often."
+    } ]
+  }, {
+    "tStartMs": 62880,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "But today we’re not staying here,"
+    } ]
+  }, {
+    "tStartMs": 65000,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "we’re going to Namsan Tower, which you can see over there."
+    } ]
+  }, {
+    "tStartMs": 69040,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I’m going to take the cable car,"
+    } ]
+  }, {
+    "tStartMs": 70840,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "but it’s not running yet,"
+    } ]
+  }, {
+    "tStartMs": 74240,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "so I’m going to eat something while waiting at the convenience store."
+    } ]
+  }, {
+    "tStartMs": 81400,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 84000,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "One soy milk and one triangle gimbap."
+    } ]
+  }, {
+    "tStartMs": 89120,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "Tuna mayo."
+    } ]
+  }, {
+    "tStartMs": 90760,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I’d like to pay, please."
+    } ]
+  }, {
+    "tStartMs": 96680,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 100200,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "She said “thank you” to me in English."
+    } ]
+  }, {
+    "tStartMs": 102920,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "She must have thought I was a foreign tourist."
+    } ]
+  }, {
+    "tStartMs": 106560,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "Since there are so many people from other countries here."
+    } ]
+  }, {
+    "tStartMs": 112040,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "Don’t I look Korean, though?"
+    } ]
+  }, {
+    "tStartMs": 118160,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "This is soy milk with no sugar."
+    } ]
+  }, {
+    "tStartMs": 122760,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "Some people might not like it because it’s not sweet."
+    } ]
+  }, {
+    "tStartMs": 128840,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "Tuna mayonnaise. Tuna mayo triangle gimbap."
+    } ]
+  }, {
+    "tStartMs": 138760,
+    "dDurationMs": 5240,
+    "segs": [ {
+      "utf8": "Tuna mayo is really always delicious.\nYou don’t get tired of it."
+    } ]
+  }, {
+    "tStartMs": 144440,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "There are a few ways to get up to Namsan."
+    } ]
+  }, {
+    "tStartMs": 148040,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "You can of course walk up,"
+    } ]
+  }, {
+    "tStartMs": 150840,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "you can take the bus,"
+    } ]
+  }, {
+    "tStartMs": 154240,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "and you can take the cable car."
+    } ]
+  }, {
+    "tStartMs": 156800,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "But if you want to watch the scenery, the cable car is the best."
+    } ]
+  }, {
+    "tStartMs": 161920,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "The disadvantage is it’s a bit expensive."
+    } ]
+  }, {
+    "tStartMs": 166720,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "Aren’t these alleyways so pretty?"
+    } ]
+  }, {
+    "tStartMs": 170200,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "I’m going up a really steep hill."
+    } ]
+  }, {
+    "tStartMs": 174160,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I looked it up, and they say there are"
+    } ]
+  }, {
+    "tStartMs": 177240,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "over 100 mountains in Seoul alone."
+    } ]
+  }, {
+    "tStartMs": 181560,
+    "dDurationMs": 7040,
+    "segs": [ {
+      "utf8": "Of course, it will depend on how high you consider a mountain to be."
+    } ]
+  }, {
+    "tStartMs": 188600,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "Namsan, where we’re going today, \nis right in the center of Seoul."
+    } ]
+  }, {
+    "tStartMs": 195680,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "The reason it’s called Namsan is—"
+    } ]
+  }, {
+    "tStartMs": 197800,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "the meaning, first of all, \nis “south” and “mountain.”"
+    } ]
+  }, {
+    "tStartMs": 199680,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "East, west, south (“nam”), and north."
+    } ]
+  }, {
+    "tStartMs": 203720,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "I think they probably called it Namsan"
+    } ]
+  }, {
+    "tStartMs": 207640,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "because it was south of Gyeongbokgung Palace"
+    } ]
+  }, {
+    "tStartMs": 211640,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "in the Joseon Dynasty."
+    } ]
+  }, {
+    "tStartMs": 214200,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "Namsan Cable Car."
+    } ]
+  }, {
+    "tStartMs": 217000,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Let’s go."
+    } ]
+  }, {
+    "tStartMs": 218960,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "Ticket Counter. Entrance."
+    } ]
+  }, {
+    "tStartMs": 222840,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "Today is Wednesday, and it’s 10 o’clock."
+    } ]
+  }, {
+    "tStartMs": 227600,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "They just opened, so it looks like no one is here."
+    } ]
+  }, {
+    "tStartMs": 235920,
+    "dDurationMs": 5800,
+    "segs": [ {
+      "utf8": "I’m going to ride up one way\nand come back down walking."
+    } ]
+  }, {
+    "tStartMs": 241720,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "Hello.\nHello."
+    } ]
+  }, {
+    "tStartMs": 244600,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "One adult one-way ticket, please."
+    } ]
+  }, {
+    "tStartMs": 246840,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "You’re just going up, correct?"
+    } ]
+  }, {
+    "tStartMs": 248480,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "12,000 won, please."
+    } ]
+  }, {
+    "tStartMs": 253200,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "Payment complete."
+    } ]
+  }, {
+    "tStartMs": 256400,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 259480,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "I got my ticket."
+    } ]
+  }, {
+    "tStartMs": 263840,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "There’s a waiting line here."
+    } ]
+  }, {
+    "tStartMs": 266600,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "There are little kids, too."
+    } ]
+  }, {
+    "tStartMs": 268320,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "How cute."
+    } ]
+  }, {
+    "tStartMs": 270280,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "How many people get on at once?"
+    } ]
+  }, {
+    "tStartMs": 275240,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 276480,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Enter a few at a time, please."
+    } ]
+  }, {
+    "tStartMs": 279880,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Please enter."
+    } ]
+  }, {
+    "tStartMs": 283760,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Look how full it is."
+    } ]
+  }, {
+    "tStartMs": 288920,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "We’re on our way."
+    } ]
+  }, {
+    "tStartMs": 291080,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "We’re going toward the mountain,"
+    } ]
+  }, {
+    "tStartMs": 294640,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "and if you look back this way, you can see all of Seoul."
+    } ]
+  }, {
+    "tStartMs": 300680,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "So they say it’s great at night."
+    } ]
+  }, {
+    "tStartMs": 303160,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "The night view is supposed to be beautiful."
+    } ]
+  }, {
+    "tStartMs": 306600,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "We’ve almost arrived."
+    } ]
+  }, {
+    "tStartMs": 310480,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Wow, there’s a fire beacon here?"
+    } ]
+  }, {
+    "tStartMs": 313600,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "Back when there was no telecom technology,"
+    } ]
+  }, {
+    "tStartMs": 317720,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "they would make a fire here and send smoke up."
+    } ]
+  }, {
+    "tStartMs": 320880,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "At night, you’d see fire, and during the day, you’d see smoke."
+    } ]
+  }, {
+    "tStartMs": 325560,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "If all five lit up, that meant an emergency battle situation."
+    } ]
+  }, {
+    "tStartMs": 330000,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "They used this place to send messages like that."
+    } ]
+  }, {
+    "tStartMs": 335320,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "Here’s what it looks like inside."
+    } ]
+  }, {
+    "tStartMs": 337800,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "They would make fires here."
+    } ]
+  }, {
+    "tStartMs": 340160,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "So above you’d see smoke and fire."
+    } ]
+  }, {
+    "tStartMs": 345200,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "It’s called “Bongsudae.”"
+    } ]
+  }, {
+    "tStartMs": 347960,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "Wow, and this place"
+    } ]
+  }, {
+    "tStartMs": 349480,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "appears a lot in Korean variety shows."
+    } ]
+  }, {
+    "tStartMs": 354800,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "What was this called again?"
+    } ]
+  }, {
+    "tStartMs": 357240,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Excuse me, sir, can you tell me what this is called?"
+    } ]
+  }, {
+    "tStartMs": 360160,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "Palgakjeong. Actually, it was originally Woonamjeong."
+    } ]
+  }, {
+    "tStartMs": 363400,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Woonamjeong?"
+    } ]
+  }, {
+    "tStartMs": 364880,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "Woo-nam is the formal name"
+    } ]
+  }, {
+    "tStartMs": 367200,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "for Korea’s first president, Rhee Seung-man."
+    } ]
+  }, {
+    "tStartMs": 371440,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "So they named it Woonam-jeong (pavilion),\nbut the sign disappeared when he stepped down."
+    } ]
+  }, {
+    "tStartMs": 378120,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "It’s called Palgakjeong now because there are eight pillars."
+    } ]
+  }, {
+    "tStartMs": 382720,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "Right, Palgakjeong.\nI remember them saying Namsan Palgakjeong."
+    } ]
+  }, {
+    "tStartMs": 387320,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "There’s a photo spot where you can take pictures."
+    } ]
+  }, {
+    "tStartMs": 392120,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "I’m going to go up Namsan Tower."
+    } ]
+  }, {
+    "tStartMs": 397240,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Looks like it’s under construction?"
+    } ]
+  }, {
+    "tStartMs": 399120,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "But judging by the people going in, I guess you can still enter."
+    } ]
+  }, {
+    "tStartMs": 403640,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "Observation Deck Entrance."
+    } ]
+  }, {
+    "tStartMs": 406880,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I’m inside Namsan Tower now."
+    } ]
+  }, {
+    "tStartMs": 409680,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "They have gift shops here."
+    } ]
+  }, {
+    "tStartMs": 413080,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "I’m going to go buy my ticket."
+    } ]
+  }, {
+    "tStartMs": 416280,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 417880,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "One adult, please."
+    } ]
+  }, {
+    "tStartMs": 421240,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Insert your card."
+    } ]
+  }, {
+    "tStartMs": 424720,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 426000,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Please scan and enter."
+    } ]
+  }, {
+    "tStartMs": 429160,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 430440,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 433520,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "I thought I’d ride the elevator up right away,"
+    } ]
+  }, {
+    "tStartMs": 437120,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "but they have this."
+    } ]
+  }, {
+    "tStartMs": 444800,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "Looks like some sort of media art."
+    } ]
+  }, {
+    "tStartMs": 449120,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "This is so cool."
+    } ]
+  }, {
+    "tStartMs": 450840,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "I don’t think they had this before."
+    } ]
+  }, {
+    "tStartMs": 455320,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "I have a really bad memory."
+    } ]
+  }, {
+    "tStartMs": 457280,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "So I don’t remember if I’ve been here."
+    } ]
+  }, {
+    "tStartMs": 462360,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "This feels very foreign to me right now."
+    } ]
+  }, {
+    "tStartMs": 467480,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "A video will play behind you on your way up."
+    } ]
+  }, {
+    "tStartMs": 470280,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "Please watch the video. Thank you."
+    } ]
+  }, {
+    "tStartMs": 492120,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "We’ve made it to the observation deck. Thank you.\nThank you."
+    } ]
+  }, {
+    "tStartMs": 494640,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Enjoy your time."
+    } ]
+  }, {
+    "tStartMs": 498120,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "What a view."
+    } ]
+  }, {
+    "tStartMs": 499320,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "I didn’t really expect much, to be honest."
+    } ]
+  }, {
+    "tStartMs": 505800,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "I don’t know if you can feel this through the screen."
+    } ]
+  }, {
+    "tStartMs": 509280,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "You can see where I got on the cable car."
+    } ]
+  }, {
+    "tStartMs": 511720,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "And I’ve come up much higher than that."
+    } ]
+  }, {
+    "tStartMs": 513240,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "So you can basically"
+    } ]
+  }, {
+    "tStartMs": 515840,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "see all the way to the horizon."
+    } ]
+  }, {
+    "tStartMs": 520160,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Wow, this is so nice."
+    } ]
+  }, {
+    "tStartMs": 523520,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Wow. This is actually great."
+    } ]
+  }, {
+    "tStartMs": 525280,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "I didn’t expect much."
+    } ]
+  }, {
+    "tStartMs": 527440,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "There’s something special about looking from so high up."
+    } ]
+  }, {
+    "tStartMs": 531120,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "You can see the Han River,"
+    } ]
+  }, {
+    "tStartMs": 534440,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "the Silla Hotel,"
+    } ]
+  }, {
+    "tStartMs": 538200,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "and way over there... was it Lotte Tower?"
+    } ]
+  }, {
+    "tStartMs": 543120,
+    "dDurationMs": 6440,
+    "segs": [ {
+      "utf8": "It’s amazing how tiny all those tall buildings look."
+    } ]
+  }, {
+    "tStartMs": 549560,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "I’m pretty sure I’ve never been here."
+    } ]
+  }, {
+    "tStartMs": 553880,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "I have no memory of seeing this view."
+    } ]
+  }, {
+    "tStartMs": 556400,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "It’s so different from the screen."
+    } ]
+  }, {
+    "tStartMs": 559560,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "They have this too."
+    } ]
+  }, {
+    "tStartMs": 561440,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "They have “I love you” written in different languages."
+    } ]
+  }, {
+    "tStartMs": 568360,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "Is your language here?"
+    } ]
+  }, {
+    "tStartMs": 574200,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "See if you can find it."
+    } ]
+  }, {
+    "tStartMs": 576280,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I really didn’t expect... I don’t know how many times I’ve said this."
+    } ]
+  }, {
+    "tStartMs": 579280,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "I really didn’t expect much,"
+    } ]
+  }, {
+    "tStartMs": 581320,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "but I feel like it’s clearing my head."
+    } ]
+  }, {
+    "tStartMs": 584120,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "And I’m having"
+    } ]
+  }, {
+    "tStartMs": 586880,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "this sudden thought"
+    } ]
+  }, {
+    "tStartMs": 590080,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "that…I’d love to be a bird?"
+    } ]
+  }, {
+    "tStartMs": 592640,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That kind of thought."
+    } ]
+  }, {
+    "tStartMs": 594800,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "Birds don’t have to ride an elevator to come up here."
+    } ]
+  }, {
+    "tStartMs": 599600,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "They can just fly around when they want to"
+    } ]
+  }, {
+    "tStartMs": 602760,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "and see this kind of scenery."
+    } ]
+  }, {
+    "tStartMs": 608800,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "Must be nice."
+    } ]
+  }, {
+    "tStartMs": 611120,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "You birds, be thankful you have wings."
+    } ]
+  }, {
+    "tStartMs": 618160,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "I think this is where I’m going today."
+    } ]
+  }, {
+    "tStartMs": 622520,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "Haebangchon."
+    } ]
+  }, {
+    "tStartMs": 623760,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "Namsan is actually really famous."
+    } ]
+  }, {
+    "tStartMs": 626840,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "When you think of Seoul tourist spots,"
+    } ]
+  }, {
+    "tStartMs": 631600,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "it’s always in the top three."
+    } ]
+  }, {
+    "tStartMs": 633960,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "And Haebangchon is right beside Namsan,"
+    } ]
+  }, {
+    "tStartMs": 637520,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "but I don’t think it’s that famous."
+    } ]
+  }, {
+    "tStartMs": 640760,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "And it’s a neighborhood I like,"
+    } ]
+  }, {
+    "tStartMs": 642920,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "so I wanted to introduce it to you."
+    } ]
+  }, {
+    "tStartMs": 647960,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "I came back down."
+    } ]
+  }, {
+    "tStartMs": 650120,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Here we have love locks."
+    } ]
+  }, {
+    "tStartMs": 652920,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "This is really famous."
+    } ]
+  }, {
+    "tStartMs": 655800,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "I’ll show you."
+    } ]
+  }, {
+    "tStartMs": 659840,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "See them?"
+    } ]
+  }, {
+    "tStartMs": 662080,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Every one of these is a padlock."
+    } ]
+  }, {
+    "tStartMs": 666480,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "The railing is covered with padlocks."
+    } ]
+  }, {
+    "tStartMs": 672560,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "I’m not sure how it first started,"
+    } ]
+  }, {
+    "tStartMs": 676760,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "but usually, when lovers come to Namsan,"
+    } ]
+  }, {
+    "tStartMs": 681280,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "they bring locks and hang them here like this."
+    } ]
+  }, {
+    "tStartMs": 685760,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Why do they hang them?"
+    } ]
+  }, {
+    "tStartMs": 687600,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "So their love, too, can..."
+    } ]
+  }, {
+    "tStartMs": 691400,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "what do you even call it…"
+    } ]
+  }, {
+    "tStartMs": 692120,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "be tied together?"
+    } ]
+  }, {
+    "tStartMs": 693800,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "I think they hang them because"
+    } ]
+  }, {
+    "tStartMs": 699200,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "they want their love to last forever."
+    } ]
+  }, {
+    "tStartMs": 703240,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "But apparently, as they keep piling up,"
+    } ]
+  }, {
+    "tStartMs": 706080,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "they get super heavy, so it can get dangerous."
+    } ]
+  }, {
+    "tStartMs": 711000,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "So I heard they come regularly to take some away."
+    } ]
+  }, {
+    "tStartMs": 717840,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "Have I ever hung a padlock here?"
+    } ]
+  }, {
+    "tStartMs": 724160,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "No comment from me."
+    } ]
+  }, {
+    "tStartMs": 728920,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "This is the way back down from Namsan."
+    } ]
+  }, {
+    "tStartMs": 732280,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Isn’t it great?"
+    } ]
+  }, {
+    "tStartMs": 734920,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "Wow, look at this."
+    } ]
+  }, {
+    "tStartMs": 737240,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "A forest trail appeared out of nowhere."
+    } ]
+  }, {
+    "tStartMs": 740520,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "I didn’t know Namsan had these trails."
+    } ]
+  }, {
+    "tStartMs": 745520,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "It smells like forest. I love it."
+    } ]
+  }, {
+    "tStartMs": 748600,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Do you hear the birds?"
+    } ]
+  }, {
+    "tStartMs": 752200,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "You can hear birds, too."
+    } ]
+  }, {
+    "tStartMs": 753600,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "As we’re walking,"
+    } ]
+  }, {
+    "tStartMs": 756240,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "how about we do some Korean word practice?"
+    } ]
+  }, {
+    "tStartMs": 759560,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Alright, what’s this, everyone?"
+    } ]
+  }, {
+    "tStartMs": 763080,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "This is a tree (나무)."
+    } ]
+  }, {
+    "tStartMs": 764960,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "What about this?"
+    } ]
+  }, {
+    "tStartMs": 768240,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "A tree leaf (나뭇잎)."
+    } ]
+  }, {
+    "tStartMs": 770240,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "It’s a tree leaf."
+    } ]
+  }, {
+    "tStartMs": 773040,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "This."
+    } ]
+  }, {
+    "tStartMs": 774560,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "It’s a rock (돌), of course."
+    } ]
+  }, {
+    "tStartMs": 776480,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "Rock."
+    } ]
+  }, {
+    "tStartMs": 777360,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "And this?"
+    } ]
+  }, {
+    "tStartMs": 780320,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "A pine cone (솔방울)."
+    } ]
+  }, {
+    "tStartMs": 781880,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "What else?"
+    } ]
+  }, {
+    "tStartMs": 784120,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "This is"
+    } ]
+  }, {
+    "tStartMs": 787400,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "not a Y,"
+    } ]
+  }, {
+    "tStartMs": 790960,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "but a tree branch (나뭇가지)."
+    } ]
+  }, {
+    "tStartMs": 794040,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "Wow, I’m totally surrounded by trees right now."
+    } ]
+  }, {
+    "tStartMs": 800920,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "If you look up,"
+    } ]
+  }, {
+    "tStartMs": 803800,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "you can see the sky a bit through the leaves."
+    } ]
+  }, {
+    "tStartMs": 807960,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Isn’t this nice?"
+    } ]
+  }, {
+    "tStartMs": 810600,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Today when I go to Haebangchon"
+    } ]
+  }, {
+    "tStartMs": 813000,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "I’m giving myself a challenge."
+    } ]
+  }, {
+    "tStartMs": 814680,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "I’m going to eat Buldak noodles for the first time."
+    } ]
+  }, {
+    "tStartMs": 819520,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "I don’t know if any of you have had Buldak noodles before,"
+    } ]
+  }, {
+    "tStartMs": 823960,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "but I don’t love spicy food,"
+    } ]
+  }, {
+    "tStartMs": 827320,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "so I don’t eat it often."
+    } ]
+  }, {
+    "tStartMs": 828920,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "So I’ve never thought of eating Buldak noodles before."
+    } ]
+  }, {
+    "tStartMs": 834840,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "But lately it’s being exported a lot overseas,"
+    } ]
+  }, {
+    "tStartMs": 839600,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "so I heard you can try it in a lot of different countries."
+    } ]
+  }, {
+    "tStartMs": 843120,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "And I thought it was kind of strange for me, a Korean, not to try it."
+    } ]
+  }, {
+    "tStartMs": 849360,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "I’m half excited, half worried."
+    } ]
+  }, {
+    "tStartMs": 870520,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "If you want to experience this local vibe,"
+    } ]
+  }, {
+    "tStartMs": 873480,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "people usually go to Namsan and Myeongdong together,"
+    } ]
+  }, {
+    "tStartMs": 876920,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "but I think going to Namsan and Haebangchon is a good idea too."
+    } ]
+  }, {
+    "tStartMs": 883920,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "What do you think? Different already, isn’t it?"
+    } ]
+  }, {
+    "tStartMs": 887320,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "They sell fish, they sell fruit."
+    } ]
+  }, {
+    "tStartMs": 891080,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "Real estate, optician."
+    } ]
+  }, {
+    "tStartMs": 897680,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "And this neighborhood is on steep hill,"
+    } ]
+  }, {
+    "tStartMs": 899680,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "so there are a lot of cool places like this."
+    } ]
+  }, {
+    "tStartMs": 908000,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "Very different from the places I went to in past vlogs,"
+    } ]
+  }, {
+    "tStartMs": 911360,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "isn’t it?"
+    } ]
+  }, {
+    "tStartMs": 915000,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "It’s actually my first time at Sinheung Market."
+    } ]
+  }, {
+    "tStartMs": 918680,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "It’s really nice."
+    } ]
+  }, {
+    "tStartMs": 921280,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "Hi. Is the upstairs available?"
+    } ]
+  }, {
+    "tStartMs": 924160,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Of course. There are seats on the second and third floors."
+    } ]
+  }, {
+    "tStartMs": 927960,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "The menu is up front, so take a look and let me know."
+    } ]
+  }, {
+    "tStartMs": 930840,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Sure. Is it ok if I film?"
+    } ]
+  }, {
+    "tStartMs": 933120,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "Of course."
+    } ]
+  }, {
+    "tStartMs": 934640,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "We make Australian coffee,"
+    } ]
+  }, {
+    "tStartMs": 937920,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "so if you look here, \n“Black” is Americano and “White” is latte."
+    } ]
+  }, {
+    "tStartMs": 941120,
+    "dDurationMs": 6400,
+    "segs": [ {
+      "utf8": "The higher you go, \nthe stronger it gets, with less water."
+    } ]
+  }, {
+    "tStartMs": 947680,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "I’ll have the iced flat white, then."
+    } ]
+  }, {
+    "tStartMs": 951600,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Iced flat white."
+    } ]
+  }, {
+    "tStartMs": 953000,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "Can I make it decaf?\nYou can make it decaf."
+    } ]
+  }, {
+    "tStartMs": 955640,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Make it decaf, please."
+    } ]
+  }, {
+    "tStartMs": 957520,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "Ah, and make it oat milk, please."
+    } ]
+  }, {
+    "tStartMs": 962680,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "And I’ll have this as well."
+    } ]
+  }, {
+    "tStartMs": 963720,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Got it."
+    } ]
+  }, {
+    "tStartMs": 965600,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "That’s 13,500 won in total."
+    } ]
+  }, {
+    "tStartMs": 967160,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "Would you insert your card, please?"
+    } ]
+  }, {
+    "tStartMs": 970600,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Once your drink is ready,"
+    } ]
+  }, {
+    "tStartMs": 972600,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "I’ll ring your bell."
+    } ]
+  }, {
+    "tStartMs": 974720,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Thank you.\nThank you."
+    } ]
+  }, {
+    "tStartMs": 977320,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "The stairs are very narrow."
+    } ]
+  }, {
+    "tStartMs": 980040,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "This is what the second floor looks like."
+    } ]
+  }, {
+    "tStartMs": 984200,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "I’m going to drink here on the rooftop."
+    } ]
+  }, {
+    "tStartMs": 988280,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I was going to eat food first,"
+    } ]
+  }, {
+    "tStartMs": 992040,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "but this place is so nice"
+    } ]
+  }, {
+    "tStartMs": 993240,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "and there’s no one around,"
+    } ]
+  }, {
+    "tStartMs": 995360,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "so I think I can have a quick coffee"
+    } ]
+  }, {
+    "tStartMs": 997800,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "and walk around a bit more before eating."
+    } ]
+  }, {
+    "tStartMs": 1004400,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "I got a flat white, and…"
+    } ]
+  }, {
+    "tStartMs": 1007800,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "yeah."
+    } ]
+  }, {
+    "tStartMs": 1008480,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "What was this, again?"
+    } ]
+  }, {
+    "tStartMs": 1009680,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Time to relax."
+    } ]
+  }, {
+    "tStartMs": 1022160,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "That’s an unexpected taste."
+    } ]
+  }, {
+    "tStartMs": 1026080,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "I don’t know much about coffee."
+    } ]
+  }, {
+    "tStartMs": 1029000,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "Let’s try this."
+    } ]
+  }, {
+    "tStartMs": 1039960,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "There’s some salt here on top."
+    } ]
+  }, {
+    "tStartMs": 1043040,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "Salt."
+    } ]
+  }, {
+    "tStartMs": 1045280,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "Huh?"
+    } ]
+  }, {
+    "tStartMs": 1045840,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "Where’d it go?"
+    } ]
+  }, {
+    "tStartMs": 1046560,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "It’s swee—it almost tastes sweet,"
+    } ]
+  }, {
+    "tStartMs": 1050440,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "and then it’s salty."
+    } ]
+  }, {
+    "tStartMs": 1051760,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Then it gets too sal—"
+    } ]
+  }, {
+    "tStartMs": 1054160,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "it gets sweet again, and then salty again, \nand then sweet again."
+    } ]
+  }, {
+    "tStartMs": 1058240,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Sweet and salty."
+    } ]
+  }, {
+    "tStartMs": 1060280,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "I was going to eat Buldak from the convenience store today,"
+    } ]
+  }, {
+    "tStartMs": 1064520,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "but then I thought, am I really going to"
+    } ]
+  }, {
+    "tStartMs": 1068480,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "come all the way here for convenience store Buldak?"
+    } ]
+  }, {
+    "tStartMs": 1071160,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "It feels like a letdown all of a sudden."
+    } ]
+  }, {
+    "tStartMs": 1074240,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "Let’s think about whether"
+    } ]
+  }, {
+    "tStartMs": 1075640,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "I’m really going to the convenience store \nor finding a nice restaurant instead."
+    } ]
+  }, {
+    "tStartMs": 1081560,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 1083840,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "I’ve made my decision."
+    } ]
+  }, {
+    "tStartMs": 1086680,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "I’m going to eat something simple \nand then go to the convenience store."
+    } ]
+  }, {
+    "tStartMs": 1089560,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "It would be a shame to come all this way"
+    } ]
+  }, {
+    "tStartMs": 1094240,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "just for the convenience store."
+    } ]
+  }, {
+    "tStartMs": 1096640,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Make sure the background shows up."
+    } ]
+  }, {
+    "tStartMs": 1098920,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Okay, I will."
+    } ]
+  }, {
+    "tStartMs": 1100680,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Make our legs look long."
+    } ]
+  }, {
+    "tStartMs": 1102600,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Take several."
+    } ]
+  }, {
+    "tStartMs": 1104080,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Several pictures, legs long?"
+    } ]
+  }, {
+    "tStartMs": 1105360,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Yes, yes.\nYes, yes."
+    } ]
+  }, {
+    "tStartMs": 1109800,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "I’ll take a bunch."
+    } ]
+  }, {
+    "tStartMs": 1112520,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Take a look and..."
+    } ]
+  }, {
+    "tStartMs": 1114800,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "Really?"
+    } ]
+  }, {
+    "tStartMs": 1115840,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "I can’t see.\nTake a look."
+    } ]
+  }, {
+    "tStartMs": 1118680,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "Wow, he takes good pictures.\nWow!"
+    } ]
+  }, {
+    "tStartMs": 1121760,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Are they that good?\nThey’re really good."
+    } ]
+  }, {
+    "tStartMs": 1123840,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "Thank you.\nFor sure."
+    } ]
+  }, {
+    "tStartMs": 1124760,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "Thank you.\nHave a good day."
+    } ]
+  }, {
+    "tStartMs": 1127800,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "I took some pictures for them, and they really loved it."
+    } ]
+  }, {
+    "tStartMs": 1132400,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "I feel sort of proud."
+    } ]
+  }, {
+    "tStartMs": 1134360,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "I was going to go to Tipsy Taco here."
+    } ]
+  }, {
+    "tStartMs": 1139600,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "But it says they’re out somewhere,"
+    } ]
+  }, {
+    "tStartMs": 1143800,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "so I will wait just a bit."
+    } ]
+  }, {
+    "tStartMs": 1147760,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "Are you serving now?"
+    } ]
+  }, {
+    "tStartMs": 1148880,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Yes, we are."
+    } ]
+  }, {
+    "tStartMs": 1152320,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "Thankfully he came right away."
+    } ]
+  }, {
+    "tStartMs": 1156000,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "This is what it looks like out the window."
+    } ]
+  }, {
+    "tStartMs": 1158280,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "Nice. I’m so glad I came to Haebangchon today."
+    } ]
+  }, {
+    "tStartMs": 1162200,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "Do I pay after?"
+    } ]
+  }, {
+    "tStartMs": 1163760,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Yes, I’ll help you with payment after."
+    } ]
+  }, {
+    "tStartMs": 1165560,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "One Tipsy Taco, please."
+    } ]
+  }, {
+    "tStartMs": 1168880,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "I ordered the Tipsy Taco,"
+    } ]
+  }, {
+    "tStartMs": 1172680,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "and it says it comes with doenjang (soybean paste)."
+    } ]
+  }, {
+    "tStartMs": 1175360,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Thank you.\nEnjoy."
+    } ]
+  }, {
+    "tStartMs": 1178960,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "Here’s what it looks like."
+    } ]
+  }, {
+    "tStartMs": 1181960,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "They say it comes with doenjang. I wonder how it will taste."
+    } ]
+  }, {
+    "tStartMs": 1192480,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I’m not sure if I taste the doenjang."
+    } ]
+  }, {
+    "tStartMs": 1194880,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "But it’s good."
+    } ]
+  }, {
+    "tStartMs": 1196280,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "There’s a lot of meat."
+    } ]
+  }, {
+    "tStartMs": 1200680,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "I think tacos are hard to eat clean."
+    } ]
+  }, {
+    "tStartMs": 1206680,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "I’m so glad I came here, really."
+    } ]
+  }, {
+    "tStartMs": 1209960,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Hi, I’m ready to pay."
+    } ]
+  }, {
+    "tStartMs": 1212320,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "That’s 8,900 won."
+    } ]
+  }, {
+    "tStartMs": 1213360,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 1214200,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "Insert your card here. \nDo you need points or a receipt?"
+    } ]
+  }, {
+    "tStartMs": 1217280,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "I should be okay."
+    } ]
+  }, {
+    "tStartMs": 1219080,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "I really enjoyed my food."
+    } ]
+  }, {
+    "tStartMs": 1220560,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 1223520,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 1224840,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "Thank you. Have a good day."
+    } ]
+  }, {
+    "tStartMs": 1228480,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "My original goal for today was just to film the vlog,"
+    } ]
+  }, {
+    "tStartMs": 1235440,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "but I’m actually really enjoying it"
+    } ]
+  }, {
+    "tStartMs": 1242280,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "and having a good time, which is awesome."
+    } ]
+  }, {
+    "tStartMs": 1246160,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "Some of the people around me love Haebangchon."
+    } ]
+  }, {
+    "tStartMs": 1250120,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "Many of them have lived here, too."
+    } ]
+  }, {
+    "tStartMs": 1252440,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "So I hear a lot about this area."
+    } ]
+  }, {
+    "tStartMs": 1256360,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "It’s my style, this place."
+    } ]
+  }, {
+    "tStartMs": 1261800,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "Flowers."
+    } ]
+  }, {
+    "tStartMs": 1263880,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Very pretty."
+    } ]
+  }, {
+    "tStartMs": 1266360,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "Did you know that the older you get,"
+    } ]
+  }, {
+    "tStartMs": 1269240,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "the more you start to like flowers?"
+    } ]
+  }, {
+    "tStartMs": 1271880,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "You look at them longer"
+    } ]
+  }, {
+    "tStartMs": 1274080,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "and get happier when you see them."
+    } ]
+  }, {
+    "tStartMs": 1277880,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "I’m slowly understanding why our parents"
+    } ]
+  }, {
+    "tStartMs": 1283280,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "take pictures with flowers and things like that."
+    } ]
+  }, {
+    "tStartMs": 1287320,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Wow, look at this."
+    } ]
+  }, {
+    "tStartMs": 1292960,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "The neighborhood is on a hill,"
+    } ]
+  }, {
+    "tStartMs": 1296440,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "so you can see the city really well."
+    } ]
+  }, {
+    "tStartMs": 1306760,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "This alleyway is so—look at this."
+    } ]
+  }, {
+    "tStartMs": 1312080,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "There were probably a ton of these in Seoul,"
+    } ]
+  }, {
+    "tStartMs": 1316320,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "but a lot have disappeared as places get redeveloped."
+    } ]
+  }, {
+    "tStartMs": 1320760,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "If you want to go somewhere where Koreans live,"
+    } ]
+  }, {
+    "tStartMs": 1326960,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "I recommend coming here."
+    } ]
+  }, {
+    "tStartMs": 1330760,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "There’s a 7-Eleven right there."
+    } ]
+  }, {
+    "tStartMs": 1332560,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Let’s go."
+    } ]
+  }, {
+    "tStartMs": 1335600,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 1337440,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "I was going to get the original,"
+    } ]
+  }, {
+    "tStartMs": 1340200,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "but I think it’ll be too spicy,"
+    } ]
+  }, {
+    "tStartMs": 1342440,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "so I’m going to try the Carbo Buldak."
+    } ]
+  }, {
+    "tStartMs": 1346600,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "I drink Culpis whenever I have spicy food."
+    } ]
+  }, {
+    "tStartMs": 1352600,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "The name might sound a bit weird,"
+    } ]
+  }, {
+    "tStartMs": 1354560,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "but Koreans don’t think so."
+    } ]
+  }, {
+    "tStartMs": 1361080,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Can you tell me where the ice cups are?"
+    } ]
+  }, {
+    "tStartMs": 1364000,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Something I can put this—"
+    } ]
+  }, {
+    "tStartMs": 1365920,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "that’s great."
+    } ]
+  }, {
+    "tStartMs": 1370120,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 1371240,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Would you like a straw?\nYes."
+    } ]
+  }, {
+    "tStartMs": 1373440,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Are people watching right now?"
+    } ]
+  }, {
+    "tStartMs": 1375400,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "No, it’s not live."
+    } ]
+  }, {
+    "tStartMs": 1376920,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "I’m going to edit and upload later."
+    } ]
+  }, {
+    "tStartMs": 1382040,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "Okay, let’s get ready to eat."
+    } ]
+  }, {
+    "tStartMs": 1384120,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "How much is it, that camera?"
+    } ]
+  }, {
+    "tStartMs": 1386040,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "I borrowed it, so I don’t know the price."
+    } ]
+  }, {
+    "tStartMs": 1389080,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Should I look it up?"
+    } ]
+  }, {
+    "tStartMs": 1391440,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "I think they’re about 400,000 or 500,000 won."
+    } ]
+  }, {
+    "tStartMs": 1427080,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Alright, it’s my first time."
+    } ]
+  }, {
+    "tStartMs": 1429040,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "Buldak noodles."
+    } ]
+  }, {
+    "tStartMs": 1430080,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "I never ate it when my friends did because of the spice."
+    } ]
+  }, {
+    "tStartMs": 1434720,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "I’m trying it really late."
+    } ]
+  }, {
+    "tStartMs": 1450680,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "It’s good."
+    } ]
+  }, {
+    "tStartMs": 1454440,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "It’s spicy."
+    } ]
+  }, {
+    "tStartMs": 1456200,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Come on."
+    } ]
+  }, {
+    "tStartMs": 1458240,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "It’s not even the original, it’s the Carbo."
+    } ]
+  }, {
+    "tStartMs": 1460440,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "In other words, less spicy than the original."
+    } ]
+  }, {
+    "tStartMs": 1463360,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "And I left some of the sauce."
+    } ]
+  }, {
+    "tStartMs": 1465040,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "I didn’t put it all in."
+    } ]
+  }, {
+    "tStartMs": 1466080,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "And I put in some cheese,"
+    } ]
+  }, {
+    "tStartMs": 1469440,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "but it’s still spicy."
+    } ]
+  }, {
+    "tStartMs": 1471880,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Really, how do you eat this?"
+    } ]
+  }, {
+    "tStartMs": 1474720,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "The taste is good, though. It tastes good."
+    } ]
+  }, {
+    "tStartMs": 1484760,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "You have to drink this for sure."
+    } ]
+  }, {
+    "tStartMs": 1490720,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "I think I get why people like it."
+    } ]
+  }, {
+    "tStartMs": 1494280,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "The sauce is really good."
+    } ]
+  }, {
+    "tStartMs": 1496200,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "And the seasoning is really tasty."
+    } ]
+  }, {
+    "tStartMs": 1498760,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "But do they really have to make it this spicy?"
+    } ]
+  }, {
+    "tStartMs": 1500840,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "Like, if this were about half as spicy,"
+    } ]
+  }, {
+    "tStartMs": 1504600,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "I think I would eat it really often."
+    } ]
+  }, {
+    "tStartMs": 1508600,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "I’m kind of worried."
+    } ]
+  }, {
+    "tStartMs": 1510320,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "I feel like my stomach will hurt after."
+    } ]
+  }, {
+    "tStartMs": 1518880,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "Will I ever eat this again?"
+    } ]
+  }, {
+    "tStartMs": 1520960,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "I’m not sure."
+    } ]
+  }, {
+    "tStartMs": 1523800,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "I’m having a great time alone today."
+    } ]
+  }, {
+    "tStartMs": 1526040,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Have a good day."
+    } ]
+  }, {
+    "tStartMs": 1527360,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "Bye."
+    } ]
+  }, {
+    "tStartMs": 1532680,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "I saw…"
+    } ]
+  }, {
+    "tStartMs": 1536760,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "There was a home decor shop nearby, so I’m dropping by."
+    } ]
+  }, {
+    "tStartMs": 1541920,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Cat Allergy?"
+    } ]
+  }, {
+    "tStartMs": 1543880,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 1547480,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "There are a lot of cat decorations."
+    } ]
+  }, {
+    "tStartMs": 1553600,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "This is cute."
+    } ]
+  }, {
+    "tStartMs": 1554840,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "It’s just a butt."
+    } ]
+  }, {
+    "tStartMs": 1557800,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Look at that pose."
+    } ]
+  }, {
+    "tStartMs": 1559560,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "Meow."
+    } ]
+  }, {
+    "tStartMs": 1561360,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "Do you have anything like this cat?"
+    } ]
+  }, {
+    "tStartMs": 1567000,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "He looks like this."
+    } ]
+  }, {
+    "tStartMs": 1570280,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "Aw, he’s so cute."
+    } ]
+  }, {
+    "tStartMs": 1573240,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "Ah, right. This one is kind of similar."
+    } ]
+  }, {
+    "tStartMs": 1577040,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "That one is similar, too."
+    } ]
+  }, {
+    "tStartMs": 1580120,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "This kind of is, too."
+    } ]
+  }, {
+    "tStartMs": 1587240,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "I’ll do these.\nAlright."
+    } ]
+  }, {
+    "tStartMs": 1591200,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Thank you.\nThank you."
+    } ]
+  }, {
+    "tStartMs": 1592480,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "Have a good day."
+    } ]
+  }, {
+    "tStartMs": 1595120,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "There are"
+    } ]
+  }, {
+    "tStartMs": 1596880,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "a few people who have cats"
+    } ]
+  }, {
+    "tStartMs": 1600440,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "at our office, so I thought"
+    } ]
+  }, {
+    "tStartMs": 1604360,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "they might like these as a gift."
+    } ]
+  }, {
+    "tStartMs": 1609160,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "I hope they like them."
+    } ]
+  }, {
+    "tStartMs": 1611400,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "With that, I’m going to go back to the office."
+    } ]
+  }, {
+    "tStartMs": 1615600,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "Thank you for watching once again."
+    } ]
+  }, {
+    "tStartMs": 1618920,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Namsan and Haebangchon."
+    } ]
+  }, {
+    "tStartMs": 1621160,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "If you’re ever in the area later,"
+    } ]
+  }, {
+    "tStartMs": 1624520,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "come and have a look around."
+    } ]
+  }, {
+    "tStartMs": 1627560,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "You’ll enjoy it."
+    } ]
+  }, {
+    "tStartMs": 1628920,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I’ll say bye now. Have a good one."
+    } ]
+  }, {
+    "tStartMs": 1635440,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "What is it?"
+    } ]
+  }, {
+    "tStartMs": 1636240,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "A gift."
+    } ]
+  }, {
+    "tStartMs": 1637000,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Wow, where did you buy this?"
+    } ]
+  }, {
+    "tStartMs": 1640680,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "This one is really similar."
+    } ]
+  }, {
+    "tStartMs": 1641920,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "I looked up Deok-hoon’s Instagram earlier."
+    } ]
+  }, {
+    "tStartMs": 1645080,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "What the heck, that’s so thoughtful."
+    } ]
+  }, {
+    "tStartMs": 1646280,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "I should put it up right away."
+    } ]
+  }, {
+    "tStartMs": 1647480,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "This is my cat zone."
+    } ]
+  }, {
+    "tStartMs": 1648440,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "It’s really all cats here."
+    } ]
+  }, {
+    "tStartMs": 1649480,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "I put this mouse here for them to catch."
+    } ]
+  }, {
+    "tStartMs": 1652120,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "I should put it here."
+    } ]
+  } ]
+}
