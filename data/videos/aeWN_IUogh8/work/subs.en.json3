@@ -1,0 +1,1987 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "Here we have radishes."
+    } ]
+  }, {
+    "tStartMs": 1901,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "You're not a radish."
+    } ]
+  }, {
+    "tStartMs": 3103,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "Red, yellow, orange."
+    } ]
+  }, {
+    "tStartMs": 6206,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "It’s good for learning colors."
+    } ]
+  }, {
+    "tStartMs": 7874,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "It’ll be 15,200 won. / Okay."
+    } ]
+  }, {
+    "tStartMs": 10710,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "Thank you. Please throw out the receipt."
+    } ]
+  }, {
+    "tStartMs": 12312,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "How much for one hotteok?\n / One hotteok is 3,000 won, two for 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 16049,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "Ah, freezing."
+    } ]
+  }, {
+    "tStartMs": 19219,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": " Good morning."
+    } ]
+  }, {
+    "tStartMs": 27627,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Alighting."
+    } ]
+  }, {
+    "tStartMs": 35335,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "Today, I’m at the mart."
+    } ]
+  }, {
+    "tStartMs": 37237,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "Shall we look around together and buy some necessary items?"
+    } ]
+  }, {
+    "tStartMs": 41341,
+    "dDurationMs": 6006,
+    "segs": [ {
+      "utf8": "This is the fruit corner, so there are various fruits. "
+    } ]
+  }, {
+    "tStartMs": 47347,
+    "dDurationMs": 7007,
+    "segs": [ {
+      "utf8": "Oranges, lemons, and melons are all gathered here. "
+    } ]
+  }, {
+    "tStartMs": 54354,
+    "dDurationMs": 4404,
+    "segs": [ {
+      "utf8": "When items of the same kind are gathered in one place, we call it a corner."
+    } ]
+  }, {
+    "tStartMs": 58758,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "So this is the fruit corner."
+    } ]
+  }, {
+    "tStartMs": 62462,
+    "dDurationMs": 7341,
+    "segs": [ {
+      "utf8": "We refer to sections like the seafood corner, vegetable corner, and beverage corner similarly."
+    } ]
+  }, {
+    "tStartMs": 70503,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "How different types of strawberries taste"
+    } ]
+  }, {
+    "tStartMs": 74507,
+    "dDurationMs": 3304,
+    "segs": [ {
+      "utf8": "and whether they're firm or soft,"
+    } ]
+  }, {
+    "tStartMs": 77811,
+    "dDurationMs": 3603,
+    "segs": [ {
+      "utf8": "you can easily see here."
+    } ]
+  }, {
+    "tStartMs": 81414,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "That’s cool."
+    } ]
+  }, {
+    "tStartMs": 82916,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "It’s convenient this way."
+    } ]
+  }, {
+    "tStartMs": 84651,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "They look so delicious. "
+    } ]
+  }, {
+    "tStartMs": 86786,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Now we're in the vegetable corner,"
+    } ]
+  }, {
+    "tStartMs": 89689,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": " and there's a really wide variety of chili peppers here."
+    } ]
+  }, {
+    "tStartMs": 91991,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "These Cheongyang chili peppers are really spicy."
+    } ]
+  }, {
+    "tStartMs": 95428,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "If you can’t handle eating spicy food, be careful."
+    } ]
+  }, {
+    "tStartMs": 98798,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "These cucumber-flavored chili peppers, on the other hand, aren't really spicy. "
+    } ]
+  }, {
+    "tStartMs": 102502,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "There's even an explanation written here."
+    } ]
+  }, {
+    "tStartMs": 104804,
+    "dDurationMs": 4138,
+    "segs": [ {
+      "utf8": "Since they’re hardly spicy, they taste the most delicious when eaten raw."
+    } ]
+  }, {
+    "tStartMs": 108942,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "That’s nice of them to have written."
+    } ]
+  }, {
+    "tStartMs": 111211,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Here are the cucumbers."
+    } ]
+  }, {
+    "tStartMs": 113713,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "If you look at where it says ‘원산지(country of origin),’ "
+    } ]
+  }, {
+    "tStartMs": 117217,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "there’s usually the name of a country written next to it."
+    } ]
+  }, {
+    "tStartMs": 120520,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "China, United States, Australia."
+    } ]
+  }, {
+    "tStartMs": 123890,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "However, here it says ‘국산(domestic).’"
+    } ]
+  }, {
+    "tStartMs": 126559,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "If it says '국산(domestic)' or '국내산(produced domestically),'"
+    } ]
+  }, {
+    "tStartMs": 129796,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "it means it's produced in Korea."
+    } ]
+  }, {
+    "tStartMs": 132565,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "Usually, Koreans"
+    } ]
+  }, {
+    "tStartMs": 134667,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "prefer items labeled '국산(domestic).'"
+    } ]
+  }, {
+    "tStartMs": 138905,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Here we have radishes."
+    } ]
+  }, {
+    "tStartMs": 141541,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "They had a nice, clean bath."
+    } ]
+  }, {
+    "tStartMs": 145879,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "You're not a radish."
+    } ]
+  }, {
+    "tStartMs": 147380,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "You're supposed to be over here."
+    } ]
+  }, {
+    "tStartMs": 149315,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "It seems to have come over to visit its next door."
+    } ]
+  }, {
+    "tStartMs": 151784,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "Onion."
+    } ]
+  }, {
+    "tStartMs": 153453,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Garlic."
+    } ]
+  }, {
+    "tStartMs": 155155,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "Garlic is something else Koreans are famously fond of."
+    } ]
+  }, {
+    "tStartMs": 159125,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "I don't often come to the vegetable corner,"
+    } ]
+  }, {
+    "tStartMs": 163163,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "except when I’m going to grill some meat at home."
+    } ]
+  }, {
+    "tStartMs": 168368,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Because I have to eat it as ‘쌈(Korean-style lettuce wraps).’"
+    } ]
+  }, {
+    "tStartMs": 171137,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "Lettuce or perilla leaf like this"
+    } ]
+  }, {
+    "tStartMs": 174307,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "If you eat them with meat, it’s so good."
+    } ]
+  }, {
+    "tStartMs": 177210,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "Outside of that situation, I don’t think I come here that often."
+    } ]
+  }, {
+    "tStartMs": 181314,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "And garlic needs toa be grilled too."
+    } ]
+  }, {
+    "tStartMs": 185018,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Were these always this long? "
+    } ]
+  }, {
+    "tStartMs": 187921,
+    "dDurationMs": 2435,
+    "segs": [ {
+      "utf8": "They were originally shaped like this, weren’t they?"
+    } ]
+  }, {
+    "tStartMs": 190356,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "This is a bell pepper."
+    } ]
+  }, {
+    "tStartMs": 193626,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "This is Sweet tree Valley?"
+    } ]
+  }, {
+    "tStartMs": 197530,
+    "dDurationMs": 4238,
+    "segs": [ {
+      "utf8": "Is it Sweet Ribelly or Sweetree Valley? (It’s Sweet Tribelli LOL)"
+    } ]
+  }, {
+    "tStartMs": 201768,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "Anyway, the colors are really beautiful."
+    } ]
+  }, {
+    "tStartMs": 203803,
+    "dDurationMs": 5038,
+    "segs": [ {
+      "utf8": "Red, yellow, orange."
+    } ]
+  }, {
+    "tStartMs": 208841,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "It’s good for learning colors."
+    } ]
+  }, {
+    "tStartMs": 211211,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "Carrots."
+    } ]
+  }, {
+    "tStartMs": 212445,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "I didn't like them much when I was young, "
+    } ]
+  }, {
+    "tStartMs": 215415,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "but now I eat them well."
+    } ]
+  }, {
+    "tStartMs": 217183,
+    "dDurationMs": 3971,
+    "segs": [ {
+      "utf8": "This one's unwashed, this one's washed."
+    } ]
+  }, {
+    "tStartMs": 221154,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Hurry and wash up."
+    } ]
+  }, {
+    "tStartMs": 222889,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Wash up before going to bed."
+    } ]
+  }, {
+    "tStartMs": 224591,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "Now, we're at the seafood corner."
+    } ]
+  }, {
+    "tStartMs": 227727,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Pollack roe."
+    } ]
+  }, {
+    "tStartMs": 229229,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "It's very salty, "
+    } ]
+  }, {
+    "tStartMs": 231364,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "but it tastes amazing with rice. "
+    } ]
+  }, {
+    "tStartMs": 233433,
+    "dDurationMs": 4137,
+    "segs": [ {
+      "utf8": "These seem to have all the ingredients in them, "
+    } ]
+  }, {
+    "tStartMs": 237570,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "just add water and since there’s seasoning inside, put the seasoning in and boil everything,"
+    } ]
+  }, {
+    "tStartMs": 243810,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "and you can eat it right away. "
+    } ]
+  }, {
+    "tStartMs": 247580,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Oysters."
+    } ]
+  }, {
+    "tStartMs": 249015,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "250g for this one pack. "
+    } ]
+  }, {
+    "tStartMs": 252652,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "They’re about 8,000 won."
+    } ]
+  }, {
+    "tStartMs": 255221,
+    "dDurationMs": 3037,
+    "segs": [ {
+      "utf8": "But I don't eat raw oysters anymore. "
+    } ]
+  }, {
+    "tStartMs": 258258,
+    "dDurationMs": 4404,
+    "segs": [ {
+      "utf8": "A few years ago, I ate raw oysters"
+    } ]
+  }, {
+    "tStartMs": 262662,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "then I got norovirus and really suffered, "
+    } ]
+  }, {
+    "tStartMs": 267100,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "so I've stopped eating them since then."
+    } ]
+  }, {
+    "tStartMs": 271204,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "This is the meat corner. "
+    } ]
+  }, {
+    "tStartMs": 273840,
+    "dDurationMs": 4371,
+    "segs": [ {
+      "utf8": "They have American, Australian…."
+    } ]
+  }, {
+    "tStartMs": 278211,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "There should be domestic meats here too."
+    } ]
+  }, {
+    "tStartMs": 280380,
+    "dDurationMs": 4771,
+    "segs": [ {
+      "utf8": "When talking about meat, you can't leave out pork belly."
+    } ]
+  }, {
+    "tStartMs": 285151,
+    "dDurationMs": 5873,
+    "segs": [ {
+      "utf8": "If you want to eat a lot of pork belly at a restaurant, it's way more expensive. "
+    } ]
+  }, {
+    "tStartMs": 291024,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "But if you like pork belly a lot and want to eat it cheaper."
+    } ]
+  }, {
+    "tStartMs": 295128,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "come and buy it here at the mart,"
+    } ]
+  }, {
+    "tStartMs": 297130,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "then grill it at home."
+    } ]
+  }, {
+    "tStartMs": 299866,
+    "dDurationMs": 7140,
+    "segs": [ {
+      "utf8": "You can eat it for almost a third or fourth of the price. "
+    } ]
+  }, {
+    "tStartMs": 307006,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "If you ever plan to grill meat in Korea, make sure to buy this."
+    } ]
+  }, {
+    "tStartMs": 311177,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Ssamjang(Korean soybean dipping sauce)."
+    } ]
+  }, {
+    "tStartMs": 312278,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "You have to dip the meat in ssamjang."
+    } ]
+  }, {
+    "tStartMs": 315415,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "It's easy to remember meat names in Korean."
+    } ]
+  }, {
+    "tStartMs": 318818,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "You just add ‘고기(meat)’ after the animal's name."
+    } ]
+  }, {
+    "tStartMs": 322355,
+    "dDurationMs": 4371,
+    "segs": [ {
+      "utf8": "So, 소(cow) becomes ‘소고기(beef).’"
+    } ]
+  }, {
+    "tStartMs": 326726,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "돼지(pig) becomes '돼지고기(pork).’"
+    } ]
+  }, {
+    "tStartMs": 330930,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "양 (lamb) becomes '양고기 (lamb).’"
+    } ]
+  }, {
+    "tStartMs": 334467,
+    "dDurationMs": 5906,
+    "segs": [ {
+      "utf8": "It's easy to memorize these words just by adding '고기' after the animal's name."
+    } ]
+  }, {
+    "tStartMs": 341741,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "There’s a wide variety of ramyeon(Korean instant noodles), right?"
+    } ]
+  }, {
+    "tStartMs": 343576,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "My favorite ramyeon is…"
+    } ]
+  }, {
+    "tStartMs": 346612,
+    "dDurationMs": 5473,
+    "segs": [ {
+      "utf8": "I really like a ramyeon without soup, more than a ramyeon with soup, especially Jjapaghetti."
+    } ]
+  }, {
+    "tStartMs": 352085,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Here it is."
+    } ]
+  }, {
+    "tStartMs": 354020,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Jjapaghetti."
+    } ]
+  }, {
+    "tStartMs": 356789,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "I don't usually eat ramyeon much,"
+    } ]
+  }, {
+    "tStartMs": 359592,
+    "dDurationMs": 3036,
+    "segs": [ {
+      "utf8": "but when I want to eat it, I come here"
+    } ]
+  }, {
+    "tStartMs": 362628,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "and just buy whatever is on sale."
+    } ]
+  }, {
+    "tStartMs": 364897,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Like this."
+    } ]
+  }, {
+    "tStartMs": 365998,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "I just buy what's cheap."
+    } ]
+  }, {
+    "tStartMs": 368634,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "Paldo Bibimmyeon. This bibimmyeon(Korean cold spicy noodles) is also really tasty."
+    } ]
+  }, {
+    "tStartMs": 372338,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "It's a bit spicy though."
+    } ]
+  }, {
+    "tStartMs": 374574,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "And this one is the famous"
+    } ]
+  }, {
+    "tStartMs": 376275,
+    "dDurationMs": 4238,
+    "segs": [ {
+      "utf8": "‘fire chicken’ ramyeon that people around the world did challenges with."
+    } ]
+  }, {
+    "tStartMs": 380513,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": " I can't eat it. Because it's too spicy."
+    } ]
+  }, {
+    "tStartMs": 382482,
+    "dDurationMs": 4537,
+    "segs": [ {
+      "utf8": "Since the package is 5,000 won, they’re 1,000 won each."
+    } ]
+  }, {
+    "tStartMs": 387019,
+    "dDurationMs": 4372,
+    "segs": [ {
+      "utf8": "There’s no price tag on this, so it doesn't seem to be for sale."
+    } ]
+  }, {
+    "tStartMs": 391391,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "If you buy 4, it's 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 394794,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "It's usually 2,000 won each, "
+    } ]
+  }, {
+    "tStartMs": 396729,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "but if you buy 4, it's 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 398598,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "It’s really good!"
+    } ]
+  }, {
+    "tStartMs": 400533,
+    "dDurationMs": 5973,
+    "segs": [ {
+      "utf8": "If you look on the back, there are stovetop cooking instructions,"
+    } ]
+  }, {
+    "tStartMs": 406506,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "and there's the expiration date up here."
+    } ]
+  }, {
+    "tStartMs": 408474,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "It tells you what date you have to eat it by."
+    } ]
+  }, {
+    "tStartMs": 411077,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "February 2025."
+    } ]
+  }, {
+    "tStartMs": 413246,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "There’s still a lot of time left."
+    } ]
+  }, {
+    "tStartMs": 415248,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "If there’s an item you’re looking for,"
+    } ]
+  }, {
+    "tStartMs": 417250,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "just look at the signs hanging overhead."
+    } ]
+  }, {
+    "tStartMs": 421421,
+    "dDurationMs": 4804,
+    "segs": [ {
+      "utf8": "There's English too, so even if you don't know Korean well,"
+    } ]
+  }, {
+    "tStartMs": 426225,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": " it won't be very hard to find items."
+    } ]
+  }, {
+    "tStartMs": 429395,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "But it might take a bit of time."
+    } ]
+  }, {
+    "tStartMs": 431330,
+    "dDurationMs": 4305,
+    "segs": [ {
+      "utf8": "because you have to look at all the signs."
+    } ]
+  }, {
+    "tStartMs": 435635,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "So, if you can't find something,"
+    } ]
+  }, {
+    "tStartMs": 438604,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "just ask one of the nearby staff members."
+    } ]
+  }, {
+    "tStartMs": 442508,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "For instance, as we have kimchi right here,"
+    } ]
+  }, {
+    "tStartMs": 444911,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "“Where is the kimchi?”"
+    } ]
+  }, {
+    "tStartMs": 446879,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Or something like, “Where is the milk?”"
+    } ]
+  }, {
+    "tStartMs": 449315,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "If you just ask them like this,"
+    } ]
+  }, {
+    "tStartMs": 451083,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "they'll kindly tell you right away."
+    } ]
+  }, {
+    "tStartMs": 455121,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Oh, sesame oil."
+    } ]
+  }, {
+    "tStartMs": 456756,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Do you know what sesame oil is?"
+    } ]
+  }, {
+    "tStartMs": 459425,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "It's used a lot in Korean food,"
+    } ]
+  }, {
+    "tStartMs": 463129,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "and smells nutty."
+    } ]
+  }, {
+    "tStartMs": 465097,
+    "dDurationMs": 4138,
+    "segs": [ {
+      "utf8": "When I think about it, most Koreans really like this…"
+    } ]
+  }, {
+    "tStartMs": 469235,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "Can I call it ‘seasoning’?"
+    } ]
+  }, {
+    "tStartMs": 471304,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "But some foreigners who try it for the first time"
+    } ]
+  }, {
+    "tStartMs": 474240,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "say they don't like the smell much."
+    } ]
+  }, {
+    "tStartMs": 478811,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "I found that fascinating."
+    } ]
+  }, {
+    "tStartMs": 479879,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "Like, “How can someone dislike this smell?”"
+    } ]
+  }, {
+    "tStartMs": 485051,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "Right now, through the loudspeaker,"
+    } ]
+  }, {
+    "tStartMs": 486652,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "“This product is on sale”"
+    } ]
+  }, {
+    "tStartMs": 489222,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "They’re letting you know like that."
+    } ]
+  }, {
+    "tStartMs": 491891,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "Now we're at the dairy section."
+    } ]
+  }, {
+    "tStartMs": 494760,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I have lactose intolerance,"
+    } ]
+  }, {
+    "tStartMs": 496762,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "so actually, when I drink milk, my stomach hurts a bit. "
+    } ]
+  }, {
+    "tStartMs": 500566,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "I don’t remember when,"
+    } ]
+  }, {
+    "tStartMs": 502134,
+    "dDurationMs": 6307,
+    "segs": [ {
+      "utf8": "some milks have come out for people with lactose intolerance,"
+    } ]
+  }, {
+    "tStartMs": 508441,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "so it’s gotten easier."
+    } ]
+  }, {
+    "tStartMs": 509809,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "It seems like the types of milk are getting more diverse."
+    } ]
+  }, {
+    "tStartMs": 513679,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "It’s really spread out here."
+    } ]
+  }, {
+    "tStartMs": 515715,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "We call a large place like this a ‘마트(mart).’"
+    } ]
+  }, {
+    "tStartMs": 518885,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "‘대형마트(large-scale mart)’ or ‘마트(mart).’"
+    } ]
+  }, {
+    "tStartMs": 521521,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "We also use the term '슈퍼마켓(supermarket),’"
+    } ]
+  }, {
+    "tStartMs": 524657,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "but we don’t call big places like this ‘슈퍼마켓(supermarkets).’"
+    } ]
+  }, {
+    "tStartMs": 528027,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "Just smaller shops in the neighborhood."
+    } ]
+  }, {
+    "tStartMs": 531264,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "That kind of place is called a ‘슈퍼마켓(supermarket).’"
+    } ]
+  }, {
+    "tStartMs": 533666,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "You can also call it a ‘슈퍼(super)’ for short."
+    } ]
+  }, {
+    "tStartMs": 535735,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "I don't really understand why smaller places are called ‘supermarkets,’"
+    } ]
+  }, {
+    "tStartMs": 540740,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "but in Korea, a place like this is a ‘mart.’"
+    } ]
+  }, {
+    "tStartMs": 544210,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "Smaller places are contrarily called ‘supermarkets.’ "
+    } ]
+  }, {
+    "tStartMs": 548214,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "I think it’d be good to know."
+    } ]
+  }, {
+    "tStartMs": 550917,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "There's even a toy corner here."
+    } ]
+  }, {
+    "tStartMs": 553553,
+    "dDurationMs": 4637,
+    "segs": [ {
+      "utf8": "When you were young, coming to the mart with your parents, this was a place you definitely had to visit."
+    } ]
+  }, {
+    "tStartMs": 558758,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "I still want these kinds of toys."
+    } ]
+  }, {
+    "tStartMs": 562762,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "They also have corners selling clothes and shoes here."
+    } ]
+  }, {
+    "tStartMs": 566766,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "These look really warm."
+    } ]
+  }, {
+    "tStartMs": 569635,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "Yesterday, it snowed last night,"
+    } ]
+  }, {
+    "tStartMs": 573472,
+    "dDurationMs": 3471,
+    "segs": [ {
+      "utf8": "so there's snow outside,"
+    } ]
+  }, {
+    "tStartMs": 576943,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "and the whole world is white."
+    } ]
+  }, {
+    "tStartMs": 579512,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "When I get a chance, I'll go outside"
+    } ]
+  }, {
+    "tStartMs": 581514,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "and show you how it looks."
+    } ]
+  }, {
+    "tStartMs": 584617,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Water."
+    } ]
+  }, {
+    "tStartMs": 586185,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "This is a bit old school,"
+    } ]
+  }, {
+    "tStartMs": 587820,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "but when I was young, we didn't buy water."
+    } ]
+  }, {
+    "tStartMs": 590823,
+    "dDurationMs": 4138,
+    "segs": [ {
+      "utf8": "We used to go to places like mineral springs and get water from there."
+    } ]
+  }, {
+    "tStartMs": 594961,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "That's how I remember it."
+    } ]
+  }, {
+    "tStartMs": 596429,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "But at some point, they started selling water."
+    } ]
+  }, {
+    "tStartMs": 600900,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "Later, they’ll be selling more than just water,"
+    } ]
+  }, {
+    "tStartMs": 603869,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "selling things like oxygen."
+    } ]
+  }, {
+    "tStartMs": 606672,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "I’m not sure, but it might turn out like this."
+    } ]
+  }, {
+    "tStartMs": 609342,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "That's really scary."
+    } ]
+  }, {
+    "tStartMs": 611077,
+    "dDurationMs": 3169,
+    "segs": [ {
+      "utf8": "There are some cute-looking fish here."
+    } ]
+  }, {
+    "tStartMs": 614780,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "The colors are really beautiful."
+    } ]
+  }, {
+    "tStartMs": 616983,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "Yellow, orange."
+    } ]
+  }, {
+    "tStartMs": 619452,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "These are houses of fish."
+    } ]
+  }, {
+    "tStartMs": 621087,
+    "dDurationMs": 5539,
+    "segs": [ {
+      "utf8": "They’re selling fishbowls or aquariums."
+    } ]
+  }, {
+    "tStartMs": 626626,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "You know what all of this here means, right?"
+    } ]
+  }, {
+    "tStartMs": 629095,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "This means “If you buy one, we’ll give you one more.”"
+    } ]
+  }, {
+    "tStartMs": 631831,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "This is “if you buy two, we’ll give you one more.” That kind of meaning."
+    } ]
+  }, {
+    "tStartMs": 636002,
+    "dDurationMs": 5805,
+    "segs": [ {
+      "utf8": "Here in Korea, you say '원플러스원(Buy one get one free)' or '투플러스원(Buy two get one free).'"
+    } ]
+  }, {
+    "tStartMs": 641807,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "If it were math lesson time,"
+    } ]
+  }, {
+    "tStartMs": 644176,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "or if this were a school,"
+    } ]
+  }, {
+    "tStartMs": 645878,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "we'd say it like, “One plus one,” “Two plus one,”"
+    } ]
+  }, {
+    "tStartMs": 651083,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "but this is a mart, and a place selling things,"
+    } ]
+  }, {
+    "tStartMs": 655788,
+    "dDurationMs": 4638,
+    "segs": [ {
+      "utf8": "so you can just say ‘원플러스원’ or ‘투플러스원.’ "
+    } ]
+  }, {
+    "tStartMs": 660426,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "(Hello, snowman!)"
+    } ]
+  }, {
+    "tStartMs": 668267,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "I've bought the items I needed."
+    } ]
+  }, {
+    "tStartMs": 671203,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "I’m headed to the food court to have lunch."
+    } ]
+  }, {
+    "tStartMs": 674707,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "I wanted to record a bit of the checkout process."
+    } ]
+  }, {
+    "tStartMs": 678444,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "I wanted to film"
+    } ]
+  }, {
+    "tStartMs": 682114,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "how to talk with the cashiers,"
+    } ]
+  }, {
+    "tStartMs": 683916,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "but it’s almost all automated here."
+    } ]
+  }, {
+    "tStartMs": 686452,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "So, I couldn't film actual conversations."
+    } ]
+  }, {
+    "tStartMs": 690456,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "Should I eat sushi?"
+    } ]
+  }, {
+    "tStartMs": 692858,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "I can just sit anywhere to eat, right?"
+    } ]
+  }, {
+    "tStartMs": 696395,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "I’ve come to a conveyor belt sushi restaurant."
+    } ]
+  }, {
+    "tStartMs": 700266,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "What should I eat?"
+    } ]
+  }, {
+    "tStartMs": 703235,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "The water is self-serve."
+    } ]
+  }, {
+    "tStartMs": 705204,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "But where’s the water?"
+    } ]
+  }, {
+    "tStartMs": 708908,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Where can I find water by the way?"
+    } ]
+  }, {
+    "tStartMs": 710409,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": " Behind me?"
+    } ]
+  }, {
+    "tStartMs": 719151,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "This looks good."
+    } ]
+  }, {
+    "tStartMs": 721587,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "What’s this though?"
+    } ]
+  }, {
+    "tStartMs": 727893,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "Delicious."
+    } ]
+  }, {
+    "tStartMs": 729562,
+    "dDurationMs": 5172,
+    "segs": [ {
+      "utf8": "One, two, three, four, five, six, seven, eight."
+    } ]
+  }, {
+    "tStartMs": 734734,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "Eight plates."
+    } ]
+  }, {
+    "tStartMs": 736502,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "I’ve eaten eight plates, but I can actually eat more."
+    } ]
+  }, {
+    "tStartMs": 739872,
+    "dDurationMs": 3503,
+    "segs": [ {
+      "utf8": "I saw some hotteok earlier."
+    } ]
+  }, {
+    "tStartMs": 743375,
+    "dDurationMs": 3304,
+    "segs": [ {
+      "utf8": "I want to eat some hotteok,"
+    } ]
+  }, {
+    "tStartMs": 746679,
+    "dDurationMs": 4137,
+    "segs": [ {
+      "utf8": "so I’ll just eat up to these 8 plates."
+    } ]
+  }, {
+    "tStartMs": 750816,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "I can eat more."
+    } ]
+  }, {
+    "tStartMs": 751984,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "I’m not this weak."
+    } ]
+  }, {
+    "tStartMs": 754386,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "Eight plates. / Yes."
+    } ]
+  }, {
+    "tStartMs": 760226,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "Do you have a Homeplus point card? / I don’t."
+    } ]
+  }, {
+    "tStartMs": 762828,
+    "dDurationMs": 3037,
+    "segs": [ {
+      "utf8": "It’ll be 15,200 won. / Okay."
+    } ]
+  }, {
+    "tStartMs": 765865,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Thank you. Please throw out the receipt."
+    } ]
+  }, {
+    "tStartMs": 768534,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "Should I throw it out for you?\n / Yes."
+    } ]
+  }, {
+    "tStartMs": 769502,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Thank you. I enjoyed the meal."
+    } ]
+  }, {
+    "tStartMs": 771003,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "You didn’t park here, right?\n / That’s right."
+    } ]
+  }, {
+    "tStartMs": 773706,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "I'll buy hotteok and go to the park outside."
+    } ]
+  }, {
+    "tStartMs": 778444,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I’m feeling a bit full though…"
+    } ]
+  }, {
+    "tStartMs": 780880,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "No. I can eat hotteok."
+    } ]
+  }, {
+    "tStartMs": 783649,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 785918,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "How much for one hotteok?\n / One hotteok is 3,000 won, two for 5,000 won."
+    } ]
+  }, {
+    "tStartMs": 789655,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Are there different types? / No, there aren't any different types."
+    } ]
+  }, {
+    "tStartMs": 791457,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "There aren’t? / They’re the same."
+    } ]
+  }, {
+    "tStartMs": 792992,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "One please. / Just one?"
+    } ]
+  }, {
+    "tStartMs": 794660,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Shall I put it in a cup for you? / Yes, please."
+    } ]
+  }, {
+    "tStartMs": 796829,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "I’ll give you a freshly made one. / Okay."
+    } ]
+  }, {
+    "tStartMs": 799732,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "It’s very hot. Be careful when holding it."
+    } ]
+  }, {
+    "tStartMs": 801734,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 803602,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Shall I help you with the payment? / Yes."
+    } ]
+  }, {
+    "tStartMs": 805604,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "That’s 3,000 won. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 807540,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "Please throw away the receipt. / Oh, shall I throw it away?"
+    } ]
+  }, {
+    "tStartMs": 809308,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Yes. / Thank you. Enjoy."
+    } ]
+  }, {
+    "tStartMs": 810943,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 812044,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "It’s warm."
+    } ]
+  }, {
+    "tStartMs": 814046,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "But it might cool down soon because of the cold weather."
+    } ]
+  }, {
+    "tStartMs": 819952,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "This is really bread-like."
+    } ]
+  }, {
+    "tStartMs": 822922,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "Generally, it’s a little bit crunchier,"
+    } ]
+  }, {
+    "tStartMs": 825991,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "but this one is really soft."
+    } ]
+  }, {
+    "tStartMs": 828761,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "The taste is similar though."
+    } ]
+  }, {
+    "tStartMs": 830329,
+    "dDurationMs": 4304,
+    "segs": [ {
+      "utf8": "If you look, it snowed yesterday, so there’s snow piled up like this."
+    } ]
+  }, {
+    "tStartMs": 836802,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "(Footprints)"
+    } ]
+  }, {
+    "tStartMs": 838037,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "The temperature was minus 8 or 9 degrees Celsius (16-18 ℉)."
+    } ]
+  }, {
+    "tStartMs": 843042,
+    "dDurationMs": 4404,
+    "segs": [ {
+      "utf8": "I'm not sure if it's the same now, but it is cold."
+    } ]
+  }, {
+    "tStartMs": 847446,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "A park covered in snow."
+    } ]
+  }, {
+    "tStartMs": 849481,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "This is Peace Park."
+    } ]
+  }, {
+    "tStartMs": 851884,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "This is one parks of World Cup Park."
+    } ]
+  }, {
+    "tStartMs": 855221,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "World Cup Park is really big."
+    } ]
+  }, {
+    "tStartMs": 857723,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "Right now I’m here."
+    } ]
+  }, {
+    "tStartMs": 859391,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "Peace Park is here."
+    } ]
+  }, {
+    "tStartMs": 861460,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Here is Haneul Park."
+    } ]
+  }, {
+    "tStartMs": 863329,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "Here is Noeul Park."
+    } ]
+  }, {
+    "tStartMs": 866265,
+    "dDurationMs": 5072,
+    "segs": [ {
+      "utf8": "This entire area is the World Cup Park, and it's not too far from Hongdae,"
+    } ]
+  }, {
+    "tStartMs": 871337,
+    "dDurationMs": 3937,
+    "segs": [ {
+      "utf8": "so not on a cold day like this, but on a good weather day, come and visit it."
+    } ]
+  }, {
+    "tStartMs": 875274,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "It’s really nice."
+    } ]
+  }, {
+    "tStartMs": 877376,
+    "dDurationMs": 4137,
+    "segs": [ {
+      "utf8": "It was really cold in the morning, but now in the afternoon,"
+    } ]
+  }, {
+    "tStartMs": 881513,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "the sunlight is warm and nice."
+    } ]
+  }, {
+    "tStartMs": 883949,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "No one is here."
+    } ]
+  }, {
+    "tStartMs": 885484,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "There are some people."
+    } ]
+  }, {
+    "tStartMs": 886819,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "But almost none."
+    } ]
+  }, {
+    "tStartMs": 888120,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "Maybe because it's a weekday and the weather is cold,"
+    } ]
+  }, {
+    "tStartMs": 891824,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "people might not come to the park."
+    } ]
+  }, {
+    "tStartMs": 896095,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "This area was originally a lake. (It’s a pond, technically😅)"
+    } ]
+  }, {
+    "tStartMs": 899265,
+    "dDurationMs": 3436,
+    "segs": [ {
+      "utf8": "The lake froze due to the cold weather,"
+    } ]
+  }, {
+    "tStartMs": 902701,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "and snow piled up on it and it looks like this."
+    } ]
+  }, {
+    "tStartMs": 905871,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "There's a bit of melting over there."
+    } ]
+  }, {
+    "tStartMs": 908774,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "You can slightly hear the sound of water."
+    } ]
+  }, {
+    "tStartMs": 915281,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "Ah, freezing."
+    } ]
+  }, {
+    "tStartMs": 918217,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "I'm wearing long johns today though."
+    } ]
+  }, {
+    "tStartMs": 921353,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "One layer, two layers."
+    } ]
+  }, {
+    "tStartMs": 924757,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "If the wind doesn't blow, it shouldn't be too cold."
+    } ]
+  }, {
+    "tStartMs": 928727,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "But why is the wind blowing this much?"
+    } ]
+  }, {
+    "tStartMs": 930262,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "Oh, it's cold."
+    } ]
+  }, {
+    "tStartMs": 931797,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "One layer, two layers, three layers, and a padded jacket."
+    } ]
+  }, {
+    "tStartMs": 935601,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "I've dressed quite warmly though."
+    } ]
+  }, {
+    "tStartMs": 937503,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "To the point where I’m still able to walk around outside."
+    } ]
+  }, {
+    "tStartMs": 940339,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "I might be able to stay out for an hour or two."
+    } ]
+  }, {
+    "tStartMs": 943776,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "Though I might catch a cold."
+    } ]
+  }, {
+    "tStartMs": 947613,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "Though I might get a runny nose."
+    } ]
+  }, {
+    "tStartMs": 949648,
+    "dDurationMs": 9143,
+    "segs": [ {
+      "utf8": "But still, let me show you the nice scenery and everything."
+    } ]
+  }, {
+    "tStartMs": 959224,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "People have placed stones here."
+    } ]
+  }, {
+    "tStartMs": 961460,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "Usually, when water freezes, whether it's a lake or a river,"
+    } ]
+  }, {
+    "tStartMs": 965931,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "people wonder how solid it is, right?"
+    } ]
+  }, {
+    "tStartMs": 969735,
+    "dDurationMs": 4805,
+    "segs": [ {
+      "utf8": "It's human nature to want to throw a stone and see if it breaks through."
+    } ]
+  }, {
+    "tStartMs": 974540,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "Someone actually broke through here."
+    } ]
+  }, {
+    "tStartMs": 976942,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "Seeing footprints, it seems someone went onto the lake here."
+    } ]
+  }, {
+    "tStartMs": 981647,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "There’s ice here. Should we try to break it?"
+    } ]
+  }, {
+    "tStartMs": 986318,
+    "dDurationMs": 768,
+    "segs": [ {
+      "utf8": "Oh!"
+    } ]
+  }, {
+    "tStartMs": 987286,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "It’s only slightly frozen here."
+    } ]
+  }, {
+    "tStartMs": 989655,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "I guess I shouldn’t get on it. "
+    } ]
+  }, {
+    "tStartMs": 991023,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "The lake’s not frozen solid enough for me to get onto."
+    } ]
+  }, {
+    "tStartMs": 995728,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Well…"
+    } ]
+  }, {
+    "tStartMs": 996996,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "sadly,"
+    } ]
+  }, {
+    "tStartMs": 998731,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "from this point,"
+    } ]
+  }, {
+    "tStartMs": 1000165,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "the recording stopped."
+    } ]
+  }, {
+    "tStartMs": 1002101,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "It was too cold, so it seems like the microphone turned off."
+    } ]
+  }, {
+    "tStartMs": 1006071,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I spoke a lot"
+    } ]
+  }, {
+    "tStartMs": 1008073,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "and went to say hello to a cute dog,"
+    } ]
+  }, {
+    "tStartMs": 1011343,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "and I even had a fun conversation with an elderly lady."
+    } ]
+  }, {
+    "tStartMs": 1014179,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "But I didn't realize the microphone had shut off."
+    } ]
+  }, {
+    "tStartMs": 1018150,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "However, I’m still feeling grateful."
+    } ]
+  }, {
+    "tStartMs": 1020252,
+    "dDurationMs": 5472,
+    "segs": [ {
+      "utf8": "If the recording hadn't worked while I was at the mart, I would've been really disappointed."
+    } ]
+  }, {
+    "tStartMs": 1026291,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "Thank you for watching today’s video."
+    } ]
+  }, {
+    "tStartMs": 1029094,
+    "dDurationMs": 5439,
+    "segs": [ {
+      "utf8": "I hope this video helps you all a lot with your Korean studies."
+    } ]
+  }, {
+    "tStartMs": 1034533,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "Please let us know which parts you found interesting in the comments."
+    } ]
+  }, {
+    "tStartMs": 1038604,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "Goodbye!"
+    } ]
+  } ]
+}
