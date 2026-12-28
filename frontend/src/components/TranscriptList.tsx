@@ -4,6 +4,7 @@ import type { Segment } from '../types/video'
 import { sentenceCard } from '../lib/haru'
 import HaruButton from './HaruButton'
 import KoText from './KoText'
+import SentenceTools from './SentenceTools'
 
 interface Props {
   segments: Segment[]
@@ -40,7 +41,7 @@ function TranscriptList({
   }, [activeIndex, follow])
 
   return (
-    <ol ref={listRef} className={`relative ${className}`}>
+    <ol ref={listRef} className={`@container relative ${className}`}>
       {segments.map((segment, index) => (
         <li
           key={segment.id}
@@ -67,12 +68,13 @@ function TranscriptList({
             </p>
             <p className="mt-0.5 text-sm text-muted">{segment.zh}</p>
           </div>
-          <div className="mt-0.5 self-start">
+          <div className="mt-0.5 flex flex-col items-end self-start @lg:flex-row-reverse @lg:items-center @lg:gap-1">
             <HaruButton
               label="收藏句子到 Haru"
               text={segment.ko}
               card={(video) => sentenceCard(segment, video)}
             />
+            <SentenceTools segment={segment} />
           </div>
         </li>
       ))}

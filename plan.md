@@ -198,6 +198,9 @@ data/videos/<video id>/
   current sentence until it is revealed and implies 每句暫停.
 - The list of common words is computed in the frontend (`lib/words.ts`):
   at build time for the hosted copy, on opening the page elsewhere.
+- **GPT** beside a transcript sentence is a link to the user's own ChatGPT
+  with the question filled in (`lib/ask.ts`). It calls no API. The user sends
+  the question, so it can be changed first.
 - Hard sentences (難句) are stored by video and start time, not by index,
   because a new analysis can shift the indices (`lib/stars.ts`). They are one
   set for all videos, which syncs like the starred cards. The sets that each

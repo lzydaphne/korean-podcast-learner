@@ -112,6 +112,11 @@ and patterns, and a link to its moment in the video. The extension talks to the 
 `window.postMessage` and accepts a save only from a click. Without the
 extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
 
+Every sentence of the transcript also has a copy button (the Korean text)
+and a **GPT** button. **GPT** opens a new chat in your own ChatGPT with a
+question about the sentence filled in; you press send. It costs this app
+nothing. The question is in `src/lib/ask.ts`.
+
 The hosted copy, and so a phone, needs no extension: its **＋ Haru** button
 saves the card to the Haru account with that key, and the page stays open.
 Haru shows the card the next time it is opened. The first card in a browser
