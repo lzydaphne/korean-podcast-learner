@@ -1,0 +1,1771 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "Hello. This is Yu Seung-wan from Talk To Me In Korean."
+    } ]
+  }, {
+    "tStartMs": 2969,
+    "dDurationMs": 6407,
+    "segs": [ {
+      "utf8": "Today, I’m going to go to one of the biggest tourist spots in Korea."
+    } ]
+  }, {
+    "tStartMs": 9376,
+    "dDurationMs": 3436,
+    "segs": [ {
+      "utf8": "which is Gyeongbokgung."
+    } ]
+  }, {
+    "tStartMs": 12812,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Some of you might have been there before,"
+    } ]
+  }, {
+    "tStartMs": 15782,
+    "dDurationMs": 5539,
+    "segs": [ {
+      "utf8": "but Gyeongbokgung is where kings from long ago lived and worked."
+    } ]
+  }, {
+    "tStartMs": 21321,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "You could say it’s a place similar to the United States’ White House."
+    } ]
+  }, {
+    "tStartMs": 26226,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "The traffic light changed."
+    } ]
+  }, {
+    "tStartMs": 29029,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "We have to cross the street."
+    } ]
+  }, {
+    "tStartMs": 30130,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "Now we’re going to go take the subway."
+    } ]
+  }, {
+    "tStartMs": 51317,
+    "dDurationMs": 4105,
+    "segs": [ {
+      "utf8": "Right now, I’m at Hongik University Station."
+    } ]
+  }, {
+    "tStartMs": 55422,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Here is where we have to go."
+    } ]
+  }, {
+    "tStartMs": 58091,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "It’s Gyeongbokgung Station."
+    } ]
+  }, {
+    "tStartMs": 60794,
+    "dDurationMs": 7207,
+    "segs": [ {
+      "utf8": "So one, two, three, four, five, six, seven."
+    } ]
+  }, {
+    "tStartMs": 68001,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "We go seven stops"
+    } ]
+  }, {
+    "tStartMs": 70270,
+    "dDurationMs": 6506,
+    "segs": [ {
+      "utf8": "Then at Euljiro 3-ga Station, we have to transfer to this orange line."
+    } ]
+  }, {
+    "tStartMs": 76776,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "After that, one, two, three."
+    } ]
+  }, {
+    "tStartMs": 79779,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "After that, we have to go three more stops."
+    } ]
+  }, {
+    "tStartMs": 82082,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "It looks like we have to ride the one heading toward Sinchon."
+    } ]
+  }, {
+    "tStartMs": 85852,
+    "dDurationMs": 6306,
+    "segs": [ {
+      "utf8": "At Hongik University Station, you have to ride the one heading toward Sinchon, "
+    } ]
+  }, {
+    "tStartMs": 92158,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "not the one heading toward Hapjeong Station."
+    } ]
+  }, {
+    "tStartMs": 94627,
+    "dDurationMs": 5105,
+    "segs": [ {
+      "utf8": "This station is Euljiro 3-ga Station."
+    } ]
+  }, {
+    "tStartMs": 99732,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "The exit door is on your right."
+    } ]
+  }, {
+    "tStartMs": 102936,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "We just got off at Euljiro 3-ga Station."
+    } ]
+  }, {
+    "tStartMs": 105638,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "If you look here, it says ‘transfer’ and there’s an arrow."
+    } ]
+  }, {
+    "tStartMs": 109642,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "We have to follow this."
+    } ]
+  }, {
+    "tStartMs": 114114,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "Now we’ve almost arrived at where we can ride Line 3."
+    } ]
+  }, {
+    "tStartMs": 119252,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "It says ‘Gyeongbokgung’."
+    } ]
+  }, {
+    "tStartMs": 122455,
+    "dDurationMs": 4238,
+    "segs": [ {
+      "utf8": "Daehwa. We’re going into the train heading toward Daehwa."
+    } ]
+  }, {
+    "tStartMs": 135635,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "We got off at Gyeongbokgung Station."
+    } ]
+  }, {
+    "tStartMs": 138271,
+    "dDurationMs": 4638,
+    "segs": [ {
+      "utf8": "The exit that is closest to Gyeongbokgung at Gyeongbokgung Station is"
+    } ]
+  }, {
+    "tStartMs": 142909,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Exit 5."
+    } ]
+  }, {
+    "tStartMs": 144544,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "So we’ll go out through Exit 5."
+    } ]
+  }, {
+    "tStartMs": 151851,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "How to find an exit."
+    } ]
+  }, {
+    "tStartMs": 153820,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "First, you have to find the number."
+    } ]
+  }, {
+    "tStartMs": 157423,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "It says it here."
+    } ]
+  }, {
+    "tStartMs": 158558,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "It says that you have to head right for Exit 5."
+    } ]
+  }, {
+    "tStartMs": 161828,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "And it also says Gyeongbokgung."
+    } ]
+  }, {
+    "tStartMs": 165131,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "If you come out of Exit 5, this is how it’ll look."
+    } ]
+  }, {
+    "tStartMs": 168968,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Huh??? Wait a minute."
+    } ]
+  }, {
+    "tStartMs": 172105,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "It’s a weekday, but there are so many people?"
+    } ]
+  }, {
+    "tStartMs": 175708,
+    "dDurationMs": 3471,
+    "segs": [ {
+      "utf8": "I thought it’d be a little empty."
+    } ]
+  }, {
+    "tStartMs": 179179,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "Wow…"
+    } ]
+  }, {
+    "tStartMs": 181714,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "It looks like there are a lot of Korean tourists"
+    } ]
+  }, {
+    "tStartMs": 184584,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "and a lot of foreign tourists too."
+    } ]
+  }, {
+    "tStartMs": 187353,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "Ah~ Everyone is waiting for something!"
+    } ]
+  }, {
+    "tStartMs": 191691,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "Everyone is standing here,"
+    } ]
+  }, {
+    "tStartMs": 193726,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "and it seems like something might be starting at 10."
+    } ]
+  }, {
+    "tStartMs": 197163,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "So everyone is waiting for it."
+    } ]
+  }, {
+    "tStartMs": 233333,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Right now, we’ve come to the place where we can buy tickets."
+    } ]
+  }, {
+    "tStartMs": 235702,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "We’ve gotten in line and are waiting."
+    } ]
+  }, {
+    "tStartMs": 238938,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "The line is really long, and there are really a lot of people."
+    } ]
+  }, {
+    "tStartMs": 245245,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 246646,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Hello. / That’ll be 3,000 won."
+    } ]
+  }, {
+    "tStartMs": 249148,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "Can I pay in cash?"
+    } ]
+  }, {
+    "tStartMs": 253219,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 254020,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "By the way, what time does this place close?"
+    } ]
+  }, {
+    "tStartMs": 256589,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "You can come in until 5 o’clock."
+    } ]
+  }, {
+    "tStartMs": 259092,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "I can enter until 5 o’clock? / Visiting is until 6 o’clock."
+    } ]
+  }, {
+    "tStartMs": 261828,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "Yes, I understand. Thank you."
+    } ]
+  }, {
+    "tStartMs": 264397,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "I bought a ticket."
+    } ]
+  }, {
+    "tStartMs": 266666,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Now, we’ll go inside."
+    } ]
+  }, {
+    "tStartMs": 272171,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "Why is it not working?"
+    } ]
+  }, {
+    "tStartMs": 276976,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "(flustered) Wow, I’m losing my mind…"
+    } ]
+  }, {
+    "tStartMs": 279912,
+    "dDurationMs": 4372,
+    "segs": [ {
+      "utf8": "When I look around, there are a lot of people here wearing hanbok,"
+    } ]
+  }, {
+    "tStartMs": 284284,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "And there’s a reason."
+    } ]
+  }, {
+    "tStartMs": 285718,
+    "dDurationMs": 4738,
+    "segs": [ {
+      "utf8": "If you wear a hanbok, You can enter Gyeongbokgung for free."
+    } ]
+  }, {
+    "tStartMs": 290456,
+    "dDurationMs": 4371,
+    "segs": [ {
+      "utf8": "So I paid 3,000 won to get in,"
+    } ]
+  }, {
+    "tStartMs": 294827,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "but if you wear a hanbok,"
+    } ]
+  }, {
+    "tStartMs": 296462,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "you can enter without paying 3,000 won."
+    } ]
+  }, {
+    "tStartMs": 300199,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "So if you come to Gyeongbokgung,"
+    } ]
+  }, {
+    "tStartMs": 302402,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "you can see a huge number of people wearing hanbok."
+    } ]
+  }, {
+    "tStartMs": 306839,
+    "dDurationMs": 4972,
+    "segs": [ {
+      "utf8": "This is the largest building in Gyeongbokgung."
+    } ]
+  }, {
+    "tStartMs": 311811,
+    "dDurationMs": 5739,
+    "segs": [ {
+      "utf8": "Maybe when Korean people think of the word ‘궁’,"
+    } ]
+  }, {
+    "tStartMs": 317550,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "this is the first image that comes to mind."
+    } ]
+  }, {
+    "tStartMs": 324223,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "It looks like this inside."
+    } ]
+  }, {
+    "tStartMs": 331130,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Other people need to be able to look inside too, "
+    } ]
+  }, {
+    "tStartMs": 333966,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "so I don’t think I can stay in one spot for too long."
+    } ]
+  }, {
+    "tStartMs": 336469,
+    "dDurationMs": 4972,
+    "segs": [ {
+      "utf8": "From what I remember, there was something similar to a lake over there."
+    } ]
+  }, {
+    "tStartMs": 341441,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Let’s try going over there."
+    } ]
+  }, {
+    "tStartMs": 352318,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Did you want me to take a picture for you? / Oh! Yes."
+    } ]
+  }, {
+    "tStartMs": 356222,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "Get a little close together."
+    } ]
+  }, {
+    "tStartMs": 359692,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "One, two, three!"
+    } ]
+  }, {
+    "tStartMs": 361594,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "I’ll take one more."
+    } ]
+  }, {
+    "tStartMs": 363763,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Horizontally."
+    } ]
+  }, {
+    "tStartMs": 365732,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "One, two, three!"
+    } ]
+  }, {
+    "tStartMs": 368334,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "Yes, here. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 370737,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "They seemed like middle school students."
+    } ]
+  }, {
+    "tStartMs": 372972,
+    "dDurationMs": 4738,
+    "segs": [ {
+      "utf8": "They were only taking selfies, so I took some photos for them."
+    } ]
+  }, {
+    "tStartMs": 377710,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "They probably came here on a field trip."
+    } ]
+  }, {
+    "tStartMs": 380046,
+    "dDurationMs": 4638,
+    "segs": [ {
+      "utf8": "If you go to the left of the big building, Geunjeongjeon,"
+    } ]
+  }, {
+    "tStartMs": 384684,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "There is a small park and pond like this."
+    } ]
+  }, {
+    "tStartMs": 388588,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "It’s really great taking photos here too,"
+    } ]
+  }, {
+    "tStartMs": 391224,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "So, as you can see, there are already a lot of people standing around here."
+    } ]
+  }, {
+    "tStartMs": 394394,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "There’s a pond like this here,"
+    } ]
+  }, {
+    "tStartMs": 397764,
+    "dDurationMs": 5372,
+    "segs": [ {
+      "utf8": "And these willow trees here go really well with this area."
+    } ]
+  }, {
+    "tStartMs": 404203,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "Should I take their pictures for them?"
+    } ]
+  }, {
+    "tStartMs": 406606,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "Did you want me to take some photos for the two of you? / Huh?"
+    } ]
+  }, {
+    "tStartMs": 409342,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Did you want me to take some photos?"
+    } ]
+  }, {
+    "tStartMs": 412111,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "If you give me your phone, I’ll take pictures of the two of you."
+    } ]
+  }, {
+    "tStartMs": 414347,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "Well then, can you take our picture then? / Sure, give me the phone."
+    } ]
+  }, {
+    "tStartMs": 416315,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "One, two, three!"
+    } ]
+  }, {
+    "tStartMs": 420553,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Okay, here you go. / Thanks~"
+    } ]
+  }, {
+    "tStartMs": 422755,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Yeah."
+    } ]
+  }, {
+    "tStartMs": 423756,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "The photos I took came out super beautiful,"
+    } ]
+  }, {
+    "tStartMs": 427393,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "so I think they’ll be really satisfied with them."
+    } ]
+  }, {
+    "tStartMs": 429695,
+    "dDurationMs": 6173,
+    "segs": [ {
+      "utf8": "Guys, when you come to Gyeongbokgung, you really can’t just go to that main building and then leave."
+    } ]
+  }, {
+    "tStartMs": 435868,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "You definitely have to come here."
+    } ]
+  }, {
+    "tStartMs": 438171,
+    "dDurationMs": 3536,
+    "segs": [ {
+      "utf8": "Right now I’m relaxing on this bench,"
+    } ]
+  }, {
+    "tStartMs": 441707,
+    "dDurationMs": 7508,
+    "segs": [ {
+      "utf8": "I remember the snacks I brought with me to eat in case I get hungry…"
+    } ]
+  }, {
+    "tStartMs": 449215,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "Do you know about this?"
+    } ]
+  }, {
+    "tStartMs": 450550,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "A coworker bought it when they went to Bali."
+    } ]
+  }, {
+    "tStartMs": 455021,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "This is really delicious."
+    } ]
+  }, {
+    "tStartMs": 457657,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "I think my other coworkers weren’t able to try it because I’ve eaten almost all of them."
+    } ]
+  }, {
+    "tStartMs": 462328,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "They’re so good."
+    } ]
+  }, {
+    "tStartMs": 463963,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "I’ll eat two."
+    } ]
+  }, {
+    "tStartMs": 469402,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "(yum yum)"
+    } ]
+  }, {
+    "tStartMs": 475908,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "They flew away so I picked them up."
+    } ]
+  }, {
+    "tStartMs": 480079,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "Lately, it’s cold in the morning,"
+    } ]
+  }, {
+    "tStartMs": 482582,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "and a little warm during the day,"
+    } ]
+  }, {
+    "tStartMs": 484817,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "then it’s cold again in the evening."
+    } ]
+  }, {
+    "tStartMs": 488387,
+    "dDurationMs": 4772,
+    "segs": [ {
+      "utf8": "The temperature in Seoul this morning was 7 degrees (44.6°F)."
+    } ]
+  }, {
+    "tStartMs": 493159,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "right now, it’s 17 degrees (62.6°F)."
+    } ]
+  }, {
+    "tStartMs": 495628,
+    "dDurationMs": 5305,
+    "segs": [ {
+      "utf8": "The difference between the lowest and highest temperature of the day"
+    } ]
+  }, {
+    "tStartMs": 500933,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "is called ‘일교차’."
+    } ]
+  }, {
+    "tStartMs": 503636,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "These days, there’s a huge range in daily temperature."
+    } ]
+  }, {
+    "tStartMs": 506372,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "You have to be careful not to catch a cold."
+    } ]
+  }, {
+    "tStartMs": 508441,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "If you can see, I was wearing a jacket earlier,"
+    } ]
+  }, {
+    "tStartMs": 511310,
+    "dDurationMs": 3604,
+    "segs": [ {
+      "utf8": "but now I’ve taken it off and rolled up my sleeves."
+    } ]
+  }, {
+    "tStartMs": 514914,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "You have to always bring my jacket with you."
+    } ]
+  }, {
+    "tStartMs": 517183,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "However, these days, the weather is the best."
+    } ]
+  }, {
+    "tStartMs": 520553,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "To go outside."
+    } ]
+  }, {
+    "tStartMs": 522255,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "Summer is too cold, and winter…"
+    } ]
+  }, {
+    "tStartMs": 524223,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "Ah!"
+    } ]
+  }, {
+    "tStartMs": 524824,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "Summer is too hot,"
+    } ]
+  }, {
+    "tStartMs": 526158,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Winter is too cold, so"
+    } ]
+  }, {
+    "tStartMs": 528027,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "right now, the weather is just right."
+    } ]
+  }, {
+    "tStartMs": 530263,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "Now, we’re getting out of Gyeongbokgung,"
+    } ]
+  }, {
+    "tStartMs": 532999,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "and heading in the direction of the main square."
+    } ]
+  }, {
+    "tStartMs": 535701,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "There are some things to check out there too."
+    } ]
+  }, {
+    "tStartMs": 537803,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "There’s also a massive bookstore,"
+    } ]
+  }, {
+    "tStartMs": 539605,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "The Sejong the Great statue, and the statue of Admiral Yi Sun Shin."
+    } ]
+  }, {
+    "tStartMs": 542975,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "Let’s go take a look."
+    } ]
+  }, {
+    "tStartMs": 544844,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "We’ve gotten out of Gwanghwamun."
+    } ]
+  }, {
+    "tStartMs": 547179,
+    "dDurationMs": 6040,
+    "segs": [ {
+      "utf8": "If you come here, you can see these tall buildings."
+    } ]
+  }, {
+    "tStartMs": 553219,
+    "dDurationMs": 4504,
+    "segs": [ {
+      "utf8": "And this open space area is Gwanghwamun Square."
+    } ]
+  }, {
+    "tStartMs": 564997,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "I’m waiting at the traffic light."
+    } ]
+  }, {
+    "tStartMs": 567033,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "I’m sorry, but because of security laws…"
+    } ]
+  }, {
+    "tStartMs": 572538,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "You’re saying I can’t film? / Yes."
+    } ]
+  }, {
+    "tStartMs": 575341,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "Just now, someone who seemed like security came up to me"
+    } ]
+  }, {
+    "tStartMs": 577944,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "and said that I can’t film,"
+    } ]
+  }, {
+    "tStartMs": 581047,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "so I turned off the camera for a moment,"
+    } ]
+  }, {
+    "tStartMs": 583349,
+    "dDurationMs": 8242,
+    "segs": [ {
+      "utf8": "and at that moment, police motorcycles and black vehicles passed by."
+    } ]
+  }, {
+    "tStartMs": 591591,
+    "dDurationMs": 3536,
+    "segs": [ {
+      "utf8": "A really important person must’ve been riding in one."
+    } ]
+  }, {
+    "tStartMs": 595127,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "I even asked that security guard who it was."
+    } ]
+  }, {
+    "tStartMs": 598030,
+    "dDurationMs": 4371,
+    "segs": [ {
+      "utf8": "But he said he couldn’t tell me."
+    } ]
+  }, {
+    "tStartMs": 603402,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "Wow! The sun!"
+    } ]
+  }, {
+    "tStartMs": 604470,
+    "dDurationMs": 5572,
+    "segs": [ {
+      "utf8": "This morning, I put on some sunscreen, and it seems like that was a really good decision."
+    } ]
+  }, {
+    "tStartMs": 610042,
+    "dDurationMs": 3571,
+    "segs": [ {
+      "utf8": "If I hadn’t put any on, I think my face would’ve gotten a little burnt."
+    } ]
+  }, {
+    "tStartMs": 614246,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "Here is the statue of Sejong the Great."
+    } ]
+  }, {
+    "tStartMs": 617116,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Sejong the Great is the person who made Hangeul."
+    } ]
+  }, {
+    "tStartMs": 620753,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "Thank you for making Hangeul."
+    } ]
+  }, {
+    "tStartMs": 624090,
+    "dDurationMs": 4838,
+    "segs": [ {
+      "utf8": "If you look to the side of it, there are consonants and vowels written in Korean."
+    } ]
+  }, {
+    "tStartMs": 631631,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "You can read them all, right?"
+    } ]
+  }, {
+    "tStartMs": 635568,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Oh, the sundial!"
+    } ]
+  }, {
+    "tStartMs": 640506,
+    "dDurationMs": 5139,
+    "segs": [ {
+      "utf8": "People these days wouldn't know how to read this."
+    } ]
+  }, {
+    "tStartMs": 646779,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Let me tell you what time it is now."
+    } ]
+  }, {
+    "tStartMs": 649615,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "It’s 11:43 exactly."
+    } ]
+  }, {
+    "tStartMs": 653686,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "The directions to reading a sundial aren’t difficult."
+    } ]
+  }, {
+    "tStartMs": 656989,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Next time, I’ll teach you."
+    } ]
+  }, {
+    "tStartMs": 659025,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "Can I go through here? / Yeah."
+    } ]
+  }, {
+    "tStartMs": 667099,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Little kids must really love this."
+    } ]
+  }, {
+    "tStartMs": 669435,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "(A kidult just loved it)"
+    } ]
+  }, {
+    "tStartMs": 672304,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "If you pass Sejong the Great"
+    } ]
+  }, {
+    "tStartMs": 674473,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "And head a little closer to Gwanghwamun Station, "
+    } ]
+  }, {
+    "tStartMs": 677977,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "this person is there."
+    } ]
+  }, {
+    "tStartMs": 680379,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "This is Admiral Yi Sun Shin,"
+    } ]
+  }, {
+    "tStartMs": 683249,
+    "dDurationMs": 4838,
+    "segs": [ {
+      "utf8": "a person that it's impossible for Koreans to not know."
+    } ]
+  }, {
+    "tStartMs": 691257,
+    "dDurationMs": 4771,
+    "segs": [ {
+      "utf8": "Also, this is the turtle ship that Admiral Yi Sun Shin made."
+    } ]
+  }, {
+    "tStartMs": 696028,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "It’s a turtle ship because it resembles a turtle."
+    } ]
+  }, {
+    "tStartMs": 712378,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "They’re performing, so you shouldn’t just pass right in front of them."
+    } ]
+  }, {
+    "tStartMs": 716315,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "If you come to Gwanghwamun Square,"
+    } ]
+  }, {
+    "tStartMs": 719151,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "This police bus is something else you can easily spot."
+    } ]
+  }, {
+    "tStartMs": 721353,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "This police bus is something else you can easily spot."
+    } ]
+  }, {
+    "tStartMs": 722922,
+    "dDurationMs": 4704,
+    "segs": [ {
+      "utf8": "The reason for this is because there are a lot of demonstrations in Gwanghwamun Square."
+    } ]
+  }, {
+    "tStartMs": 727626,
+    "dDurationMs": 4205,
+    "segs": [ {
+      "utf8": "So if you look over there too, there are police buses."
+    } ]
+  }, {
+    "tStartMs": 731831,
+    "dDurationMs": 3937,
+    "segs": [ {
+      "utf8": "There are a lot of police officers because there are a lot of demonstrations."
+    } ]
+  }, {
+    "tStartMs": 735768,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "If you come to Gwanghwamun, another famous thing is"
+    } ]
+  }, {
+    "tStartMs": 739071,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "this Kyobo Book Centre."
+    } ]
+  }, {
+    "tStartMs": 740873,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "Kyobo Book Centre is a bookstore,"
+    } ]
+  }, {
+    "tStartMs": 742808,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "and it’s one of the well-known places in Gwanghwamun."
+    } ]
+  }, {
+    "tStartMs": 746545,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "It’s really big, and also,"
+    } ]
+  }, {
+    "tStartMs": 748647,
+    "dDurationMs": 4505,
+    "segs": [ {
+      "utf8": "it’s connected to the subway station, so you can find it easily."
+    } ]
+  }, {
+    "tStartMs": 756889,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "Exit, Entrance."
+    } ]
+  }, {
+    "tStartMs": 759525,
+    "dDurationMs": 5138,
+    "segs": [ {
+      "utf8": "Here’s the door to go out. Here’s the door to come in."
+    } ]
+  }, {
+    "tStartMs": 764663,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "Also since we’re over here,"
+    } ]
+  }, {
+    "tStartMs": 767266,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "let’s find our books. Talk To Me In Korean books."
+    } ]
+  }, {
+    "tStartMs": 770136,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "Let’s search for a book here."
+    } ]
+  }, {
+    "tStartMs": 774340,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "They pop up right away."
+    } ]
+  }, {
+    "tStartMs": 778711,
+    "dDurationMs": 2969,
+    "segs": [ {
+      "utf8": "They pop up like this."
+    } ]
+  }, {
+    "tStartMs": 781680,
+    "dDurationMs": 1102,
+    "segs": [ {
+      "utf8": "Five copies in stock."
+    } ]
+  }, {
+    "tStartMs": 782782,
+    "dDurationMs": 2902,
+    "segs": [ {
+      "utf8": "This means that they have five of this book right now, "
+    } ]
+  }, {
+    "tStartMs": 785684,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "And if you click print, "
+    } ]
+  }, {
+    "tStartMs": 789288,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "it’ll come out like this."
+    } ]
+  }, {
+    "tStartMs": 790990,
+    "dDurationMs": 4938,
+    "segs": [ {
+      "utf8": "Korean language study books are in the G0 to G2 sections right now."
+    } ]
+  }, {
+    "tStartMs": 795928,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Here’s G."
+    } ]
+  }, {
+    "tStartMs": 798097,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "which This is where I am,"
+    } ]
+  }, {
+    "tStartMs": 799899,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "so if I head to the right and go around the corner,"
+    } ]
+  }, {
+    "tStartMs": 803602,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "I think I should be able to find it."
+    } ]
+  }, {
+    "tStartMs": 805938,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "G Foreign Languages."
+    } ]
+  }, {
+    "tStartMs": 808174,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "This looks like the Foreign Languages section."
+    } ]
+  }, {
+    "tStartMs": 810276,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "Korean is my native language,"
+    } ]
+  }, {
+    "tStartMs": 812845,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "But it’s a foreign language to those studying Korean."
+    } ]
+  }, {
+    "tStartMs": 816182,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "Korean textbooks."
+    } ]
+  }, {
+    "tStartMs": 817750,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Oh, they’re right here."
+    } ]
+  }, {
+    "tStartMs": 820653,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "The books I’d recommend here are"
+    } ]
+  }, {
+    "tStartMs": 823789,
+    "dDurationMs": 501,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 825291,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 826725,
+    "dDurationMs": 501,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 827927,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 829028,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 830229,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "This one’s not one of ours."
+    } ]
+  }, {
+    "tStartMs": 832064,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 832998,
+    "dDurationMs": 467,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 833732,
+    "dDurationMs": 568,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 834300,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 834934,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "this one"
+    } ]
+  }, {
+    "tStartMs": 836302,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "All recommended."
+    } ]
+  }, {
+    "tStartMs": 838404,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "These ones too."
+    } ]
+  }, {
+    "tStartMs": 841340,
+    "dDurationMs": 5739,
+    "segs": [ {
+      "utf8": "Guys, find a good owner and live happily."
+    } ]
+  }, {
+    "tStartMs": 848180,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "I just overheard the bookstore staff’s conversation,"
+    } ]
+  }, {
+    "tStartMs": 852651,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "And they said that Korean language study books are selling well."
+    } ]
+  }, {
+    "tStartMs": 854987,
+    "dDurationMs": 4104,
+    "segs": [ {
+      "utf8": "So that made me feel good."
+    } ]
+  }, {
+    "tStartMs": 859091,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "Everyone, buy a lot of books, and study a lot."
+    } ]
+  }, {
+    "tStartMs": 864196,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Reading Time"
+    } ]
+  }, {
+    "tStartMs": 867666,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 869368,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Do you need a bag? / No. I’m okay."
+    } ]
+  }, {
+    "tStartMs": 872037,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Are you a Kyobo Book Centre member?/ No."
+    } ]
+  }, {
+    "tStartMs": 874373,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Then, I’ll help you with your purchase."
+    } ]
+  }, {
+    "tStartMs": 875774,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "It’ll be 12,420 won. / Okay"
+    } ]
+  }, {
+    "tStartMs": 880946,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Did you park here? / I didn’t park here."
+    } ]
+  }, {
+    "tStartMs": 883382,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "Please take your card, and I’ll give you your receipt. / Okay."
+    } ]
+  }, {
+    "tStartMs": 887620,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "Thank you. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 890322,
+    "dDurationMs": 3537,
+    "segs": [ {
+      "utf8": "There was something I wanted to read, so I bought a copy of it."
+    } ]
+  }, {
+    "tStartMs": 893859,
+    "dDurationMs": 5472,
+    "segs": [ {
+      "utf8": "It’s lunchtime right now, so I should eat something."
+    } ]
+  }, {
+    "tStartMs": 899331,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "I’m hungry."
+    } ]
+  }, {
+    "tStartMs": 901166,
+    "dDurationMs": 4338,
+    "segs": [ {
+      "utf8": "I think I’ll get a sandwich to-go"
+    } ]
+  }, {
+    "tStartMs": 905504,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "and eat it at Cheonggyecheon."
+    } ]
+  }, {
+    "tStartMs": 908307,
+    "dDurationMs": 4771,
+    "segs": [ {
+      "utf8": "I was going to eat a sandwich, but I discovered a gimbap place."
+    } ]
+  }, {
+    "tStartMs": 913078,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "It looks really good, so I’ve changed what I’m going to eat."
+    } ]
+  }, {
+    "tStartMs": 916982,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Gimbap!"
+    } ]
+  }, {
+    "tStartMs": 918884,
+    "dDurationMs": 5472,
+    "segs": [ {
+      "utf8": "4,000 won, 5,000 won, up to 6,000 won. They’ve got a variety of prices."
+    } ]
+  }, {
+    "tStartMs": 925157,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I choose you!"
+    } ]
+  }, {
+    "tStartMs": 928027,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "Hello."
+    } ]
+  }, {
+    "tStartMs": 928928,
+    "dDurationMs": 1267,
+    "segs": [ {
+      "utf8": "I’ll take one of these."
+    } ]
+  }, {
+    "tStartMs": 930195,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "Will you be eating it here? / No. I’m taking it to-go."
+    } ]
+  }, {
+    "tStartMs": 932598,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "Okay"
+    } ]
+  }, {
+    "tStartMs": 939338,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "Goodbye. / Thank you."
+    } ]
+  }, {
+    "tStartMs": 942207,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "I got my gimbap to-go and came to Cheonggyecheon."
+    } ]
+  }, {
+    "tStartMs": 946111,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "I’m going to eat it here."
+    } ]
+  }, {
+    "tStartMs": 949682,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "Gyeongbokgung, Gwanghwamun Square, and Cheonggyecheon."
+    } ]
+  }, {
+    "tStartMs": 953752,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "They are all close together."
+    } ]
+  }, {
+    "tStartMs": 955721,
+    "dDurationMs": 6406,
+    "segs": [ {
+      "utf8": "So it’s really great to take a walk and look around like this."
+    } ]
+  }, {
+    "tStartMs": 962127,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "There are a lot of company buildings nearby,"
+    } ]
+  }, {
+    "tStartMs": 964630,
+    "dDurationMs": 5372,
+    "segs": [ {
+      "utf8": "so you can see a lot of office workers eating lunch and talking strolls too."
+    } ]
+  }, {
+    "tStartMs": 980379,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "The name of what I’m eating is Edam cheese gimbap."
+    } ]
+  }, {
+    "tStartMs": 983582,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "What’s Edam cheese?"
+    } ]
+  }, {
+    "tStartMs": 985551,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Is it a type of cheese?"
+    } ]
+  }, {
+    "tStartMs": 987553,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "The cheese flavor’s got a little saltiness."
+    } ]
+  }, {
+    "tStartMs": 990322,
+    "dDurationMs": 5939,
+    "segs": [ {
+      "utf8": "Cheonggyecheon is great both in the daytime and at night."
+    } ]
+  }, {
+    "tStartMs": 996261,
+    "dDurationMs": 3504,
+    "segs": [ {
+      "utf8": "It’s also great for both walking around or just sitting and talking."
+    } ]
+  }, {
+    "tStartMs": 999765,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "Something not so great about Cheonggyecheon is"
+    } ]
+  }, {
+    "tStartMs": 1002668,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "there are a lot of bugs here because it’s by the water."
+    } ]
+  }, {
+    "tStartMs": 1007606,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "But they’re really tiny bugs."
+    } ]
+  }, {
+    "tStartMs": 1009708,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "(Stay away from my gimbap!)"
+    } ]
+  }, {
+    "tStartMs": 1012011,
+    "dDurationMs": 2902,
+    "segs": [ {
+      "utf8": "They say this used to be a road."
+    } ]
+  }, {
+    "tStartMs": 1014913,
+    "dDurationMs": 3971,
+    "segs": [ {
+      "utf8": "Right now, water flows like this,"
+    } ]
+  }, {
+    "tStartMs": 1018884,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "but in the past,they say it was a road where cars passed through."
+    } ]
+  }, {
+    "tStartMs": 1023322,
+    "dDurationMs": 3503,
+    "segs": [ {
+      "utf8": "The water was flowing under the road."
+    } ]
+  }, {
+    "tStartMs": 1027893,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "The road’s been completely removed,"
+    } ]
+  }, {
+    "tStartMs": 1030095,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "and now you can see Cheonggyecheon,"
+    } ]
+  }, {
+    "tStartMs": 1033532,
+    "dDurationMs": 4938,
+    "segs": [ {
+      "utf8": "so I think that’s nice."
+    } ]
+  }, {
+    "tStartMs": 1038470,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Only one or two months from now,"
+    } ]
+  }, {
+    "tStartMs": 1040472,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "you won’t be able to go outside and eat food like this because it’ll be cold."
+    } ]
+  }, {
+    "tStartMs": 1045778,
+    "dDurationMs": 4304,
+    "segs": [ {
+      "utf8": "you've got to go out often while the weather’s good."
+    } ]
+  }, {
+    "tStartMs": 1051417,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "(CLEAN)"
+    } ]
+  }, {
+    "tStartMs": 1054553,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "Oh… a pigeon is flying around."
+    } ]
+  }, {
+    "tStartMs": 1058457,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "Eat some of the bugs, pigeon."
+    } ]
+  }, {
+    "tStartMs": 1061226,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "Please eat a lot of bugs for me."
+    } ]
+  }, {
+    "tStartMs": 1063429,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "Everyone, please let me know "
+    } ]
+  }, {
+    "tStartMs": 1066665,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "if you had fun watching today’s video and if it’s helpful for studying Korean."
+    } ]
+  }, {
+    "tStartMs": 1070836,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "Also, please click the ‘Like’ button, and leave some comments."
+    } ]
+  }, {
+    "tStartMs": 1073338,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "I’ll keep trying to take more videos like this one too."
+    } ]
+  }, {
+    "tStartMs": 1075741,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  } ]
+}
