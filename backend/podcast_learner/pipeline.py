@@ -13,6 +13,7 @@ from podcast_learner import errors
 from podcast_learner import proofread
 from podcast_learner import publish as publish_module
 from podcast_learner import remote_screen
+from podcast_learner import scenes as scenes_module
 from podcast_learner import screen as screen_module
 from podcast_learner import store as store_module
 from podcast_learner import transcribe
@@ -421,10 +422,22 @@ class Pipeline:
             title, segments, self._runner, work_dir / "chunks",
             on_progress=on_progress, workers=self._settings.claude_workers)
         self.store.save_content(video_id, content)
+        self._save_scenes(video_id, title, content["segments"], work_dir)
         update(
             status="ready", stage="done", progress=1,
             counts={key: len(value) for key, value in content.items()})
         self.publish(video_id, f"Add the analysis of {title}")
+
+    def _save_scenes(self, video_id, title, segments, work_dir):
+        """Store the scenes, which a video can also do without."""
+        try:
+            scenes = scenes_module.classify(
+                title, segments, self._runner, work_dir / "scenes",
+                workers=self._settings.claude_workers)
+        except Exception as exc:
+            _LOG.warning("no scenes of %s: %s", video_id, exc)
+            return
+        self.store.save_scenes(video_id, scenes)
 
     def _screen(self, video_id, work_dir, update):
         """Return the subtitles in the picture of a video.

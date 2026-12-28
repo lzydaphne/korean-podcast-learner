@@ -5,6 +5,7 @@ import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
 import LevelBadge from '../components/LevelBadge'
 import PlaceList from '../components/PlaceList'
+import SceneBadge from '../components/SceneBadge'
 import SpeakButton from '../components/SpeakButton'
 import StarredSentences from '../components/StarredSentences'
 import StarSync from '../components/StarSync'
@@ -17,6 +18,7 @@ import {
   useStoredSet,
 } from '../hooks/useStoredSet'
 import { addToHaru } from '../lib/haruAccount'
+import { countScenes, sceneAt } from '../lib/scenes'
 import { filteredVideos, filterGroups } from '../lib/starFilter'
 import {
   STAR_SORTS,
@@ -87,14 +89,49 @@ export default function StarsPage() {
   const chosen = filteredVideos(index?.videos ?? [], filter)
   const isChosen = ({ id }: { id: string }) => !chosen || chosen.has(id)
 
-  const sentences = all.sentences.filter(isChosen)
-  const words = all.words.filter(({ videos }) => videos.some(isChosen))
+  const inVideos = {
+    sentences: all.sentences.filter(isChosen),
+    words: all.words.filter(({ videos }) => videos.some(isChosen)),
+  }
   const grammar = all.grammar.filter(({ videos }) => videos.some(isChosen))
   const counts: Record<Tab, number> = {
-    sentences: sentences.reduce((sum, { starts }) => sum + starts.length, 0),
-    words: words.length,
+    sentences: inVideos.sentences.reduce(
+      (sum, { starts }) => sum + starts.length,
+      0,
+    ),
+    words: inVideos.words.length,
     grammar: grammar.length,
   }
+
+  const videoScenes = new Map(
+    index?.videos.map(({ id, scenes }) => [id, scenes]),
+  )
+  const sceneOf = (id: string, start: number) =>
+    sceneAt(videoScenes.get(id), start)
+  // A grammar pattern is used in every scene, so its list has none.
+  const scenes = countScenes(
+    {
+      sentences: inVideos.sentences.flatMap(({ id, starts }) =>
+        starts.map((start) => sceneOf(id, start)),
+      ),
+      words: inVideos.words.map((word) => word.scene),
+      grammar: [],
+    }[tab],
+  )
+  const wantedScene = params.get('scene') ?? ''
+  // The open list may have nothing of it.
+  const scene = scenes.some(([name]) => name === wantedScene)
+    ? wantedScene
+    : ''
+  const sentences = inVideos.sentences
+    .map(({ id, starts }) => ({
+      id,
+      starts: starts.filter((start) => !scene || sceneOf(id, start) === scene),
+    }))
+    .filter(({ starts }) => starts.length > 0)
+  const words = inVideos.words.filter(
+    (word) => !scene || word.scene === scene,
+  )
   const empty = TABS.every(({ value }) => all[value].length === 0)
   // A sentence has no level and no count.
   const sorts =
@@ -102,13 +139,15 @@ export default function StarsPage() {
       ? STAR_SORTS.filter(({ value }) => ['newest', 'oldest'].includes(value))
       : STAR_SORTS
 
-  function choose(name: 'tab' | 'in', value: string) {
+  function choose(name: 'tab' | 'in' | 'scene', value: string) {
     const next = new URLSearchParams(params)
     // Without it, a filter that empties the first tab would change the tab.
     next.set('tab', tab)
     next.set(name, value)
-    if (!next.get('in')) {
-      next.delete('in')
+    for (const key of ['in', 'scene']) {
+      if (!next.get(key)) {
+        next.delete(key)
+      }
     }
     setParams(next, { replace: true })
   }
@@ -194,18 +233,46 @@ export default function StarsPage() {
             </select>
           </div>
 
+          {scenes.length > 0 && (
+            <div
+              role="group"
+              aria-label="場景"
+              className="mt-3 flex flex-wrap gap-1.5"
+            >
+              {[['', counts[tab]] as const, ...scenes].map(([name, count]) => (
+                <button
+                  key={name}
+                  type="button"
+                  aria-pressed={scene === name}
+                  className={`min-h-9 rounded-full px-3 text-sm font-semibold whitespace-nowrap ${
+                    scene === name
+                      ? 'bg-fill text-white'
+                      : 'bg-card text-muted hover:text-ink'
+                  }`}
+                  onClick={() => choose('scene', name)}
+                >
+                  {name || '全部場景'} {count}
+                </button>
+              ))}
+            </div>
+          )}
+
           {counts[tab] === 0 && (
             <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
               這裡沒有加星號的{TABS.find(({ value }) => value === tab)!.label}。
             </p>
           )}
           {tab === 'sentences' && (
-            <StarredSentences videos={sentences} titles={index.titles} />
+            <StarredSentences
+              videos={sentences}
+              titles={index.titles}
+              sceneOf={sceneOf}
+            />
           )}
           {tab !== 'sentences' && counts[tab] > 0 && (
             <HaruBatch
               // The cards of another list must not be sent by mistake.
-              key={`${tab} ${filter}`}
+              key={`${tab} ${filter} ${scene}`}
               // Not sorted: another order would load the videos again.
               words={
                 tab === 'words'
@@ -233,6 +300,7 @@ export default function StarsPage() {
                   card={word}
                   name={word.word}
                   notes={[word.reading, word.hanja]}
+                  scene={word.scene}
                   titles={index.titles}
                   speak
                 />
@@ -334,6 +402,7 @@ interface CardProps {
   name: string
   /** Shown small behind the name. */
   notes?: string[]
+  scene?: string
   titles: ReadonlyMap<string, string>
   speak?: boolean
 }
@@ -343,6 +412,7 @@ function StarredCard({
   card,
   name,
   notes = [],
+  scene,
   titles,
   speak = false,
 }: CardProps) {
@@ -360,6 +430,7 @@ function StarredCard({
               </span>
             ))}
             <LevelBadge level={card.level} />
+            {scene && <SceneBadge scene={scene} />}
           </p>
           <p className="font-semibold">{card.meaning}</p>
         </div>

@@ -18,6 +18,23 @@ const rule = (pattern: string, ...segments: number[]) => ({
 })
 const segments = [{ start: 0 }, { start: 4.5 }]
 
+describe('the scene of a word', () => {
+  it('comes from the sentences of all videos', () => {
+    const video = (id: string, scene: string, uses: number[]) => ({
+      id,
+      segments,
+      scenes: [{ start: 0, scene }],
+      vocabulary: [entry('물', uses.length, uses)],
+      grammar: [],
+    })
+    const { words } = collectCards([
+      video('a', '工作', [0]),
+      video('b', '吃飯點餐', [0, 1]),
+    ])
+    expect(words[0].scene).toBe('吃飯點餐')
+  })
+})
+
 describe('collectCards', () => {
   const { words, grammar } = collectCards([
     {

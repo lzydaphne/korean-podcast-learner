@@ -70,6 +70,11 @@ plays from its moment in the video, can be removed, and has its own
 Sentences, words, and grammar each have a tab, and a menu narrows all three
 to one folder or one video.
 
+Sentences and words are also sorted by scene (場景), such as 吃飯點餐,
+交通旅行, or 工作, without any work from you. Claude finds the scenes of each
+new video, and a word belongs to the scene that uses it most. Words that are
+used everywhere are 通用. Grammar has no scenes.
+
 You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by

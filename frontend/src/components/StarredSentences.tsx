@@ -5,19 +5,22 @@ import { sentenceCard, sourceAt } from '../lib/haru'
 import type { StarredVideo } from '../lib/stars'
 import { formatTime } from '../lib/subtitles'
 import HaruButton from './HaruButton'
+import SceneBadge from './SceneBadge'
 import StarButton from './StarButton'
 
 interface Props {
   videos: StarredVideo[]
   /** Titles of the videos that this copy of the app has, by id. */
   titles: ReadonlyMap<string, string>
+  /** The scene of a sentence, or ''. */
+  sceneOf: (id: string, start: number) => string
 }
 
 const TIME_CLASS =
   'inline-flex min-h-9 shrink-0 items-center text-xs font-semibold text-accent tabular-nums hover:underline'
 
 /** The hard sentences of all videos, by video. */
-export default function StarredSentences({ videos, titles }: Props) {
+export default function StarredSentences({ videos, titles, sceneOf }: Props) {
   const [stars, setStar] = useStoredSet(STARRED_SENTENCES)
   const { loaded, failed } = useVideos(
     videos.map(({ id }) => id).filter((id) => titles.has(id)),
@@ -52,6 +55,7 @@ export default function StarredSentences({ videos, titles }: Props) {
                   (item) => item.start === start,
                 )
                 const time = `▶ ${formatTime(start)}`
+                const scene = sceneOf(id, start)
                 return (
                   <li key={star} className="flex items-start gap-2 py-2">
                     {titles.has(id) ? (
@@ -82,7 +86,11 @@ export default function StarredSentences({ videos, titles }: Props) {
                           <p lang="ko" className="font-semibold">
                             {segment.ko}
                           </p>
-                          <p className="text-sm text-muted">{segment.zh}</p>
+                          <p className="text-sm text-muted">
+                            {segment.zh}
+                            {scene && ' '}
+                            {scene && <SceneBadge scene={scene} />}
+                          </p>
                         </>
                       ) : (
                         <p className="text-sm text-muted">{missing(id)}</p>

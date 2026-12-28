@@ -16,6 +16,10 @@ const META = {
   error: '',
   transcript_source: 'youtube',
   counts: { segments: 2, vocabulary: 2, grammar: 1 },
+  scenes: [
+    { start: 0, scene: '吃飯點餐' },
+    { start: 3, scene: '居家日常' },
+  ],
 }
 
 const INBOX = {
@@ -256,6 +260,19 @@ test('starred cards are kept, with the videos that share them', async ({
   await expect(words).toHaveText('單字 1')
   await expect(words).toHaveAttribute('aria-pressed', 'true')
   await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
+
+  // The first video is about food, so its word is too.
+  const scenes = page.getByRole('group', { name: '場景' })
+  await expect(scenes.getByRole('button')).toHaveText([
+    '全部場景 1',
+    '吃飯點餐 1',
+  ])
+  await scenes.getByRole('button', { name: '吃飯點餐' }).click()
+  await expect(page).toHaveURL(/scene=/)
+  await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
+  await rules.click()
+  await expect(scenes).toBeHidden()
+  await words.click()
   await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeHidden()
 
   // The word is only in the first video, the grammar is in both.
