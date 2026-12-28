@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { ComponentProps, CSSProperties, PointerEvent } from 'react'
-import { useOutletContext, useSearchParams } from 'react-router-dom'
+import { Link, useOutletContext, useSearchParams } from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
 import HaruButton from '../components/HaruButton'
 import Icon from '../components/Icon'
@@ -11,7 +11,11 @@ import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
 import { useLocalPlayer } from '../hooks/useLocalPlayer'
 import { useStoredFlag } from '../hooks/useStoredFlag'
-import { KNOWN_WORDS, useStoredSet } from '../hooks/useStoredSet'
+import {
+  KNOWN_WORDS,
+  STARRED_SENTENCES,
+  useStoredSet,
+} from '../hooks/useStoredSet'
 import { useVideoDownload } from '../hooks/useVideoDownload'
 import { useYouTubePlayer } from '../hooks/useYouTubePlayer'
 import { videoFileUrl } from '../lib/api'
@@ -29,7 +33,6 @@ import {
   hasReached,
   starId,
   starredIndices,
-  starsKey,
   stepStarred,
 } from '../lib/stars'
 import { segmentIndexAt } from '../lib/subtitles'
@@ -133,10 +136,10 @@ export default function WatchPage() {
   const stopEach = pauseEach || listenFirst
   const [speed, setSpeed] = useState(loadSpeed)
   const [known] = useStoredSet(KNOWN_WORDS)
-  const [stars, setStar] = useStoredSet(starsKey(video.id))
+  const [stars, setStar] = useStoredSet(STARRED_SENTENCES)
   const starred = useMemo(
-    () => starredIndices(segments, stars),
-    [segments, stars],
+    () => starredIndices(video.id, segments, stars),
+    [video.id, segments, stars],
   )
   const starredSegments = useMemo(
     () => starred.map((index) => segments[index]),
@@ -350,9 +353,9 @@ export default function WatchPage() {
   )
   const toggleStar = useCallback(() => {
     if (current) {
-      setStar(starId(current), !stars.has(starId(current)))
+      setStar(starId(video.id, current), !stars.has(starId(video.id, current)))
     }
-  }, [current, stars, setStar])
+  }, [video.id, current, stars, setStar])
   const toggleLoop = useCallback(() => {
     setLoop(loopRef.current === null ? Math.max(currentIndex, 0) : null)
   }, [currentIndex, setLoop])
@@ -738,17 +741,17 @@ export default function WatchPage() {
               </button>
               <button
                 type="button"
-                aria-pressed={stars.has(starId(current))}
+                aria-pressed={stars.has(starId(video.id, current))}
                 title="快捷鍵：F"
                 className={`mt-3 inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-sm font-semibold ${
-                  stars.has(starId(current))
+                  stars.has(starId(video.id, current))
                     ? 'bg-accent-soft text-accent [&_path]:fill-current'
                     : 'bg-paper text-muted hover:text-accent'
                 }`}
                 onClick={toggleStar}
               >
                 <Icon name="star" />
-                {stars.has(starId(current)) ? '已加入難句' : '聽不出來，加入難句'}
+                {stars.has(starId(video.id, current)) ? '已加入難句' : '聽不出來，加入難句'}
               </button>
             </div>
           )}
@@ -763,7 +766,7 @@ export default function WatchPage() {
                   />
                 </p>
                 <StarButton
-                  starred={stars.has(starId(current))}
+                  starred={stars.has(starId(video.id, current))}
                   onChange={toggleStar}
                 />
                 <span className="mt-1.5">
@@ -868,6 +871,14 @@ export default function WatchPage() {
               onWord={selectWord}
               className="max-h-[50dvh] overflow-y-auto p-2 lg:max-h-[60vh]"
             />
+          )}
+          {panelTab === 'stars' && (
+            <Link
+              to="/stars"
+              className="flex min-h-11 items-center justify-center text-sm font-semibold text-accent hover:underline"
+            >
+              所有影片的難句 →
+            </Link>
           )}
           {panelTab === 'transcript' && (
             <TranscriptList

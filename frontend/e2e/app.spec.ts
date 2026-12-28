@@ -856,6 +856,72 @@ test('only the hard sentences play', async ({ page }) => {
   await expect(page.getByRole('switch', { name: '只聽難句 1' })).toBeVisible()
 })
 
+test('the hard sentences of all videos are on one page and sync', async ({
+  page,
+}) => {
+  const second = { ...META, id: 'bbbbbbbbbbb', title: '여행 이야기' }
+  await page.route('**/api/videos', (route) =>
+    route.fulfill({ json: [META, second] }),
+  )
+  await page.route('**/api/videos/bbbbbbbbbbb', (route) =>
+    route.fulfill({ json: { ...VIDEO, ...second } }),
+  )
+  // The account has the hard sentence of another device.
+  const synced: Record<string, Record<string, number>>[] = []
+  await page.route('**/.netlify/functions/podcast-stars**', (route) => {
+    if (route.request().method() === 'POST') {
+      synced.push(route.request().postDataJSON().lists)
+    }
+    return route.fulfill({
+      headers: {
+        'Access-Control-Allow-Origin': '*',
+        'Access-Control-Allow-Headers': 'Authorization, Content-Type',
+      },
+      json: { lists: { 'starred-sentences': { 'bbbbbbbbbbb|0': 5 } } },
+    })
+  })
+  // Stars of the version that kept them for each video, one without its text.
+  await page.goto('/')
+  await page.evaluate(() => {
+    localStorage.setItem('stars:abcdefghijk', '["3","99.5"]')
+    localStorage.setItem('haru-stars-token', 'key')
+  })
+
+  await page.goto('/v/abcdefghijk/watch')
+  const panel = page.locator('aside')
+  await panel.getByRole('button', { name: '難句 1' }).click()
+  await panel.getByRole('link', { name: '所有影片的難句' }).click()
+
+  await expect(page.getByRole('heading', { name: '難句 3' })).toBeVisible()
+  const mine = page
+    .locator('section.rounded-2xl')
+    .filter({ hasText: '테스트 팟캐스트' })
+  const other = page
+    .locator('section.rounded-2xl')
+    .filter({ hasText: '여행 이야기' })
+  await expect(mine.getByText('我喜歡貓。')).toBeVisible()
+  await expect(mine.getByText('對不到原本的句子')).toBeVisible()
+  await expect(other.getByText('不小心看到貓了。')).toBeVisible()
+  expect(Object.keys(synced[0]['starred-sentences']).sort()).toEqual([
+    'abcdefghijk|3',
+    'abcdefghijk|99.5',
+  ])
+
+  // A removed one can be put back until the page is left.
+  const star = mine.getByRole('button', { name: '加入難句' }).first()
+  await star.click()
+  await expect(star).toHaveAttribute('aria-pressed', 'false')
+  await expect
+    .poll(() => synced.at(-1)!['starred-sentences']['abcdefghijk|3'])
+    .toBeLessThan(0)
+  await page.reload()
+  await expect(page.getByRole('heading', { name: '難句 2' })).toBeVisible()
+  await expect(page.getByText('我喜歡貓。')).toBeHidden()
+
+  await other.getByRole('link', { name: '▶ 0:00' }).click()
+  await expect(page).toHaveURL(/\/v\/bbbbbbbbbbb\/watch/)
+})
+
 test('a reload resumes the video where it stopped', async ({ page }) => {
   await page.route('https://www.youtube.com/iframe_api', (route) =>
     route.fulfill({ contentType: 'text/javascript', body: FAKE_YOUTUBE_API }),
@@ -1170,7 +1236,7 @@ test('keeps the stars the same on two devices through Haru', async ({
   await star(phone).click()
   await phone.goto('/stars')
   await phone.getByRole('button', { name: '連接 Haru' }).click()
-  await expect(phone.getByText('星號已同步')).toBeVisible()
+  await expect(phone.getByText('星號和難句已同步')).toBeVisible()
   await expect(phone).toHaveURL(/\/stars$/)
 
   const computer = await open()
@@ -1187,7 +1253,7 @@ test('keeps the stars the same on two devices through Haru', async ({
   await star(computer).click()
   await expect(computer.getByText('暫時無法同步')).toBeVisible()
   online = true
-  await expect(computer.getByText('星號已同步')).toBeVisible()
+  await expect(computer.getByText('星號和難句已同步')).toBeVisible()
   await phone.reload()
   await expect(star(phone)).toHaveAttribute('aria-pressed', 'false')
   await phone.reload()

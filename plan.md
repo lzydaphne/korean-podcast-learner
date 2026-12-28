@@ -194,8 +194,11 @@ data/videos/<video id>/
   current sentence until it is revealed and implies 每句暫停.
 - The list of common words is computed in the frontend (`lib/words.ts`):
   at build time for the hosted copy, on opening the page elsewhere.
-- Hard sentences (難句) are stored for each video by start time, not by
-  index, because a new analysis can shift the indices (`lib/stars.ts`).
+- Hard sentences (難句) are stored by video and start time, not by index,
+  because a new analysis can shift the indices (`lib/stars.ts`). They are one
+  set for all videos, which syncs like the starred cards. The sets that each
+  video had before are moved into it at the start, and stay as a backup under
+  `stars-old:`.
 - Words marked 已會 are a set of vocabulary ids in `localStorage`
   (`lib/storedSet.ts`). An id is a dictionary form, so it holds in every
   video.

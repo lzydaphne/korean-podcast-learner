@@ -60,9 +60,13 @@ that page keeps them the same on all devices. Haru asks you to sign in once
 for each browser, and gives the site a key that can only read and change the
 stars and add cards. Haru asks for confirmation only when this app runs on
 your own computer. Changes show on another device when the page is
-opened or shown again. **加到 Haru** on that page saves all starred cards at
-once, and Haru skips the words and grammar that it has. This needs Haru 1.35
+opened or shown again. **加到 Haru** on that page saves all starred words
+and grammar at once, and Haru skips those that it has. This needs Haru 1.35
 but no extension.
+
+The page also lists the hard sentences (難句) of all videos, by video. Each
+plays from its moment in the video, can be removed, and has its own
+**＋ Haru** button. They are kept and synced like the stars of the cards.
 
 You can then learn in two ways:
 
@@ -87,7 +91,7 @@ You can then learn in two ways:
   transcript tab still shows everything.
   The star beside a sentence (or the F key) adds it to **難句**, the list
   of sentences that are hard to hear. **只聽難句** plays only those, one
-  after another. The browser keeps them for each video.
+  after another. **星號卡片** lists the hard sentences of all videos.
   A menu sets the playback speed, from 0.5 to 1.25 times. It is remembered.
 
 If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button

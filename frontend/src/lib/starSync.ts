@@ -1,8 +1,9 @@
 import { HARU_URL } from './site'
+import { importOldStars, STARRED_SENTENCES } from './stars'
 import { readSet, replaceSet, subscribe } from './storedSet'
 
 /**
- * Keeps the starred cards the same on all devices, in the Haru account.
+ * Keeps the starred cards and sentences the same on all devices, in the Haru account.
  * Haru hands this site a key for the stars and for adding cards, never its
  * session, and the key reads no cards. The stars also stay in the browser, so that they work without a connection.
  */
@@ -10,7 +11,7 @@ import { readSet, replaceSet, subscribe } from './storedSet'
 /** The starred cards: words by id, grammar by `grammarKey`. */
 export const STARRED_WORDS = 'starred-words'
 export const STARRED_GRAMMAR = 'starred-grammar'
-const LISTS = [STARRED_WORDS, STARRED_GRAMMAR]
+const LISTS = [STARRED_WORDS, STARRED_GRAMMAR, STARRED_SENTENCES]
 
 /** When each star was last changed; negative when it was taken off. */
 export type StarTimes = Record<string, Record<string, number>>
@@ -259,6 +260,11 @@ function receiveKey() {
 
 /** Call once, before the app renders. */
 export function startStarSync() {
+  try {
+    importOldStars()
+  } catch {
+    // The old stars stay where they are, for the next start.
+  }
   try {
     receiveKey()
     if (localStorage.getItem(TOKEN)) {

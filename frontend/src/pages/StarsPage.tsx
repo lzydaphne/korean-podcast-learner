@@ -6,11 +6,13 @@ import Icon from '../components/Icon'
 import LevelBadge from '../components/LevelBadge'
 import PlaceList from '../components/PlaceList'
 import SpeakButton from '../components/SpeakButton'
+import StarredSentences from '../components/StarredSentences'
 import StarSync from '../components/StarSync'
 import { useCards } from '../hooks/useCards'
 import { useHaruCards } from '../hooks/useHaruCards'
 import {
   STARRED_GRAMMAR,
+  STARRED_SENTENCES,
   STARRED_WORDS,
   useStoredSet,
 } from '../hooks/useStoredSet'
@@ -22,6 +24,7 @@ import {
   sortStarred,
 } from '../lib/starSort'
 import type { StarSort } from '../lib/starSort'
+import { groupByVideo } from '../lib/stars'
 import type { CommonGrammar, CommonWord } from '../lib/words'
 
 /**
@@ -37,7 +40,11 @@ export default function StarsPage() {
   const shownWords = useSeen(starredWords)
   const shownGrammar = useSeen(starredGrammar)
 
+  const [starredSentences] = useStoredSet(STARRED_SENTENCES)
+  const shownSentences = useSeen(starredSentences)
+
   const [sort, setSort] = useState(loadStarSort)
+  const videos = groupByVideo(shownSentences, sort)
 
   const words = index && sortStarred(index.cards.words, shownWords, sort)
   const grammar =
@@ -65,9 +72,9 @@ export default function StarsPage() {
         </p>
       )}
       {!index && !error && <p className="mt-4 text-muted">載入中…</p>}
-      {index && !words?.length && !grammar?.length && (
+      {index && !words?.length && !grammar?.length && !videos.length && (
         <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
-          還沒有星號卡片。在單字或文法卡片上按星星，就會收在這裡。
+          還沒有星號卡片。在單字、文法卡片或影片的句子上按星星，就會收在這裡。
         </p>
       )}
       {(!!words?.length || !!grammar?.length) && (
@@ -80,7 +87,7 @@ export default function StarsPage() {
         />
       )}
       <StarSync />
-      {(words?.length ?? 0) + (grammar?.length ?? 0) > 1 && (
+      {(words?.length ?? 0) + (grammar?.length ?? 0) + videos.length > 1 && (
         <div className="mt-5 flex justify-end">
           <select
             value={sort}
@@ -99,6 +106,9 @@ export default function StarsPage() {
             ))}
           </select>
         </div>
+      )}
+      {index && !!videos.length && (
+        <StarredSentences videos={videos} titles={index.titles} />
       )}
       {index && !!words?.length && (
         <Section title={`單字 ${words.length}`}>
@@ -160,7 +170,7 @@ function HaruBatch({
 
   return (
     <section className="mt-3 rounded-2xl bg-card p-4">
-      <p className="font-bold">把星號卡片加到 Haru 複習</p>
+      <p className="font-bold">把單字和文法加到 Haru 複習</p>
       <p className="mt-1 text-sm text-muted">
         按一下就會存進 Haru。已經收藏過的單字和文法會略過。
       </p>
