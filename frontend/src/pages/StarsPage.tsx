@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import CardStar from '../components/CardStar'
 import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
@@ -17,6 +17,7 @@ import {
   useStoredSet,
 } from '../hooks/useStoredSet'
 import { addToHaru } from '../lib/haruAccount'
+import { filteredVideos, filterGroups } from '../lib/starFilter'
 import {
   STAR_SORTS,
   loadStarSort,
@@ -27,28 +28,90 @@ import type { StarSort } from '../lib/starSort'
 import { groupByVideo } from '../lib/stars'
 import type { CommonGrammar, CommonWord } from '../lib/words'
 
+type Tab = 'sentences' | 'words' | 'grammar'
+
+const TABS: { value: Tab; label: string }[] = [
+  { value: 'sentences', label: '難句' },
+  { value: 'words', label: '單字' },
+  { value: 'grammar', label: '文法' },
+]
+
+const SELECT_CLASS =
+  'min-h-11 min-w-0 rounded-xl bg-card px-2 text-base lg:text-sm'
+
 /**
- * The starred cards of all videos. A card stays until the page is left, so
- * a star that was removed by mistake can be put back.
+ * The starred sentences and cards of all videos, by kind. One stays until
+ * the page is left, so a star that was removed by mistake can be put back.
  */
 export default function StarsPage() {
   const { index, error } = useCards()
+  // In the address, so that coming back from a video shows the same list.
+  const [params, setParams] = useSearchParams()
+  const [starredSentences] = useStoredSet(STARRED_SENTENCES)
   const [starredWords] = useStoredSet(STARRED_WORDS)
   const [starredGrammar] = useStoredSet(STARRED_GRAMMAR)
   // A removed star stays listed until the page is left. Those that arrive
   // from another device are added.
+  const shownSentences = useSeen(starredSentences)
   const shownWords = useSeen(starredWords)
   const shownGrammar = useSeen(starredGrammar)
-
-  const [starredSentences] = useStoredSet(STARRED_SENTENCES)
-  const shownSentences = useSeen(starredSentences)
-
   const [sort, setSort] = useState(loadStarSort)
-  const videos = groupByVideo(shownSentences, sort)
 
-  const words = index && sortStarred(index.cards.words, shownWords, sort)
-  const grammar =
-    index && sortStarred(index.cards.grammar, shownGrammar, sort)
+  const all = {
+    sentences: groupByVideo(shownSentences, sort),
+    words: sortStarred(index?.cards.words ?? [], shownWords, sort),
+    grammar: sortStarred(index?.cards.grammar ?? [], shownGrammar, sort),
+  }
+  const tab =
+    TABS.find(({ value }) => value === params.get('tab'))?.value ??
+    TABS.find(({ value }) => all[value].length > 0)?.value ??
+    'sentences'
+  // How many stars of the open list each video has.
+  const stars = new Map(
+    all.sentences.map(({ id, starts }) => [id, starts.length]),
+  )
+  if (tab !== 'sentences') {
+    stars.clear()
+    for (const { id } of all[tab].flatMap(({ videos }) => videos)) {
+      stars.set(id, (stars.get(id) ?? 0) + 1)
+    }
+  }
+  const wanted = params.get('in') ?? ''
+  const groups = filterGroups(index?.videos ?? [], stars, wanted)
+  // The video or folder may be gone.
+  const filter = groups.some(({ options }) =>
+    options.some(({ value }) => value === wanted),
+  )
+    ? wanted
+    : ''
+  const chosen = filteredVideos(index?.videos ?? [], filter)
+  const isChosen = ({ id }: { id: string }) => !chosen || chosen.has(id)
+
+  const sentences = all.sentences.filter(isChosen)
+  const words = all.words.filter(({ videos }) => videos.some(isChosen))
+  const grammar = all.grammar.filter(({ videos }) => videos.some(isChosen))
+  const counts: Record<Tab, number> = {
+    sentences: sentences.reduce((sum, { starts }) => sum + starts.length, 0),
+    words: words.length,
+    grammar: grammar.length,
+  }
+  const empty = TABS.every(({ value }) => all[value].length === 0)
+  // A sentence has no level and no count.
+  const sorts =
+    tab === 'sentences'
+      ? STAR_SORTS.filter(({ value }) => ['newest', 'oldest'].includes(value))
+      : STAR_SORTS
+
+  function choose(name: 'tab' | 'in', value: string) {
+    const next = new URLSearchParams(params)
+    // Without it, a filter that empties the first tab would change the tab.
+    next.set('tab', tab)
+    next.set(name, value)
+    if (!next.get('in')) {
+      next.delete('in')
+    }
+    setParams(next, { replace: true })
+  }
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-5 sm:py-8">
@@ -72,77 +135,130 @@ export default function StarsPage() {
         </p>
       )}
       {!index && !error && <p className="mt-4 text-muted">載入中…</p>}
-      {index && !words?.length && !grammar?.length && !videos.length && (
+      <StarSync />
+      {index && empty && (
         <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
           還沒有星號卡片。在單字、文法卡片或影片的句子上按星星，就會收在這裡。
         </p>
       )}
-      {(!!words?.length || !!grammar?.length) && (
-        <HaruBatch
-          // Not sorted: another order would load the videos again.
-          words={index?.cards.words.filter(({ id }) => starredWords.has(id))}
-          grammar={index?.cards.grammar.filter(({ id }) =>
-            starredGrammar.has(id),
-          )}
-        />
-      )}
-      <StarSync />
-      {(words?.length ?? 0) + (grammar?.length ?? 0) + videos.length > 1 && (
-        <div className="mt-5 flex justify-end">
-          <select
-            value={sort}
-            onChange={(event) => {
-              const next = event.target.value as StarSort
-              setSort(next)
-              saveStarSort(next)
-            }}
-            aria-label="排序"
-            className="min-h-11 rounded-xl bg-card px-2 text-base lg:text-sm"
-          >
-            {STAR_SORTS.map(({ value, label }) => (
-              <option key={value} value={value}>
-                {label}
-              </option>
+      {index && !empty && (
+        <>
+          <div className="mt-4 flex rounded-xl bg-line/60 p-1">
+            {TABS.map(({ value, label }) => (
+              <button
+                key={value}
+                type="button"
+                aria-pressed={tab === value}
+                className={`min-h-11 flex-1 rounded-lg px-3 text-sm font-semibold whitespace-nowrap transition-colors ${
+                  tab === value ? 'bg-card text-ink' : 'text-muted hover:text-ink'
+                }`}
+                onClick={() => choose('tab', value)}
+              >
+                {label} {counts[value]}
+              </button>
             ))}
-          </select>
-        </div>
-      )}
-      {index && !!videos.length && (
-        <StarredSentences videos={videos} titles={index.titles} />
-      )}
-      {index && !!words?.length && (
-        <Section title={`單字 ${words.length}`}>
-          {words.map((word) => (
-            <StarredCard
-              key={word.id}
-              list={STARRED_WORDS}
-              card={word}
-              name={word.word}
-              notes={[word.reading, word.hanja]}
-              titles={index.titles}
-              speak
+          </div>
+          <div className="mt-3 flex gap-2">
+            <select
+              value={filter}
+              onChange={(event) => choose('in', event.target.value)}
+              aria-label="影片或資料夾"
+              className={`flex-1 ${SELECT_CLASS}`}
+            >
+              <option value="">全部影片</option>
+              {groups.map(({ label, options }) => (
+                <optgroup key={label} label={label}>
+                  {options.map((option) => (
+                    <option key={option.value} value={option.value}>
+                      {option.label}
+                    </option>
+                  ))}
+                </optgroup>
+              ))}
+            </select>
+            <select
+              value={sorts.some(({ value }) => value === sort) ? sort : 'newest'}
+              onChange={(event) => {
+                const next = event.target.value as StarSort
+                setSort(next)
+                saveStarSort(next)
+              }}
+              aria-label="排序"
+              className={`shrink-0 ${SELECT_CLASS}`}
+            >
+              {sorts.map(({ value, label }) => (
+                <option key={value} value={value}>
+                  {label}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          {counts[tab] === 0 && (
+            <p className="mt-4 rounded-2xl bg-card p-8 text-center text-muted">
+              這裡沒有加星號的{TABS.find(({ value }) => value === tab)!.label}。
+            </p>
+          )}
+          {tab === 'sentences' && (
+            <StarredSentences videos={sentences} titles={index.titles} />
+          )}
+          {tab !== 'sentences' && counts[tab] > 0 && (
+            <HaruBatch
+              // The cards of another list must not be sent by mistake.
+              key={`${tab} ${filter}`}
+              // Not sorted: another order would load the videos again.
+              words={
+                tab === 'words'
+                  ? index.cards.words.filter(
+                      (word) => starredWords.has(word.id) && words.includes(word),
+                    )
+                  : []
+              }
+              grammar={
+                tab === 'grammar'
+                  ? index.cards.grammar.filter(
+                      (entry) =>
+                        starredGrammar.has(entry.id) && grammar.includes(entry),
+                    )
+                  : []
+              }
             />
-          ))}
-        </Section>
-      )}
-      {index && !!grammar?.length && (
-        <Section title={`文法 ${grammar.length}`}>
-          {grammar.map((entry) => (
-            <StarredCard
-              key={entry.id}
-              list={STARRED_GRAMMAR}
-              card={entry}
-              name={entry.pattern}
-              titles={index.titles}
-            />
-          ))}
-        </Section>
+          )}
+          {tab === 'words' && (
+            <ul className="mt-3 space-y-2">
+              {words.map((word) => (
+                <StarredCard
+                  key={word.id}
+                  list={STARRED_WORDS}
+                  card={word}
+                  name={word.word}
+                  notes={[word.reading, word.hanja]}
+                  titles={index.titles}
+                  speak
+                />
+              ))}
+            </ul>
+          )}
+          {tab === 'grammar' && (
+            <ul className="mt-3 space-y-2">
+              {grammar.map((entry) => (
+                <StarredCard
+                  key={entry.id}
+                  list={STARRED_GRAMMAR}
+                  card={entry}
+                  name={entry.pattern}
+                  titles={index.titles}
+                />
+              ))}
+            </ul>
+          )}
+        </>
       )}
     </main>
   )
 }
 
-/** Offers the starred cards to Haru, which skips those it has. */
+/** Offers the cards of the open list to Haru, which skips those it has. */
 function HaruBatch({
   words,
   grammar,
@@ -170,7 +286,7 @@ function HaruBatch({
 
   return (
     <section className="mt-3 rounded-2xl bg-card p-4">
-      <p className="font-bold">把單字和文法加到 Haru 複習</p>
+      <p className="font-bold">把下面的卡片加到 Haru 複習</p>
       <p className="mt-1 text-sm text-muted">
         按一下就會存進 Haru。已經收藏過的單字和文法會略過。
       </p>
@@ -210,21 +326,6 @@ function useSeen(items: ReadonlySet<string>): ReadonlySet<string> {
     return all
   }
   return seen
-}
-
-function Section({
-  title,
-  children,
-}: {
-  title: string
-  children: React.ReactNode
-}) {
-  return (
-    <section className="mt-5">
-      <h2 className="font-bold">{title}</h2>
-      <ul className="mt-2 space-y-2">{children}</ul>
-    </section>
-  )
 }
 
 interface CardProps {

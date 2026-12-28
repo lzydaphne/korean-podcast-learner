@@ -22,7 +22,6 @@ export default function StarredSentences({ videos, titles }: Props) {
   const { loaded, failed } = useVideos(
     videos.map(({ id }) => id).filter((id) => titles.has(id)),
   )
-  const total = videos.reduce((sum, { starts }) => sum + starts.length, 0)
 
   /** Why the text of a sentence is not there. */
   function missing(id: string) {
@@ -38,15 +37,14 @@ export default function StarredSentences({ videos, titles }: Props) {
   }
 
   return (
-    <section className="mt-5">
-      <h2 className="font-bold">難句 {total}</h2>
+    <>
       {videos.map(({ id, starts }) => {
         const video = loaded.get(id)
         return (
           <section key={id} className="mt-2 rounded-2xl bg-card px-3.5 py-3">
-            <h3 className="truncate text-sm font-semibold text-muted">
+            <h2 className="truncate text-sm font-semibold text-muted">
               {titles.get(id) ?? '其他影片'}
-            </h3>
+            </h2>
             <ul className="divide-y divide-line">
               {starts.map((start) => {
                 const star = `${id}|${start}`
@@ -108,6 +106,6 @@ export default function StarredSentences({ videos, titles }: Props) {
           </section>
         )
       })}
-    </section>
+    </>
   )
 }

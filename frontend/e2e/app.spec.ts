@@ -250,11 +250,34 @@ test('starred cards are kept, with the videos that share them', async ({
 
   await page.getByRole('link', { name: '我的影片' }).click()
   await page.getByRole('link', { name: '星號卡片' }).click()
-  await expect(page.getByText('單字 1')).toBeVisible()
+  // Words and grammar have a list each. The first one with a star is open.
+  const words = page.getByRole('button', { name: /^單字/ })
+  const rules = page.getByRole('button', { name: /^文法/ })
+  await expect(words).toHaveText('單字 1')
+  await expect(words).toHaveAttribute('aria-pressed', 'true')
   await expect(page.getByText('出現在 1 部影片，共 1 次')).toBeVisible()
-  await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeVisible()
+  await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeHidden()
 
-  // Both go to Haru at once, with their full explanations.
+  // The word is only in the first video, the grammar is in both.
+  const where = page.getByRole('combobox', { name: '影片或資料夾' })
+  await expect(where.locator('option')).toHaveText([
+    '全部影片',
+    '（1）테스트 팟캐스트',
+  ])
+  await rules.click()
+  await expect(page.getByText('出現在 2 部影片，共 2 次')).toBeVisible()
+  await where.selectOption({ label: '（1）여행 이야기' })
+  await words.click()
+  await expect(words).toHaveText('單字 0')
+  await expect(rules).toHaveText('文法 1')
+  await expect(page.getByText('這裡沒有加星號的單字。')).toBeVisible()
+  await rules.click()
+  await page.reload()
+  await expect(where).toHaveValue('video:bbbbbbbbbbb')
+  await expect(rules).toHaveAttribute('aria-pressed', 'true')
+  await where.selectOption({ label: '全部影片' })
+
+  // Each list goes to Haru at once, with its full explanations.
   await page.evaluate(() => localStorage.setItem('haru-stars-token', 'key'))
   await page.route('**/.netlify/functions/podcast-stars**', (route) =>
     route.fulfill({
@@ -266,23 +289,30 @@ test('starred cards are kept, with the videos that share them', async ({
     }),
   )
   const send = page.getByRole('button', { name: /加到 Haru/ })
-  await expect(send).toHaveText('加到 Haru（2 張）')
-  const request = page.waitForRequest(
-    (each) => each.method() === 'POST' && each.url().endsWith('?mode=add'),
-  )
-  await send.click()
-  const sent = (await request).postDataJSON().cards
-  await expect(page.getByText('已收藏到 Haru。')).toBeVisible()
-  await page.evaluate(() => localStorage.removeItem('haru-stars-token'))
-  expect(sent).toMatchObject([
+  const sendAll = async () => {
+    await expect(send).toHaveText('加到 Haru（1 張）')
+    const request = page.waitForRequest(
+      (each) => each.method() === 'POST' && each.url().endsWith('?mode=add'),
+    )
+    await send.click()
+    const sent = (await request).postDataJSON().cards
+    await expect(page.getByText('已收藏到 Haru。')).toBeVisible()
+    return sent
+  }
+  const sentRules = await sendAll()
+  expect(sentRules).toMatchObject([
+    { kind: 'grammar', korean: '-아/어 버리다' },
+  ])
+  expect(sentRules[0].notes).toContain('지갑을 잊어버렸어요.')
+  await words.click()
+  expect(await sendAll()).toMatchObject([
     {
       kind: 'vocabulary',
       korean: '보다',
       vocabulary: { exampleKorean: '영화를 봐요.' },
     },
-    { kind: 'grammar', korean: '-아/어 버리다' },
   ])
-  expect(sent[1].notes).toContain('지갑을 잊어버렸어요.')
+  await page.evaluate(() => localStorage.removeItem('haru-stars-token'))
 
   // The chosen order survives a reload.
   const order = page.getByRole('combobox', { name: '排序' })
@@ -295,10 +325,10 @@ test('starred cards are kept, with the videos that share them', async ({
   const star = page.getByRole('button', { name: '加上星號' }).first()
   await star.click()
   await expect(star).toHaveAttribute('aria-pressed', 'false')
-  await expect(send).toHaveText('加到 Haru（1 張）')
+  await expect(send).toBeHidden()
   await page.reload()
-  await expect(page.getByText('單字 1')).toBeHidden()
-  await expect(page.getByText('文法 1')).toBeVisible()
+  await expect(words).toHaveText('單字 0')
+  await expect(rules).toHaveText('文法 1')
 })
 
 test('videos are sorted into folders', async ({ page }) => {
@@ -892,7 +922,7 @@ test('the hard sentences of all videos are on one page and sync', async ({
   await panel.getByRole('button', { name: '難句 1' }).click()
   await panel.getByRole('link', { name: '所有影片的難句' }).click()
 
-  await expect(page.getByRole('heading', { name: '難句 3' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '難句 3' })).toBeVisible()
   const mine = page
     .locator('section.rounded-2xl')
     .filter({ hasText: '테스트 팟캐스트' })
@@ -915,7 +945,7 @@ test('the hard sentences of all videos are on one page and sync', async ({
     .poll(() => synced.at(-1)!['starred-sentences']['abcdefghijk|3'])
     .toBeLessThan(0)
   await page.reload()
-  await expect(page.getByRole('heading', { name: '難句 2' })).toBeVisible()
+  await expect(page.getByRole('button', { name: '難句 2' })).toBeVisible()
   await expect(page.getByText('我喜歡貓。')).toBeHidden()
 
   await other.getByRole('link', { name: '▶ 0:00' }).click()

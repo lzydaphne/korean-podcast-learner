@@ -1,11 +1,13 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { listCards, listVideos } from '../lib/api'
 import type { Cards, Place } from '../lib/words'
+import type { VideoMeta } from '../types/video'
 
 export interface CardIndex {
   cards: Cards
   /** Video titles by id. */
   titles: ReadonlyMap<string, string>
+  videos: VideoMeta[]
 }
 
 /** Load the cards of all videos. */
@@ -25,6 +27,7 @@ export function useCards(wanted = true) {
           setIndex({
             cards,
             titles: new Map(videos.map(({ id, title }) => [id, title])),
+            videos,
           })
         }
       })
