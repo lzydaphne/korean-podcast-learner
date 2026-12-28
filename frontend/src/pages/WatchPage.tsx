@@ -5,6 +5,7 @@ import { GrammarDetail, VocabDetail } from '../components/Details'
 import HaruButton from '../components/HaruButton'
 import Icon from '../components/Icon'
 import KoText from '../components/KoText'
+import SentenceTools from '../components/SentenceTools'
 import StarButton from '../components/StarButton'
 import SubtitleOverlay from '../components/SubtitleOverlay'
 import Toggle from '../components/Toggle'
@@ -777,7 +778,10 @@ export default function WatchPage() {
                   />
                 </span>
               </div>
-              <p className="mt-1 text-muted">{current.zh}</p>
+              <div className="mt-1 flex items-start gap-2">
+                <p className="min-w-0 flex-1 pt-1.5 text-muted">{current.zh}</p>
+                <SentenceTools key={current.id} segment={current} />
+              </div>
 
               {currentWords.length > 0 && (
                 <>

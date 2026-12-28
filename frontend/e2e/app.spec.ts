@@ -686,6 +686,42 @@ test('watch mode explains a word picked from a sentence', async ({ page }) => {
   await expect(detail.getByText('動詞語幹＋아/어 버리다')).toBeVisible()
 })
 
+test('a transcript sentence can be copied or asked about', async ({
+  page,
+  context,
+}) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.goto('/v/abcdefghijk/study')
+  await page.getByRole('button', { name: '逐字稿', exact: true }).click()
+
+  const row = page.getByRole('listitem').filter({ hasText: '我喜歡貓。' })
+  await row.getByRole('button', { name: '複製韓文句子' }).click()
+  await expect(row.getByRole('status')).toHaveText('已複製')
+  const copied = () => page.evaluate(() => navigator.clipboard.readText())
+  expect(await copied()).toBe('고양이를 좋아해요.')
+
+  // Plain http on the home network has no clipboard API.
+  await page.evaluate(() => navigator.clipboard.writeText(''))
+  await page.evaluate(() =>
+    Object.defineProperty(Navigator.prototype, 'clipboard', {
+      configurable: true,
+      get: () => undefined,
+    }),
+  )
+  const other = page.getByRole('listitem').filter({ hasText: '不小心看到貓了。' })
+  await other.getByRole('button', { name: '複製韓文句子' }).click()
+  await expect(other.getByRole('status')).toHaveText('已複製')
+  await page.reload()
+  expect(await copied()).toBe('고양이를 봐 버렸어요.')
+
+  await page.goto('/v/abcdefghijk/watch')
+  const ask = page.getByRole('link', { name: '用 ChatGPT 問這一句' })
+  await expect(ask).toHaveAttribute('target', '_blank')
+  const url = new URL((await ask.getAttribute('href'))!)
+  expect(url.origin).toBe('https://chatgpt.com')
+  expect(url.searchParams.get('prompt')).toContain('고양이를 봐 버렸어요.')
+})
+
 test('words and example sentences can be read aloud', async ({ page }) => {
   await page.addInitScript(() => {
     const spoken: { text: string; lang: string }[] = []
