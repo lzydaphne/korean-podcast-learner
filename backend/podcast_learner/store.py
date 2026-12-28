@@ -51,12 +51,13 @@ class Store:
         return self._local(_read(self.video_dir(video_id) / "meta.json"))
 
     def _local(self, meta):
-        """Describe the video file of this computer, not the one in git.
+        """Add what is not in the file: the scenes and the video file.
 
         The metadata travels between computers, the video file does not.
         """
         if meta is not None and VIDEO_ID_RE.fullmatch(meta.get("id", "")):
             meta["local_video"] = self.video_path(meta["id"]).is_file()
+            meta["scenes"] = _read(self._scenes_path(meta["id"])) or []
         return meta
 
     def save_meta(self, meta):
@@ -78,6 +79,12 @@ class Store:
 
     def save_content(self, video_id, content):
         _write(self.video_dir(video_id) / "content.json", content)
+
+    def save_scenes(self, video_id, scenes):
+        _write(self._scenes_path(video_id), scenes)
+
+    def _scenes_path(self, video_id):
+        return self.video_dir(video_id) / "scenes.json"
 
     def delete(self, video_id):
         with self._lock:

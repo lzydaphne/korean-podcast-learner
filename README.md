@@ -60,13 +60,20 @@ that page keeps them the same on all devices. Haru asks you to sign in once
 for each browser, and gives the site a key that can only read and change the
 stars and add cards. Haru asks for confirmation only when this app runs on
 your own computer. Changes show on another device when the page is
-opened or shown again. **加到 Haru** on that page saves all starred words
-and grammar at once, and Haru skips those that it has. This needs Haru 1.35
-but no extension.
+opened or shown again. **加到 Haru** on that page saves all words or
+grammar of the open list at once, and Haru skips those that it has. This
+needs Haru 1.35 but no extension.
 
-The page also lists the hard sentences (難句) of all videos, by video. Each
+The page also has the hard sentences (難句) of all videos, by video. Each
 plays from its moment in the video, can be removed, and has its own
 **＋ Haru** button. They are kept and synced like the stars of the cards.
+Sentences, words, and grammar each have a tab, and a menu narrows all three
+to one folder or one video.
+
+Sentences and words are also sorted by scene (場景), such as 吃飯點餐,
+交通旅行, or 工作, without any work from you. Claude finds the scenes of each
+new video, and a word belongs to the scene that uses it most. Words that are
+used everywhere are 通用. Grammar has no scenes.
 
 You can then learn in two ways:
 

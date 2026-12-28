@@ -118,7 +118,10 @@ in `meta.json`. The frontend polls `GET /api/videos/{id}`.
    vocabulary complete and makes every entry link back to the subtitles.
    Grammar patterns from different chunks are merged by pattern text.
    Finished chunks are cached on disk, so a retry resumes.
-6. **Store.** `content.json` holds the segments, vocabulary, and grammar.
+6. **Scenes.** One more Claude request per 300 lines cuts the video into
+   ranges, each with a scene of a fixed list (`scenes.py`). A video is ready
+   without them when this fails.
+7. **Store.** `content.json` holds the segments, vocabulary, and grammar.
 
 `claude -p` runs with no tools, no MCP servers, and no user or project
 settings. `ANTHROPIC_API_KEY` is removed from its environment by default so
@@ -131,6 +134,7 @@ data/videos/<video id>/
   meta.json       id, url, title, status, stage, progress, error, counts,
                   local_video, video_download, folder
   content.json    segments, vocabulary, grammar
+  scenes.json     where each scene begins, in seconds
   video.mp4       the downloaded video, only when the viewer asked for it
   work/           transcript.json, screen.json, proofread/ and chunks/ (cached Claude results)
 ```
@@ -199,6 +203,9 @@ data/videos/<video id>/
   set for all videos, which syncs like the starred cards. The sets that each
   video had before are moved into it at the start, and stay as a backup under
   `stars-old:`.
+- The scene of a hard sentence is the one at its time. The scene of a word is
+  computed with the list of words (`lib/scenes.ts`): the one that uses it
+  most for its size, or 通用 when a common word has no clear one.
 - Words marked 已會 are a set of vocabulary ids in `localStorage`
   (`lib/storedSet.ts`). An id is a dictionary form, so it holds in every
   video.

@@ -178,7 +178,30 @@ def test_uploaded_subtitles_are_not_proofread(tmp_path):
     video = wait_until_done(client)
 
     assert [s["ko"] for s in video["segments"]] == ["고양이를 봐 버렸어요."]
-    assert runner.calls == 1
+    # The analysis and the scenes.
+    assert runner.calls == 2
+
+
+def test_video_lists_its_scenes(tmp_path):
+    client = make_client(tmp_path)
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    scenes = [{"start": 0, "scene": "居家日常"}]
+    assert video["scenes"] == scenes
+    assert client.get("/api/videos").json()[0]["scenes"] == scenes
+
+
+def test_video_without_scenes_is_still_ready(tmp_path):
+    client = make_client(
+        tmp_path, runner=fakes.FakeRunner(scenes_fail=True))
+
+    client.post("/api/videos", json={"url": URL})
+    video = wait_until_done(client)
+
+    assert video["status"] == "ready"
+    assert video["scenes"] == []
 
 
 def test_ready_video_is_not_processed_twice(tmp_path):
@@ -190,7 +213,8 @@ def test_ready_video_is_not_processed_twice(tmp_path):
     again = client.post("/api/videos", json={"url": URL})
 
     assert again.json()["status"] == "ready"
-    assert runner.calls == 1
+    # The analysis and the scenes.
+    assert runner.calls == 2
 
 
 def test_video_that_cannot_be_embedded_is_rejected_at_once(tmp_path):
@@ -296,7 +320,8 @@ def test_finished_video_can_be_downloaded_later(tmp_path):
     assert video["status"] == "ready"
     assert video["segments"]
     # Only the file is fetched: no second analysis, no second download.
-    assert runner.calls == 1
+    # The analysis and the scenes.
+    assert runner.calls == 2
     assert source.video_downloads == 1
     assert client.get(
         f"/api/videos/{fakes.VIDEO_ID}/file").content == fakes.VIDEO_BYTES

@@ -105,7 +105,8 @@ class FakeRunner:
     :param corrections: Proofread answer, as ``{segment id: text}``.
     """
 
-    def __init__(self, corrections=None):
+    def __init__(self, corrections=None, scenes_fail=False):
+        self.scenes_fail = scenes_fail
         self.calls = 0
         self.corrections = corrections or {}
 
@@ -116,6 +117,11 @@ class FakeRunner:
             return {"corrections": [
                 {"id": index, "ko": text}
                 for index, text in self.corrections.items()]}
+        if "ranges" in schema["properties"]:
+            if self.scenes_fail:
+                raise RuntimeError("no scenes")
+            return {"ranges": [
+                {"id": chunk["lines"][0][0], "scene": "居家日常"}]}
         return {
             "translations": [
                 {"id": segment["id"], "zh": f"譯文{segment['id']}"}

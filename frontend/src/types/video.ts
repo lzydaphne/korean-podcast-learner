@@ -60,6 +60,12 @@ export interface GrammarEntry {
 
 export type VideoStatus = 'queued' | 'processing' | 'ready' | 'failed'
 
+/** Where a scene begins. It lasts until the next one. */
+export interface SceneStart {
+  start: number
+  scene: string
+}
+
 export interface VideoMeta {
   id: string
   url: string
@@ -76,6 +82,8 @@ export interface VideoMeta {
   counts?: { segments: number; vocabulary: number; grammar: number }
   /** The name of its folder. Missing or '' is no folder. */
   folder?: string
+  /** In order. Missing or empty in a video that was not sorted by scene. */
+  scenes?: SceneStart[]
   /** A copy of the video is on this computer and is the one to play. */
   local_video?: boolean
   /** A download asked for after the analysis: its state and progress. */

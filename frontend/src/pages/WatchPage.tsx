@@ -874,7 +874,7 @@ export default function WatchPage() {
           )}
           {panelTab === 'stars' && (
             <Link
-              to="/stars"
+              to="/stars?tab=sentences"
               className="flex min-h-11 items-center justify-center text-sm font-semibold text-accent hover:underline"
             >
               所有影片的難句 →

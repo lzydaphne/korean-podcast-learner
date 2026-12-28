@@ -13,9 +13,12 @@ export function readVideos(root: string) {
         existsSync(join(dir, 'content.json')),
     )
     .map((dir) => ({
-      // Only this computer has the downloaded video file.
       meta: {
         ...JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8')),
+        scenes: existsSync(join(dir, 'scenes.json'))
+          ? JSON.parse(readFileSync(join(dir, 'scenes.json'), 'utf8'))
+          : [],
+        // Only this computer has the downloaded video file.
         local_video: false,
         video_download: '',
       },
@@ -45,7 +48,11 @@ export function staticSite(root: string): Plugin {
       emit(
         'data/cards.json',
         collectCards(
-          videos.map(({ meta, content }) => ({ ...content, id: meta.id })),
+          videos.map(({ meta, content }) => ({
+            ...content,
+            id: meta.id,
+            scenes: meta.scenes,
+          })),
         ),
       )
       for (const { meta, content } of videos) {
