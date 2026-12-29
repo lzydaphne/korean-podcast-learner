@@ -1,0 +1,3811 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 33,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "메리 크리스마스!"
+    } ]
+  }, {
+    "tStartMs": 2066,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "오늘도 지니의 한국어 팟캐스트에 오신 여러분들을 환영합니다."
+    } ]
+  }, {
+    "tStartMs": 7566,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "벌써 연말이 다가오고 있는데요."
+    } ]
+  }, {
+    "tStartMs": 10866,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "한 해 마무리 잘 하고 계신가요?"
+    } ]
+  }, {
+    "tStartMs": 13600,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "2026년이 된 게 엊그제 같은데"
+    } ]
+  }, {
+    "tStartMs": 16733,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "벌써 며칠만 지나면 2027년이에요."
+    } ]
+  }, {
+    "tStartMs": 21033,
+    "dDurationMs": 3733,
+    "segs": [ {
+      "utf8": "이렇게 2027년을 앞두고 있는 지금,"
+    } ]
+  }, {
+    "tStartMs": 24800,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "여러분들은 어떤 감정을 느끼며 "
+    } ]
+  }, {
+    "tStartMs": 27533,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "어떤 생각을 하고 계신가요?"
+    } ]
+  }, {
+    "tStartMs": 30000,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "저는 \"어떻게 이렇게 시간이 빨리 갔지?\""
+    } ]
+  }, {
+    "tStartMs": 32833,
+    "dDurationMs": 1867,
+    "segs": [ {
+      "utf8": "이런 생각들을 하면서"
+    } ]
+  }, {
+    "tStartMs": 34733,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "올 한 해 제가 이룬 것들은 무엇이고,"
+    } ]
+  }, {
+    "tStartMs": 37533,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "그리고 또 내년에는 어떤 목표를 가지고 살지"
+    } ]
+  }, {
+    "tStartMs": 41433,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "계획을 짜고 있는데요."
+    } ]
+  }, {
+    "tStartMs": 43566,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "여러분들은 올 한 해 "
+    } ]
+  }, {
+    "tStartMs": 45233,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "목표했던 것들 많이 이루셨나요?"
+    } ]
+  }, {
+    "tStartMs": 47666,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "아니면 작심삼일로 금방 끝났나요?"
+    } ]
+  }, {
+    "tStartMs": 51800,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "저는 올 한 해 이룬 것도 있고"
+    } ]
+  }, {
+    "tStartMs": 53766,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "또 이루지 못한 것들도 있는데요."
+    } ]
+  }, {
+    "tStartMs": 56200,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "그래도 연말이 되면 한 번씩"
+    } ]
+  }, {
+    "tStartMs": 59000,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "새해 계획을 짜보는 편인 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 62433,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "새해 계획을 짜면"
+    } ]
+  }, {
+    "tStartMs": 63900,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "생각하면서 그 목표를 위해서"
+    } ]
+  }, {
+    "tStartMs": 66433,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "계속 방향을 잃지 않고 노력하게 되더라고요."
+    } ]
+  }, {
+    "tStartMs": 69666,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "그래서 이루지 못하는 게 많긴 하지만"
+    } ]
+  }, {
+    "tStartMs": 71933,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "그래도 항상 목표를 세우곤 합니다."
+    } ]
+  }, {
+    "tStartMs": 75866,
+    "dDurationMs": 2634,
+    "segs": [ {
+      "utf8": "요즘 한국은 날씨가 많이 추워졌고"
+    } ]
+  }, {
+    "tStartMs": 78500,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "그리고 연말 분위기가 물씬 풍기는데요."
+    } ]
+  }, {
+    "tStartMs": 81700,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "길거리에 나가면 예쁜 크리스마스 트리들이 많아요."
+    } ]
+  }, {
+    "tStartMs": 85433,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "그리고 예쁜 조명으로 많이 꾸며놓고"
+    } ]
+  }, {
+    "tStartMs": 88100,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "저도 이제 크리스마스니까"
+    } ]
+  }, {
+    "tStartMs": 90866,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "이렇게 예쁘게 트리를 한번 꾸며봤습니다."
+    } ]
+  }, {
+    "tStartMs": 93900,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "어떤가요? 예쁜가요?"
+    } ]
+  }, {
+    "tStartMs": 96566,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "이렇게 연말에 길거리에 나가면"
+    } ]
+  }, {
+    "tStartMs": 99300,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "마음이 괜히 몽글몽글해지기도 하고"
+    } ]
+  }, {
+    "tStartMs": 102200,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "기분이 조금 이상한 그런 기분이 드는데요."
+    } ]
+  }, {
+    "tStartMs": 105133,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "여러분들은 연말이 되면 어떤 기분을 느끼시나요?"
+    } ]
+  }, {
+    "tStartMs": 109000,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "어릴 때는 이맘때가 되면"
+    } ]
+  }, {
+    "tStartMs": 111600,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "한 살 더 먹는다는 것이 또 설레고 기분 좋은"
+    } ]
+  }, {
+    "tStartMs": 115633,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "그런 감정을 느꼈던 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 118500,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "요즘은 나이를 한 살 한 살 먹어가면서"
+    } ]
+  }, {
+    "tStartMs": 122000,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "\"또 한 살 먹는다니\" 이런 생각을 하며"
+    } ]
+  }, {
+    "tStartMs": 124800,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "좀 부담스럽기도 해요."
+    } ]
+  }, {
+    "tStartMs": 126500,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "여러분들은 나이 먹는 게 어때요?"
+    } ]
+  }, {
+    "tStartMs": 129133,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "기분이 좋다고 생각하시나요?"
+    } ]
+  }, {
+    "tStartMs": 131166,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "또 새해니까요."
+    } ]
+  }, {
+    "tStartMs": 132900,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "또 새로운 한 해가 시작되니까"
+    } ]
+  }, {
+    "tStartMs": 135100,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "괜히 좀 설레기도 하는 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 137466,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "또 나이 먹는다는 생각에 복잡하기도 하고"
+    } ]
+  }, {
+    "tStartMs": 140200,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "요즘은 그런 감정이 드는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 143000,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "여러분 나라의 연말 분위기는 어떤가요?"
+    } ]
+  }, {
+    "tStartMs": 145866,
+    "dDurationMs": 4134,
+    "segs": [ {
+      "utf8": "이렇게 트리나 조명들로 좀 예쁘게 꾸며놨나요?"
+    } ]
+  }, {
+    "tStartMs": 150033,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "오늘은 한국의 연말"
+    } ]
+  }, {
+    "tStartMs": 152300,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "그리고 크리스마스, 새해 분위기에 대해서"
+    } ]
+  }, {
+    "tStartMs": 155400,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "여러분하고 이야기해 보려고 합니다."
+    } ]
+  }, {
+    "tStartMs": 157700,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "그럼 우리 오늘도 시작해 볼까요?"
+    } ]
+  }, {
+    "tStartMs": 160366,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "먼저 한국의 크리스마스에 대해서 "
+    } ]
+  }, {
+    "tStartMs": 163033,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "이야기해 보려고 하는데요."
+    } ]
+  }, {
+    "tStartMs": 165133,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "오늘이 크리스마스 이브예요."
+    } ]
+  }, {
+    "tStartMs": 167433,
+    "dDurationMs": 2767,
+    "segs": [ {
+      "utf8": "그래서 오늘은 사랑하는 사람들과"
+    } ]
+  }, {
+    "tStartMs": 170233,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "저도 시간을 보내려고 하는데요."
+    } ]
+  }, {
+    "tStartMs": 172466,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "여러분들은 크리스마스를 어떻게 보내시나요?"
+    } ]
+  }, {
+    "tStartMs": 175766,
+    "dDurationMs": 4767,
+    "segs": [ {
+      "utf8": "저는 크리스마스가 되면 항상 하고 싶은 게 많아졌었어요."
+    } ]
+  }, {
+    "tStartMs": 180533,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "근데 올해는 길에 사람이 너무 많기도 하고"
+    } ]
+  }, {
+    "tStartMs": 184733,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "날씨도 추워서 그냥 집에서 보내려고 합니다."
+    } ]
+  }, {
+    "tStartMs": 189166,
+    "dDurationMs": 3534,
+    "segs": [ {
+      "utf8": "크리스마스가 되면 괜히 기분이 좋아지는 게 있잖아요."
+    } ]
+  }, {
+    "tStartMs": 192700,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "날씨는 좀 추워지긴 하지만"
+    } ]
+  }, {
+    "tStartMs": 194900,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "길거리도 많이 예뻐지고,"
+    } ]
+  }, {
+    "tStartMs": 196866,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "그리고 또 어떤 사람들은"
+    } ]
+  }, {
+    "tStartMs": 198666,
+    "dDurationMs": 2967,
+    "segs": [ {
+      "utf8": "크리스마스 선물 교환을 하기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 201666,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "평소랑 다른 분위기 때문인지는 몰라도"
+    } ]
+  }, {
+    "tStartMs": 204266,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "크리스마스가 되면 "
+    } ]
+  }, {
+    "tStartMs": 205800,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "설레는 감정을 가장 먼저 느끼는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 209566,
+    "dDurationMs": 4267,
+    "segs": [ {
+      "utf8": "한국의 크리스마스 12월 25일은 공휴일입니다."
+    } ]
+  }, {
+    "tStartMs": 213833,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "그래서 직장인들도 회사를 가지 않고"
+    } ]
+  }, {
+    "tStartMs": 216566,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "학생들도 학교를 쉬는 날인데요."
+    } ]
+  }, {
+    "tStartMs": 219000,
+    "dDurationMs": 5533,
+    "segs": [ {
+      "utf8": "그렇다 보니까 좋아하는 친구들을 만나서 시간을 보내거나"
+    } ]
+  }, {
+    "tStartMs": 224566,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "연인과 함께 보내거나 가족과 함께 보내거나"
+    } ]
+  }, {
+    "tStartMs": 227633,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "누구를 만나는 사람들이 많은 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 230833,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "한국은 기독교이신 분들도 "
+    } ]
+  }, {
+    "tStartMs": 233100,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "크리스마스 분위기를 즐기지만"
+    } ]
+  }, {
+    "tStartMs": 235600,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "기독교가 아닌 분들도"
+    } ]
+  }, {
+    "tStartMs": 237400,
+    "dDurationMs": 3666,
+    "segs": [ {
+      "utf8": "크리스마스를 함께 기다리고 즐기는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 241100,
+    "dDurationMs": 3966,
+    "segs": [ {
+      "utf8": "종교가 있는 분들은 교회에 가서 예배를 드리거나"
+    } ]
+  }, {
+    "tStartMs": 245066,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "크리스마스 행사에 참여하기도 하고,"
+    } ]
+  }, {
+    "tStartMs": 247900,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "종교가 없는 사람들은 "
+    } ]
+  }, {
+    "tStartMs": 249500,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "다른 곳에 가서 놀기도 하고 하면서요."
+    } ]
+  }, {
+    "tStartMs": 252366,
+    "dDurationMs": 2634,
+    "segs": [ {
+      "utf8": "종교적인 이 의미랑은 상관없이"
+    } ]
+  }, {
+    "tStartMs": 255000,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "많은 사람들이 친구나 연인과 재미있게 놀면서 "
+    } ]
+  }, {
+    "tStartMs": 258766,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "크리스마스를 보내고 싶어 하는데요."
+    } ]
+  }, {
+    "tStartMs": 261666,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "한국에는 재미있는 특징이 하나 있어요."
+    } ]
+  }, {
+    "tStartMs": 264833,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "제가 듣기로는 서양에서는"
+    } ]
+  }, {
+    "tStartMs": 267366,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "크리스마스를 가족과 보내는 경우가 많다고 들었어요."
+    } ]
+  }, {
+    "tStartMs": 271666,
+    "dDurationMs": 1934,
+    "segs": [ {
+      "utf8": "근데 한국 같은 경우는"
+    } ]
+  }, {
+    "tStartMs": 273600,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "크리스마스는 가족보다는 "
+    } ]
+  }, {
+    "tStartMs": 275666,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "연인과 함께 보내는 날이라는"
+    } ]
+  }, {
+    "tStartMs": 278066,
+    "dDurationMs": 1834,
+    "segs": [ {
+      "utf8": "이미지가 강한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 279933,
+    "dDurationMs": 4733,
+    "segs": [ {
+      "utf8": "그래서 한국은 크리스마스 전에 이런 것도 있어요."
+    } ]
+  }, {
+    "tStartMs": 284666,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "한국에는 고백데이라는 게 있는데요."
+    } ]
+  }, {
+    "tStartMs": 287100,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "한국의 고백데이는 9월 17일이에요."
+    } ]
+  }, {
+    "tStartMs": 290566,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "왜 9월 17일이 고백데이인지 아세요?"
+    } ]
+  }, {
+    "tStartMs": 293800,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "좋아하는 사람에게 그날"
+    } ]
+  }, {
+    "tStartMs": 296500,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "\"나의 여자친구가 되어줘\", \"나의 남자친구가 되어줘\" 하고"
+    } ]
+  }, {
+    "tStartMs": 299333,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "사귀기 시작하면"
+    } ]
+  }, {
+    "tStartMs": 300800,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "크리스마스가 100일이래요."
+    } ]
+  }, {
+    "tStartMs": 302833,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "그래서 한국은 이렇게 "
+    } ]
+  }, {
+    "tStartMs": 304333,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "\"크리스마스는 연인과 보내는 거다\"라는"
+    } ]
+  }, {
+    "tStartMs": 307000,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "이미지가 강하기 때문에"
+    } ]
+  }, {
+    "tStartMs": 309100,
+    "dDurationMs": 3166,
+    "segs": [ {
+      "utf8": "보통 크리스마스에 연인이 없으면"
+    } ]
+  }, {
+    "tStartMs": 312266,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "\"올해도 솔로 크리스마스네\"라고 하면서"
+    } ]
+  }, {
+    "tStartMs": 315666,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "조금 아쉬워하시는 분들도 많은 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 319033,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "그래서 크리스마스에 연인이 없는 사람들 같은 경우에는"
+    } ]
+  }, {
+    "tStartMs": 322900,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "친구를 만나기도 하지만"
+    } ]
+  }, {
+    "tStartMs": 324700,
+    "dDurationMs": 5566,
+    "segs": [ {
+      "utf8": "크리스마스는 뭔가 커플들, 연인들의 행사이다라는"
+    } ]
+  }, {
+    "tStartMs": 330266,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "이미지가 강해서"
+    } ]
+  }, {
+    "tStartMs": 331800,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "좀 \"크리스마스에는 나도 남자친구가 꼭 있었으면 좋겠다\","
+    } ]
+  }, {
+    "tStartMs": 336600,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "\"여자친구가 꼭 있었으면 좋겠다\" 이런 생각들을"
+    } ]
+  }, {
+    "tStartMs": 338900,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "많이 하시는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 340566,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "그래서 크리스마스가 되면"
+    } ]
+  }, {
+    "tStartMs": 342566,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "연인들과 함께 예쁜 레스토랑을 예약해서"
+    } ]
+  }, {
+    "tStartMs": 346166,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "맛있는 음식도 먹고 그리고 예쁜 카페에 가기도 해요."
+    } ]
+  }, {
+    "tStartMs": 350300,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "크리스마스 때 예쁜 레스토랑 같은 경우는"
+    } ]
+  }, {
+    "tStartMs": 352966,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "예약을 하지 않으면 갈 수 없을 정도로 "
+    } ]
+  }, {
+    "tStartMs": 355566,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "아주 인기가 많습니다."
+    } ]
+  }, {
+    "tStartMs": 357033,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "그래서 연인들 같은 경우는"
+    } ]
+  }, {
+    "tStartMs": 358533,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "예쁜 곳에 가서 다 데이트를 하는 거죠."
+    } ]
+  }, {
+    "tStartMs": 361166,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "어때요? "
+    } ]
+  }, {
+    "tStartMs": 361733,
+    "dDurationMs": 5033,
+    "segs": [ {
+      "utf8": "여러분들도 남자친구, 여자친구가 있으신가요?"
+    } ]
+  }, {
+    "tStartMs": 366766,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "근데 또, 솔로이신 분들은"
+    } ]
+  }, {
+    "tStartMs": 368500,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "친구들을 만나서 술을 먹기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 371566,
+    "dDurationMs": 2767,
+    "segs": [ {
+      "utf8": "그리고 또 예쁜 곳에 놀러 가기도 하는데요."
+    } ]
+  }, {
+    "tStartMs": 374333,
+    "dDurationMs": 5467,
+    "segs": [ {
+      "utf8": "한국은 12월이 되면 거리의 분위기가 아주 달라져요."
+    } ]
+  }, {
+    "tStartMs": 379800,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "먼저는 백화점이나 쇼핑몰에 가면"
+    } ]
+  }, {
+    "tStartMs": 382733,
+    "dDurationMs": 2933,
+    "segs": [ {
+      "utf8": "크리스마스 장식을 아주 많이 볼 수 있고요."
+    } ]
+  }, {
+    "tStartMs": 385700,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "그리고 또 크리스마스 시즌에는"
+    } ]
+  }, {
+    "tStartMs": 388400,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "예쁜 트리들을 보기 위해서 "
+    } ]
+  }, {
+    "tStartMs": 391100,
+    "dDurationMs": 2933,
+    "segs": [ {
+      "utf8": "크리스마스 빌리지에 가시는 분들도 있고,"
+    } ]
+  }, {
+    "tStartMs": 394033,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "그런 크리스마스 빌리지를 예약해서 가서"
+    } ]
+  }, {
+    "tStartMs": 397300,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "사진을 찍으러 가시는 분들도 많은 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 400933,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "사진을 찍기 좋은 장소들, "
+    } ]
+  }, {
+    "tStartMs": 403400,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "사진을 찍기에 예쁜 장소들은"
+    } ]
+  }, {
+    "tStartMs": 405900,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "사람이 무조건 많아요."
+    } ]
+  }, {
+    "tStartMs": 407866,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "그래서 저 같은 경우에는"
+    } ]
+  }, {
+    "tStartMs": 410000,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "보통 크리스마스에는 사람이 많은 곳에 가는 것이 "
+    } ]
+  }, {
+    "tStartMs": 413233,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "조금 불편하다고 느껴지기도 하고,"
+    } ]
+  }, {
+    "tStartMs": 416600,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "조금 힘들다고 느껴져서 "
+    } ]
+  }, {
+    "tStartMs": 418600,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "동네에서 보내려고 하는 편인데"
+    } ]
+  }, {
+    "tStartMs": 421133,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "올해는 집에만 있기로 했습니다."
+    } ]
+  }, {
+    "tStartMs": 424466,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "집에서 밀린 드라마도 좀 보고 밀린 영화도 보면서"
+    } ]
+  }, {
+    "tStartMs": 428866,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "맛있는 음식도 집에서 만들어 먹고 "
+    } ]
+  }, {
+    "tStartMs": 431166,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "이렇게 보내려고 하는데요."
+    } ]
+  }, {
+    "tStartMs": 432933,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "크리스마스가 되면"
+    } ]
+  }, {
+    "tStartMs": 434533,
+    "dDurationMs": 4033,
+    "segs": [ {
+      "utf8": "크리스마스에만 판매하는 한정 메뉴 같은 것들도 있어요."
+    } ]
+  }, {
+    "tStartMs": 438566,
+    "dDurationMs": 3634,
+    "segs": [ {
+      "utf8": "그래서 많은 사람들이 식당에 좀 찾아가는데"
+    } ]
+  }, {
+    "tStartMs": 442233,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "한국의 크리스마스 하면 빼놓을 수 없는 것이 바로"
+    } ]
+  }, {
+    "tStartMs": 445266,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "크리스마스 케이크입니다."
+    } ]
+  }, {
+    "tStartMs": 447333,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "한국에서는 크리스마스가 되면"
+    } ]
+  }, {
+    "tStartMs": 449333,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "많은 사람들이 케이크를 사서 먹어요."
+    } ]
+  }, {
+    "tStartMs": 452366,
+    "dDurationMs": 3434,
+    "segs": [ {
+      "utf8": "그런데 이 케이크는 그냥 일반 케이크가 아니라"
+    } ]
+  }, {
+    "tStartMs": 455800,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "크리스마스 분위기로 좀 꾸며놓은 그런 케이크들을"
+    } ]
+  }, {
+    "tStartMs": 459266,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "먹기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 460600,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "그리고 한정판 케이크를 사 먹기도 해요."
+    } ]
+  }, {
+    "tStartMs": 463733,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "솔직히 일반 케이크보다 가격이 아주 비싸고"
+    } ]
+  }, {
+    "tStartMs": 466833,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "그리고 보통 때보다는 가격이 조금 올라요."
+    } ]
+  }, {
+    "tStartMs": 471066,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "근데도 불구하고 디자인이 예쁘기도 하고 "
+    } ]
+  }, {
+    "tStartMs": 473500,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "맛있기도 해서"
+    } ]
+  }, {
+    "tStartMs": 474933,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "케이크를 좀 꼭 사 먹는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 478466,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "그래서 이 크리스마스 때 케이크를 먹고 싶다면"
+    } ]
+  }, {
+    "tStartMs": 481700,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "한국에서는 꼭 예약을 해야 돼요."
+    } ]
+  }, {
+    "tStartMs": 483800,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "왜냐하면 이 케이크가 아주 인기가 많거든요."
+    } ]
+  }, {
+    "tStartMs": 486800,
+    "dDurationMs": 3266,
+    "segs": [ {
+      "utf8": "그리고 크리스마스 이브에는"
+    } ]
+  }, {
+    "tStartMs": 490066,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "분위기 좋은 곳에서 데이트하고 술도 마시지만"
+    } ]
+  }, {
+    "tStartMs": 493133,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "꼭 모두가 밖에 나가는 건 아니에요."
+    } ]
+  }, {
+    "tStartMs": 495300,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "저처럼 이렇게 집에서만 "
+    } ]
+  }, {
+    "tStartMs": 497266,
+    "dDurationMs": 3234,
+    "segs": [ {
+      "utf8": "시간을 보내시는 분들도 많은 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 500500,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "또는 집에 친구를 초대하거나 "
+    } ]
+  }, {
+    "tStartMs": 502766,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "아니면 연인을 집에 초대해서"
+    } ]
+  }, {
+    "tStartMs": 504933,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "함께 음식도 만들어 먹고 "
+    } ]
+  }, {
+    "tStartMs": 506700,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "파티를 하기도 하는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 509033,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "저는 친구들과 집에서 크리스마스가 되면"
+    } ]
+  }, {
+    "tStartMs": 513466,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "배달 음식을 많이 시켜 먹었던 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 515633,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "그리고 맥주 한잔하고 이렇게"
+    } ]
+  }, {
+    "tStartMs": 517766,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "보통 크리스마스를 보냈던 것 같은데,"
+    } ]
+  }, {
+    "tStartMs": 520300,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "꼭 크리스마스라고 해서 "
+    } ]
+  }, {
+    "tStartMs": 522166,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "특별한 일을 해야 한다고 생각하지는 않지만"
+    } ]
+  }, {
+    "tStartMs": 525533,
+    "dDurationMs": 2367,
+    "segs": [ {
+      "utf8": "그래도 사랑하는 사람과 "
+    } ]
+  }, {
+    "tStartMs": 527900,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "또 친구들과 맛있는 음식도 먹고"
+    } ]
+  }, {
+    "tStartMs": 531033,
+    "dDurationMs": 3633,
+    "segs": [ {
+      "utf8": "그리고 편한 시간을 보내는 것은 좋은 것이 아닌가라는"
+    } ]
+  }, {
+    "tStartMs": 534666,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "생각을 하기는 합니다."
+    } ]
+  }, {
+    "tStartMs": 536200,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "여러분들은 오늘 하루, "
+    } ]
+  }, {
+    "tStartMs": 537933,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "그리고 내일 크리스마스를"
+    } ]
+  }, {
+    "tStartMs": 539733,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "어떻게 보낼 계획이신가요?"
+    } ]
+  }, {
+    "tStartMs": 542066,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "또는 크리스마스가 지나고 이 영상을 보셨다면"
+    } ]
+  }, {
+    "tStartMs": 545600,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "크리스마스를 어떻게 보내셨는지 "
+    } ]
+  }, {
+    "tStartMs": 547533,
+    "dDurationMs": 1567,
+    "segs": [ {
+      "utf8": "댓글로 남겨주시면"
+    } ]
+  }, {
+    "tStartMs": 549100,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "저도 보면서 \"이렇게 보내기도 하는구나\" "
+    } ]
+  }, {
+    "tStartMs": 551900,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "할 수 있을 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 553533,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "이제 크리스마스가 끝나고 나면"
+    } ]
+  }, {
+    "tStartMs": 556233,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "정말 한 해가 거의 끝나간다는 생각이 드는데요."
+    } ]
+  }, {
+    "tStartMs": 559833,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "한국에서는 한 해가 끝나기 전에 "
+    } ]
+  }, {
+    "tStartMs": 562166,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "꼭 하는 것들이 있어요."
+    } ]
+  }, {
+    "tStartMs": 563900,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "그것에 대해서 이야기해 볼게요."
+    } ]
+  }, {
+    "tStartMs": 566400,
+    "dDurationMs": 3666,
+    "segs": [ {
+      "utf8": "한 해가 끝나갈 때 연말이 되면"
+    } ]
+  }, {
+    "tStartMs": 570100,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "한국에서 떠오르는 것이 또 있는데요."
+    } ]
+  }, {
+    "tStartMs": 572566,
+    "dDurationMs": 1634,
+    "segs": [ {
+      "utf8": "바로 모임이에요."
+    } ]
+  }, {
+    "tStartMs": 574200,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "송년회라고 하거든요."
+    } ]
+  }, {
+    "tStartMs": 575800,
+    "dDurationMs": 4433,
+    "segs": [ {
+      "utf8": "송년회라는 말을 살펴보면 한자어인데요."
+    } ]
+  }, {
+    "tStartMs": 580233,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "보낼 송, 해 년, 모일 회라는 글자를 사용해서"
+    } ]
+  }, {
+    "tStartMs": 585266,
+    "dDurationMs": 3634,
+    "segs": [ {
+      "utf8": "한 해를 보내면서 모이는 자리라는 뜻이에요."
+    } ]
+  }, {
+    "tStartMs": 588933,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "그래서 한 해를 보내면서"
+    } ]
+  }, {
+    "tStartMs": 590566,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "친구나 직장 동료들이랑 모이는 것을 뜻해요."
+    } ]
+  }, {
+    "tStartMs": 594200,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "그래서 꼭 이렇게 공식적인 회사에서 하는 "
+    } ]
+  }, {
+    "tStartMs": 597400,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "송년회도 있겠지만,"
+    } ]
+  }, {
+    "tStartMs": 598800,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "그냥 친구들끼리도 "
+    } ]
+  }, {
+    "tStartMs": 599700,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "\"우리 송년회로 한번 만나야지\" 해서"
+    } ]
+  }, {
+    "tStartMs": 601566,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "만나서 밥도 먹고 술도 먹고 "
+    } ]
+  }, {
+    "tStartMs": 603666,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "이렇게 모임을 주로 하는데요."
+    } ]
+  }, {
+    "tStartMs": 605833,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "보통 회사에서 하는 경우가 많기는 해요."
+    } ]
+  }, {
+    "tStartMs": 609066,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "회사에서 송년회를 하면"
+    } ]
+  }, {
+    "tStartMs": 610733,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "보통 식사를 하거나 "
+    } ]
+  }, {
+    "tStartMs": 612333,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "또 술을 마시는 회식을 많이 하는데"
+    } ]
+  }, {
+    "tStartMs": 615200,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "한 해를 돌아보면서 "
+    } ]
+  }, {
+    "tStartMs": 616733,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "\"올 한 해 수고했습니다\" 이런 이야기하고"
+    } ]
+  }, {
+    "tStartMs": 620033,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "\"내년에도 우리 파이팅 합시다\" 이런 이야기들을"
+    } ]
+  }, {
+    "tStartMs": 622733,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "하기 위해서 모이는 모임이에요."
+    } ]
+  }, {
+    "tStartMs": 625266,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "이런 경우에는 보통 회사에서 비용을 내줍니다."
+    } ]
+  }, {
+    "tStartMs": 628766,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "그래서 맛있는 음식, "
+    } ]
+  }, {
+    "tStartMs": 630133,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "비싼 음식들을 많이 먹을 수 있어요."
+    } ]
+  }, {
+    "tStartMs": 632466,
+    "dDurationMs": 2234,
+    "segs": [ {
+      "utf8": "그래서 이렇게 회식을 하는 거죠."
+    } ]
+  }, {
+    "tStartMs": 634700,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "보통 한국에서는 회식을 하면"
+    } ]
+  }, {
+    "tStartMs": 637033,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "1차, 2차, 3차 이런 단어들을 들을 수 있는데요."
+    } ]
+  }, {
+    "tStartMs": 640766,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "이것은 여러 차례에 걸쳐서 술자리를 갖는다는 뜻이에요."
+    } ]
+  }, {
+    "tStartMs": 644700,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "예를 들어서 고깃집에서 밥을 먹었어요."
+    } ]
+  }, {
+    "tStartMs": 647533,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "그래서 밥을 맛있게 먹고 "
+    } ]
+  }, {
+    "tStartMs": 648900,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "술도 좀 한잔하고 배가 불러요."
+    } ]
+  }, {
+    "tStartMs": 651533,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "그래서 이제는 좀 간단하게 한잔하고 싶은 거죠."
+    } ]
+  }, {
+    "tStartMs": 655233,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "그러면 근처에 있는 간단한 안주를"
+    } ]
+  }, {
+    "tStartMs": 657200,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "먹을 수 있는 술집으로 이동해서 술을 또 마십니다."
+    } ]
+  }, {
+    "tStartMs": 660666,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "그래서 술을 마시다 보면 "
+    } ]
+  }, {
+    "tStartMs": 662633,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "기분이 좋아지고 또 즐거워지니까"
+    } ]
+  }, {
+    "tStartMs": 665033,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "누군가는 또 노래방에 가고 싶어 해요."
+    } ]
+  }, {
+    "tStartMs": 667666,
+    "dDurationMs": 1934,
+    "segs": [ {
+      "utf8": "그러면 세 번째로 장소를 옮겨서 "
+    } ]
+  }, {
+    "tStartMs": 669600,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "3차로 노래방을 가거나"
+    } ]
+  }, {
+    "tStartMs": 672000,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "이런 식으로 자리를 옮기면서"
+    } ]
+  }, {
+    "tStartMs": 673666,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "술을 먹는 것을 "
+    } ]
+  }, {
+    "tStartMs": 674700,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "1차, 2차, 3차 이렇게 이야기합니다."
+    } ]
+  }, {
+    "tStartMs": 677266,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "요즘에는 이렇게 회식이 긴 회사들이 많지 않대요."
+    } ]
+  }, {
+    "tStartMs": 683466,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "그래서 늦게까지 술을 먹는 경우는 많이 줄어들었고"
+    } ]
+  }, {
+    "tStartMs": 687333,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "요즘에는 1차 때 밥을 먹고 술을 한잔하고 "
+    } ]
+  }, {
+    "tStartMs": 690633,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "집에 일찍 가는 사람들이 많아졌다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 693533,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "예전 같은 경우는 회식을 하면"
+    } ]
+  }, {
+    "tStartMs": 696000,
+    "dDurationMs": 2933,
+    "segs": [ {
+      "utf8": "늦은 경우까지 이어지는 경우가 아주 많았어요."
+    } ]
+  }, {
+    "tStartMs": 698966,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "그래서 회식하면 새벽에 끝나기도 하고 했었는데"
+    } ]
+  }, {
+    "tStartMs": 702233,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "요즘은 송년회 분위기가 많이 달라졌대요."
+    } ]
+  }, {
+    "tStartMs": 705133,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "그래서 늦게까지 회식하면서 "
+    } ]
+  }, {
+    "tStartMs": 707033,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "술 마시는 걸 좀 부담스러워하거나"
+    } ]
+  }, {
+    "tStartMs": 709333,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "아니면 \"집에서 개인 시간을 좀 보내고 싶은데\" 하는"
+    } ]
+  }, {
+    "tStartMs": 712533,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "사람들이 좀 많아졌다 보니까"
+    } ]
+  }, {
+    "tStartMs": 714566,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "1차만 하는 경우도 많고."
+    } ]
+  }, {
+    "tStartMs": 716466,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "그리고 요즘에는 이런 게 있대요."
+    } ]
+  }, {
+    "tStartMs": 718166,
+    "dDurationMs": 1934,
+    "segs": [ {
+      "utf8": "저도 보면서 신기했는데"
+    } ]
+  }, {
+    "tStartMs": 720100,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "회사에서 다 같이 뮤지컬을 보러 가는 거예요."
+    } ]
+  }, {
+    "tStartMs": 723300,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "그래서 연말에 같이 공연을 보면서"
+    } ]
+  }, {
+    "tStartMs": 725933,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "송년회를 하는 경우도 있다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 727933,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "이런 회식 문화는 아주 좋은 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 730666,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "같이 뮤지컬도 보고 대화도 할 수 있고요."
+    } ]
+  }, {
+    "tStartMs": 733500,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그리고 또 요즘에는 점심 회식하는 곳들도 많아져서"
+    } ]
+  }, {
+    "tStartMs": 737800,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "점심에 다 같이 밥을 먹고 또 일하러 가기도 하고"
+    } ]
+  }, {
+    "tStartMs": 741133,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "이렇게 회식하는 경우도 많다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 744600,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "근데 송년회는 아까 말했다시피"
+    } ]
+  }, {
+    "tStartMs": 746533,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "꼭 회사에서만 하는 것은 아니에요."
+    } ]
+  }, {
+    "tStartMs": 749000,
+    "dDurationMs": 4133,
+    "segs": [ {
+      "utf8": "친구들끼리도 연말이 되면 \"우리 송년회 한번 해야지\" 하면서"
+    } ]
+  }, {
+    "tStartMs": 753166,
+    "dDurationMs": 2367,
+    "segs": [ {
+      "utf8": "모여서 같이 밥을 먹기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 755533,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "그리고 동창회가 좀 있기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 757600,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "그래서 못 봤던, "
+    } ]
+  }, {
+    "tStartMs": 759000,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "오랫동안 얼굴을 보지 못했던 동창들을 만나서"
+    } ]
+  }, {
+    "tStartMs": 762500,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "또 반갑게 같이 밥도 먹고 술도 먹고 하는"
+    } ]
+  }, {
+    "tStartMs": 765833,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "모임을 송년회라고 합니다."
+    } ]
+  }, {
+    "tStartMs": 767800,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "연말이 되면 꼭 친구들한테 연락이 오는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 770933,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "연말 가기 전에 \"우리 올해 가기 전에 한번 봐야지.\""
+    } ]
+  }, {
+    "tStartMs": 774533,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "\"시간 약속 잡을까?\"라고 하면서"
+    } ]
+  }, {
+    "tStartMs": 777166,
+    "dDurationMs": 2567,
+    "segs": [ {
+      "utf8": "연락이 좀 오는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 779733,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "저도 작년 연말에 친구들이랑 시간을 보냈었는데"
+    } ]
+  }, {
+    "tStartMs": 783333,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "송년회를 하면서 그때 이런 거 했었어요."
+    } ]
+  }, {
+    "tStartMs": 786800,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "친구들이랑 \"우리 내년에 뭐 이룰지 같이 얘기해 보자.\""
+    } ]
+  }, {
+    "tStartMs": 790300,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "이렇게 하면서"
+    } ]
+  }, {
+    "tStartMs": 791233,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "\"또 1년이 지나면 얼마나 이뤘는지 얘기해 보자\" 이러면서"
+    } ]
+  }, {
+    "tStartMs": 794733,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "친구들이랑 술 한잔하면서 "
+    } ]
+  }, {
+    "tStartMs": 796566,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "또 다짐하기도 하고 했었는데요."
+    } ]
+  }, {
+    "tStartMs": 798866,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "맛있는 음식도 많이 먹고."
+    } ]
+  }, {
+    "tStartMs": 801000,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "작년 송년회 때는"
+    } ]
+  }, {
+    "tStartMs": 803666,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "이야기할 때 목표를 꽤나 많이 이뤘었던 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 806366,
+    "dDurationMs": 3834,
+    "segs": [ {
+      "utf8": "그래서 그때 짰던 목표 중에 뭐가 있었냐면요."
+    } ]
+  }, {
+    "tStartMs": 810200,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "\"나는 내년에 꼭 유튜브 시작할 거야\"라고 하면서"
+    } ]
+  }, {
+    "tStartMs": 814333,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "\"한국어 유튜브 시작해서 꾸준히 1년 동안"
+    } ]
+  }, {
+    "tStartMs": 817666,
+    "dDurationMs": 3134,
+    "segs": [ {
+      "utf8": "포기하지 않고 유튜브 하는 게 내 목표야\" "
+    } ]
+  }, {
+    "tStartMs": 820800,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "이런 이야기를 했었는데"
+    } ]
+  }, {
+    "tStartMs": 822400,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "그 목표는 이룬 것 같네요."
+    } ]
+  }, {
+    "tStartMs": 825000,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "내년이 되면 또 새로운 목표를"
+    } ]
+  }, {
+    "tStartMs": 827100,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "이뤘는지 친구들과 이야기하고 있겠죠?"
+    } ]
+  }, {
+    "tStartMs": 830233,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "올 한 해 친구들을 만나면"
+    } ]
+  }, {
+    "tStartMs": 831600,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "저는 당당히 얘기할 수 있을 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 833800,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "\"나 꾸준히 유튜브 했어."
+    } ]
+  }, {
+    "tStartMs": 835800,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "열심히 하고 있어.\""
+    } ]
+  }, {
+    "tStartMs": 837133,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "이렇게 얘기할 수 있을 것 같네요."
+    } ]
+  }, {
+    "tStartMs": 839033,
+    "dDurationMs": 2967,
+    "segs": [ {
+      "utf8": "연말이 되면 또 빼놓을 수 없는 게 있는데요."
+    } ]
+  }, {
+    "tStartMs": 842000,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "바로 콘서트입니다."
+    } ]
+  }, {
+    "tStartMs": 845033,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "한국에서는 연말에 "
+    } ]
+  }, {
+    "tStartMs": 846700,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "공연을 보러 가는 사람이 아주 많아요."
+    } ]
+  }, {
+    "tStartMs": 849466,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "연말이 되면 뮤지컬, 콘서트 이런 것들을 보면서"
+    } ]
+  }, {
+    "tStartMs": 852633,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "한 해를 마무리하시는 분들이 많은데,"
+    } ]
+  }, {
+    "tStartMs": 855200,
+    "dDurationMs": 1466,
+    "segs": [ {
+      "utf8": "크리스마스 시즌에도 "
+    } ]
+  }, {
+    "tStartMs": 856666,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "특별한 공연이 많고 이벤트도 많아요."
+    } ]
+  }, {
+    "tStartMs": 859433,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "그래서 콘서트 가시는 분들도 있을 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 862300,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "또 한국 연말 하면 빼놓을 수 없는 게 바로"
+    } ]
+  }, {
+    "tStartMs": 865000,
+    "dDurationMs": 1733,
+    "segs": [ {
+      "utf8": "음악 시상식이잖아요."
+    } ]
+  }, {
+    "tStartMs": 866766,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "예를 들면 MAMA 같은 거."
+    } ]
+  }, {
+    "tStartMs": 868833,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "여러분들도 혹시 MAMA 보신 적 있으신가요?"
+    } ]
+  }, {
+    "tStartMs": 872400,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "저는 연말이 되면 MAMA나 아니면 "
+    } ]
+  }, {
+    "tStartMs": 874666,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "음악 시상식을 좀 많이 보는 편인 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 877800,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "여러 가수들, 아이돌이 한자리에 모이는"
+    } ]
+  }, {
+    "tStartMs": 881300,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "대규모, 엄청 큰 행사인데요."
+    } ]
+  }, {
+    "tStartMs": 884766,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "요즘에는 해외에서도 관심을 많이 갖는다고 들었어요."
+    } ]
+  }, {
+    "tStartMs": 888633,
+    "dDurationMs": 3733,
+    "segs": [ {
+      "utf8": "평소에는 각자 활동하는 가수들이 한곳에 모여서"
+    } ]
+  }, {
+    "tStartMs": 892400,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "공연을 하기 때문에"
+    } ]
+  }, {
+    "tStartMs": 893833,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "케이팝을 좋아하시는 케이팝 팬들에게는 "
+    } ]
+  }, {
+    "tStartMs": 897000,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "아주 큰 행사인 거죠."
+    } ]
+  }, {
+    "tStartMs": 898866,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "대표적인 행사로는 MAMA, MMA, "
+    } ]
+  }, {
+    "tStartMs": 901133,
+    "dDurationMs": 3733,
+    "segs": [ {
+      "utf8": "가요대전, 가요대축제 이런 것들이 있는데요."
+    } ]
+  }, {
+    "tStartMs": 904900,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "요즘에 MAMA는 한국뿐만 아니라 "
+    } ]
+  }, {
+    "tStartMs": 907066,
+    "dDurationMs": 3134,
+    "segs": [ {
+      "utf8": "해외에서도 여러 나라에서도"
+    } ]
+  }, {
+    "tStartMs": 910200,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "활동하는 가수들이 참여하는"
+    } ]
+  }, {
+    "tStartMs": 912733,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "국제적인 음악 시상식으로 변해가고 있는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 916200,
+    "dDurationMs": 3966,
+    "segs": [ {
+      "utf8": "그래서 저도 MAMA는 꼭 챙겨보려고 하는 편인데"
+    } ]
+  }, {
+    "tStartMs": 920166,
+    "dDurationMs": 3734,
+    "segs": [ {
+      "utf8": "작년에는 MAMA를 친구 집에서 같이 봤었어요."
+    } ]
+  }, {
+    "tStartMs": 923900,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "그래서 좋아하는 가수가 나와서 보면서"
+    } ]
+  }, {
+    "tStartMs": 926600,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "\"와 대박이다!\" 이렇게 하면서 "
+    } ]
+  }, {
+    "tStartMs": 928400,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "엄청 좋아하면서 봤었는데"
+    } ]
+  }, {
+    "tStartMs": 930300,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "올해는 유튜브로만 봤습니다."
+    } ]
+  }, {
+    "tStartMs": 932400,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "시간이 없어서."
+    } ]
+  }, {
+    "tStartMs": 933600,
+    "dDurationMs": 3266,
+    "segs": [ {
+      "utf8": "저는 올해 연말에 콘서트를 보려고 해요."
+    } ]
+  }, {
+    "tStartMs": 936866,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "연말에 유명한 가수들이 콘서트를 아주 많이 하거든요."
+    } ]
+  }, {
+    "tStartMs": 940300,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "근데 이 콘서트도 티켓팅이 너무 치열해서"
+    } ]
+  }, {
+    "tStartMs": 943600,
+    "dDurationMs": 1466,
+    "segs": [ {
+      "utf8": "미리미리 예약을 해야 돼요."
+    } ]
+  }, {
+    "tStartMs": 945100,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "그래서 이번에 저는 "
+    } ]
+  }, {
+    "tStartMs": 946266,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "티켓팅 전쟁에서 살아남았습니다."
+    } ]
+  }, {
+    "tStartMs": 948700,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "표를 두 장 구해서 "
+    } ]
+  }, {
+    "tStartMs": 950133,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "친구와 함께 콘서트를 보러 가기로 했어요."
+    } ]
+  }, {
+    "tStartMs": 953200,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "이 연말 콘서트 같은 경우는 "
+    } ]
+  }, {
+    "tStartMs": 955633,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "꼭 아이돌을 좋아하거나 아니면"
+    } ]
+  }, {
+    "tStartMs": 958066,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "그 가수를 꼭 좋아하지 않아도"
+    } ]
+  }, {
+    "tStartMs": 960566,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "친구와 또는 연인과 시간을 보내기 위해서"
+    } ]
+  }, {
+    "tStartMs": 963366,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "티켓팅 하시는 분들이 많아서"
+    } ]
+  }, {
+    "tStartMs": 965700,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "평소보다 티켓팅이 훨씬 치열한 편이에요."
+    } ]
+  }, {
+    "tStartMs": 968966,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "그래서 연말 공연은 구하기가 아주 힘듭니다."
+    } ]
+  }, {
+    "tStartMs": 972600,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "그래서 저도 힘들게 구했어요."
+    } ]
+  }, {
+    "tStartMs": 974600,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "이제 한 해의 마지막으로 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 977533,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "12월 31일이 되면 한국에서는"
+    } ]
+  }, {
+    "tStartMs": 980166,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "많은 사람들이 새해가 오는 것을 기다리는데요."
+    } ]
+  }, {
+    "tStartMs": 983666,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "이날 밤에 아주 유명한 행사가 하나 있어요."
+    } ]
+  }, {
+    "tStartMs": 987266,
+    "dDurationMs": 3767,
+    "segs": [ {
+      "utf8": "당연히 카운트다운은 모든 나라에서 다 하고 있겠지만,"
+    } ]
+  }, {
+    "tStartMs": 991033,
+    "dDurationMs": 1867,
+    "segs": [ {
+      "utf8": "한국의 종로, "
+    } ]
+  }, {
+    "tStartMs": 992900,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "서울 종로에 있는 보신각이라는 곳에서는"
+    } ]
+  }, {
+    "tStartMs": 996666,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "제야의 종이라는 타종 행사가 있어요."
+    } ]
+  }, {
+    "tStartMs": 1000100,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "그래서 제야는 "
+    } ]
+  }, {
+    "tStartMs": 1001400,
+    "dDurationMs": 3166,
+    "segs": [ {
+      "utf8": "한 해의 마지막 밤이라는 뜻이고요."
+    } ]
+  }, {
+    "tStartMs": 1004566,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "그러니까 12월 31일 자정이 되면"
+    } ]
+  }, {
+    "tStartMs": 1008700,
+    "dDurationMs": 4366,
+    "segs": [ {
+      "utf8": "보신각에서는 큰 종을 33번 칩니다."
+    } ]
+  }, {
+    "tStartMs": 1013100,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "왜 33번 치냐면요, 이유가 있대요."
+    } ]
+  }, {
+    "tStartMs": 1016033,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "이거는 불교에서 유래한 건데요."
+    } ]
+  }, {
+    "tStartMs": 1019033,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "이 행사를 1953년부터 해서 "
+    } ]
+  }, {
+    "tStartMs": 1022200,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "이어져 오고 있고요."
+    } ]
+  }, {
+    "tStartMs": 1024300,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "33천이라는 "
+    } ]
+  }, {
+    "tStartMs": 1025500,
+    "dDurationMs": 4133,
+    "segs": [ {
+      "utf8": "하늘의 새로운 하루가 시작된다는 것을 알리고"
+    } ]
+  }, {
+    "tStartMs": 1029666,
+    "dDurationMs": 3434,
+    "segs": [ {
+      "utf8": "나라와 사람들의 평안을 빈다는 의미가 있대요."
+    } ]
+  }, {
+    "tStartMs": 1033100,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "그래서 종은 시민들 중에서"
+    } ]
+  }, {
+    "tStartMs": 1035333,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "시민 대표로 뽑힌 사람들이 "
+    } ]
+  }, {
+    "tStartMs": 1037133,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "함께 치는 경우가 많습니다."
+    } ]
+  }, {
+    "tStartMs": 1038966,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "그래서 종을 33번 칩니다."
+    } ]
+  }, {
+    "tStartMs": 1041400,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "이 행사는 너무 유명하기 때문에"
+    } ]
+  }, {
+    "tStartMs": 1044133,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "꼭 현장에 가야 볼 수 있는 것이 아니고"
+    } ]
+  }, {
+    "tStartMs": 1046600,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "TV로도 볼 수 있어요."
+    } ]
+  }, {
+    "tStartMs": 1047900,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "아니면 유튜브에서도 라이브로 찍어서"
+    } ]
+  }, {
+    "tStartMs": 1050866,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "올리시는 분들이 굉장히 많거든요."
+    } ]
+  }, {
+    "tStartMs": 1053066,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "그래서 집에서 유튜브로 보거나 TV로 보면서"
+    } ]
+  }, {
+    "tStartMs": 1056366,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "이 행사를 같이 즐기는 분들이 많습니다."
+    } ]
+  }, {
+    "tStartMs": 1059666,
+    "dDurationMs": 4234,
+    "segs": [ {
+      "utf8": "제가 앞에서 말씀드린 연말 음악 시상식을 보다가"
+    } ]
+  }, {
+    "tStartMs": 1063933,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "자정이 되면 종소리를 들으면서"
+    } ]
+  }, {
+    "tStartMs": 1065600,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "\"와 새해 복 많이 받으세요\" "
+    } ]
+  }, {
+    "tStartMs": 1067166,
+    "dDurationMs": 2234,
+    "segs": [ {
+      "utf8": "이렇게 하시는 분들이 많죠."
+    } ]
+  }, {
+    "tStartMs": 1069433,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "이게 아니면 또 카운트다운 하시는 분들도 있어요."
+    } ]
+  }, {
+    "tStartMs": 1072700,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "잠실에서도 행사를 하기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 1075300,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "그래서 요즘에 드론으로"
+    } ]
+  }, {
+    "tStartMs": 1077233,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "\"5, 4, 3, 2, 1, 새해 복 많이 받으세요."
+    } ]
+  }, {
+    "tStartMs": 1081333,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "해피 뉴 이어\" 이렇게 하면서 새해를 맞이하는데"
+    } ]
+  }, {
+    "tStartMs": 1086166,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "여러분들은 어디에 가서"
+    } ]
+  }, {
+    "tStartMs": 1087966,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "이 새해 행사 아니면 "
+    } ]
+  }, {
+    "tStartMs": 1089666,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "연말 행사를 즐기시나요?"
+    } ]
+  }, {
+    "tStartMs": 1091566,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "이때는 보신각에 사람이 아주 많고"
+    } ]
+  }, {
+    "tStartMs": 1094633,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "서울에는 한 해를 마무리하고"
+    } ]
+  }, {
+    "tStartMs": 1096633,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "그리고 새로운 한 해를 맞이하기 위해서"
+    } ]
+  }, {
+    "tStartMs": 1099500,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "길거리에 나가 있는 사람들이 아주 많아요."
+    } ]
+  }, {
+    "tStartMs": 1102066,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "그렇다 보니까 서울시에서는"
+    } ]
+  }, {
+    "tStartMs": 1103866,
+    "dDurationMs": 2634,
+    "segs": [ {
+      "utf8": "지하철이나 버스 막차 시간을 늘려서 "
+    } ]
+  }, {
+    "tStartMs": 1106500,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "운행하기도 합니다."
+    } ]
+  }, {
+    "tStartMs": 1107833,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "근데 저는 사실 사실 12월 31일에"
+    } ]
+  }, {
+    "tStartMs": 1112033,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "한 번도 길거리에 나가본 적이 없어요."
+    } ]
+  }, {
+    "tStartMs": 1114900,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "저는 항상 집에서 보냈던 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 1117466,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "어릴 때는 교회를 다녀서"
+    } ]
+  }, {
+    "tStartMs": 1119500,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "교회에서 카운트다운을 했던 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 1122500,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "올 한 해도 저는 나갈 계획이 없어요."
+    } ]
+  }, {
+    "tStartMs": 1127900,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "집에서 보내려고 하는데요."
+    } ]
+  }, {
+    "tStartMs": 1130333,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "이번 한 해도 또 마무리할 때"
+    } ]
+  }, {
+    "tStartMs": 1133466,
+    "dDurationMs": 2767,
+    "segs": [ {
+      "utf8": "집에서 카운트다운 하지 않을까 싶습니다."
+    } ]
+  }, {
+    "tStartMs": 1136233,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "왜냐하면 사람이 너무 많다 보니까"
+    } ]
+  }, {
+    "tStartMs": 1138666,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "날씨가 추운데 집에 가기가 너무 힘들어요."
+    } ]
+  }, {
+    "tStartMs": 1141466,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "그래서 저는 집에서 보내는 것 같고,"
+    } ]
+  }, {
+    "tStartMs": 1143766,
+    "dDurationMs": 3634,
+    "segs": [ {
+      "utf8": "여러분들이 만약에 연말에 한국에 여행을 오신다면"
+    } ]
+  }, {
+    "tStartMs": 1147400,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "여행이니까 경험으로"
+    } ]
+  }, {
+    "tStartMs": 1149400,
+    "dDurationMs": 4733,
+    "segs": [ {
+      "utf8": "한번 연말 행사 한번 가서 보셔도 좋을 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 1154133,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "이렇게 12월 31일이 마무리가 되고 "
+    } ]
+  }, {
+    "tStartMs": 1157233,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "1월 1일이 찾아오면"
+    } ]
+  }, {
+    "tStartMs": 1158933,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "또 사람들이 많이 하는 게 있습니다."
+    } ]
+  }, {
+    "tStartMs": 1162066,
+    "dDurationMs": 3834,
+    "segs": [ {
+      "utf8": "1월 1일에는 새해 첫 해돋이를 보기 위해서"
+    } ]
+  }, {
+    "tStartMs": 1165933,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "떠나는 분들이 많은데요."
+    } ]
+  }, {
+    "tStartMs": 1168066,
+    "dDurationMs": 3434,
+    "segs": [ {
+      "utf8": "12월 31일에서 1월 1일로 넘어가는 순간을"
+    } ]
+  }, {
+    "tStartMs": 1171500,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "특별하게 생각하시는 분들이 많고,"
+    } ]
+  }, {
+    "tStartMs": 1174100,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "그리고 1년의 첫날 1월 1일에"
+    } ]
+  }, {
+    "tStartMs": 1178400,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "첫 해를 보는 것이 "
+    } ]
+  }, {
+    "tStartMs": 1180033,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "아주 중요하다고 생각하시는 분들이 많아요."
+    } ]
+  }, {
+    "tStartMs": 1183233,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "그렇다 보니까 마지막 날에는 "
+    } ]
+  }, {
+    "tStartMs": 1185366,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "가족이나 친구들이랑 시간을 보내고"
+    } ]
+  }, {
+    "tStartMs": 1187766,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "새해가 되어서 해가 뜰 때가 되면"
+    } ]
+  }, {
+    "tStartMs": 1190500,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "바다로 또는 산으로 가시는 분들이 많습니다."
+    } ]
+  }, {
+    "tStartMs": 1194100,
+    "dDurationMs": 4366,
+    "segs": [ {
+      "utf8": "해돋이는 말 그대로 해가 뜨는 모습을 뜻하는데요."
+    } ]
+  }, {
+    "tStartMs": 1198500,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "새해 첫날 해돋이를 보면서 "
+    } ]
+  }, {
+    "tStartMs": 1200600,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "기운을 받는다고 표현하기도 하고,"
+    } ]
+  }, {
+    "tStartMs": 1203166,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "그리고 새로운 한 해가 "
+    } ]
+  }, {
+    "tStartMs": 1204600,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "잘 풀렸으면 좋겠다라는 마음으로"
+    } ]
+  }, {
+    "tStartMs": 1207100,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "소원을 빌러 가기도 한대요."
+    } ]
+  }, {
+    "tStartMs": 1209400,
+    "dDurationMs": 3966,
+    "segs": [ {
+      "utf8": "저도 새해 첫 해돋이 보고 싶어서"
+    } ]
+  }, {
+    "tStartMs": 1213400,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "친구들이랑 연말에 여행을 간 적이 있었어요."
+    } ]
+  }, {
+    "tStartMs": 1216366,
+    "dDurationMs": 4767,
+    "segs": [ {
+      "utf8": "근데 연말이니까 또 마지막 날 술을 좀 마셨는데"
+    } ]
+  }, {
+    "tStartMs": 1221166,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "아침에 잠들어서 늦잠을 자는 바람에"
+    } ]
+  }, {
+    "tStartMs": 1224433,
+    "dDurationMs": 2367,
+    "segs": [ {
+      "utf8": "첫 해돋이를 보지 못했었는데요."
+    } ]
+  }, {
+    "tStartMs": 1226800,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "그래서 저는 사실 평생 1월 1일"
+    } ]
+  }, {
+    "tStartMs": 1229800,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "첫 해돋이를 본 적이 없습니다."
+    } ]
+  }, {
+    "tStartMs": 1232233,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "항상 보고 싶다고 생각은 하는데요."
+    } ]
+  }, {
+    "tStartMs": 1234400,
+    "dDurationMs": 1466,
+    "segs": [ {
+      "utf8": "아침잠이 많아요."
+    } ]
+  }, {
+    "tStartMs": 1235900,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "그래서 아침에 일어나서"
+    } ]
+  }, {
+    "tStartMs": 1237100,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "일찍 해를 보는 게 좀 힘들다고 생각해서"
+    } ]
+  }, {
+    "tStartMs": 1240633,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "해돋이를 본 적이 없는데 "
+    } ]
+  }, {
+    "tStartMs": 1243100,
+    "dDurationMs": 4366,
+    "segs": [ {
+      "utf8": "올해도 일단은 포기하기로 했습니다."
+    } ]
+  }, {
+    "tStartMs": 1247500,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "내년에 도전해 볼까 봐요."
+    } ]
+  }, {
+    "tStartMs": 1249066,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "올 한 해는 아무래도 피곤하니까"
+    } ]
+  }, {
+    "tStartMs": 1251766,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "1월 1일에 잠을 푹 자는 게 좋지 않을까"
+    } ]
+  }, {
+    "tStartMs": 1254366,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "이런 생각이 드는데"
+    } ]
+  }, {
+    "tStartMs": 1256200,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "매년 1월 1일 해돋이를 보기 위해서"
+    } ]
+  }, {
+    "tStartMs": 1259800,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "해돋이 명소에는 사람이 아주 많습니다."
+    } ]
+  }, {
+    "tStartMs": 1263900,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "예를 들어서 대표적으로는 이런 곳이 있어요."
+    } ]
+  }, {
+    "tStartMs": 1266400,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "강원도 강릉에 있는 정동진,"
+    } ]
+  }, {
+    "tStartMs": 1269333,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "포항의 호미곶, "
+    } ]
+  }, {
+    "tStartMs": 1270733,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "그리고 울산의 간절곶 같은 곳들이 유명한데요."
+    } ]
+  }, {
+    "tStartMs": 1274733,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "이런 곳에 가면"
+    } ]
+  }, {
+    "tStartMs": 1275933,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "새해 첫 해를 보기 위해서"
+    } ]
+  }, {
+    "tStartMs": 1277533,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "추위에 벌벌 떨면서"
+    } ]
+  }, {
+    "tStartMs": 1279066,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "바다를 보고 있는 사람들을 많이 볼 수 있어요."
+    } ]
+  }, {
+    "tStartMs": 1282466,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "바다에 모여서 \"언제 해 뜨지?\""
+    } ]
+  }, {
+    "tStartMs": 1284366,
+    "dDurationMs": 2934,
+    "segs": [ {
+      "utf8": "이렇게 하면서 해 뜨기만을 기다리는 거죠."
+    } ]
+  }, {
+    "tStartMs": 1287300,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "해가 떠오르기 시작하면 "
+    } ]
+  }, {
+    "tStartMs": 1288700,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "사람들이 박수도 치고요."
+    } ]
+  }, {
+    "tStartMs": 1291166,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "환호성을 지르기도 한대요."
+    } ]
+  }, {
+    "tStartMs": 1293433,
+    "dDurationMs": 4633,
+    "segs": [ {
+      "utf8": "저도 가본 적이 없어서 들은 얘기예요."
+    } ]
+  }, {
+    "tStartMs": 1298100,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "마음으로 소원을 빌기도 하고 "
+    } ]
+  }, {
+    "tStartMs": 1300066,
+    "dDurationMs": 1267,
+    "segs": [ {
+      "utf8": "사진도 많이 찍고."
+    } ]
+  }, {
+    "tStartMs": 1301366,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "예를 들면 이런 거 빌겠죠."
+    } ]
+  }, {
+    "tStartMs": 1302866,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "\"올 한 해 꼭 건강하게 해주세요."
+    } ]
+  }, {
+    "tStartMs": 1305000,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "올 한 해 원하는 일이 다 이루어지게 해주세요."
+    } ]
+  }, {
+    "tStartMs": 1308333,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "꼭 취업되게 해주세요."
+    } ]
+  }, {
+    "tStartMs": 1309833,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "가족들이 건강하게 해주세요.\""
+    } ]
+  }, {
+    "tStartMs": 1311400,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "이런 소원들 빌 수 있을 것 같은데요."
+    } ]
+  }, {
+    "tStartMs": 1313766,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "사실 해돋이를 보러 가는 게 쉬운 일이 아니에요."
+    } ]
+  }, {
+    "tStartMs": 1317233,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "일단 새벽에 일찍 일어나야 되죠."
+    } ]
+  }, {
+    "tStartMs": 1319466,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "그리고 유명한 장소는 서울에서 거리가 좀 있어요."
+    } ]
+  }, {
+    "tStartMs": 1322866,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "그리고 사람이 많기 때문에 차가 막히기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 1326166,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "겨울이라서 날씨가 엄청 춥고요."
+    } ]
+  }, {
+    "tStartMs": 1328566,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "그래서 쉬운 일이 아닌데"
+    } ]
+  }, {
+    "tStartMs": 1330300,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "기운을 받기 위해서 가는 사람들이 많다고 합니다."
+    } ]
+  }, {
+    "tStartMs": 1333100,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "또 여행을 가시는 분들도 많아요."
+    } ]
+  }, {
+    "tStartMs": 1335200,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "12월 31일에 떠나서"
+    } ]
+  }, {
+    "tStartMs": 1338000,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "해돋이를 볼 수 있는 곳에서 1박을 하고"
+    } ]
+  }, {
+    "tStartMs": 1340433,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "하루 자고 그리고 해돋이를 보는 거죠."
+    } ]
+  }, {
+    "tStartMs": 1343433,
+    "dDurationMs": 4333,
+    "segs": [ {
+      "utf8": "근데 저도 이 해돋이 보면 진짜 기분 좋겠다,"
+    } ]
+  }, {
+    "tStartMs": 1347800,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "뭔가 기분이 새로울 것 같다 이런 생각을 많이 하거든요."
+    } ]
+  }, {
+    "tStartMs": 1350933,
+    "dDurationMs": 2133,
+    "segs": [ {
+      "utf8": "근데 막상 연말이 되면"
+    } ]
+  }, {
+    "tStartMs": 1353100,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "왠지 모르겠는데 좀 피곤한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1356400,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "송년회다, 크리스마스다, "
+    } ]
+  }, {
+    "tStartMs": 1358166,
+    "dDurationMs": 2334,
+    "segs": [ {
+      "utf8": "친구들 많이 만나서 그런 걸까요?"
+    } ]
+  }, {
+    "tStartMs": 1360533,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "그래서 피곤하거나 너무 춥다고 생각이 들어서"
+    } ]
+  }, {
+    "tStartMs": 1363400,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "항상 집에 있고 싶었던 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1366433,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "어쨌든 새해를 특별하게 시작하고 싶다면"
+    } ]
+  }, {
+    "tStartMs": 1370300,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "해돋이 보는 거 좋은 방법인 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1372866,
+    "dDurationMs": 4267,
+    "segs": [ {
+      "utf8": "여러분들도 1월 1일이 되면 해돋이를 보러 가시나요?"
+    } ]
+  }, {
+    "tStartMs": 1377166,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "해돋이 꼭 바다 가서 봐야 되는 건 아니니까"
+    } ]
+  }, {
+    "tStartMs": 1380366,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "집 근처에서 일출을 봐도 괜찮지 않나라는 생각도 듭니다."
+    } ]
+  }, {
+    "tStartMs": 1385266,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "그리고 이제 한국의 새해 첫날이 되면"
+    } ]
+  }, {
+    "tStartMs": 1388200,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "한국 사람들이 꼭 먹는 음식이 있어요."
+    } ]
+  }, {
+    "tStartMs": 1391033,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "바로 떡국인데요."
+    } ]
+  }, {
+    "tStartMs": 1392466,
+    "dDurationMs": 3867,
+    "segs": [ {
+      "utf8": "사실 떡국은 음력 1월 1일에 먹는 거예요."
+    } ]
+  }, {
+    "tStartMs": 1396333,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "그러니까 한국의 설날 때 먹는 음식인데요."
+    } ]
+  }, {
+    "tStartMs": 1399900,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "요즘에는 양력 1월 1일에"
+    } ]
+  }, {
+    "tStartMs": 1402133,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "그냥 1월 1일이 됐을 때 먹는 집도 엄청 많아요."
+    } ]
+  }, {
+    "tStartMs": 1405866,
+    "dDurationMs": 3967,
+    "segs": [ {
+      "utf8": "그래서 떡국은 이렇게 긴 가래떡이 있어요."
+    } ]
+  }, {
+    "tStartMs": 1409866,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "그 가래떡을 썰어가지고 "
+    } ]
+  }, {
+    "tStartMs": 1412300,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "국으로 만들어서 먹는 국물 요리인데요."
+    } ]
+  }, {
+    "tStartMs": 1416300,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "한국에서는 이 떡국을 먹으면"
+    } ]
+  }, {
+    "tStartMs": 1419833,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "나이를 한 살 더 먹는다라고 생각해요."
+    } ]
+  }, {
+    "tStartMs": 1423100,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "그래서 어릴 때 이런 이야기들을 많이 들었는데"
+    } ]
+  }, {
+    "tStartMs": 1425800,
+    "dDurationMs": 2666,
+    "segs": [ {
+      "utf8": "어른들이 제가 어릴 때 떡국 안 먹는다고 하면"
+    } ]
+  }, {
+    "tStartMs": 1428500,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "\"너 그러면 한 살 더 못 먹어."
+    } ]
+  }, {
+    "tStartMs": 1430333,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "너 그러면 나이 그대로야.\""
+    } ]
+  }, {
+    "tStartMs": 1431966,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "이런 이야기를 해서"
+    } ]
+  }, {
+    "tStartMs": 1433433,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "\"저 그럼 두 그릇 먹으면 두 살 먹을 수 있어요?\""
+    } ]
+  }, {
+    "tStartMs": 1435800,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "이렇게 장난으로 이야기했던 기억이 있어요."
+    } ]
+  }, {
+    "tStartMs": 1439400,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "그래서 한국에서는 떡국을 먹는다 하면"
+    } ]
+  }, {
+    "tStartMs": 1442133,
+    "dDurationMs": 4233,
+    "segs": [ {
+      "utf8": "한 살 더 먹는다랑 연결해서 생각할 수 있을 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1446400,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "어릴 때에는 나이 먹고 싶어서"
+    } ]
+  }, {
+    "tStartMs": 1449600,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "떡국을 두 그릇, 세 그릇도 먹고 싶었는데"
+    } ]
+  }, {
+    "tStartMs": 1452100,
+    "dDurationMs": 4566,
+    "segs": [ {
+      "utf8": "요즘에는 굳이 나이를 빨리 먹고 싶지 않으니까요."
+    } ]
+  }, {
+    "tStartMs": 1456666,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "굳이? 이렇게 생각하기는 하는데"
+    } ]
+  }, {
+    "tStartMs": 1458866,
+    "dDurationMs": 1567,
+    "segs": [ {
+      "utf8": "그래도 새해 첫날이 되면 "
+    } ]
+  }, {
+    "tStartMs": 1460433,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "떡국은 꼭 먹는 것 같습니다."
+    } ]
+  }, {
+    "tStartMs": 1462266,
+    "dDurationMs": 1634,
+    "segs": [ {
+      "utf8": "왜냐하면 맛있기도 하고요."
+    } ]
+  }, {
+    "tStartMs": 1463900,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "그냥 새해 첫날이 되면"
+    } ]
+  }, {
+    "tStartMs": 1465200,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "왠지 먹어야 될 것 같은 그런 느낌이 들어요."
+    } ]
+  }, {
+    "tStartMs": 1467500,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "그리고 새해가 되면"
+    } ]
+  }, {
+    "tStartMs": 1468833,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "또 많은 사람들이 이런 일을 할 것 같은데요."
+    } ]
+  }, {
+    "tStartMs": 1471633,
+    "dDurationMs": 2367,
+    "segs": [ {
+      "utf8": "새해 계획 세우기 많이 하시지 않나요?"
+    } ]
+  }, {
+    "tStartMs": 1474033,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "여러분들도 계획 세우는 편인가요?"
+    } ]
+  }, {
+    "tStartMs": 1477900,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "새해 계획을 세울 때"
+    } ]
+  }, {
+    "tStartMs": 1480100,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "많은 사람들이 이런 계획을 세우는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1482933,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "\"올해는 꼭 운동해야지.\", "
+    } ]
+  }, {
+    "tStartMs": 1485000,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "\"올해는 꼭 다이어트 해야지.\", "
+    } ]
+  }, {
+    "tStartMs": 1487466,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "\"꼭 영어 공부해야지.\", "
+    } ]
+  }, {
+    "tStartMs": 1489433,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "\"돈 모아야지.\""
+    } ]
+  }, {
+    "tStartMs": 1490633,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "이런 계획들을 많이 세우는 것 같은데"
+    } ]
+  }, {
+    "tStartMs": 1494033,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "그래서 새해가 되면"
+    } ]
+  }, {
+    "tStartMs": 1495966,
+    "dDurationMs": 4034,
+    "segs": [ {
+      "utf8": "다이어리나 아니면 플래너를 사려는 사람들이 많아요."
+    } ]
+  }, {
+    "tStartMs": 1500033,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "저도 샀거든요."
+    } ]
+  }, {
+    "tStartMs": 1501366,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "저도 벌써 샀습니다."
+    } ]
+  }, {
+    "tStartMs": 1504200,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "새해 계획을 세우고"
+    } ]
+  }, {
+    "tStartMs": 1506033,
+    "dDurationMs": 4133,
+    "segs": [ {
+      "utf8": "올 한 해는 꼭 일기를 쓰기 위해서 샀는데요."
+    } ]
+  }, {
+    "tStartMs": 1510200,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "한국에는 계획과 관련된 아주 유명한 단어가 있어요."
+    } ]
+  }, {
+    "tStartMs": 1513900,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "바로 작심삼일이라는 건데요."
+    } ]
+  }, {
+    "tStartMs": 1516200,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "\"마음을 먹고 3일 만에 포기한다\"라는 뜻이에요."
+    } ]
+  }, {
+    "tStartMs": 1521233,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "\"마음먹은 게 3일도 못 간다\"라는 뜻인데,"
+    } ]
+  }, {
+    "tStartMs": 1523933,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "사실 새해에 큰 결심을 하고"
+    } ]
+  }, {
+    "tStartMs": 1526000,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "100% 지키는 사람 거의 없잖아요."
+    } ]
+  }, {
+    "tStartMs": 1528366,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "저도 항상 새해가 되면"
+    } ]
+  }, {
+    "tStartMs": 1530433,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "\"올해 꼭 운동해야지\" 하고 일주일 하면 포기하고"
+    } ]
+  }, {
+    "tStartMs": 1533633,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "\"다시 해야지\" 하고 또 일주일 하고 포기하고"
+    } ]
+  }, {
+    "tStartMs": 1536466,
+    "dDurationMs": 3767,
+    "segs": [ {
+      "utf8": "\"올 한 해는 꼭 다이어리를 끝까지 써야지\" 하면"
+    } ]
+  }, {
+    "tStartMs": 1540266,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "항상 1월은 그래도 반 이상 쓰는 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1543366,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "2월은 한 20% 쓰는 것 같고"
+    } ]
+  }, {
+    "tStartMs": 1545500,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "3월부터는 항상 기록이 없습니다."
+    } ]
+  }, {
+    "tStartMs": 1549133,
+    "dDurationMs": 3767,
+    "segs": [ {
+      "utf8": "올 한 해도 다이어리를 또 쓰려고 사긴 샀는데"
+    } ]
+  }, {
+    "tStartMs": 1552933,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "또 쓸 수 있을지 모르겠어요."
+    } ]
+  }, {
+    "tStartMs": 1555266,
+    "dDurationMs": 4434,
+    "segs": [ {
+      "utf8": "제가 최근에 좋아하는 책에서 그런 말을 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 1559700,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "보통 사람들이 이렇게 하루하루 지나가면"
+    } ]
+  }, {
+    "tStartMs": 1561966,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "내가 어제 뭐 했는지, 그저께 뭐 했는지,"
+    } ]
+  }, {
+    "tStartMs": 1564033,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "일주일 전에 뭐 했는지,"
+    } ]
+  }, {
+    "tStartMs": 1565066,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "1년 전에 뭐 했는지 기억이 잘 안 나잖아요."
+    } ]
+  }, {
+    "tStartMs": 1567733,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "그런 기억이 잘 나지 않는 순간들은"
+    } ]
+  }, {
+    "tStartMs": 1569933,
+    "dDurationMs": 4433,
+    "segs": [ {
+      "utf8": "죽어있었던 시간과 똑같다라는 말을 책에서 봤어요."
+    } ]
+  }, {
+    "tStartMs": 1574366,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "그래서 기록하는 게 너무 중요하고,"
+    } ]
+  }, {
+    "tStartMs": 1576466,
+    "dDurationMs": 3334,
+    "segs": [ {
+      "utf8": "일기를 쓰면 내가 그 일기를 펼쳐볼 때마다"
+    } ]
+  }, {
+    "tStartMs": 1579800,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "\"1년 전에 내가 이걸 했었구나\"라고 기억이 나잖아요."
+    } ]
+  }, {
+    "tStartMs": 1583133,
+    "dDurationMs": 3633,
+    "segs": [ {
+      "utf8": "그러면 그 시간이 살아있는 시간이 된다 하더라고요."
+    } ]
+  }, {
+    "tStartMs": 1586800,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "그래서 제가 그 책을 보고 나서"
+    } ]
+  }, {
+    "tStartMs": 1589466,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "\"나도 일기를 꼭 써야겠다\" 하고"
+    } ]
+  }, {
+    "tStartMs": 1591933,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "한 열흘 정도 쓰고 또 못 쓰고 있습니다."
+    } ]
+  }, {
+    "tStartMs": 1595933,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "내년에는 꼭 쓰는 게 저의 목표예요."
+    } ]
+  }, {
+    "tStartMs": 1598966,
+    "dDurationMs": 2234,
+    "segs": [ {
+      "utf8": "지킬 수 있을지 모르겠지만."
+    } ]
+  }, {
+    "tStartMs": 1601200,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "운동도 비슷한 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1602533,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "항상 헬스장을 등록하고 나서"
+    } ]
+  }, {
+    "tStartMs": 1605066,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "헬스장에 일주일 가고 포기하고 "
+    } ]
+  }, {
+    "tStartMs": 1607366,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "한 달 가고 포기하고 하니까요."
+    } ]
+  }, {
+    "tStartMs": 1609700,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "헬스장 기부 천사 같기도 하고 그런 사람인데요."
+    } ]
+  }, {
+    "tStartMs": 1615200,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "저도 내년 한 해는,"
+    } ]
+  }, {
+    "tStartMs": 1617133,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "이제 새로 돌아오는 한 해는"
+    } ]
+  }, {
+    "tStartMs": 1619033,
+    "dDurationMs": 2933,
+    "segs": [ {
+      "utf8": "꼭 운동을 열심히 해보는 것이 "
+    } ]
+  }, {
+    "tStartMs": 1621966,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "저의 계획이자 목표입니다."
+    } ]
+  }, {
+    "tStartMs": 1624400,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "이번에는 꼭 흐지부지되지 않도록 "
+    } ]
+  }, {
+    "tStartMs": 1626500,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "열심히 해볼 거예요."
+    } ]
+  }, {
+    "tStartMs": 1627833,
+    "dDurationMs": 4433,
+    "segs": [ {
+      "utf8": "여러분들도 지켜봐 주시면 감사하겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1632300,
+    "dDurationMs": 4066,
+    "segs": [ {
+      "utf8": "그리고 내년에 또 많은 계획들을 했는데요."
+    } ]
+  }, {
+    "tStartMs": 1636366,
+    "dDurationMs": 2934,
+    "segs": [ {
+      "utf8": "저의 유튜브의 목표가 또 있고"
+    } ]
+  }, {
+    "tStartMs": 1639300,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "내년 한 해도 포기하지 않고"
+    } ]
+  }, {
+    "tStartMs": 1643433,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "꾸준히 영상을 찍어서 올리는 것이 "
+    } ]
+  }, {
+    "tStartMs": 1645633,
+    "dDurationMs": 1567,
+    "segs": [ {
+      "utf8": "저의 목표입니다."
+    } ]
+  }, {
+    "tStartMs": 1647200,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "그래서 여러분들과"
+    } ]
+  }, {
+    "tStartMs": 1648766,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "\"이 팟캐스트 최소 100회까지는"
+    } ]
+  }, {
+    "tStartMs": 1651300,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": " 일단 해봐야 되지 않나\"라고"
+    } ]
+  }, {
+    "tStartMs": 1653566,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "생각하면서 열심히 하고 있는데요."
+    } ]
+  }, {
+    "tStartMs": 1656266,
+    "dDurationMs": 1634,
+    "segs": [ {
+      "utf8": "100회가 지나고도"
+    } ]
+  }, {
+    "tStartMs": 1657900,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "1,000회, 2,000회, "
+    } ]
+  }, {
+    "tStartMs": 1659933,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "10,000회까지도 할 수 있도록"
+    } ]
+  }, {
+    "tStartMs": 1662300,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "열심히 한번 해보고 싶어요."
+    } ]
+  }, {
+    "tStartMs": 1664133,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "그래서 여러분들도 "
+    } ]
+  }, {
+    "tStartMs": 1665000,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "많이 응원해 주셨으면 좋겠고요."
+    } ]
+  }, {
+    "tStartMs": 1667200,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "내년에도 지니와 함께 "
+    } ]
+  }, {
+    "tStartMs": 1669500,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "한국어 공부하셨으면 좋겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1671400,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "함께해 주실 거죠?"
+    } ]
+  }, {
+    "tStartMs": 1673500,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "믿어요."
+    } ]
+  }, {
+    "tStartMs": 1675033,
+    "dDurationMs": 3967,
+    "segs": [ {
+      "utf8": "아무튼 여러분들도 새해 계획을 짜셨는지"
+    } ]
+  }, {
+    "tStartMs": 1679000,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "너무 궁금한데"
+    } ]
+  }, {
+    "tStartMs": 1680400,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "내년에 목표가 있다면 그런 것도"
+    } ]
+  }, {
+    "tStartMs": 1682400,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "댓글로 공유해 주셔도 좋을 것 같아요."
+    } ]
+  }, {
+    "tStartMs": 1684466,
+    "dDurationMs": 4067,
+    "segs": [ {
+      "utf8": "그리고 여러분들은 계획을 세우면 지키는 편인지,"
+    } ]
+  }, {
+    "tStartMs": 1688533,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "아니면 저처럼 작심삼일은 아닌지"
+    } ]
+  }, {
+    "tStartMs": 1691633,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "이런 것도 알려주셨으면 좋겠습니다."
+    } ]
+  }, {
+    "tStartMs": 1693800,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "너무 재밌을 것 같거든요."
+    } ]
+  }, {
+    "tStartMs": 1696166,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "여러분들은 올 한 해 연말"
+    } ]
+  }, {
+    "tStartMs": 1698233,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": " 어떻게 마무리하실지"
+    } ]
+  }, {
+    "tStartMs": 1699900,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "너무 궁금합니다."
+    } ]
+  }, {
+    "tStartMs": 1701300,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "여러분들도 올 한 해 사랑하는 사람들과"
+    } ]
+  }, {
+    "tStartMs": 1704833,
+    "dDurationMs": 2033,
+    "segs": [ {
+      "utf8": "춥지 않게, 따뜻하게,"
+    } ]
+  }, {
+    "tStartMs": 1706866,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "더운 나라에 계신 분들은"
+    } ]
+  }, {
+    "tStartMs": 1708166,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "시원하게 편안하게 보내셨으면 좋겠고요."
+    } ]
+  }, {
+    "tStartMs": 1711433,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "올 한 해 마무리 잘 하시고"
+    } ]
+  }, {
+    "tStartMs": 1713666,
+    "dDurationMs": 1867,
+    "segs": [ {
+      "utf8": "우리 또 다음 주에 "
+    } ]
+  }, {
+    "tStartMs": 1715533,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "새로운 에피소드로 또 만나요."
+    } ]
+  }, {
+    "tStartMs": 1718266,
+    "dDurationMs": 2334,
+    "segs": [ {
+      "utf8": "감사합니다. 안녕!"
+    } ]
+  } ]
+}
