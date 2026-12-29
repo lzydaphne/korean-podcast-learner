@@ -1,0 +1,1675 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 466,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "Hi, everyone."
+    } ]
+  }, {
+    "tStartMs": 1500,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "Welcome to Seosi's podcast,"
+    } ]
+  }, {
+    "tStartMs": 3333,
+    "dDurationMs": 1266,
+    "segs": [ {
+      "utf8": "where you can listen to natural Korean,"
+    } ]
+  }, {
+    "tStartMs": 4599,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "as if you were chatting"
+    } ]
+  }, {
+    "tStartMs": 5400,
+    "dDurationMs": 1366,
+    "segs": [ {
+      "utf8": "with a Korean friend."
+    } ]
+  }, {
+    "tStartMs": 7266,
+    "dDurationMs": 3034,
+    "segs": [ {
+      "utf8": "Today is October 21, 2026,"
+    } ]
+  }, {
+    "tStartMs": 10366,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "a Wednesday."
+    } ]
+  }, {
+    "tStartMs": 12599,
+    "dDurationMs": 3801,
+    "segs": [ {
+      "utf8": "Today, I'd like to talk about"
+    } ]
+  }, {
+    "tStartMs": 16400,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "why Koreans might find"
+    } ]
+  }, {
+    "tStartMs": 18866,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "small talk difficult."
+    } ]
+  }, {
+    "tStartMs": 21000,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "I'll be speaking casually again,"
+    } ]
+  }, {
+    "tStartMs": 22699,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "like I usually do."
+    } ]
+  }, {
+    "tStartMs": 24466,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "There's something I'm curious about."
+    } ]
+  }, {
+    "tStartMs": 26866,
+    "dDurationMs": 2934,
+    "segs": [ {
+      "utf8": "I'm not very good at small talk."
+    } ]
+  }, {
+    "tStartMs": 30633,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "But I wonder if it's just me,"
+    } ]
+  }, {
+    "tStartMs": 33866,
+    "dDurationMs": 3267,
+    "segs": [ {
+      "utf8": "or if it's a Korean thing,"
+    } ]
+  }, {
+    "tStartMs": 37133,
+    "dDurationMs": 4833,
+    "segs": [ {
+      "utf8": "or if people from other countries"
+    } ]
+  }, {
+    "tStartMs": 41966,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "find it hard too. Maybe everyone does."
+    } ]
+  }, {
+    "tStartMs": 44966,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "That's what I'm wondering."
+    } ]
+  }, {
+    "tStartMs": 47033,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "So, as you listen to my story today,"
+    } ]
+  }, {
+    "tStartMs": 50333,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "if any of it feels familiar,"
+    } ]
+  }, {
+    "tStartMs": 53266,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "let me know in the comments."
+    } ]
+  }, {
+    "tStartMs": 57300,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "When I was little,"
+    } ]
+  }, {
+    "tStartMs": 59533,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "I was pretty good at talking to people."
+    } ]
+  }, {
+    "tStartMs": 63500,
+    "dDurationMs": 2933,
+    "segs": [ {
+      "utf8": "I liked talking to people,"
+    } ]
+  }, {
+    "tStartMs": 66433,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "I guess you could say."
+    } ]
+  }, {
+    "tStartMs": 69566,
+    "dDurationMs": 2767,
+    "segs": [ {
+      "utf8": "I was quite talkative, and honestly,"
+    } ]
+  }, {
+    "tStartMs": 72333,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "I think I was pretty smart."
+    } ]
+  }, {
+    "tStartMs": 75400,
+    "dDurationMs": 2366,
+    "segs": [ {
+      "utf8": "Even when adults talked to me,"
+    } ]
+  }, {
+    "tStartMs": 77766,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "I wasn't scared. I'd answer confidently."
+    } ]
+  }, {
+    "tStartMs": 81199,
+    "dDurationMs": 3134,
+    "segs": [ {
+      "utf8": "I was a bold little kid"
+    } ]
+  }, {
+    "tStartMs": 84433,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "who didn't get embarrassed easily."
+    } ]
+  }, {
+    "tStartMs": 86900,
+    "dDurationMs": 5833,
+    "segs": [ {
+      "utf8": "But as I grew up and got older,"
+    } ]
+  }, {
+    "tStartMs": 92733,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "I started finding conversations"
+    } ]
+  }, {
+    "tStartMs": 96266,
+    "dDurationMs": 4134,
+    "segs": [ {
+      "utf8": "a little overwhelming,"
+    } ]
+  }, {
+    "tStartMs": 100400,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "and sometimes uncomfortable."
+    } ]
+  }, {
+    "tStartMs": 104166,
+    "dDurationMs": 2533,
+    "segs": [ {
+      "utf8": "When I think about why that is,"
+    } ]
+  }, {
+    "tStartMs": 106699,
+    "dDurationMs": 3601,
+    "segs": [ {
+      "utf8": "as a kid, I often just said things"
+    } ]
+  }, {
+    "tStartMs": 110300,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "without thinking. As I grew up,"
+    } ]
+  }, {
+    "tStartMs": 114300,
+    "dDurationMs": 5066,
+    "segs": [ {
+      "utf8": "I started overthinking"
+    } ]
+  }, {
+    "tStartMs": 119366,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "and being more suspicious."
+    } ]
+  }, {
+    "tStartMs": 121300,
+    "dDurationMs": 1133,
+    "segs": [ {
+      "utf8": "I'd wonder, \"Why is this person"
+    } ]
+  }, {
+    "tStartMs": 122433,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "saying this to me? What's their motive?\""
+    } ]
+  }, {
+    "tStartMs": 124566,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "\"What's the reason?\""
+    } ]
+  }, {
+    "tStartMs": 125900,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "Once I started thinking like that,"
+    } ]
+  }, {
+    "tStartMs": 129433,
+    "dDurationMs": 2567,
+    "segs": [ {
+      "utf8": "every little conversation"
+    } ]
+  }, {
+    "tStartMs": 132000,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "started weighing on my mind."
+    } ]
+  }, {
+    "tStartMs": 134566,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "I think that's how I changed."
+    } ]
+  }, {
+    "tStartMs": 137599,
+    "dDurationMs": 2734,
+    "segs": [ {
+      "utf8": "For example, when I take a taxi,"
+    } ]
+  }, {
+    "tStartMs": 140900,
+    "dDurationMs": 4066,
+    "segs": [ {
+      "utf8": "the driver sometimes makes small talk."
+    } ]
+  }, {
+    "tStartMs": 145699,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "They might ask,"
+    } ]
+  }, {
+    "tStartMs": 148333,
+    "dDurationMs": 3567,
+    "segs": [ {
+      "utf8": "\"What did you do over the weekend?\""
+    } ]
+  }, {
+    "tStartMs": 151900,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "or \"What are your plans for today?\""
+    } ]
+  }, {
+    "tStartMs": 153300,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I get questions like that sometimes."
+    } ]
+  }, {
+    "tStartMs": 156266,
+    "dDurationMs": 4234,
+    "segs": [ {
+      "utf8": "But honestly, I find that a bit tiring."
+    } ]
+  }, {
+    "tStartMs": 161300,
+    "dDurationMs": 5066,
+    "segs": [ {
+      "utf8": "I just want to put my AirPods in,"
+    } ]
+  }, {
+    "tStartMs": 166366,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "listen to music, and get where I'm going."
+    } ]
+  }, {
+    "tStartMs": 168966,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "But when the driver,"
+    } ]
+  }, {
+    "tStartMs": 172266,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "whether a man or a woman, keeps talking,"
+    } ]
+  }, {
+    "tStartMs": 175166,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "it can feel like a bit of a hassle."
+    } ]
+  }, {
+    "tStartMs": 177633,
+    "dDurationMs": 1833,
+    "segs": [ {
+      "utf8": "I probably sound like a bad person,"
+    } ]
+  }, {
+    "tStartMs": 179699,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "but I'm not, really."
+    } ]
+  }, {
+    "tStartMs": 181933,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "Just think of me as being honest."
+    } ]
+  }, {
+    "tStartMs": 184866,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "Another example is"
+    } ]
+  }, {
+    "tStartMs": 186933,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "when I go to a hair salon."
+    } ]
+  }, {
+    "tStartMs": 188366,
+    "dDurationMs": 4233,
+    "segs": [ {
+      "utf8": "In Korea, when a woman cuts her hair,"
+    } ]
+  }, {
+    "tStartMs": 192599,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "people often assume she's had a breakup."
+    } ]
+  }, {
+    "tStartMs": 198199,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "So, when I go to a salon"
+    } ]
+  }, {
+    "tStartMs": 200266,
+    "dDurationMs": 3034,
+    "segs": [ {
+      "utf8": "to get my hair cut,"
+    } ]
+  }, {
+    "tStartMs": 203866,
+    "dDurationMs": 1267,
+    "segs": [ {
+      "utf8": "the stylist asks,"
+    } ]
+  }, {
+    "tStartMs": 206099,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "\"Did you break up with someone?\""
+    } ]
+  }, {
+    "tStartMs": 207433,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "or \"Why are you cutting your hair today?\""
+    } ]
+  }, {
+    "tStartMs": 211599,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "Things like that."
+    } ]
+  }, {
+    "tStartMs": 213033,
+    "dDurationMs": 5033,
+    "segs": [ {
+      "utf8": "They're simple questions, but it's tiring."
+    } ]
+  }, {
+    "tStartMs": 219599,
+    "dDurationMs": 3701,
+    "segs": [ {
+      "utf8": "Apparently, some restaurants in Korea"
+    } ]
+  }, {
+    "tStartMs": 223300,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "even put up signs about this."
+    } ]
+  }, {
+    "tStartMs": 226233,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "\"If you'd like to chat,"
+    } ]
+  }, {
+    "tStartMs": 229666,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "please tick the box before coming in.\""
+    } ]
+  }, {
+    "tStartMs": 231833,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "They have things like that."
+    } ]
+  }, {
+    "tStartMs": 233466,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "Some restaurants try to understand"
+    } ]
+  }, {
+    "tStartMs": 236300,
+    "dDurationMs": 3266,
+    "segs": [ {
+      "utf8": "exactly what their customers want,"
+    } ]
+  }, {
+    "tStartMs": 240033,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "so they offer that option."
+    } ]
+  }, {
+    "tStartMs": 241699,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Though I've never been to one myself."
+    } ]
+  }, {
+    "tStartMs": 244033,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "Another reason I find small talk"
+    } ]
+  }, {
+    "tStartMs": 246533,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "uncomfortable is that I don't know"
+    } ]
+  }, {
+    "tStartMs": 250533,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "what the other person"
+    } ]
+  }, {
+    "tStartMs": 252333,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "might be sensitive about."
+    } ]
+  }, {
+    "tStartMs": 253966,
+    "dDurationMs": 4467,
+    "segs": [ {
+      "utf8": "For example, with my high school friends,"
+    } ]
+  }, {
+    "tStartMs": 258433,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "I know the kinds of things"
+    } ]
+  }, {
+    "tStartMs": 261800,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "that might upset them."
+    } ]
+  }, {
+    "tStartMs": 263766,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "We know each other's boundaries,"
+    } ]
+  }, {
+    "tStartMs": 266933,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "so it's easy to talk."
+    } ]
+  }, {
+    "tStartMs": 271699,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "But when I make small talk"
+    } ]
+  }, {
+    "tStartMs": 274533,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "with someone I don't know,"
+    } ]
+  }, {
+    "tStartMs": 276800,
+    "dDurationMs": 3066,
+    "segs": [ {
+      "utf8": "I don't know what they're sensitive about,"
+    } ]
+  }, {
+    "tStartMs": 279866,
+    "dDurationMs": 2567,
+    "segs": [ {
+      "utf8": "or what they dislike."
+    } ]
+  }, {
+    "tStartMs": 282466,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Since I don't know any of that,"
+    } ]
+  }, {
+    "tStartMs": 284066,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "I end up being careful about what I say."
+    } ]
+  }, {
+    "tStartMs": 288133,
+    "dDurationMs": 1133,
+    "segs": [ {
+      "utf8": "And as I'm talking,"
+    } ]
+  }, {
+    "tStartMs": 289566,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "I worry, \"What if I upset them?\""
+    } ]
+  }, {
+    "tStartMs": 291633,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "When that thought is in my head,"
+    } ]
+  }, {
+    "tStartMs": 294033,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "it gets harder and harder to speak."
+    } ]
+  }, {
+    "tStartMs": 298333,
+    "dDurationMs": 1033,
+    "segs": [ {
+      "utf8": "Are you like that too?"
+    } ]
+  }, {
+    "tStartMs": 300033,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "But a while ago,"
+    } ]
+  }, {
+    "tStartMs": 302900,
+    "dDurationMs": 2866,
+    "segs": [ {
+      "utf8": "I went on a trip to the US."
+    } ]
+  }, {
+    "tStartMs": 305766,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "People there would say hello"
+    } ]
+  }, {
+    "tStartMs": 307966,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "even in the elevator."
+    } ]
+  }, {
+    "tStartMs": 311000,
+    "dDurationMs": 4099,
+    "segs": [ {
+      "utf8": "A complete stranger said hello to me,"
+    } ]
+  }, {
+    "tStartMs": 315099,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "and it actually made me feel good."
+    } ]
+  }, {
+    "tStartMs": 318266,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I thought they were so friendly."
+    } ]
+  }, {
+    "tStartMs": 322099,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "Anyway, that's why"
+    } ]
+  }, {
+    "tStartMs": 324966,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "I really don't like awkwardness."
+    } ]
+  }, {
+    "tStartMs": 327466,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "But honestly, I think"
+    } ]
+  }, {
+    "tStartMs": 329733,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "I may have been an extreme case."
+    } ]
+  }, {
+    "tStartMs": 331533,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "The reason I think I might've struggled"
+    } ]
+  }, {
+    "tStartMs": 335133,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "more than the average Korean"
+    } ]
+  }, {
+    "tStartMs": 336666,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "is that,"
+    } ]
+  }, {
+    "tStartMs": 339300,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "until about two years ago,"
+    } ]
+  }, {
+    "tStartMs": 343166,
+    "dDurationMs": 1967,
+    "segs": [ {
+      "utf8": "I was a researcher."
+    } ]
+  }, {
+    "tStartMs": 345533,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "I worked in scientific research,"
+    } ]
+  }, {
+    "tStartMs": 348433,
+    "dDurationMs": 2433,
+    "segs": [ {
+      "utf8": "and I often worked day and night."
+    } ]
+  }, {
+    "tStartMs": 351766,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "Leaving at 3 or 4 a.m. was normal."
+    } ]
+  }, {
+    "tStartMs": 356699,
+    "dDurationMs": 2301,
+    "segs": [ {
+      "utf8": "It felt like I was working alone every day."
+    } ]
+  }, {
+    "tStartMs": 359066,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "I barely talked to anyone."
+    } ]
+  }, {
+    "tStartMs": 362766,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "I'd only talk to the friends"
+    } ]
+  }, {
+    "tStartMs": 366666,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "and colleagues I worked with,"
+    } ]
+  }, {
+    "tStartMs": 369233,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "maybe three or four people at most."
+    } ]
+  }, {
+    "tStartMs": 371400,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "It was a pretty closed-off environment."
+    } ]
+  }, {
+    "tStartMs": 375466,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "Basically, every day,"
+    } ]
+  }, {
+    "tStartMs": 381066,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "I was surrounded by the same people,"
+    } ]
+  }, {
+    "tStartMs": 382699,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "only ever talking to them."
+    } ]
+  }, {
+    "tStartMs": 384366,
+    "dDurationMs": 3233,
+    "segs": [ {
+      "utf8": "And as a result,"
+    } ]
+  }, {
+    "tStartMs": 387599,
+    "dDurationMs": 2034,
+    "segs": [ {
+      "utf8": "talking to someone new"
+    } ]
+  }, {
+    "tStartMs": 389900,
+    "dDurationMs": 1233,
+    "segs": [ {
+      "utf8": "became harder and harder."
+    } ]
+  }, {
+    "tStartMs": 392133,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "That was the environment I used to be in."
+    } ]
+  }, {
+    "tStartMs": 395900,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "So, take a blind date, for example."
+    } ]
+  }, {
+    "tStartMs": 399666,
+    "dDurationMs": 2467,
+    "segs": [ {
+      "utf8": "Even on a blind date,"
+    } ]
+  }, {
+    "tStartMs": 403933,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "we'd go into the restaurant together,"
+    } ]
+  }, {
+    "tStartMs": 407333,
+    "dDurationMs": 1567,
+    "segs": [ {
+      "utf8": "look at the menu,"
+    } ]
+  }, {
+    "tStartMs": 408933,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "and order, right?"
+    } ]
+  }, {
+    "tStartMs": 411099,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "But after ordering,"
+    } ]
+  }, {
+    "tStartMs": 413266,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "waiting for the food was so awkward."
+    } ]
+  }, {
+    "tStartMs": 417800,
+    "dDurationMs": 3799,
+    "segs": [ {
+      "utf8": "We'd sip water and try to talk,"
+    } ]
+  }, {
+    "tStartMs": 421599,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "but with the food still not there,"
+    } ]
+  }, {
+    "tStartMs": 425500,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "it was so awkward"
+    } ]
+  }, {
+    "tStartMs": 429699,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "that I think I started shaking."
+    } ]
+  }, {
+    "tStartMs": 431733,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "I was actually shaking."
+    } ]
+  }, {
+    "tStartMs": 433166,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "Then the guy asked me,"
+    } ]
+  }, {
+    "tStartMs": 436133,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "\"Seosi, are you nervous right now?\""
+    } ]
+  }, {
+    "tStartMs": 439733,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "That's what he said."
+    } ]
+  }, {
+    "tStartMs": 441466,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "That's how much"
+    } ]
+  }, {
+    "tStartMs": 445666,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "I'd lost my ability"
+    } ]
+  }, {
+    "tStartMs": 448500,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "to talk to other people."
+    } ]
+  }, {
+    "tStartMs": 450766,
+    "dDurationMs": 3534,
+    "segs": [ {
+      "utf8": "Now, though, I've learned a bit,"
+    } ]
+  }, {
+    "tStartMs": 454333,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "so small talk feels easier."
+    } ]
+  }, {
+    "tStartMs": 456666,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "I've gotten much better than before."
+    } ]
+  }, {
+    "tStartMs": 460266,
+    "dDurationMs": 2034,
+    "segs": [ {
+      "utf8": "But back then,"
+    } ]
+  }, {
+    "tStartMs": 462333,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I couldn't stand that awkward atmosphere."
+    } ]
+  }, {
+    "tStartMs": 465266,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "And I don't know why,"
+    } ]
+  }, {
+    "tStartMs": 468699,
+    "dDurationMs": 2667,
+    "segs": [ {
+      "utf8": "but I really hated silence."
+    } ]
+  }, {
+    "tStartMs": 472366,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "Do you know the Korean word \"chimmuk\"?"
+    } ]
+  }, {
+    "tStartMs": 474699,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "It means a moment"
+    } ]
+  }, {
+    "tStartMs": 477099,
+    "dDurationMs": 2067,
+    "segs": [ {
+      "utf8": "when nobody is saying anything: silence."
+    } ]
+  }, {
+    "tStartMs": 479466,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Because silence feels so awkward,"
+    } ]
+  }, {
+    "tStartMs": 482266,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "when I'm with my friends,"
+    } ]
+  }, {
+    "tStartMs": 485333,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "I'm always trying"
+    } ]
+  }, {
+    "tStartMs": 487599,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "to make them laugh."
+    } ]
+  }, {
+    "tStartMs": 491333,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "If nobody laughs,"
+    } ]
+  }, {
+    "tStartMs": 494233,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I feel like it's my fault."
+    } ]
+  }, {
+    "tStartMs": 496266,
+    "dDurationMs": 3167,
+    "segs": [ {
+      "utf8": "So I keep trying"
+    } ]
+  }, {
+    "tStartMs": 499433,
+    "dDurationMs": 3567,
+    "segs": [ {
+      "utf8": "to crack jokes,"
+    } ]
+  }, {
+    "tStartMs": 503000,
+    "dDurationMs": 2866,
+    "segs": [ {
+      "utf8": "mess around, and tease my friends."
+    } ]
+  }, {
+    "tStartMs": 505899,
+    "dDurationMs": 2401,
+    "segs": [ {
+      "utf8": "It's because I hate awkwardness."
+    } ]
+  }, {
+    "tStartMs": 509433,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "Anyway, because of that,"
+    } ]
+  }, {
+    "tStartMs": 512699,
+    "dDurationMs": 3534,
+    "segs": [ {
+      "utf8": "I often went a bit over the top."
+    } ]
+  }, {
+    "tStartMs": 516866,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "Because I hated the silence."
+    } ]
+  }, {
+    "tStartMs": 519600,
+    "dDurationMs": 3299,
+    "segs": [ {
+      "utf8": "Anyway, the sun was too bright, so I moved."
+    } ]
+  }, {
+    "tStartMs": 523300,
+    "dDurationMs": 2399,
+    "segs": [ {
+      "utf8": "Anyway, I also used to"
+    } ]
+  }, {
+    "tStartMs": 525699,
+    "dDurationMs": 2967,
+    "segs": [ {
+      "utf8": "really hate phone calls."
+    } ]
+  }, {
+    "tStartMs": 528866,
+    "dDurationMs": 3767,
+    "segs": [ {
+      "utf8": "Calls with a specific purpose"
+    } ]
+  }, {
+    "tStartMs": 532633,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "were fine, but calls just to chat"
+    } ]
+  }, {
+    "tStartMs": 536166,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "were so tiring."
+    } ]
+  }, {
+    "tStartMs": 539066,
+    "dDurationMs": 1867,
+    "segs": [ {
+      "utf8": "I mean, watching me here,"
+    } ]
+  }, {
+    "tStartMs": 540933,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "you might think I'm a good talker,"
+    } ]
+  }, {
+    "tStartMs": 542866,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "that I'm great at small talk,"
+    } ]
+  }, {
+    "tStartMs": 545933,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "and that I'd be super outgoing on the MBTI."
+    } ]
+  }, {
+    "tStartMs": 549566,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "But actually,"
+    } ]
+  }, {
+    "tStartMs": 550666,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "I'm more of a nerd."
+    } ]
+  }, {
+    "tStartMs": 554033,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "I'm a bit different"
+    } ]
+  }, {
+    "tStartMs": 557866,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "from most girls. I'm not that into"
+    } ]
+  }, {
+    "tStartMs": 560033,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "chatting. I prefer being at home,"
+    } ]
+  }, {
+    "tStartMs": 562333,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "spending time alone and thinking."
+    } ]
+  }, {
+    "tStartMs": 564566,
+    "dDurationMs": 1333,
+    "segs": [ {
+      "utf8": "That's the kind of person I am."
+    } ]
+  }, {
+    "tStartMs": 567533,
+    "dDurationMs": 2333,
+    "segs": [ {
+      "utf8": "So, because of that,"
+    } ]
+  }, {
+    "tStartMs": 569866,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "when a female friend calls me"
+    } ]
+  }, {
+    "tStartMs": 572933,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "and tells me all about her life,"
+    } ]
+  }, {
+    "tStartMs": 576100,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "it can be really tiring sometimes."
+    } ]
+  }, {
+    "tStartMs": 578433,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "I guess you could"
+    } ]
+  }, {
+    "tStartMs": 579333,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "call that small talk too."
+    } ]
+  }, {
+    "tStartMs": 582199,
+    "dDurationMs": 2801,
+    "segs": [ {
+      "utf8": "I wasn't very good at that."
+    } ]
+  }, {
+    "tStartMs": 585333,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "But I've gotten much better now."
+    } ]
+  }, {
+    "tStartMs": 586966,
+    "dDurationMs": 3134,
+    "segs": [ {
+      "utf8": "Actually, I've memorized responses."
+    } ]
+  }, {
+    "tStartMs": 590500,
+    "dDurationMs": 2866,
+    "segs": [ {
+      "utf8": "I made a list in my notes app."
+    } ]
+  }, {
+    "tStartMs": 594733,
+    "dDurationMs": 1367,
+    "segs": [ {
+      "utf8": "If a friend says this,"
+    } ]
+  }, {
+    "tStartMs": 596566,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "I'll say that."
+    } ]
+  }, {
+    "tStartMs": 598100,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "Practicing like that"
+    } ]
+  }, {
+    "tStartMs": 599699,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "actually made things easier."
+    } ]
+  }, {
+    "tStartMs": 602399,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "So, the way I see it,"
+    } ]
+  }, {
+    "tStartMs": 603933,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "small talk takes some practice too."
+    } ]
+  }, {
+    "tStartMs": 607833,
+    "dDurationMs": 866,
+    "segs": [ {
+      "utf8": "Or am I wrong?"
+    } ]
+  }, {
+    "tStartMs": 608699,
+    "dDurationMs": 2101,
+    "segs": [ {
+      "utf8": "Do you just do it spontaneously?"
+    } ]
+  }, {
+    "tStartMs": 613300,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "Anyway, that's what I think."
+    } ]
+  }, {
+    "tStartMs": 615866,
+    "dDurationMs": 1734,
+    "segs": [ {
+      "utf8": "Oh, and sometimes,"
+    } ]
+  }, {
+    "tStartMs": 617600,
+    "dDurationMs": 2766,
+    "segs": [ {
+      "utf8": "when I say I'm bad at small talk,"
+    } ]
+  }, {
+    "tStartMs": 620366,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "quite a few people say it's cute."
+    } ]
+  }, {
+    "tStartMs": 623766,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "I don't mean to be, but it makes me happy."
+    } ]
+  }, {
+    "tStartMs": 628333,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "Knowing there are people"
+    } ]
+  }, {
+    "tStartMs": 631366,
+    "dDurationMs": 3067,
+    "segs": [ {
+      "utf8": "who like this nerdy side of me"
+    } ]
+  }, {
+    "tStartMs": 634433,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "makes me happy sometimes."
+    } ]
+  }, {
+    "tStartMs": 636500,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "And there's something else."
+    } ]
+  }, {
+    "tStartMs": 639699,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "Compared with talking to Koreans,"
+    } ]
+  }, {
+    "tStartMs": 641399,
+    "dDurationMs": 1934,
+    "segs": [ {
+      "utf8": "talking to people from other countries"
+    } ]
+  }, {
+    "tStartMs": 643333,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "feels a little easier."
+    } ]
+  }, {
+    "tStartMs": 646566,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "Because with people from other countries,"
+    } ]
+  }, {
+    "tStartMs": 649699,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "the conversation follows a familiar pattern."
+    } ]
+  }, {
+    "tStartMs": 651766,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "For example, when I first meet"
+    } ]
+  }, {
+    "tStartMs": 654566,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "someone from abroad, we'd speak Korean."
+    } ]
+  }, {
+    "tStartMs": 658100,
+    "dDurationMs": 3299,
+    "segs": [ {
+      "utf8": "And if their Korean is really good,"
+    } ]
+  }, {
+    "tStartMs": 661833,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "I'll say,"
+    } ]
+  }, {
+    "tStartMs": 663766,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "\"Your Korean is really good!\""
+    } ]
+  }, {
+    "tStartMs": 665100,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "When I say that,"
+    } ]
+  }, {
+    "tStartMs": 667433,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "the responses are pretty predictable."
+    } ]
+  }, {
+    "tStartMs": 668966,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "Some say, \"Oh, not really!\""
+    } ]
+  }, {
+    "tStartMs": 671866,
+    "dDurationMs": 967,
+    "segs": [ {
+      "utf8": "That's one response."
+    } ]
+  }, {
+    "tStartMs": 672866,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "Others say, \"Thank you!\""
+    } ]
+  }, {
+    "tStartMs": 675033,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "That's another one."
+    } ]
+  }, {
+    "tStartMs": 676500,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "So, since conversations like these"
+    } ]
+  }, {
+    "tStartMs": 679533,
+    "dDurationMs": 1933,
+    "segs": [ {
+      "utf8": "follow a familiar pattern, I feel at ease."
+    } ]
+  }, {
+    "tStartMs": 681800,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "And the next question comes naturally."
+    } ]
+  }, {
+    "tStartMs": 685000,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "\"How long have you been studying Korean?\""
+    } ]
+  }, {
+    "tStartMs": 687633,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "Everyone has an answer to that."
+    } ]
+  }, {
+    "tStartMs": 692166,
+    "dDurationMs": 2634,
+    "segs": [ {
+      "utf8": "\"What made you start learning Korean?\""
+    } ]
+  }, {
+    "tStartMs": 695000,
+    "dDurationMs": 5633,
+    "segs": [ {
+      "utf8": "As the conversation keeps going like that,"
+    } ]
+  }, {
+    "tStartMs": 701366,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "I guess you could say"
+    } ]
+  }, {
+    "tStartMs": 703533,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "I'm making pretty good small talk."
+    } ]
+  }, {
+    "tStartMs": 706733,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "That's how I've done it, I guess."
+    } ]
+  }, {
+    "tStartMs": 709600,
+    "dDurationMs": 1433,
+    "segs": [ {
+      "utf8": "But there's one catch."
+    } ]
+  }, {
+    "tStartMs": 711033,
+    "dDurationMs": 3033,
+    "segs": [ {
+      "utf8": "Talking to people from other countries"
+    } ]
+  }, {
+    "tStartMs": 714100,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "feels easy, but deep conversations don't."
+    } ]
+  }, {
+    "tStartMs": 719066,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "I guess that's only natural."
+    } ]
+  }, {
+    "tStartMs": 720266,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "If I went abroad, I'd struggle too"
+    } ]
+  }, {
+    "tStartMs": 723699,
+    "dDurationMs": 4467,
+    "segs": [ {
+      "utf8": "to speak to people in their language."
+    } ]
+  }, {
+    "tStartMs": 728166,
+    "dDurationMs": 3934,
+    "segs": [ {
+      "utf8": "When I talk to people from other countries,"
+    } ]
+  }, {
+    "tStartMs": 732100,
+    "dDurationMs": 2266,
+    "segs": [ {
+      "utf8": "I make an effort to use simpler words"
+    } ]
+  }, {
+    "tStartMs": 734366,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "and easier verbs,"
+    } ]
+  }, {
+    "tStartMs": 737466,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "to help them follow along."
+    } ]
+  }, {
+    "tStartMs": 741566,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "At first, the conversation flows,"
+    } ]
+  }, {
+    "tStartMs": 744100,
+    "dDurationMs": 1533,
+    "segs": [ {
+      "utf8": "but as it goes on,"
+    } ]
+  }, {
+    "tStartMs": 745633,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "I often find it hard"
+    } ]
+  }, {
+    "tStartMs": 748199,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "to get into deeper topics."
+    } ]
+  }, {
+    "tStartMs": 750966,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "Still, I feel more comfortable with them."
+    } ]
+  }, {
+    "tStartMs": 753633,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "So I enjoy talking to people from abroad."
+    } ]
+  }, {
+    "tStartMs": 756666,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "It's fun."
+    } ]
+  }, {
+    "tStartMs": 758266,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Wait, how did we get here"
+    } ]
+  }, {
+    "tStartMs": 759399,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "from talking about small talk?"
+    } ]
+  }, {
+    "tStartMs": 761066,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "Anyway, I'll leave it there for today."
+    } ]
+  }, {
+    "tStartMs": 764199,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "I feel like today,"
+    } ]
+  }, {
+    "tStartMs": 767899,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "I've talked a bit too much about myself."
+    } ]
+  }, {
+    "tStartMs": 769399,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "It's a little embarrassing, but"
+    } ]
+  }, {
+    "tStartMs": 770666,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "I'm not a weird person."
+    } ]
+  }, {
+    "tStartMs": 773000,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "I'm just a little shy."
+    } ]
+  }, {
+    "tStartMs": 775933,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Anyway, thanks for listening to my story."
+    } ]
+  }, {
+    "tStartMs": 778800,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "Next time, I'll block out the sunlight."
+    } ]
+  }, {
+    "tStartMs": 782899,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 783933,
+    "dDurationMs": 1766,
+    "segs": [ {
+      "utf8": "Thanks again for listening today."
+    } ]
+  }, {
+    "tStartMs": 786033,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "I'll be back with another fun episode."
+    } ]
+  }, {
+    "tStartMs": 788833,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Bye!"
+    } ]
+  } ]
+}
