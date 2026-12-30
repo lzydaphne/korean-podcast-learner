@@ -195,7 +195,8 @@ data/videos/<video id>/
 - `/v/:id/watch` (邊看邊學): the player with the subtitle overlay. A click on
   a word or a grammar tag pauses the video and shows the entry. The side
   panel shows the current sentence and the transcript. 先聽再看 hides the
-  current sentence until it is revealed and implies 每句暫停.
+  current sentence until it is revealed and implies 每句暫停. The Chinese
+  stays in view while 中文字幕 is on.
 - The list of common words is computed in the frontend (`lib/words.ts`):
   at build time for the hosted copy, on opening the page elsewhere.
 - **GPT** beside a transcript sentence is a link to the user's own ChatGPT
