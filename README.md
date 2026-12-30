@@ -101,27 +101,26 @@ You can then learn in two ways:
   after another. **星號卡片** lists the hard sentences of all videos.
   A menu sets the playback speed, from 0.5 to 1.25 times. It is remembered.
 
-If the Haru Chrome extension (1.18.9 or later) is on, a **＋ Haru** button
-appears next to every sentence of the video, word, grammar pattern, and
-example sentence. It saves that item as a Haru flashcard with the
+A **＋ Haru** button stands next to every sentence of the video, word,
+grammar pattern, and example sentence. It saves that item as a Haru flashcard with the
 explanation that the app already has, as the matching Haru type: a 單字
 card with the part of speech, usage, example, and a cloze of the example
 when the word appears in it unchanged; a 文法 card with how the pattern
 connects and what it means; a 句子 card with the explanations of its words
-and patterns, and a link to its moment in the video. The extension talks to the page through
-`window.postMessage` and accepts a save only from a click. Without the
-extension, the buttons stay hidden. The code is in `src/lib/haru.ts`.
+and patterns, and a link to its moment in the video. The cards are built in
+`src/lib/haru.ts`.
 
 Every sentence of the transcript also has a copy button (the Korean text)
 and a **GPT** button. **GPT** opens a new chat in your own ChatGPT with a
 question about the sentence filled in; you press send. It costs this app
 nothing. The question is in `src/lib/ask.ts`.
 
-The hosted copy, and so a phone, needs no extension: its **＋ Haru** button
-saves the card to the Haru account with that key, and the page stays open.
+The button needs no extension, on the hosted copy and on your computer
+alike. It saves the card to the Haru account with that key, and the page
+stays open.
 Haru shows the card the next time it is opened. The first card in a browser
-goes to Haru to get the key, comes back by itself, and is then saved. This
-needs Haru 1.35. The code is in `src/lib/haruAccount.ts`.
+goes to Haru to get the key, comes back, and is then saved. For the copy on
+your computer, Haru asks once before it gives the key. This needs Haru 1.35. The code is in `src/lib/haruAccount.ts`.
 
 See `plan.md` for the design.
 
@@ -334,7 +333,7 @@ refuses to overwrite an analysis of this computer that is not pushed yet.
 `make site` builds a copy of the app that needs no backend: the pages and
 the finished analyses as plain files, in `frontend/dist-site/`. It is for
 studying on a phone or another computer. Adding, deleting, and syncing
-videos, downloading a video, and the Haru buttons are left out; new videos
+videos, and downloading a video are left out; new videos
 are still analyzed on your computer.
 
 `.github/workflows/site.yml` builds it on every push of `korean` that

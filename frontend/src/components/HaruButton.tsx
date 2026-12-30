@@ -1,14 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useOutletContext } from 'react-router-dom'
-import {
-  haruAvailable,
-  saveToHaru,
-  type CardVideo,
-  type HaruCard,
-} from '../lib/haru'
+import type { CardVideo, HaruCard } from '../lib/haru'
 import { addToHaru } from '../lib/haruAccount'
-import { READ_ONLY } from '../lib/site'
-import { haruKey } from '../lib/starSync'
 import type { ReadyVideo } from '../types/video'
 
 interface Props {
@@ -22,15 +15,9 @@ interface Props {
 
 type State = 'idle' | 'saving' | 'saved' | 'error'
 
-const MISSING =
-  '沒有連上 Haru 擴充功能。請到擴充功能頁重新載入 Haru（1.18.9 以上），再重新整理這一頁。'
 const NOTE_MS = 5000
 
-/**
- * Save to Haru without leaving the page. The extension answers only pages on
- * this computer or its network. Elsewhere, and so on a phone, the card goes
- * to the Haru account.
- */
+/** Save to the Haru account without leaving the page. */
 export default function HaruButton(props: Props) {
   if (props.text !== undefined && !/[가-힣]/.test(props.text)) {
     return null
@@ -64,20 +51,10 @@ function SaveButton({ card, label }: Props) {
   async function save() {
     setState('saving')
     try {
-      if (READ_ONLY || !(await haruAvailable())) {
-        if (!READ_ONLY && !haruKey()) {
-          report('error', MISSING)
-        } else if (await addToHaru([build()])) {
-          report('saved', '已收藏到 Haru')
-        }
-        return
+      // False when the page leaves for Haru to connect first.
+      if (await addToHaru([build()])) {
+        report('saved', '已收藏到 Haru')
       }
-      const result = await saveToHaru([build()])
-      report(
-        'saved',
-        result.syncWarning ||
-          (result.added > 0 ? '已收藏到 Haru' : '已收藏過了'),
-      )
     } catch (error) {
       report('error', error instanceof Error ? error.message : '收藏失敗')
     }

@@ -9,7 +9,7 @@ import type {
 /** What a card needs from its video: the link and the explanations. */
 export type CardVideo = Pick<ReadyVideo, 'url' | 'vocabulary' | 'grammar'>
 
-/** A card for Haru, the user's flashcard extension. */
+/** A card for Haru, the user's flashcard site. */
 export interface HaruCard {
   korean: string
   chinese: string
@@ -32,17 +32,6 @@ export interface HaruVocabulary {
   cloze: string
   answer: string
 }
-
-export interface HaruResult {
-  added: number
-  duplicates: number
-  syncWarning: string
-}
-
-const PAGE = 'korean-podcast-learner'
-const EXTENSION = 'haru-podcast-bridge'
-const HELLO_MS = 1500
-const CAPTURE_MS = 30000
 
 /** The video link that starts at `seconds`, or the link itself. */
 export function sourceAt(url: string, seconds?: number): string {
@@ -150,78 +139,5 @@ export function grammarCard(entry: GrammarEntry, url: string): HaruCard {
     notes: notes.filter(Boolean).join('\n'),
     kind: 'grammar',
     source: url,
-  }
-}
-
-interface BridgeReply {
-  source?: string
-  id?: string
-  type?: string
-  ready?: boolean
-  error?: string
-  added?: number
-  duplicates?: number
-  syncWarning?: string
-}
-
-let counter = 0
-
-/** Send one message to the extension and wait for its reply. */
-function ask(
-  message: object,
-  timeout: number,
-): Promise<BridgeReply | null> {
-  const id = `${Date.now()}-${++counter}`
-  return new Promise((resolve) => {
-    const done = (value: BridgeReply | null) => {
-      window.removeEventListener('message', listen)
-      clearTimeout(timer)
-      resolve(value)
-    }
-    const listen = (event: MessageEvent<BridgeReply>) => {
-      const data = event.data
-      if (
-        event.source === window &&
-        data?.source === EXTENSION &&
-        data.id === id
-      ) {
-        done(data)
-      }
-    }
-    const timer = setTimeout(() => done(null), timeout)
-    window.addEventListener('message', listen)
-    window.postMessage({ source: PAGE, id, ...message }, location.origin)
-  })
-}
-
-let detected: Promise<boolean> | null = null
-
-/**
- * Whether the Haru extension is installed with the podcast bridge. A miss is
- * not kept: the extension may be turned on after the page was opened.
- */
-export function haruAvailable(): Promise<boolean> {
-  detected ??= ask({ type: 'hello' }, HELLO_MS).then((reply) => {
-    if (!reply?.ready) {
-      detected = null
-    }
-    return !!reply?.ready
-  })
-  return detected
-}
-
-/** Save cards to Haru. Call it from a click: the extension checks. */
-export async function saveToHaru(cards: HaruCard[]): Promise<HaruResult> {
-  const reply = await ask({ type: 'capture', cards }, CAPTURE_MS)
-  if (!reply) {
-    throw new Error('Haru 沒有回應，請確認擴充功能已啟用。')
-  }
-  if (reply.error) {
-    throw new Error(reply.error)
-  }
-  return {
-    added: reply.added ?? 0,
-    duplicates: reply.duplicates ?? 0,
-    syncWarning: reply.syncWarning ?? '',
   }
 }

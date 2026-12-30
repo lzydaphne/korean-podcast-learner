@@ -1359,3 +1359,38 @@ test('the home page says why the app did not update itself', async ({
   await page.goto('/')
   await expect(page.getByText('自動更新：新版本需要安裝套件。')).toBeVisible()
 })
+
+test('the first card saved to Haru connects it, without an extension', async ({
+  page,
+}) => {
+  const saved: { korean: string }[] = []
+  await page.route('https://haruharukorean.netlify.app/', (route) =>
+    route.fulfill({
+      contentType: 'text/html',
+      body: `<script>
+        const { back, state } = JSON.parse(
+          decodeURIComponent(location.hash.slice('#podcast='.length)))
+        location.href = back + '#haru-stars=key.' + state
+      </script>`,
+    }),
+  )
+  await page.route('**/podcast-stars?mode=sync', (route) =>
+    route.fulfill({ json: { lists: {} } }),
+  )
+  await page.route('**/podcast-stars?mode=add', (route) => {
+    saved.push(...route.request().postDataJSON().cards)
+    return route.fulfill({ json: { saved: 1 } })
+  })
+  await page.goto('/v/abcdefghijk/watch')
+  const button = page.getByRole('button', { name: /收藏.*到 Haru/ }).first()
+
+  await button.click()
+  await expect(page.getByText('已收藏到 Haru。之後')).toBeVisible()
+  await expect(page).toHaveURL(/\/v\/abcdefghijk\/watch$/)
+  expect(saved).toHaveLength(1)
+
+  // Connected now: the next one is saved in place.
+  await button.click()
+  await expect(page.getByText('已收藏到 Haru', { exact: true })).toBeVisible()
+  expect(saved).toHaveLength(2)
+})
