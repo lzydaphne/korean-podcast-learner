@@ -831,6 +831,16 @@ test('listen first hides each sentence until it is revealed', async ({
   expect(await page.evaluate('window.rate')).toBe(0.75)
 
   await page.getByRole('switch', { name: '先聽再看' }).click()
+  // The Chinese stays while its switch is on. Only the Korean is hidden.
+  await expect(panel.getByText('不小心看到貓了。')).toBeVisible()
+  await expect(panel.locator('[data-word]')).toHaveCount(0)
+  await page.evaluate('window.time = 1')
+  await page.getByRole('button', { name: '播放', exact: true }).click()
+  await expect(page.getByTestId('subtitle')).toHaveText('不小心看到貓了。')
+  await page.getByRole('button', { name: '暫停', exact: true }).click()
+  await page.evaluate('window.time = 0; window.pauses = 0')
+
+  await page.getByRole('switch', { name: '中文字幕' }).click()
   await expect(panel.getByText('不小心看到貓了。')).toBeHidden()
   await expect(panel.locator('[data-word]')).toHaveCount(0)
 
@@ -845,7 +855,8 @@ test('listen first hides each sentence until it is revealed', async ({
 
   await panel.getByRole('button', { name: '揭曉這一句' }).click()
   await expect(panel.getByText('不小心看到貓了。')).toBeVisible()
-  await expect(page.getByTestId('subtitle')).toContainText('不小心看到貓了。')
+  await expect(panel.locator('[data-word]').first()).toBeVisible()
+  await expect(page.getByTestId('subtitle')).toBeVisible()
 
   // The next sentence is hidden again, also after a reload.
   await page.keyboard.press('d')

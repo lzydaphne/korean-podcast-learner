@@ -94,8 +94,10 @@ You can then learn in two ways:
   **每句暫停** (or the P key) pauses at the end of every sentence; press
   play for the next one. The setting is remembered.
   **先聽再看** hides each sentence, in the subtitles and beside the video,
-  and pauses at its end. **揭曉這一句** (or the W key) shows it. The
-  transcript tab still shows everything.
+  and pauses at its end. **揭曉這一句** (or the W key) shows it. With
+  **中文字幕** on, the Chinese stays in view and only the Korean is hidden,
+  so you can try to translate it first. The transcript tab still shows
+  everything.
   The star beside a sentence (or the F key) adds it to **難句**, the list
   of sentences that are hard to hear. **只聽難句** plays only those, one
   after another. **星號卡片** lists the hard sentences of all videos.

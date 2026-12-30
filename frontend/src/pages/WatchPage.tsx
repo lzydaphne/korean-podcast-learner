@@ -299,6 +299,8 @@ export default function WatchPage() {
   const shownIndex = Math.max(currentIndex, 0)
   const current: Segment | undefined = segments[shownIndex]
   const hidden = listenFirst && revealed !== shownIndex
+  // Chinese that is switched on stays, to try saying it in Korean.
+  const zhOnly = hidden && showZh && !!current?.zh
   const reveal = useCallback(() => setRevealed(shownIndex), [shownIndex])
   const currentGrammar = useMemo(
     () =>
@@ -533,7 +535,11 @@ export default function WatchPage() {
             </div>
           )}
           {current && hidden && fullscreen && (
-            <div className="pointer-events-none absolute inset-x-0 bottom-[14%] flex justify-center">
+            <div
+              className={`pointer-events-none absolute inset-x-0 flex justify-center ${
+                zhOnly && !atTop ? 'top-[12%]' : 'bottom-[14%]'
+              }`}
+            >
               <button
                 type="button"
                 className="pointer-events-auto min-h-12 rounded-xl bg-black/75 px-6 font-semibold text-white"
@@ -543,17 +549,19 @@ export default function WatchPage() {
               </button>
             </div>
           )}
-          {current && !hidden && (speaking || (listenFirst && !playing)) && (
-            <SubtitleOverlay
-              segment={current}
-              grammar={currentGrammar}
-              showKo={showKo}
-              showZh={showZh}
-              atTop={atTop}
-              selection={selection}
-              onSelect={select}
-            />
-          )}
+          {current &&
+            (!hidden || zhOnly) &&
+            (speaking || (listenFirst && !playing)) && (
+              <SubtitleOverlay
+                segment={current}
+                grammar={currentGrammar}
+                showKo={showKo && !hidden}
+                showZh={showZh}
+                atTop={atTop}
+                selection={selection}
+                onSelect={select}
+              />
+            )}
           {fullscreen && detail && (
             <div className="absolute top-4 right-4 max-h-[70%] w-88 max-w-[45%] overflow-y-auto rounded-xl bg-card p-4 shadow-2xl">
               {detail}
@@ -659,7 +667,7 @@ export default function WatchPage() {
         </div>
         <p className="mt-2 text-xs text-muted">
           {listenFirst
-            ? '先聽再看：每句播完會暫停，聽完再揭曉文字，按播放聽下一句。'
+            ? '先聽再看：每句播完會暫停，聽完再揭曉韓文，按播放聽下一句。開著中文字幕，就能先看中文試著翻成韓文。'
             : '點字幕裡的單字或文法標籤，影片會暫停並顯示解說。'}
           <span className="hidden lg:inline">
             拖曳影片右邊的直條可以調整影片大小。快捷鍵：空白鍵
@@ -728,9 +736,13 @@ export default function WatchPage() {
               <span className="grid h-14 w-14 place-items-center rounded-full bg-accent-soft text-accent">
                 <Icon name="ear" className="h-7 w-7" />
               </span>
-              <p className="mt-3 text-lg font-bold">先聽，猜猜看在說什麼</p>
+              <p className="mt-3 text-lg font-bold">
+                {zhOnly ? current.zh : '先聽，猜猜看在說什麼'}
+              </p>
               <p className="mt-1 text-sm text-muted">
-                聽不清楚就按「重聽這句」。
+                {zhOnly
+                  ? '試著翻成韓文，再揭曉對答案。'
+                  : '聽不清楚就按「重聽這句」。'}
               </p>
               <button
                 type="button"
