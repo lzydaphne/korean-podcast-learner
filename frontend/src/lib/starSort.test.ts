@@ -23,6 +23,13 @@ describe('sortStarred', () => {
     expect(ids('level')).toEqual(['가방', '물', '나무'])
   })
 
+  it('puts the words that were forgotten most on top', () => {
+    const forgotten = new Map([['가방', 3], ['물', 1]])
+    expect(
+      sortStarred(cards, stars, 'forgotten', forgotten).map(({ id }) => id),
+    ).toEqual(['가방', '물', '나무'])
+  })
+
   it('leaves out cards without a star', () => {
     expect(sortStarred(cards, new Set(['물']), 'count')).toEqual([cards[2]])
   })

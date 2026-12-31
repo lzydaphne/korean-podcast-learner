@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import CardStar from '../components/CardStar'
+import ForgotButton from '../components/ForgotButton'
 import HaruLink from '../components/HaruLink'
 import Icon from '../components/Icon'
 import LevelBadge from '../components/LevelBadge'
@@ -17,6 +18,7 @@ import {
   STARRED_WORDS,
   useStoredSet,
 } from '../hooks/useStoredSet'
+import { FORGOTTEN_WORDS, countForgotten } from '../lib/forgotten'
 import { addToHaru } from '../lib/haruAccount'
 import { countScenes, sceneAt } from '../lib/scenes'
 import { filteredVideos, filterGroups } from '../lib/starFilter'
@@ -58,10 +60,20 @@ export default function StarsPage() {
   const shownWords = useSeen(starredWords)
   const shownGrammar = useSeen(starredGrammar)
   const [sort, setSort] = useState(loadStarSort)
+  const [forgottenItems] = useStoredSet(FORGOTTEN_WORDS)
+  const forgotten = useMemo(
+    () => countForgotten(forgottenItems),
+    [forgottenItems],
+  )
 
   const all = {
     sentences: groupByVideo(shownSentences, sort),
-    words: sortStarred(index?.cards.words ?? [], shownWords, sort),
+    words: sortStarred(
+      index?.cards.words ?? [],
+      shownWords,
+      sort,
+      forgotten,
+    ),
     grammar: sortStarred(index?.cards.grammar ?? [], shownGrammar, sort),
   }
   const tab =
@@ -133,11 +145,13 @@ export default function StarsPage() {
     (word) => !scene || word.scene === scene,
   )
   const empty = TABS.every(({ value }) => all[value].length === 0)
-  // A sentence has no level and no count.
-  const sorts =
+  // A sentence has no level and no count, and only words are counted as
+  // forgotten.
+  const sorts = STAR_SORTS.filter(({ value }) =>
     tab === 'sentences'
-      ? STAR_SORTS.filter(({ value }) => ['newest', 'oldest'].includes(value))
-      : STAR_SORTS
+      ? ['newest', 'oldest'].includes(value)
+      : tab === 'words' || value !== 'forgotten',
+  )
 
   function choose(name: 'tab' | 'in' | 'scene', value: string) {
     const next = new URLSearchParams(params)
@@ -303,6 +317,7 @@ export default function StarsPage() {
                   scene={word.scene}
                   titles={index.titles}
                   speak
+                  countable
                 />
               ))}
             </ul>
@@ -405,6 +420,8 @@ interface CardProps {
   scene?: string
   titles: ReadonlyMap<string, string>
   speak?: boolean
+  /** Offers to count how often it was forgotten. */
+  countable?: boolean
 }
 
 function StarredCard({
@@ -415,6 +432,7 @@ function StarredCard({
   scene,
   titles,
   speak = false,
+  countable = false,
 }: CardProps) {
   return (
     <li className="rounded-2xl bg-card px-3.5 pt-3">
@@ -435,6 +453,7 @@ function StarredCard({
           <p className="font-semibold">{card.meaning}</p>
         </div>
         {speak && <SpeakButton text={name} label="朗讀單字" />}
+        {countable && <ForgotButton id={card.id} />}
         <CardStar list={list} id={card.id} />
       </div>
       {/* Its line is tall enough to tap, so it needs no space around it. */}

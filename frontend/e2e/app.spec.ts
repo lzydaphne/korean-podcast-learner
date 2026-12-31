@@ -348,6 +348,65 @@ test('starred cards are kept, with the videos that share them', async ({
   await expect(rules).toHaveText('文法 1')
 })
 
+test('a word that was forgotten again is counted, and syncs', async ({
+  page,
+}) => {
+  const synced: Record<string, Record<string, number>>[] = []
+  // Another device noted one more time.
+  const elsewhere = { '보다|abc': 5 }
+  await page.route('**/.netlify/functions/podcast-stars**', (route) => {
+    const headers = {
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Headers': 'Authorization, Content-Type',
+    }
+    if (route.request().method() === 'OPTIONS') {
+      return route.fulfill({ headers })
+    }
+    synced.push(route.request().postDataJSON().lists)
+    return route.fulfill({
+      headers,
+      json: { lists: { 'forgotten-words': elsewhere } },
+    })
+  })
+  await page.goto('/v/abcdefghijk/watch')
+  await page.evaluate(() => {
+    localStorage.setItem('starred-words', '["보다","고양이"]')
+  })
+  await page.reload()
+
+  await page.locator('aside [data-word="보다"]').first().click()
+  const detail = page.getByTestId('detail')
+  const again = detail.getByRole('button', { name: /^又忘了/ })
+  await expect(again).toHaveText('又忘了')
+  await again.click()
+  await again.click()
+  await expect(again).toHaveText('忘了 2 次')
+  // One tap too many can be taken back, and the star stays.
+  await again.click()
+  await expect(detail.getByRole('status')).toContainText('第 3 次')
+  await detail.getByRole('button', { name: '復原' }).click()
+  await expect(again).toHaveText('忘了 2 次')
+  await expect(
+    detail.getByRole('button', { name: '加上星號' }),
+  ).toHaveAttribute('aria-pressed', 'true')
+
+  // Connected later, the times of both devices add up.
+  await page.evaluate(() => localStorage.setItem('haru-stars-token', 'key'))
+  await page.goto('/stars')
+  const rows = page.locator('li')
+  await expect(rows.filter({ hasText: '보다' })).toContainText('忘了 3 次')
+  const sent = Object.values(synced[0]['forgotten-words'])
+  expect(sent.filter((at) => at > 0)).toHaveLength(2)
+
+  // The word that was forgotten most is on top. Grammar has no such order.
+  await expect(rows.first()).toContainText('고양이')
+  const order = page.getByRole('combobox', { name: '排序' })
+  await order.selectOption({ label: '依忘記次數' })
+  await expect(rows.first()).toContainText('보다')
+  await page.getByRole('button', { name: /^文法/ }).click()
+  await expect(order.getByRole('option')).toHaveCount(4)
+})
+
 test('videos are sorted into folders', async ({ page }) => {
   const videos = [
     { ...META, folder: '' },

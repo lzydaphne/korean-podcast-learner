@@ -1,13 +1,14 @@
 import { LEVELS } from '../types/video'
 import type { Level } from '../types/video'
 
-export type StarSort = 'newest' | 'oldest' | 'count' | 'level'
+export type StarSort = 'newest' | 'oldest' | 'count' | 'level' | 'forgotten'
 
 export const STAR_SORTS: { value: StarSort; label: string }[] = [
   { value: 'newest', label: '最近加星號' },
   { value: 'oldest', label: '最早加星號' },
   { value: 'count', label: '依出現次數' },
   { value: 'level', label: '依難度' },
+  { value: 'forgotten', label: '依忘記次數' },
 ]
 
 const KEY = 'star-sort'
@@ -43,6 +44,7 @@ export function sortStarred<T extends Card>(
   cards: T[],
   stars: ReadonlySet<string>,
   sort: StarSort,
+  forgotten: ReadonlyMap<string, number> = new Map(),
 ): T[] {
   const byId = new Map(cards.map((card) => [card.id, card]))
   const oldest = [...stars].flatMap((id) => byId.get(id) ?? [])
@@ -52,6 +54,10 @@ export function sortStarred<T extends Card>(
   const newest = oldest.reverse()
   if (sort === 'count') {
     return newest.sort((a, b) => b.count - a.count)
+  }
+  if (sort === 'forgotten') {
+    const times = ({ id }: T) => forgotten.get(id) ?? 0
+    return newest.sort((a, b) => times(b) - times(a))
   }
   if (sort === 'level') {
     // Hardest first, as in the word list of a video.

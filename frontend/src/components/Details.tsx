@@ -17,6 +17,7 @@ import { STARRED_GRAMMAR, STARRED_WORDS } from '../hooks/useStoredSet'
 import { grammarKey } from '../lib/words'
 import type { Place } from '../lib/words'
 import CardStar from './CardStar'
+import ForgotButton from './ForgotButton'
 import HaruButton from './HaruButton'
 import KnownButton from './KnownButton'
 import LevelBadge from './LevelBadge'
@@ -48,7 +49,7 @@ function CardHead({ name, speak, facts, meaning, children }: HeadProps) {
         {facts}
       </div>
       <p className="mt-3 text-[1.05rem] font-semibold">{meaning}</p>
-      <div className="mt-3 flex items-center gap-2">{children}</div>
+      <div className="mt-3 flex flex-wrap items-center gap-2">{children}</div>
     </>
   )
 }
@@ -213,6 +214,8 @@ export function VocabDetail({
         meaning={entry.meaning}
       >
         <CardStar list={STARRED_WORDS} id={entry.id} label />
+        {/* Another word starts without the note of the last one. */}
+        <ForgotButton key={entry.id} id={entry.id} />
         <KnownButton id={entry.id} onChange={onKnown} />
         <span className="ml-auto">
           <HaruButton

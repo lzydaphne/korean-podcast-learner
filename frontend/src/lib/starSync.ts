@@ -1,3 +1,4 @@
+import { FORGOTTEN_WORDS } from './forgotten'
 import { HARU_URL } from './site'
 import { importOldStars, STARRED_SENTENCES } from './stars'
 import { readSet, replaceSet, subscribe } from './storedSet'
@@ -11,7 +12,12 @@ import { readSet, replaceSet, subscribe } from './storedSet'
 /** The starred cards: words by id, grammar by `grammarKey`. */
 export const STARRED_WORDS = 'starred-words'
 export const STARRED_GRAMMAR = 'starred-grammar'
-const LISTS = [STARRED_WORDS, STARRED_GRAMMAR, STARRED_SENTENCES]
+const LISTS = [
+  STARRED_WORDS,
+  STARRED_GRAMMAR,
+  STARRED_SENTENCES,
+  FORGOTTEN_WORDS,
+]
 
 /** When each star was last changed; negative when it was taken off. */
 export type StarTimes = Record<string, Record<string, number>>
