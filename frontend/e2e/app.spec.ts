@@ -381,10 +381,12 @@ test('a word that was forgotten again is counted, and syncs', async ({
   await again.click()
   await again.click()
   await expect(again).toHaveText('忘了 2 次')
-  // One tap too many can be taken back, and the star stays.
+  // One tap too many can be taken back for a moment, and the star stays.
+  const undo = detail.getByRole('button', { name: '復原' })
+  await expect(undo).toBeHidden({ timeout: 8000 })
   await again.click()
   await expect(detail.getByRole('status')).toContainText('第 3 次')
-  await detail.getByRole('button', { name: '復原' }).click()
+  await undo.click()
   await expect(again).toHaveText('忘了 2 次')
   await expect(
     detail.getByRole('button', { name: '加上星號' }),

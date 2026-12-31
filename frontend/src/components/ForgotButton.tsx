@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useStoredSet } from '../hooks/useStoredSet'
 import { countForgotten, noteForgotten } from '../lib/forgotten'
 
-const NOTE_MS = 5000
+const UNDO_MS = 4000
 
 interface Props {
   /** FORGOTTEN_WORDS or FORGOTTEN_GRAMMAR. */
@@ -23,42 +23,48 @@ export default function ForgotButton({ list, id }: Props) {
     const takeBack = noteForgotten(list, id)
     setUndo(() => takeBack)
     clearTimeout(timer.current)
-    timer.current = window.setTimeout(() => setUndo(null), NOTE_MS)
+    timer.current = window.setTimeout(() => setUndo(null), UNDO_MS)
   }
 
+  // The undo is a part of the pill, so that it covers nothing. The shorter
+  // text makes room for it: the row keeps its lines on a phone.
   return (
-    <span className="relative inline-flex shrink-0">
+    <span
+      className={`inline-flex shrink-0 items-center rounded-full ${
+        undo ? 'bg-accent-soft' : ''
+      }`}
+    >
       <button
         type="button"
         aria-label={count > 0 ? `又忘了，已經忘了 ${count} 次` : '又忘了'}
         title="看到它又想不起來時按一下，累積次數"
-        className={`inline-flex h-9 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap tabular-nums ${
+        className={`inline-flex h-9 items-center rounded-full text-xs font-semibold whitespace-nowrap tabular-nums ${
+          undo ? 'pr-1.5 pl-3' : 'px-3'
+        } ${
           count > 0
             ? 'bg-accent-soft text-accent'
             : 'bg-paper text-muted hover:text-accent'
         }`}
         onClick={note}
       >
-        {count > 0 ? `忘了 ${count} 次` : '又忘了'}
+        {undo ? `${count} 次` : count > 0 ? `忘了 ${count} 次` : '又忘了'}
       </button>
       {undo && (
-        <span
-          role="status"
-          className="absolute top-full right-0 z-20 mt-1 flex w-max items-center gap-1 rounded-lg bg-ink pl-3 text-xs text-paper shadow-lg"
+        <button
+          type="button"
+          className="h-9 rounded-full pr-3 pl-1.5 text-xs font-semibold text-accent underline"
+          onClick={() => {
+            clearTimeout(timer.current)
+            undo()
+            setUndo(null)
+          }}
         >
-          第 {count} 次
-          <button
-            type="button"
-            className="min-h-9 px-3 font-semibold underline"
-            onClick={() => {
-              undo()
-              setUndo(null)
-            }}
-          >
-            復原
-          </button>
-        </span>
+          復原
+        </button>
       )}
+      <span role="status" className="sr-only">
+        {undo && `第 ${count} 次`}
+      </span>
     </span>
   )
 }
