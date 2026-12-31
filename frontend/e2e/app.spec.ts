@@ -398,13 +398,39 @@ test('a word that was forgotten again is counted, and syncs', async ({
   const sent = Object.values(synced[0]['forgotten-words'])
   expect(sent.filter((at) => at > 0)).toHaveLength(2)
 
-  // The word that was forgotten most is on top. Grammar has no such order.
+  // The word that was forgotten most is on top.
   await expect(rows.first()).toContainText('고양이')
   const order = page.getByRole('combobox', { name: '排序' })
   await order.selectOption({ label: '依忘記次數' })
   await expect(rows.first()).toContainText('보다')
   await page.getByRole('button', { name: /^文法/ }).click()
-  await expect(order.getByRole('option')).toHaveCount(4)
+  await expect(order.getByRole('option')).toHaveCount(5)
+  await page.getByRole('button', { name: /^難句/ }).click()
+  await expect(order.getByRole('option')).toHaveCount(2)
+})
+
+test('grammar that was forgotten again is counted apart from words', async ({
+  page,
+}) => {
+  await page.goto('/v/abcdefghijk/study')
+  await page.evaluate(() => {
+    localStorage.setItem('starred-grammar', '["-아/어버리다"]')
+  })
+  await page.reload()
+  await page.getByRole('button', { name: /^文法/ }).click()
+  const again = page.getByRole('button', { name: /^又忘了/ })
+  await again.click()
+  await again.click()
+  await expect(again).toHaveText('忘了 2 次')
+
+  await page.goto('/stars')
+  await expect(page.locator('li').first()).toContainText('忘了 2 次')
+  const kept = await page.evaluate(() => [
+    localStorage.getItem('forgotten-grammar'),
+    localStorage.getItem('forgotten-words'),
+  ])
+  expect(kept[0]).toContain('-아/어버리다|')
+  expect(kept[1]).toBeNull()
 })
 
 test('videos are sorted into folders', async ({ page }) => {

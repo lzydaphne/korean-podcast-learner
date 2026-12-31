@@ -1,16 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useStoredSet } from '../hooks/useStoredSet'
-import {
-  FORGOTTEN_WORDS,
-  countForgotten,
-  noteForgotten,
-} from '../lib/forgotten'
+import { countForgotten, noteForgotten } from '../lib/forgotten'
 
 const NOTE_MS = 5000
 
-/** Counts how often a word was met again and had been forgotten. */
-export default function ForgotButton({ id }: { id: string }) {
-  const [items] = useStoredSet(FORGOTTEN_WORDS)
+interface Props {
+  /** FORGOTTEN_WORDS or FORGOTTEN_GRAMMAR. */
+  list: string
+  id: string
+}
+
+/** Counts how often a word or pattern was met again and had been forgotten. */
+export default function ForgotButton({ list, id }: Props) {
+  const [items] = useStoredSet(list)
   const count = useMemo(() => countForgotten(items).get(id) ?? 0, [items, id])
   const [undo, setUndo] = useState<(() => void) | null>(null)
   const timer = useRef(0)
@@ -18,7 +20,7 @@ export default function ForgotButton({ id }: { id: string }) {
   useEffect(() => () => clearTimeout(timer.current), [])
 
   function note() {
-    const takeBack = noteForgotten(id)
+    const takeBack = noteForgotten(list, id)
     setUndo(() => takeBack)
     clearTimeout(timer.current)
     timer.current = window.setTimeout(() => setUndo(null), NOTE_MS)
@@ -29,7 +31,7 @@ export default function ForgotButton({ id }: { id: string }) {
       <button
         type="button"
         aria-label={count > 0 ? `又忘了，已經忘了 ${count} 次` : '又忘了'}
-        title="看到這個單字又想不起來時按一下，累積次數"
+        title="看到它又想不起來時按一下，累積次數"
         className={`inline-flex h-9 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap tabular-nums ${
           count > 0
             ? 'bg-accent-soft text-accent'

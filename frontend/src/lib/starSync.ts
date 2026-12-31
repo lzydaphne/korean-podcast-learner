@@ -1,4 +1,4 @@
-import { FORGOTTEN_WORDS } from './forgotten'
+import { FORGOTTEN_GRAMMAR, FORGOTTEN_WORDS } from './forgotten'
 import { HARU_URL } from './site'
 import { importOldStars, STARRED_SENTENCES } from './stars'
 import { readSet, replaceSet, subscribe } from './storedSet'
@@ -17,6 +17,7 @@ const LISTS = [
   STARRED_GRAMMAR,
   STARRED_SENTENCES,
   FORGOTTEN_WORDS,
+  FORGOTTEN_GRAMMAR,
 ]
 
 /** When each star was last changed; negative when it was taken off. */
