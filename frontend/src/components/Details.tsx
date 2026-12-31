@@ -14,6 +14,7 @@ import {
 import type { ReactNode } from 'react'
 import { useElsewhere } from '../hooks/useCards'
 import { STARRED_GRAMMAR, STARRED_WORDS } from '../hooks/useStoredSet'
+import { FORGOTTEN_GRAMMAR, FORGOTTEN_WORDS } from '../lib/forgotten'
 import { grammarKey } from '../lib/words'
 import type { Place } from '../lib/words'
 import CardStar from './CardStar'
@@ -215,7 +216,7 @@ export function VocabDetail({
       >
         <CardStar list={STARRED_WORDS} id={entry.id} label />
         {/* Another word starts without the note of the last one. */}
-        <ForgotButton key={entry.id} id={entry.id} />
+        <ForgotButton key={entry.id} list={FORGOTTEN_WORDS} id={entry.id} />
         <KnownButton id={entry.id} onChange={onKnown} />
         <span className="ml-auto">
           <HaruButton
@@ -263,6 +264,11 @@ export function GrammarDetail({ entry, segments, onSeek }: GrammarProps) {
         meaning={entry.meaning}
       >
         <CardStar list={STARRED_GRAMMAR} id={grammarKey(entry)} label />
+        <ForgotButton
+          key={entry.id}
+          list={FORGOTTEN_GRAMMAR}
+          id={grammarKey(entry)}
+        />
         <span className="ml-auto">
           <HaruButton
             label="收藏文法到 Haru"

@@ -18,7 +18,11 @@ import {
   STARRED_WORDS,
   useStoredSet,
 } from '../hooks/useStoredSet'
-import { FORGOTTEN_WORDS, countForgotten } from '../lib/forgotten'
+import {
+  FORGOTTEN_GRAMMAR,
+  FORGOTTEN_WORDS,
+  countForgotten,
+} from '../lib/forgotten'
 import { addToHaru } from '../lib/haruAccount'
 import { countScenes, sceneAt } from '../lib/scenes'
 import { filteredVideos, filterGroups } from '../lib/starFilter'
@@ -60,10 +64,12 @@ export default function StarsPage() {
   const shownWords = useSeen(starredWords)
   const shownGrammar = useSeen(starredGrammar)
   const [sort, setSort] = useState(loadStarSort)
-  const [forgottenItems] = useStoredSet(FORGOTTEN_WORDS)
-  const forgotten = useMemo(
-    () => countForgotten(forgottenItems),
-    [forgottenItems],
+  const [wordItems] = useStoredSet(FORGOTTEN_WORDS)
+  const [grammarItems] = useStoredSet(FORGOTTEN_GRAMMAR)
+  const forgottenWords = useMemo(() => countForgotten(wordItems), [wordItems])
+  const forgottenGrammar = useMemo(
+    () => countForgotten(grammarItems),
+    [grammarItems],
   )
 
   const all = {
@@ -72,9 +78,14 @@ export default function StarsPage() {
       index?.cards.words ?? [],
       shownWords,
       sort,
-      forgotten,
+      forgottenWords,
     ),
-    grammar: sortStarred(index?.cards.grammar ?? [], shownGrammar, sort),
+    grammar: sortStarred(
+      index?.cards.grammar ?? [],
+      shownGrammar,
+      sort,
+      forgottenGrammar,
+    ),
   }
   const tab =
     TABS.find(({ value }) => value === params.get('tab'))?.value ??
@@ -145,12 +156,9 @@ export default function StarsPage() {
     (word) => !scene || word.scene === scene,
   )
   const empty = TABS.every(({ value }) => all[value].length === 0)
-  // A sentence has no level and no count, and only words are counted as
-  // forgotten.
-  const sorts = STAR_SORTS.filter(({ value }) =>
-    tab === 'sentences'
-      ? ['newest', 'oldest'].includes(value)
-      : tab === 'words' || value !== 'forgotten',
+  // A sentence has no level and no count.
+  const sorts = STAR_SORTS.filter(
+    ({ value }) => tab !== 'sentences' || ['newest', 'oldest'].includes(value),
   )
 
   function choose(name: 'tab' | 'in' | 'scene', value: string) {
@@ -311,13 +319,13 @@ export default function StarsPage() {
                 <StarredCard
                   key={word.id}
                   list={STARRED_WORDS}
+                  forgotten={FORGOTTEN_WORDS}
                   card={word}
                   name={word.word}
                   notes={[word.reading, word.hanja]}
                   scene={word.scene}
                   titles={index.titles}
                   speak
-                  countable
                 />
               ))}
             </ul>
@@ -328,6 +336,7 @@ export default function StarsPage() {
                 <StarredCard
                   key={entry.id}
                   list={STARRED_GRAMMAR}
+                  forgotten={FORGOTTEN_GRAMMAR}
                   card={entry}
                   name={entry.pattern}
                   titles={index.titles}
@@ -413,6 +422,8 @@ function useSeen(items: ReadonlySet<string>): ReadonlySet<string> {
 
 interface CardProps {
   list: string
+  /** The list that counts how often it was forgotten. */
+  forgotten: string
   card: CommonWord | CommonGrammar
   name: string
   /** Shown small behind the name. */
@@ -420,19 +431,17 @@ interface CardProps {
   scene?: string
   titles: ReadonlyMap<string, string>
   speak?: boolean
-  /** Offers to count how often it was forgotten. */
-  countable?: boolean
 }
 
 function StarredCard({
   list,
+  forgotten,
   card,
   name,
   notes = [],
   scene,
   titles,
   speak = false,
-  countable = false,
 }: CardProps) {
   return (
     <li className="rounded-2xl bg-card px-3.5 pt-3">
@@ -453,7 +462,7 @@ function StarredCard({
           <p className="font-semibold">{card.meaning}</p>
         </div>
         {speak && <SpeakButton text={name} label="朗讀單字" />}
-        {countable && <ForgotButton id={card.id} />}
+        <ForgotButton list={forgotten} id={card.id} />
         <CardStar list={list} id={card.id} />
       </div>
       {/* Its line is tall enough to tap, so it needs no space around it. */}

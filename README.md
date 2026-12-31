@@ -50,16 +50,16 @@ as the speech recognition, still finishes before the next video starts.
 **常見單字**, at the top of the list, shows the words that appear in two or
 more videos, those of the most videos first, with links to each place.
 
-**又忘了** on a word card counts how often you met the word again and could
+**又忘了** on a word or grammar card counts how often you met it again and could
 not remember it. Each tap adds one, **復原** takes the last tap back, and
-**星號卡片** can put the words you forgot most on top. The count syncs with
+**星號卡片** can put the cards you forgot most on top. The count syncs with
 the stars.
 
 The star on a word or grammar card keeps it in **星號卡片** (starred cards),
 which gathers the cards of all videos. A card that other videos use too says
 so, with links to each place. Grammar matches when its pattern is written
 the same, apart from spaces. The cards can be sorted by when they got their
-star, by how often they appear, by level, or (words) by how often you forgot
+star, by how often they appear, by level, or by how often you forgot
 them, and the browser remembers the choice. The browser keeps the stars; **連接 Haru** on
 that page keeps them the same on all devices. Haru asks you to sign in once
 for each browser, and gives the site a key that can only read and change the
