@@ -213,6 +213,10 @@ data/videos/<video id>/
 - Words marked 已會 are a set of vocabulary ids in `localStorage`
   (`lib/storedSet.ts`). An id is a dictionary form, so it holds in every
   video.
+- How often a word was forgotten (`lib/forgotten.ts`) is a set with one item
+  for each time, `<word>|<moment>`, that syncs as another list of stars. So
+  taps on two devices add up instead of one replacing the other. Haru reads
+  the same list, and accepts at most 20,000 items in each.
 - A set of stars keeps the order in which they were added, also after a sync.
   `lib/starSort.ts` sorts the starred cards from it.
 - `vite build --mode static` makes the hosted copy. `static-site.ts` writes
