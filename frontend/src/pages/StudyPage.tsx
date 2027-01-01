@@ -1,9 +1,15 @@
-import { useMemo, useState } from 'react'
-import { useNavigate, useOutletContext } from 'react-router-dom'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import {
+  useLocation,
+  useNavigate,
+  useNavigationType,
+  useOutletContext,
+} from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
 import Icon from '../components/Icon'
 import Toggle from '../components/Toggle'
 import TranscriptList from '../components/TranscriptList'
+import { useElsewhere } from '../hooks/useCards'
 import { useStoredFlag } from '../hooks/useStoredFlag'
 import {
   KNOWN_WORDS,
@@ -13,6 +19,8 @@ import {
 } from '../hooks/useStoredSet'
 import { countByLevel, filterGrammar, filterVocabulary } from '../lib/study'
 import type { VocabSort } from '../lib/study'
+import { jumpFrom, loadStudyView, saveStudyView } from '../lib/studyView'
+import type { JumpState, StudyTab } from '../lib/studyView'
 import { grammarKey } from '../lib/words'
 import { LEVELS } from '../types/video'
 import type {
@@ -21,8 +29,6 @@ import type {
   Segment,
   VocabEntry,
 } from '../types/video'
-
-type Tab = 'vocabulary' | 'grammar' | 'transcript'
 
 const PAGE_SIZE = 60
 // iOS zooms the page when a field with text under 16px takes focus.
@@ -37,18 +43,28 @@ const SORTS: { value: VocabSort; label: string }[] = [
 export default function StudyPage() {
   const video = useOutletContext<ReadyVideo>()
   const navigate = useNavigate()
-  const [tab, setTab] = useState<Tab>('vocabulary')
-  const [levels, setLevels] = useState<ReadonlySet<Level>>(new Set())
-  const [query, setQuery] = useState('')
-  const [sort, setSort] = useState<VocabSort>('order')
-  const [limit, setLimit] = useState(PAGE_SIZE)
-  const [lookup, setLookup] = useState<string | null>(null)
+  const location = useLocation()
+  const navigationType = useNavigationType()
+  // Opening a video from a list starts anew. Coming back does not.
+  const [left] = useState(() =>
+    navigationType === 'POP' || (location.state as JumpState | null)?.restore
+      ? loadStudyView(video.id)
+      : {},
+  )
+  const [tab, setTab] = useState<StudyTab>(left.tab ?? 'vocabulary')
+  const [levels, setLevels] = useState<ReadonlySet<Level>>(
+    () => new Set(left.levels),
+  )
+  const [query, setQuery] = useState(left.query ?? '')
+  const [sort, setSort] = useState<VocabSort>(left.sort ?? 'order')
+  const [limit, setLimit] = useState(left.limit ?? PAGE_SIZE)
+  const [lookup, setLookup] = useState<string | null>(left.lookup ?? null)
 
   const [known, setKnown] = useStoredSet(KNOWN_WORDS)
   const [hideKnown, setHideKnown] = useStoredFlag('hide-known', true)
   const [starredWords] = useStoredSet(STARRED_WORDS)
   const [starredGrammar] = useStoredSet(STARRED_GRAMMAR)
-  const [starsWanted, setStarsWanted] = useState(false)
+  const [starsWanted, setStarsWanted] = useState(left.starsWanted ?? false)
   // The word that was marked last. Its card is gone, so offer it back.
   const [marked, setMarked] = useState<VocabEntry | null>(null)
 
@@ -93,14 +109,70 @@ export default function StudyPage() {
     ? video.vocabulary.find((entry) => entry.id === lookup)
     : undefined
 
-  const tabs: { value: Tab; label: string }[] = [
+  const tabs: { value: StudyTab; label: string }[] = [
     { value: 'vocabulary', label: `單字 ${video.vocabulary.length}` },
     { value: 'grammar', label: `文法 ${video.grammar.length}` },
     { value: 'transcript', label: '逐字稿' },
   ]
 
+  const scrollRef = useRef(left.scroll ?? 0)
+  const saveRef = useRef(() => {})
+  useLayoutEffect(() => {
+    saveRef.current = () =>
+      saveStudyView(video.id, {
+        tab,
+        levels: [...levels],
+        query,
+        sort,
+        limit,
+        starsWanted,
+        lookup,
+        scroll: scrollRef.current,
+      })
+  })
+  useLayoutEffect(() => {
+    if (scrollRef.current > 0) {
+      window.scrollTo(0, scrollRef.current)
+    }
+    // When the page is left, the next one may already have moved the scroll
+    // position. So it is noted while the viewer scrolls.
+    const onScroll = () => {
+      scrollRef.current = window.scrollY
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      saveRef.current()
+    }
+  }, [])
+
+  // The links to other videos load later and push the cards down.
+  const loaded = useElsewhere() !== null
+  const restoreRef = useRef(loaded ? 0 : (left.scroll ?? 0))
+  useEffect(() => {
+    const scroll = restoreRef.current
+    if (!loaded || !scroll) {
+      return
+    }
+    restoreRef.current = 0
+    window.scrollTo(0, scroll)
+  }, [loaded])
+  useEffect(() => {
+    const cancel = () => {
+      restoreRef.current = 0
+    }
+    const events = ['wheel', 'touchstart', 'pointerdown', 'keydown'] as const
+    events.forEach((name) =>
+      window.addEventListener(name, cancel, { passive: true }),
+    )
+    return () =>
+      events.forEach((name) => window.removeEventListener(name, cancel))
+  }, [])
+
   function watchFrom(segment: Segment) {
-    navigate(`/v/${video.id}/watch?t=${Math.floor(segment.start)}`)
+    navigate(`/v/${video.id}/watch?t=${Math.floor(segment.start)}`, {
+      state: jumpFrom(location.pathname, location.state),
+    })
   }
 
   function toggleLevel(level: Level) {

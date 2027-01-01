@@ -1158,6 +1158,80 @@ test('a study sentence links to that moment in watch mode', async ({
   await expect(page).toHaveURL(/\/v\/abcdefghijk\/watch$/)
 })
 
+for (const [size, viewport] of [
+  ['a computer', { width: 1280, height: 720 }],
+  ['a phone', { width: 375, height: 667 }],
+] as const) {
+  test(`watch mode leads back to the place in the list on ${size}`, async ({
+    page,
+  }) => {
+    await page.setViewportSize(viewport)
+    const other = { ...META, id: 'bbbbbbbbbbb', title: '여행 이야기' }
+    const vocabulary = Array.from({ length: 150 }, (_, index) => ({
+      ...VIDEO.vocabulary[index % 2],
+      id: `단어${index}`,
+      word: `단어${index}`,
+      level: index % 10 ? '2級' : '1級',
+    }))
+    await page.route('**/api/videos', (route) =>
+      route.fulfill({ json: [META, other] }),
+    )
+    for (const meta of [META, other]) {
+      await page.route(`**/api/videos/${meta.id}`, (route) =>
+        route.fulfill({ json: { ...VIDEO, ...meta, vocabulary } }),
+      )
+    }
+
+    await page.goto('/v/abcdefghijk/study')
+    await page.getByRole('searchbox', { name: '搜尋' }).fill('단어')
+    await page.getByRole('switch', { name: /^2級/ }).click()
+    await page.getByRole('button', { name: /^顯示更多/ }).click()
+    const card = page
+      .locator('li.rounded-2xl')
+      .filter({ has: page.getByText('단어99', { exact: true }) })
+    await expect(card.getByText('其他 1 部影片也有出現')).toBeVisible()
+    await card.evaluate((element) => element.scrollIntoView())
+    const top = () =>
+      card.evaluate((element) => element.getBoundingClientRect().top)
+    const back = page.getByRole('link', { name: '回到剛才的位置' })
+    const expectSamePlace = async () => {
+      await expect(page).toHaveURL(/\/v\/abcdefghijk\/study$/)
+      await expect(card.getByText('其他 1 部影片也有出現')).toBeVisible()
+      await expect.poll(async () => Math.abs(await top())).toBeLessThan(5)
+      await expect(page.getByRole('searchbox')).toHaveValue('단어')
+      await expect(
+        page.getByRole('switch', { name: /^2級/ }),
+      ).toHaveAttribute('aria-checked', 'true')
+    }
+    await expectSamePlace()
+
+    await card.getByTitle('從這一句開始播放').first().click()
+    await expect(page).toHaveURL(/\/v\/abcdefghijk\/watch$/)
+    await expect(back).toBeInViewport()
+    await page.reload()
+    await back.click()
+    await expectSamePlace()
+
+    await card.getByTitle('從這一句開始播放').first().click()
+    await expect(page).toHaveURL(/\/watch$/)
+    await page.goBack()
+    await expectSamePlace()
+
+    await card.getByText('其他 1 部影片也有出現').click()
+    await card.getByRole('link', { name: /여행 이야기/ }).click()
+    await expect(page).toHaveURL(/\/v\/bbbbbbbbbbb\/watch$/)
+    await back.click()
+    await expectSamePlace()
+
+    // Opened from the list of videos, study mode starts anew.
+    await page.getByRole('link', { name: '我的影片' }).click()
+    await page.getByRole('link', { name: '先學習' }).first().click()
+    await expect(page.getByRole('searchbox')).toHaveValue('')
+    await page.getByRole('link', { name: '邊看邊學' }).click()
+    await expect(back).toBeHidden()
+  })
+}
+
 test('a video that cannot be embedded can be downloaded instead', async ({
   page,
 }) => {

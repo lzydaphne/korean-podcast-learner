@@ -213,7 +213,11 @@ function VideoFrame({ id }: { id: string }) {
         )}
         {video && isReady(video) && (
           <nav className="ml-auto flex gap-1 rounded-xl bg-card p-1 sm:ml-0">
-            <NavLink to="study" className={TAB_CLASS}>
+            <NavLink
+              to="study"
+              state={{ restore: true }}
+              className={TAB_CLASS}
+            >
               先學習
             </NavLink>
             <NavLink to="watch" className={TAB_CLASS}>

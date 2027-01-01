@@ -1,6 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { ComponentProps, CSSProperties, PointerEvent } from 'react'
-import { Link, useOutletContext, useSearchParams } from 'react-router-dom'
+import {
+  Link,
+  useLocation,
+  useOutletContext,
+  useSearchParams,
+} from 'react-router-dom'
 import { GrammarDetail, VocabDetail } from '../components/Details'
 import HaruButton from '../components/HaruButton'
 import Icon from '../components/Icon'
@@ -36,6 +41,7 @@ import {
   starredIndices,
   stepStarred,
 } from '../lib/stars'
+import type { JumpState } from '../lib/studyView'
 import { segmentIndexAt } from '../lib/subtitles'
 import type {
   GrammarEntry,
@@ -92,6 +98,8 @@ export default function WatchPage() {
   const video = useOutletContext<ReadyVideo>()
   const { segments } = video
   const [params, setParams] = useSearchParams()
+  const { state } = useLocation()
+  const from = (state as JumpState | null)?.from
   // `?t=` is a one-time request to play from a sentence. Without it the
   // video resumes where the viewer stopped.
   const [requested] = useState(() => Number(params.get('t')) || 0)
@@ -104,9 +112,11 @@ export default function WatchPage() {
     // Dropping the parameter makes a reload resume at the saved position
     // and not jump back to the requested sentence.
     if (hasTimeParam) {
-      setParams({}, { replace: true })
+      setParams({}, { replace: true, state })
+      // The list that the link was in can be scrolled far down.
+      window.scrollTo(0, 0)
     }
-  }, [hasTimeParam, setParams])
+  }, [hasTimeParam, setParams, state])
 
   const vocabById = useMemo(
     () => new Map(video.vocabulary.map((entry) => [entry.id, entry])),
@@ -499,6 +509,16 @@ export default function WatchPage() {
         }
         style={{ '--video-width': `${videoWidth}px` } as CSSProperties}
       >
+        {from && (
+          <Link
+            to={from}
+            state={{ restore: true }}
+            className="mb-2 inline-flex min-h-11 items-center gap-1 rounded-xl bg-accent-soft pr-4 pl-2.5 text-sm font-semibold text-accent hover:bg-line"
+          >
+            <Icon name="back" />
+            回到剛才的位置
+          </Link>
+        )}
         <div
           ref={stageRef}
           className="@container relative aspect-video overflow-hidden rounded-2xl bg-black max-lg:z-10 max-lg:mx-auto max-lg:portrait:sticky max-lg:portrait:top-[env(safe-area-inset-top)] max-lg:landscape:w-[min(100%,calc((100dvh-1rem)*16/9))]"

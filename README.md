@@ -84,7 +84,9 @@ You can then learn in two ways:
 
 - **先學習 (study first):** browse the vocabulary and grammar lists, filter by
   TOPIK level, search, and read the transcript. Each entry links to the
-  sentences in the video that use it.
+  sentences in the video that use it. After a jump to a sentence,
+  **回到剛才的位置** above the video (or the back button of the browser)
+  returns to the same place in the list, with its tab, search and filters.
   **我會了** marks a word as known in every video and hides it from the
   list; **隱藏已會** shows it again. The browser keeps the marks, so a phone
   and a computer do not share them.
