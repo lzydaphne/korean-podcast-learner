@@ -191,7 +191,9 @@ data/videos/<video id>/
   change them.
 - `/v/:id/study` (先學習): vocabulary and grammar lists with level filter,
   search, and sort, and the full transcript. A sentence links to its moment
-  in watch mode.
+  in watch mode. What the page showed is kept in `sessionStorage`
+  (`lib/studyView.ts`), and the link carries the study page in its history
+  state, so that watch mode can offer the way back, also from another video.
 - `/v/:id/watch` (邊看邊學): the player with the subtitle overlay. A click on
   a word or a grammar tag pauses the video and shows the entry. The side
   panel shows the current sentence and the transcript. 先聽再看 hides the
