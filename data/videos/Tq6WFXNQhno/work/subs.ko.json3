@@ -1,0 +1,1921 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "저는 지금"
+    } ]
+  }, {
+    "tStartMs": 1534,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "유미의 세포들을 찾고 있어요"
+    } ]
+  }, {
+    "tStartMs": 3903,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "왜 없죠?"
+    } ]
+  }, {
+    "tStartMs": 5638,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "아까 20번이라고 하지 않으셨어요?"
+    } ]
+  }, {
+    "tStartMs": 7707,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "제가 20번이라고 했나요?"
+    } ]
+  }, {
+    "tStartMs": 11878,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "제가 20번이라고 했어요?"
+    } ]
+  }, {
+    "tStartMs": 15181,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "까먹었어요"
+    } ]
+  }, {
+    "tStartMs": 21521,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "저는 지금 만화카페 왔는데요"
+    } ]
+  }, {
+    "tStartMs": 24257,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "오늘은 피디님이랑 음식도 먹고"
+    } ]
+  }, {
+    "tStartMs": 26760,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "만화책도 읽을 거예요"
+    } ]
+  }, {
+    "tStartMs": 28661,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "우리 그럼 들어가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 30196,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "문을 밀어서 열어야 해요"
+    } ]
+  }, {
+    "tStartMs": 33066,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "문을 밀고 들어갈게요"
+    } ]
+  }, {
+    "tStartMs": 40273,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "먼저 신발장에 신발을 넣어야 해요"
+    } ]
+  }, {
+    "tStartMs": 43276,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "그래서 안에 실내화가 있는데"
+    } ]
+  }, {
+    "tStartMs": 45845,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "실내화로 신발을 갈아신어요"
+    } ]
+  }, {
+    "tStartMs": 52252,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "제 신발을 넣고"
+    } ]
+  }, {
+    "tStartMs": 57991,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "문을 닫아요"
+    } ]
+  }, {
+    "tStartMs": 60160,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "그리고"
+    } ]
+  }, {
+    "tStartMs": 61594,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "열쇠를 가지고 들어갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 64030,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "이제 방을 고르고 있어요"
+    } ]
+  }, {
+    "tStartMs": 65932,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "아래도 있고 위도 있는데"
+    } ]
+  }, {
+    "tStartMs": 68435,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "방을 어디로 하지?"
+    } ]
+  }, {
+    "tStartMs": 70370,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "저쪽으로 한번 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 72338,
+    "dDurationMs": 1102,
+    "segs": [ {
+      "utf8": "방을 골랐어요"
+    } ]
+  }, {
+    "tStartMs": 73440,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "9번 방에 들어갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 75308,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "9번 방"
+    } ]
+  }, {
+    "tStartMs": 76042,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "우리 그러면 짐을 놓고"
+    } ]
+  }, {
+    "tStartMs": 77977,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "결제를 해야 문패를 받을 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 80046,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "결제를 하고 들어가볼게요"
+    } ]
+  }, {
+    "tStartMs": 82515,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "우리 몇 시간 할까요?"
+    } ]
+  }, {
+    "tStartMs": 84384,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "2시간 할까요?"
+    } ]
+  }, {
+    "tStartMs": 86019,
+    "dDurationMs": 467,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 86486,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "저희 2명, 2시간 할게요"
+    } ]
+  }, {
+    "tStartMs": 88388,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "방부터 먼저 골라주셔야 되셔서요"
+    } ]
+  }, {
+    "tStartMs": 90623,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "9번 방에 들어갈 거예요"
+    } ]
+  }, {
+    "tStartMs": 92492,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "방, 아까 십..."
+    } ]
+  }, {
+    "tStartMs": 94461,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "9번이요"
+    } ]
+  }, {
+    "tStartMs": 95061,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "19번이요?"
+    } ]
+  }, {
+    "tStartMs": 95995,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "그냥 9번"
+    } ]
+  }, {
+    "tStartMs": 97764,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "잠시만요"
+    } ]
+  }, {
+    "tStartMs": 99332,
+    "dDurationMs": 768,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 100100,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "까먹었어"
+    } ]
+  }, {
+    "tStartMs": 101167,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "바로 까먹음"
+    } ]
+  }, {
+    "tStartMs": 102669,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "신발장 키 주시겠어요?"
+    } ]
+  }, {
+    "tStartMs": 105071,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "잠시만요"
+    } ]
+  }, {
+    "tStartMs": 106372,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "신발장 키가?"
+    } ]
+  }, {
+    "tStartMs": 108675,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "여기 있어요"
+    } ]
+  }, {
+    "tStartMs": 111077,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "2시간 이용하신다고 하셨죠?"
+    } ]
+  }, {
+    "tStartMs": 112312,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 112812,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "음료 하시나요?"
+    } ]
+  }, {
+    "tStartMs": 114247,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "음료할게요"
+    } ]
+  }, {
+    "tStartMs": 115315,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "음료 어떤 거 마실거예요?"
+    } ]
+  }, {
+    "tStartMs": 117350,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "아이스 아메리카노요"
+    } ]
+  }, {
+    "tStartMs": 118651,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "아이스 아메리카노 두 잔 주세요"
+    } ]
+  }, {
+    "tStartMs": 120720,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "아이스 아메리카노 두 잔 맞으실까요?"
+    } ]
+  }, {
+    "tStartMs": 122288,
+    "dDurationMs": 434,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 122722,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "잠시만요"
+    } ]
+  }, {
+    "tStartMs": 123857,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "결제, 나갈 때 해요?"
+    } ]
+  }, {
+    "tStartMs": 125058,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 125692,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "혹시 음식 주문 방에서도 할 수 있어요?"
+    } ]
+  }, {
+    "tStartMs": 128027,
+    "dDurationMs": 367,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 128394,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "음료 준비되면 진동벨로 알려드릴게요"
+    } ]
+  }, {
+    "tStartMs": 131030,
+    "dDurationMs": 2937,
+    "segs": [ {
+      "utf8": "네  감사합니다"
+    } ]
+  }, {
+    "tStartMs": 133967,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "문패를 받아서"
+    } ]
+  }, {
+    "tStartMs": 135468,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "문패를 붙일 건데요"
+    } ]
+  }, {
+    "tStartMs": 136936,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "문패를 여기에"
+    } ]
+  }, {
+    "tStartMs": 139239,
+    "dDurationMs": 967,
+    "segs": [ {
+      "utf8": "붙이고"
+    } ]
+  }, {
+    "tStartMs": 142942,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "들어가요"
+    } ]
+  }, {
+    "tStartMs": 143877,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "들어가볼게요"
+    } ]
+  }, {
+    "tStartMs": 149782,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "우와!"
+    } ]
+  }, {
+    "tStartMs": 152185,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "방이 엄청 커요"
+    } ]
+  }, {
+    "tStartMs": 153786,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "한 다섯 명은 같이 올 수 있을 것 같은데요?"
+    } ]
+  }, {
+    "tStartMs": 156556,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "저는 이 쿠션에 기대서"
+    } ]
+  }, {
+    "tStartMs": 163830,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "잠시 쉬면서 기다릴 거예요"
+    } ]
+  }, {
+    "tStartMs": 165598,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "사실 기다리면 안 되고"
+    } ]
+  }, {
+    "tStartMs": 166933,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "만화책을 고르러 가야죠"
+    } ]
+  }, {
+    "tStartMs": 169769,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "자, 그럼 만화책을 고르러 다시 나가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 172205,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 173806,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "옷을 좀 벗을게요"
+    } ]
+  }, {
+    "tStartMs": 177977,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "지니!"
+    } ]
+  }, {
+    "tStartMs": 178912,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 179412,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "만화를 평소에 즐겨보시는 편인가요?"
+    } ]
+  }, {
+    "tStartMs": 182849,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "아 저는 사실 만화책보다는"
+    } ]
+  }, {
+    "tStartMs": 186052,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "웹툰을 많이 봐요"
+    } ]
+  }, {
+    "tStartMs": 187287,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "핸드폰으로"
+    } ]
+  }, {
+    "tStartMs": 188221,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "그래서 저는 보통 자기 전에"
+    } ]
+  }, {
+    "tStartMs": 190023,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "좀 웹툰을 보는 편이고"
+    } ]
+  }, {
+    "tStartMs": 191791,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "제 친구 중에 웹툰을 진짜 좋아하는 사람이 있어요"
+    } ]
+  }, {
+    "tStartMs": 194627,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "그래서 저한테 자꾸 웹툰을 추천해서"
+    } ]
+  }, {
+    "tStartMs": 196863,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "자기 전에 웹툰을 보다가 자는 편이에요"
+    } ]
+  }, {
+    "tStartMs": 199933,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "근데 종이로 된 만화책은"
+    } ]
+  }, {
+    "tStartMs": 201935,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "1년에 한 번 정도 보는 것 같아요"
+    } ]
+  }, {
+    "tStartMs": 204037,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "그래서 오늘은"
+    } ]
+  }, {
+    "tStartMs": 205071,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "제가 좋아하는 웹툰이 책으로 나와 있어요"
+    } ]
+  }, {
+    "tStartMs": 207874,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "그래서 웹툰을 책으로 보러 왔어요"
+    } ]
+  }, {
+    "tStartMs": 210443,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "그럼 우리 만화책을 고르러 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 214280,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "진동벨이 울렸어요"
+    } ]
+  }, {
+    "tStartMs": 218585,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "커피를 가져올게요"
+    } ]
+  }, {
+    "tStartMs": 221454,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "우와, 커피를 가져왔어요"
+    } ]
+  }, {
+    "tStartMs": 226893,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "커피를 한 잔 마시고"
+    } ]
+  }, {
+    "tStartMs": 230897,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "이제 만화책을 고르러 진짜 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 233399,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "와, 여기 보드게임도 있어요"
+    } ]
+  }, {
+    "tStartMs": 235602,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "우리 좀 이따..."
+    } ]
+  }, {
+    "tStartMs": 236502,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "루미큐브 없나?"
+    } ]
+  }, {
+    "tStartMs": 237637,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "어, 여기 있다!"
+    } ]
+  }, {
+    "tStartMs": 238805,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "대박"
+    } ]
+  }, {
+    "tStartMs": 240006,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "제가 좋아하는 보드게임이에요"
+    } ]
+  }, {
+    "tStartMs": 242075,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "같이 하실래요?"
+    } ]
+  }, {
+    "tStartMs": 242875,
+    "dDurationMs": 501,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 243376,
+    "dDurationMs": 1869,
+    "segs": [ {
+      "utf8": "그럼 우리 이따 만화책 보고"
+    } ]
+  }, {
+    "tStartMs": 245245,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "루미큐브 한 판 하는 걸로"
+    } ]
+  }, {
+    "tStartMs": 246846,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "일단 만화책을 고르러 가볼게요"
+    } ]
+  }, {
+    "tStartMs": 248648,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "여기는 도서 검색대에요"
+    } ]
+  }, {
+    "tStartMs": 251784,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "찾고 싶은 만화책을 찾을 수 있어요"
+    } ]
+  }, {
+    "tStartMs": 254420,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "피디님 어떤 만화책보고 싶어요?"
+    } ]
+  }, {
+    "tStartMs": 257490,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "귀멸의 칼날..."
+    } ]
+  }, {
+    "tStartMs": 258524,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "진짜 신기한거 보여줄까요?"
+    } ]
+  }, {
+    "tStartMs": 259959,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "이미 누가 입력을 해놨어요"
+    } ]
+  }, {
+    "tStartMs": 261961,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "인기가 많나 봐요"
+    } ]
+  }, {
+    "tStartMs": 263162,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "15번"
+    } ]
+  }, {
+    "tStartMs": 264597,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "15번에 있대요"
+    } ]
+  }, {
+    "tStartMs": 266132,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "우리 그러면 15번"
+    } ]
+  }, {
+    "tStartMs": 267600,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "15번을 가야 돼요"
+    } ]
+  }, {
+    "tStartMs": 269035,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "자, 여기는 6번에서 8번 책이 있고요"
+    } ]
+  }, {
+    "tStartMs": 272238,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "어? 찾았어요"
+    } ]
+  }, {
+    "tStartMs": 276509,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "여기 15번이 있어요"
+    } ]
+  }, {
+    "tStartMs": 278011,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "어? 귀멸의 칼날"
+    } ]
+  }, {
+    "tStartMs": 279379,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "1권부터 23권"
+    } ]
+  }, {
+    "tStartMs": 281347,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "외전 까지 있는데요"
+    } ]
+  }, {
+    "tStartMs": 282548,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "몇권부터 몇권까지 볼 거예요?"
+    } ]
+  }, {
+    "tStartMs": 284851,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "저는 16권부터 외전까지"
+    } ]
+  }, {
+    "tStartMs": 288488,
+    "dDurationMs": 1568,
+    "segs": [ {
+      "utf8": "16권부터 외전까지"
+    } ]
+  }, {
+    "tStartMs": 290056,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "이렇게 많이 봐요?"
+    } ]
+  }, {
+    "tStartMs": 290957,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "그러면 제가 책을 꺼낼게요"
+    } ]
+  }, {
+    "tStartMs": 293393,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "책을 꺼내요"
+    } ]
+  }, {
+    "tStartMs": 299432,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "자, 이렇게 책을 들고"
+    } ]
+  }, {
+    "tStartMs": 301401,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "제가 좋아하는 만화책을 한번 골라볼게요"
+    } ]
+  }, {
+    "tStartMs": 304470,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "저는"
+    } ]
+  }, {
+    "tStartMs": 305338,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "제가 좋아하는 건 여기 없어요"
+    } ]
+  }, {
+    "tStartMs": 307607,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "그거 어디있죠?"
+    } ]
+  }, {
+    "tStartMs": 308908,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "죄송하지만"
+    } ]
+  }, {
+    "tStartMs": 309842,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "도서 검색대로 다시 가야겠는데요"
+    } ]
+  }, {
+    "tStartMs": 312111,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "그러면 이거는 일단 우리 방에 내려두고"
+    } ]
+  }, {
+    "tStartMs": 315481,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "좋아요, 그러면 피디님이 좋아하는 책을"
+    } ]
+  }, {
+    "tStartMs": 317684,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "먼저 방에 넣어두고"
+    } ]
+  }, {
+    "tStartMs": 319452,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "제가 좋아하는 책을 다시 검색해 볼게요"
+    } ]
+  }, {
+    "tStartMs": 322355,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "다시 방으로"
+    } ]
+  }, {
+    "tStartMs": 323323,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "제가 방에 잠시 넣어둘게요"
+    } ]
+  }, {
+    "tStartMs": 327927,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "제가 좋아하는 책이 어디 있는지"
+    } ]
+  }, {
+    "tStartMs": 330196,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "다시 검색해 볼게요"
+    } ]
+  }, {
+    "tStartMs": 334734,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "제가 보려는 것은"
+    } ]
+  }, {
+    "tStartMs": 336269,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "유미의 세포들인데요"
+    } ]
+  }, {
+    "tStartMs": 337970,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "유미의 세포들은"
+    } ]
+  }, {
+    "tStartMs": 339739,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "20번에 있어요"
+    } ]
+  }, {
+    "tStartMs": 341507,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "20번"
+    } ]
+  }, {
+    "tStartMs": 342241,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "20번으로 한번 가볼까요?"
+    } ]
+  }, {
+    "tStartMs": 343976,
+    "dDurationMs": 2937,
+    "segs": [ {
+      "utf8": "자, 20번으로 가볼게요"
+    } ]
+  }, {
+    "tStartMs": 346913,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "찾았어요"
+    } ]
+  }, {
+    "tStartMs": 348081,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "18번에서 19번 이라고 쓰여 있는데"
+    } ]
+  }, {
+    "tStartMs": 351317,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "저는 지금"
+    } ]
+  }, {
+    "tStartMs": 352852,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "유미의 세포들을 찾고 있어요"
+    } ]
+  }, {
+    "tStartMs": 355221,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "왜 없죠?"
+    } ]
+  }, {
+    "tStartMs": 356089,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "왜 없죠?"
+    } ]
+  }, {
+    "tStartMs": 356956,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "아까 20번이라고 하지 않으셨어요?"
+    } ]
+  }, {
+    "tStartMs": 358991,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "20번에 있어요"
+    } ]
+  }, {
+    "tStartMs": 360660,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "20번"
+    } ]
+  }, {
+    "tStartMs": 361361,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "제가 20번이라고 했나요?"
+    } ]
+  }, {
+    "tStartMs": 365665,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "제가 20번이라고 했어요?"
+    } ]
+  }, {
+    "tStartMs": 369135,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "까먹었어요"
+    } ]
+  }, {
+    "tStartMs": 373940,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "자, 여기 그러면 유미의 세포들"
+    } ]
+  }, {
+    "tStartMs": 375975,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "저는 사실 지난번에"
+    } ]
+  }, {
+    "tStartMs": 377643,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "몇권까지 봤는지 까먹어서"
+    } ]
+  }, {
+    "tStartMs": 379579,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "제가 본 데가 몇 권까지인지 찾아볼게요"
+    } ]
+  }, {
+    "tStartMs": 382982,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "기억이 안 나"
+    } ]
+  }, {
+    "tStartMs": 384384,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "기억이 절대 안 나, 기다려봐"
+    } ]
+  }, {
+    "tStartMs": 386619,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "잠시 기다려 보세요"
+    } ]
+  }, {
+    "tStartMs": 387820,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 388688,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "이거예요"
+    } ]
+  }, {
+    "tStartMs": 389589,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "그러면 저는"
+    } ]
+  }, {
+    "tStartMs": 391057,
+    "dDurationMs": 4604,
+    "segs": [ {
+      "utf8": "11권부터 13권까지 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 395661,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "책을 꺼내요"
+    } ]
+  }, {
+    "tStartMs": 399098,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "책을 들고"
+    } ]
+  }, {
+    "tStartMs": 403403,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "방으로 가볼게요"
+    } ]
+  }, {
+    "tStartMs": 405638,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "왜 이렇게 기억이 안 날까요?"
+    } ]
+  }, {
+    "tStartMs": 407640,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "기억력이 안 좋아졌어요"
+    } ]
+  }, {
+    "tStartMs": 410877,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "여기 발마사지기가 있어서"
+    } ]
+  }, {
+    "tStartMs": 413446,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "이 안마 기계로"
+    } ]
+  }, {
+    "tStartMs": 414747,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "다리 마사지를 하면서 책을 볼 거예요"
+    } ]
+  }, {
+    "tStartMs": 417150,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "자, 여기 코드를"
+    } ]
+  }, {
+    "tStartMs": 418851,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "코드를 꽂아요"
+    } ]
+  }, {
+    "tStartMs": 420486,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "코드를 꽂아요"
+    } ]
+  }, {
+    "tStartMs": 426959,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "다리를 집어넣고"
+    } ]
+  }, {
+    "tStartMs": 428327,
+    "dDurationMs": 835,
+    "segs": [ {
+      "utf8": "앉아서"
+    } ]
+  }, {
+    "tStartMs": 429162,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "전원 버튼을 눌러요"
+    } ]
+  }, {
+    "tStartMs": 431464,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "리모컨이 있어야 돼요"
+    } ]
+  }, {
+    "tStartMs": 432965,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "리모컨이 있네요"
+    } ]
+  }, {
+    "tStartMs": 434367,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "저기 리모컨이 있어요"
+    } ]
+  }, {
+    "tStartMs": 436235,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "리모컨을 가져와야 해요"
+    } ]
+  }, {
+    "tStartMs": 437837,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "리모컨을 가지고 와요"
+    } ]
+  }, {
+    "tStartMs": 440072,
+    "dDurationMs": 2136,
+    "segs": [ {
+      "utf8": "오, 된다"
+    } ]
+  }, {
+    "tStartMs": 442208,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "오, 된다"
+    } ]
+  }, {
+    "tStartMs": 442875,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "지금 움직이고 있어요"
+    } ]
+  }, {
+    "tStartMs": 447346,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "이 마사지기가"
+    } ]
+  }, {
+    "tStartMs": 448815,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "제 다리를 주무르려고"
+    } ]
+  }, {
+    "tStartMs": 451517,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "움직이고 있어요"
+    } ]
+  }, {
+    "tStartMs": 452785,
+    "dDurationMs": 768,
+    "segs": [ {
+      "utf8": "으악"
+    } ]
+  }, {
+    "tStartMs": 453553,
+    "dDurationMs": 867,
+    "segs": [ {
+      "utf8": "우와!"
+    } ]
+  }, {
+    "tStartMs": 454420,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "어우 엄청 시원해요"
+    } ]
+  }, {
+    "tStartMs": 456322,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "힘이 엄청 세요"
+    } ]
+  }, {
+    "tStartMs": 458157,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "근데 엄청 시원해요"
+    } ]
+  }, {
+    "tStartMs": 460393,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "자, 그럼 저는 마사지를 받으면서"
+    } ]
+  }, {
+    "tStartMs": 464197,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "만화책을 볼게요"
+    } ]
+  }, {
+    "tStartMs": 465898,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "근데"
+    } ]
+  }, {
+    "tStartMs": 467667,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "유미의 세포들은 무슨 내용이에요?"
+    } ]
+  }, {
+    "tStartMs": 470303,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "아, 여기에 보면"
+    } ]
+  }, {
+    "tStartMs": 472305,
+    "dDurationMs": 3837,
+    "segs": [ {
+      "utf8": "유미의 마음속에 있는 세포들이 나와요"
+    } ]
+  }, {
+    "tStartMs": 476142,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "그래서 사랑 세포도 있고"
+    } ]
+  }, {
+    "tStartMs": 479011,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "호기심 세포도 있고"
+    } ]
+  }, {
+    "tStartMs": 480947,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "출출이 세포"
+    } ]
+  }, {
+    "tStartMs": 482248,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "이런 세포들이 있어요"
+    } ]
+  }, {
+    "tStartMs": 483950,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "그래서"
+    } ]
+  }, {
+    "tStartMs": 484884,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "사랑 세포는 사랑을 책임지는 세포인데요"
+    } ]
+  }, {
+    "tStartMs": 488321,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "사랑의 관련된 감정들을 담당 해요"
+    } ]
+  }, {
+    "tStartMs": 491023,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "그래서 유미의 감정의 변화를"
+    } ]
+  }, {
+    "tStartMs": 493092,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "잘 보여주는 만화책이거든요"
+    } ]
+  }, {
+    "tStartMs": 495795,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "시간이 되면 한번 보세요"
+    } ]
+  }, {
+    "tStartMs": 497763,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "진짜 재미있어요"
+    } ]
+  }, {
+    "tStartMs": 498831,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "그리고 이 유미의 세포들은"
+    } ]
+  }, {
+    "tStartMs": 501601,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "드라마로도 나왔어요"
+    } ]
+  }, {
+    "tStartMs": 503102,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "그래서 제가 그 드라마도 엄청 재밌게 봤거든요"
+    } ]
+  }, {
+    "tStartMs": 505905,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "그래서 완전 추천합니다"
+    } ]
+  }, {
+    "tStartMs": 507974,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "저 그럼 만화책볼게요"
+    } ]
+  }, {
+    "tStartMs": 509976,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "시원해!"
+    } ]
+  }, {
+    "tStartMs": 512945,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "지니, 좀 출출하지 않아요?"
+    } ]
+  }, {
+    "tStartMs": 515147,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "어?"
+    } ]
+  }, {
+    "tStartMs": 515848,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "피디님 배고프세요?"
+    } ]
+  }, {
+    "tStartMs": 517083,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 517817,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "아 저도 살짝 출출한데 우리 그럼"
+    } ]
+  }, {
+    "tStartMs": 521487,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "뭘 좀 시켜 먹을까요?"
+    } ]
+  }, {
+    "tStartMs": 522955,
+    "dDurationMs": 467,
+    "segs": [ {
+      "utf8": "네"
+    } ]
+  }, {
+    "tStartMs": 523422,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 524323,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "그러면"
+    } ]
+  }, {
+    "tStartMs": 525324,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "무슨 메뉴가 있는지 한번 볼게요"
+    } ]
+  }, {
+    "tStartMs": 527627,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "오, 찜닭도 있다!"
+    } ]
+  }, {
+    "tStartMs": 529328,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "짜파게티가 있고요"
+    } ]
+  }, {
+    "tStartMs": 530830,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "라면도 있고"
+    } ]
+  }, {
+    "tStartMs": 532031,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "핫도그"
+    } ]
+  }, {
+    "tStartMs": 532999,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "푸딩"
+    } ]
+  }, {
+    "tStartMs": 533699,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "아, 뭐 먹으면 좋을까요?"
+    } ]
+  }, {
+    "tStartMs": 535368,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "그러면 떡볶이?"
+    } ]
+  }, {
+    "tStartMs": 536869,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "떡볶이 어때요?"
+    } ]
+  }, {
+    "tStartMs": 537970,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "좋아요"
+    } ]
+  }, {
+    "tStartMs": 538704,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "아니면 세트 메뉴도 있거든요"
+    } ]
+  }, {
+    "tStartMs": 540640,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "떡볶이 튀김 세트도 있어요"
+    } ]
+  }, {
+    "tStartMs": 543376,
+    "dDurationMs": 2502,
+    "segs": [ {
+      "utf8": "저는 지니의 결정에 따를게요"
+    } ]
+  }, {
+    "tStartMs": 545878,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "그러면 떡볶이를 좋아하니까"
+    } ]
+  }, {
+    "tStartMs": 548047,
+    "dDurationMs": 2903,
+    "segs": [ {
+      "utf8": "떡볶이 모듬튀김 세트 어때요?"
+    } ]
+  }, {
+    "tStartMs": 550950,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "좋아요!"
+    } ]
+  }, {
+    "tStartMs": 551450,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "괜찮아요?"
+    } ]
+  }, {
+    "tStartMs": 552151,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "그러면"
+    } ]
+  }, {
+    "tStartMs": 553219,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "떡볶이 모듬튀김 세트를 선택하고"
+    } ]
+  }, {
+    "tStartMs": 559392,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "옵션을 추가할 수 있는데"
+    } ]
+  }, {
+    "tStartMs": 561794,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "치즈나 계란"
+    } ]
+  }, {
+    "tStartMs": 563229,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "만두, 김말이"
+    } ]
+  }, {
+    "tStartMs": 564463,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "추가하고 싶은 거 있어요?"
+    } ]
+  }, {
+    "tStartMs": 566065,
+    "dDurationMs": 1134,
+    "segs": [ {
+      "utf8": "없어요"
+    } ]
+  }, {
+    "tStartMs": 567199,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "없어요?"
+    } ]
+  }, {
+    "tStartMs": 568000,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "그러면"
+    } ]
+  }, {
+    "tStartMs": 568834,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "장바구니에 담기"
+    } ]
+  }, {
+    "tStartMs": 570603,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "결제를 해볼게요"
+    } ]
+  }, {
+    "tStartMs": 572004,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "결제하기를 누르고"
+    } ]
+  }, {
+    "tStartMs": 573506,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "카드를 꽂아요"
+    } ]
+  }, {
+    "tStartMs": 576075,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "주문이 완료되었습니다"
+    } ]
+  }, {
+    "tStartMs": 578711,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "주문이 됐어요"
+    } ]
+  }, {
+    "tStartMs": 579545,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "우리 그럼 만화책 보면서 좀 기다릴까요?"
+    } ]
+  }, {
+    "tStartMs": 582148,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "전 다시 만화책 볼게요"
+    } ]
+  }, {
+    "tStartMs": 586586,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "페이지를 넘겨요"
+    } ]
+  }, {
+    "tStartMs": 589355,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "페이지를 넘겼어요"
+    } ]
+  }, {
+    "tStartMs": 591824,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "이 페이지를 다 봐서"
+    } ]
+  }, {
+    "tStartMs": 594260,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "페이지를 넘겨요"
+    } ]
+  }, {
+    "tStartMs": 600299,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "떡볶이 나왔습니다"
+    } ]
+  }, {
+    "tStartMs": 602101,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "떡볶이를 가지고 왔어요"
+    } ]
+  }, {
+    "tStartMs": 607306,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "제가 숟가락과 포크를 가져왔습니다"
+    } ]
+  }, {
+    "tStartMs": 611110,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "그러면"
+    } ]
+  }, {
+    "tStartMs": 611911,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "떡볶이를 먼저 한번 먹어볼게요"
+    } ]
+  }, {
+    "tStartMs": 614246,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "저는 떡볶이를 제일 좋아해요"
+    } ]
+  }, {
+    "tStartMs": 616582,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "왜냐하면"
+    } ]
+  }, {
+    "tStartMs": 618017,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "떡볶이는 제가 좋아하는 매운맛이 있으면서"
+    } ]
+  }, {
+    "tStartMs": 621153,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "단맛이 있기 때문이에요"
+    } ]
+  }, {
+    "tStartMs": 622888,
+    "dDurationMs": 835,
+    "segs": [ {
+      "utf8": "먹어볼게요"
+    } ]
+  }, {
+    "tStartMs": 626492,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "음"
+    } ]
+  }, {
+    "tStartMs": 627660,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "음~"
+    } ]
+  }, {
+    "tStartMs": 628728,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "떡볶이 맛집 이네요"
+    } ]
+  }, {
+    "tStartMs": 630329,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "자, 이번에는"
+    } ]
+  }, {
+    "tStartMs": 631530,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "이건 다 튀김이에요"
+    } ]
+  }, {
+    "tStartMs": 633532,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "기름에 튀겼어요"
+    } ]
+  }, {
+    "tStartMs": 635267,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "튀긴 김말이를"
+    } ]
+  }, {
+    "tStartMs": 637303,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "떡볶이 소스에 찍어요"
+    } ]
+  }, {
+    "tStartMs": 639839,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "떡볶이 소스에 찍어요"
+    } ]
+  }, {
+    "tStartMs": 642708,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "찍어서 먹을 거예요"
+    } ]
+  }, {
+    "tStartMs": 651517,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "못 먹어"
+    } ]
+  }, {
+    "tStartMs": 653319,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "너무 뜨거워"
+    } ]
+  }, {
+    "tStartMs": 654487,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "너무 뜨거워요"
+    } ]
+  }, {
+    "tStartMs": 656956,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "다시"
+    } ]
+  }, {
+    "tStartMs": 658624,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "먹어요"
+    } ]
+  }, {
+    "tStartMs": 662528,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "음"
+    } ]
+  }, {
+    "tStartMs": 664530,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "음~"
+    } ]
+  }, {
+    "tStartMs": 665631,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "와, 맛있어요"
+    } ]
+  }, {
+    "tStartMs": 666932,
+    "dDurationMs": 2103,
+    "segs": [ {
+      "utf8": "떡볶이 소스에"
+    } ]
+  }, {
+    "tStartMs": 669035,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "찍어서 호호 불어요"
+    } ]
+  }, {
+    "tStartMs": 673472,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "그리고 먹어요"
+    } ]
+  }, {
+    "tStartMs": 674907,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "그리고 먹어요"
+    } ]
+  }, {
+    "tStartMs": 682715,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "이제 도서반납대에"
+    } ]
+  }, {
+    "tStartMs": 684884,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "책을 반납할 거예요"
+    } ]
+  }, {
+    "tStartMs": 686852,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "책을 반납대에 올려놔요"
+    } ]
+  }, {
+    "tStartMs": 693693,
+    "dDurationMs": 1768,
+    "segs": [ {
+      "utf8": "책을 반납했어요"
+    } ]
+  }, {
+    "tStartMs": 695461,
+    "dDurationMs": 3904,
+    "segs": [ {
+      "utf8": "이제 집에 갈게요~"
+    } ]
+  } ]
+}
