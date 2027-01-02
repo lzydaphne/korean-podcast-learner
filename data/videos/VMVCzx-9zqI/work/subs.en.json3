@@ -1,0 +1,2089 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Oh! The meat is cooked."
+    } ]
+  }, {
+    "tStartMs": 1868,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "I think we can eat it now."
+    } ]
+  }, {
+    "tStartMs": 3403,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Thank you for the food."
+    } ]
+  }, {
+    "tStartMs": 10010,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "Where have we come now?"
+    } ]
+  }, {
+    "tStartMs": 12479,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Today we came to a"
+    } ]
+  }, {
+    "tStartMs": 15148,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "Korean-style shabu-shabu place called Chaesundang."
+    } ]
+  }, {
+    "tStartMs": 17584,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "Shabu-shabu is a dish where you blanch meat and vegetables"
+    } ]
+  }, {
+    "tStartMs": 20787,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "in broth and eat them."
+    } ]
+  }, {
+    "tStartMs": 26559,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "So Korean-style shabu-shabu,"
+    } ]
+  }, {
+    "tStartMs": 28995,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "today we're going to eat shabu-shabu."
+    } ]
+  }, {
+    "tStartMs": 31264,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "What would you like us to prepare for you?"
+    } ]
+  }, {
+    "tStartMs": 32432,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I'll have the Australian beef shabu-shabu for 2 people."
+    } ]
+  }, {
+    "tStartMs": 34868,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "We'll prepare it right away."
+    } ]
+  }, {
+    "tStartMs": 36069,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "For the vegetables, please use the silver plate here"
+    } ]
+  }, {
+    "tStartMs": 38638,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "and help yourselves at the vegetable bar."
+    } ]
+  }, {
+    "tStartMs": 40106,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "We'll prepare the (beef and broth)."
+    } ]
+  }, {
+    "tStartMs": 40940,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 42008,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "You have to bring vegetables on the silver plate."
+    } ]
+  }, {
+    "tStartMs": 44944,
+    "dDurationMs": 3604,
+    "segs": [ {
+      "utf8": "Shall we go get some vegetables?"
+    } ]
+  }, {
+    "tStartMs": 49049,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "First,"
+    } ]
+  }, {
+    "tStartMs": 51084,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "PD, do you eat mushrooms?"
+    } ]
+  }, {
+    "tStartMs": 52419,
+    "dDurationMs": 367,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 52786,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "Enoki mushrooms?"
+    } ]
+  }, {
+    "tStartMs": 53586,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "Yes, I eat them."
+    } ]
+  }, {
+    "tStartMs": 54387,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "Yes, I like enoki mushrooms, so a lot of them."
+    } ]
+  }, {
+    "tStartMs": 57724,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "Do you eat oyster mushrooms?"
+    } ]
+  }, {
+    "tStartMs": 59392,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Yes!"
+    } ]
+  }, {
+    "tStartMs": 60560,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "I eat everything."
+    } ]
+  }, {
+    "tStartMs": 61995,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "If there's something you don't eat, tell me."
+    } ]
+  }, {
+    "tStartMs": 64330,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "I put the mushrooms in."
+    } ]
+  }, {
+    "tStartMs": 65765,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "And is there anything else you eat, PD?"
+    } ]
+  }, {
+    "tStartMs": 68535,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Dumplings."
+    } ]
+  }, {
+    "tStartMs": 70270,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Kimchi dumplings? Meat dumplings?"
+    } ]
+  }, {
+    "tStartMs": 72472,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "Kimchi!"
+    } ]
+  }, {
+    "tStartMs": 73773,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "How many will you eat?"
+    } ]
+  }, {
+    "tStartMs": 74908,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "Three."
+    } ]
+  }, {
+    "tStartMs": 75508,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Three? Okay."
+    } ]
+  }, {
+    "tStartMs": 77744,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "I'll put in three."
+    } ]
+  }, {
+    "tStartMs": 80580,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "I'll only eat one."
+    } ]
+  }, {
+    "tStartMs": 83083,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "One."
+    } ]
+  }, {
+    "tStartMs": 84084,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "You don't eat meat?"
+    } ]
+  }, {
+    "tStartMs": 85485,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "Meat dumplings."
+    } ]
+  }, {
+    "tStartMs": 86419,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "I don't eat meat dumplings."
+    } ]
+  }, {
+    "tStartMs": 87687,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "I don't eat them."
+    } ]
+  }, {
+    "tStartMs": 89422,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Do you eat sujebi or rice cakes?"
+    } ]
+  }, {
+    "tStartMs": 91791,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 92492,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Which ones do you eat?"
+    } ]
+  }, {
+    "tStartMs": 93593,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "Sujebi."
+    } ]
+  }, {
+    "tStartMs": 94427,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Sujebi?"
+    } ]
+  }, {
+    "tStartMs": 95528,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "How many will you eat?"
+    } ]
+  }, {
+    "tStartMs": 96996,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Three."
+    } ]
+  }, {
+    "tStartMs": 98164,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Really, only three?"
+    } ]
+  }, {
+    "tStartMs": 99332,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 100467,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "Three."
+    } ]
+  }, {
+    "tStartMs": 101034,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Then I'll, I'll have three too."
+    } ]
+  }, {
+    "tStartMs": 103203,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "And the vegetables here."
+    } ]
+  }, {
+    "tStartMs": 105338,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Napa cabbage?"
+    } ]
+  }, {
+    "tStartMs": 106539,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "You have to eat napa cabbage."
+    } ]
+  }, {
+    "tStartMs": 108108,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "Lots of napa cabbage."
+    } ]
+  }, {
+    "tStartMs": 109609,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "Jini, do you like vegetables?"
+    } ]
+  }, {
+    "tStartMs": 111644,
+    "dDurationMs": 3671,
+    "segs": [ {
+      "utf8": "I absolutely love napa cabbage and bok choy."
+    } ]
+  }, {
+    "tStartMs": 115315,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "PD, do you like vegetables?"
+    } ]
+  }, {
+    "tStartMs": 117383,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Not really."
+    } ]
+  }, {
+    "tStartMs": 118384,
+    "dDurationMs": 1736,
+    "segs": [ {
+      "utf8": "Not really?"
+    } ]
+  }, {
+    "tStartMs": 120120,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "But if there are some, I eat them."
+    } ]
+  }, {
+    "tStartMs": 121588,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "If there are, you eat them?"
+    } ]
+  }, {
+    "tStartMs": 122789,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Do you like bean sprouts?"
+    } ]
+  }, {
+    "tStartMs": 124424,
+    "dDurationMs": 834,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 125258,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "You have to eat lots of vegetables to be healthy."
+    } ]
+  }, {
+    "tStartMs": 127660,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "You have to eat vegetables."
+    } ]
+  }, {
+    "tStartMs": 128895,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "I don't really want to be healthy."
+    } ]
+  }, {
+    "tStartMs": 130563,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "You don't want to be healthy?"
+    } ]
+  }, {
+    "tStartMs": 131798,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 132198,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "It's good for dieting."
+    } ]
+  }, {
+    "tStartMs": 134033,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "I have to diet right now, so at least vegetables,"
+    } ]
+  }, {
+    "tStartMs": 136002,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "at least lots of vegetables."
+    } ]
+  }, {
+    "tStartMs": 137270,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "Bok choy, do you like bok choy too?"
+    } ]
+  }, {
+    "tStartMs": 141474,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 142175,
+    "dDurationMs": 4237,
+    "segs": [ {
+      "utf8": "Oh, there's so much that there's no room to put it."
+    } ]
+  }, {
+    "tStartMs": 146412,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "Is there anything else you want to add?"
+    } ]
+  }, {
+    "tStartMs": 151451,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "No."
+    } ]
+  }, {
+    "tStartMs": 152886,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "Shall we go?"
+    } ]
+  }, {
+    "tStartMs": 154053,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "I'll put in the vegetables."
+    } ]
+  }, {
+    "tStartMs": 155522,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "I'm putting in the vegetables."
+    } ]
+  }, {
+    "tStartMs": 157223,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "I'll put it all in at once."
+    } ]
+  }, {
+    "tStartMs": 159058,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "You'll put it all in?"
+    } ]
+  }, {
+    "tStartMs": 159859,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 160894,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "Should I just pour this in?"
+    } ]
+  }, {
+    "tStartMs": 162228,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "Then I'll put it all in."
+    } ]
+  }, {
+    "tStartMs": 166533,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Okay, it's all in."
+    } ]
+  }, {
+    "tStartMs": 168401,
+    "dDurationMs": 4671,
+    "segs": [ {
+      "utf8": "Okay, while we wait a bit for the vegetables and mushrooms to cook,"
+    } ]
+  }, {
+    "tStartMs": 173072,
+    "dDurationMs": 2837,
+    "segs": [ {
+      "utf8": "let's go get some Vietnamese rice paper rolls."
+    } ]
+  }, {
+    "tStartMs": 175909,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "Perilla leaves."
+    } ]
+  }, {
+    "tStartMs": 177143,
+    "dDurationMs": 3337,
+    "segs": [ {
+      "utf8": "I like perilla leaves, so I'll take a lot."
+    } ]
+  }, {
+    "tStartMs": 180480,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "What other vegetables do you eat?"
+    } ]
+  }, {
+    "tStartMs": 182081,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "I don't eat them much."
+    } ]
+  }, {
+    "tStartMs": 183883,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "You don't eat any of them?"
+    } ]
+  }, {
+    "tStartMs": 184851,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "I don't eat the others either,"
+    } ]
+  }, {
+    "tStartMs": 186753,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "so shall we just do this one, then?"
+    } ]
+  }, {
+    "tStartMs": 188855,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "We have to get sauce too."
+    } ]
+  }, {
+    "tStartMs": 190857,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "I like chili sauce,"
+    } ]
+  }, {
+    "tStartMs": 194260,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "so I'll take a lot."
+    } ]
+  }, {
+    "tStartMs": 196729,
+    "dDurationMs": 2603,
+    "segs": [ {
+      "utf8": "And is this peanut?"
+    } ]
+  }, {
+    "tStartMs": 199332,
+    "dDurationMs": 4137,
+    "segs": [ {
+      "utf8": "I'll mix soy sauce into the peanut sauce."
+    } ]
+  }, {
+    "tStartMs": 203469,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "Okay, now let's go eat!"
+    } ]
+  }, {
+    "tStartMs": 205505,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Okay, now let's put in our meat."
+    } ]
+  }, {
+    "tStartMs": 209375,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "I'm putting in the meat."
+    } ]
+  }, {
+    "tStartMs": 211211,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "I'm putting in the meat."
+    } ]
+  }, {
+    "tStartMs": 213713,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "Okay, we'll put the meat in and eat it."
+    } ]
+  }, {
+    "tStartMs": 216182,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "I've put all the meat in."
+    } ]
+  }, {
+    "tStartMs": 217984,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Okay, the meat is all cooked."
+    } ]
+  }, {
+    "tStartMs": 223056,
+    "dDurationMs": 1868,
+    "segs": [ {
+      "utf8": "Oh! The meat is cooked."
+    } ]
+  }, {
+    "tStartMs": 224924,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "I think we can eat it now."
+    } ]
+  }, {
+    "tStartMs": 226459,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "I'll eat."
+    } ]
+  }, {
+    "tStartMs": 227260,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "Thank you for the food."
+    } ]
+  }, {
+    "tStartMs": 231698,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Mmm, delicious!"
+    } ]
+  }, {
+    "tStartMs": 237904,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "The meat is really delicious."
+    } ]
+  }, {
+    "tStartMs": 239839,
+    "dDurationMs": 4271,
+    "segs": [ {
+      "utf8": "Since the meat and vegetables are hot,"
+    } ]
+  }, {
+    "tStartMs": 244110,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "you have to let them cool before eating."
+    } ]
+  }, {
+    "tStartMs": 245945,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "Blowing on them, whoo-whoo."
+    } ]
+  }, {
+    "tStartMs": 251217,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "Isn't it hot?"
+    } ]
+  }, {
+    "tStartMs": 252552,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "It's hot."
+    } ]
+  }, {
+    "tStartMs": 257690,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "It looks hot."
+    } ]
+  }, {
+    "tStartMs": 259225,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "Steam is pouring out."
+    } ]
+  }, {
+    "tStartMs": 261294,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "It's so delicious."
+    } ]
+  }, {
+    "tStartMs": 262495,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "I have to eat quickly now."
+    } ]
+  }, {
+    "tStartMs": 263763,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "I should wrap one rice paper roll."
+    } ]
+  }, {
+    "tStartMs": 265965,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "But PD, why don't you like rice paper rolls?"
+    } ]
+  }, {
+    "tStartMs": 268501,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "Because"
+    } ]
+  }, {
+    "tStartMs": 269435,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "getting your hands wet"
+    } ]
+  }, {
+    "tStartMs": 272438,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "and wrapping is a hassle."
+    } ]
+  }, {
+    "tStartMs": 275141,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "Aren't Koreans a people of ssam?"
+    } ]
+  }, {
+    "tStartMs": 277543,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I think it's so delicious, rice paper rolls,"
+    } ]
+  }, {
+    "tStartMs": 279545,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "so chewy."
+    } ]
+  }, {
+    "tStartMs": 280980,
+    "dDurationMs": 2136,
+    "segs": [ {
+      "utf8": "Okay, first we dip the rice paper"
+    } ]
+  }, {
+    "tStartMs": 283116,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "in hot water."
+    } ]
+  }, {
+    "tStartMs": 287620,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "Then the wrap gets soft and pliable."
+    } ]
+  }, {
+    "tStartMs": 290123,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "Okay, place it in the bowl like this,"
+    } ]
+  }, {
+    "tStartMs": 292258,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "your favorite meat."
+    } ]
+  }, {
+    "tStartMs": 294494,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Actually, with rice paper rolls"
+    } ]
+  }, {
+    "tStartMs": 295695,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "the standard is to wrap raw vegetables,"
+    } ]
+  }, {
+    "tStartMs": 299165,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "but I'm going to wrap hot vegetables like this."
+    } ]
+  }, {
+    "tStartMs": 305505,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "Perilla leaf, it's delicious if you add perilla leaf."
+    } ]
+  }, {
+    "tStartMs": 308608,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "Like this."
+    } ]
+  }, {
+    "tStartMs": 309976,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "And then fold it."
+    } ]
+  }, {
+    "tStartMs": 314180,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "So the broth doesn't leak,"
+    } ]
+  }, {
+    "tStartMs": 315615,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "after folding it like this,"
+    } ]
+  }, {
+    "tStartMs": 316949,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "dip it in chili sauce"
+    } ]
+  }, {
+    "tStartMs": 318484,
+    "dDurationMs": 835,
+    "segs": [ {
+      "utf8": "and in one bite,"
+    } ]
+  }, {
+    "tStartMs": 319319,
+    "dDurationMs": 1034,
+    "segs": [ {
+      "utf8": "I'll eat it in one bite."
+    } ]
+  }, {
+    "tStartMs": 325291,
+    "dDurationMs": 1935,
+    "segs": [ {
+      "utf8": "It's not hot, but it's too big."
+    } ]
+  }, {
+    "tStartMs": 329162,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I wrapped it too big."
+    } ]
+  }, {
+    "tStartMs": 331164,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "PD, shall I wrap one for you?"
+    } ]
+  }, {
+    "tStartMs": 332665,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "No."
+    } ]
+  }, {
+    "tStartMs": 333599,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Is it good?"
+    } ]
+  }, {
+    "tStartMs": 334867,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "It's totally delicious!"
+    } ]
+  }, {
+    "tStartMs": 335968,
+    "dDurationMs": 534,
+    "segs": [ {
+      "utf8": "Perilla leaf."
+    } ]
+  }, {
+    "tStartMs": 336502,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "My cheeks are bulging."
+    } ]
+  }, {
+    "tStartMs": 337870,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "Your cheeks are bulging?"
+    } ]
+  }, {
+    "tStartMs": 339072,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "I'm not getting fat."
+    } ]
+  }, {
+    "tStartMs": 340406,
+    "dDurationMs": 1268,
+    "segs": [ {
+      "utf8": "Shall we add more broth?"
+    } ]
+  }, {
+    "tStartMs": 341674,
+    "dDurationMs": 467,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 342141,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "We'll need some more broth, right?"
+    } ]
+  }, {
+    "tStartMs": 343710,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "I'll go get it."
+    } ]
+  }, {
+    "tStartMs": 344777,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "We're out of broth,"
+    } ]
+  }, {
+    "tStartMs": 346546,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "so I'll pour some refill broth."
+    } ]
+  }, {
+    "tStartMs": 351184,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "I'm pouring the broth."
+    } ]
+  }, {
+    "tStartMs": 353419,
+    "dDurationMs": 634,
+    "segs": [ {
+      "utf8": "Is that enough?"
+    } ]
+  }, {
+    "tStartMs": 354053,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 355154,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "I've added the broth."
+    } ]
+  }, {
+    "tStartMs": 356456,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "Okay, now turn the heat up high"
+    } ]
+  }, {
+    "tStartMs": 358057,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "and let's try dipping the meat"
+    } ]
+  }, {
+    "tStartMs": 359959,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "in a new sauce."
+    } ]
+  }, {
+    "tStartMs": 361627,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "I dip it in the sauce."
+    } ]
+  }, {
+    "tStartMs": 365798,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "I'll dip it and try it."
+    } ]
+  }, {
+    "tStartMs": 368368,
+    "dDurationMs": 3136,
+    "segs": [ {
+      "utf8": "This sauce has a sweet and sour taste."
+    } ]
+  }, {
+    "tStartMs": 371504,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "A sweet and sour taste."
+    } ]
+  }, {
+    "tStartMs": 372739,
+    "dDurationMs": 2068,
+    "segs": [ {
+      "utf8": "And in the chili sauce,"
+    } ]
+  }, {
+    "tStartMs": 374807,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "I dip the vegetables"
+    } ]
+  }, {
+    "tStartMs": 376442,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "and take a lot,"
+    } ]
+  }, {
+    "tStartMs": 377543,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "dip generously"
+    } ]
+  }, {
+    "tStartMs": 378778,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "and eat."
+    } ]
+  }, {
+    "tStartMs": 382482,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "Chili sauce is sweet and spicy,"
+    } ]
+  }, {
+    "tStartMs": 385151,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "a sweet and spicy flavor."
+    } ]
+  }, {
+    "tStartMs": 387320,
+    "dDurationMs": 2702,
+    "segs": [ {
+      "utf8": "For vegetables, I think dipping in chili sauce"
+    } ]
+  }, {
+    "tStartMs": 390022,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "is the most delicious."
+    } ]
+  }, {
+    "tStartMs": 391023,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Boss,"
+    } ]
+  }, {
+    "tStartMs": 392024,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "one cola for us, please."
+    } ]
+  }, {
+    "tStartMs": 393626,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 394727,
+    "dDurationMs": 668,
+    "segs": [ {
+      "utf8": "Enjoy your meal."
+    } ]
+  }, {
+    "tStartMs": 395395,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 396462,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "You'll drink it, right?"
+    } ]
+  }, {
+    "tStartMs": 397397,
+    "dDurationMs": 567,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 397964,
+    "dDurationMs": 1535,
+    "segs": [ {
+      "utf8": "I'll pour the cola into a cup."
+    } ]
+  }, {
+    "tStartMs": 399499,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I'm pouring the cola."
+    } ]
+  }, {
+    "tStartMs": 404404,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "Actually, I like Coca-Cola."
+    } ]
+  }, {
+    "tStartMs": 406539,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "PD, are both Pepsi and Coca-Cola okay for you?"
+    } ]
+  }, {
+    "tStartMs": 410309,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "I like Coca-Cola too."
+    } ]
+  }, {
+    "tStartMs": 411043,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Right?"
+    } ]
+  }, {
+    "tStartMs": 412044,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "Now we've finished eating."
+    } ]
+  }, {
+    "tStartMs": 414280,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Did you enjoy your meal?"
+    } ]
+  }, {
+    "tStartMs": 415481,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "I ate so much, right now."
+    } ]
+  }, {
+    "tStartMs": 417216,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "I'm so full."
+    } ]
+  }, {
+    "tStartMs": 423022,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "I'm full."
+    } ]
+  }, {
+    "tStartMs": 424157,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "Okay, now let's go pay."
+    } ]
+  }, {
+    "tStartMs": 425958,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "I'll pay."
+    } ]
+  }, {
+    "tStartMs": 427660,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "For two people, it's 33,000..."
+    } ]
+  }, {
+    "tStartMs": 429395,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "Oh? With the extra beef,"
+    } ]
+  }, {
+    "tStartMs": 432231,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "it's 40,800 won."
+    } ]
+  }, {
+    "tStartMs": 433699,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "We drank cola too."
+    } ]
+  }, {
+    "tStartMs": 434867,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "We'll give that to you as a service."
+    } ]
+  }, {
+    "tStartMs": 435902,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "Oh, really?"
+    } ]
+  }, {
+    "tStartMs": 436602,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 437770,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Um, would you like to collect Lotte points?"
+    } ]
+  }, {
+    "tStartMs": 439205,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "No, that's okay."
+    } ]
+  }, {
+    "tStartMs": 439872,
+    "dDurationMs": 568,
+    "segs": [ {
+      "utf8": "Are you sure?"
+    } ]
+  }, {
+    "tStartMs": 440440,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 440840,
+    "dDurationMs": 968,
+    "segs": [ {
+      "utf8": "Did you park?"
+    } ]
+  }, {
+    "tStartMs": 441808,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "No, I didn't."
+    } ]
+  }, {
+    "tStartMs": 443009,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Would you like a receipt?"
+    } ]
+  }, {
+    "tStartMs": 444444,
+    "dDurationMs": 1067,
+    "segs": [ {
+      "utf8": "Receipt, please."
+    } ]
+  }, {
+    "tStartMs": 445511,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "Yes, here's your receipt."
+    } ]
+  }, {
+    "tStartMs": 446946,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Please hand over your card first."
+    } ]
+  }, {
+    "tStartMs": 448648,
+    "dDurationMs": 1001,
+    "segs": [ {
+      "utf8": "Here's your receipt."
+    } ]
+  }, {
+    "tStartMs": 449649,
+    "dDurationMs": 300,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 449949,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Yes, thank you! Goodbye!"
+    } ]
+  }, {
+    "tStartMs": 452485,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "After finishing the meal,"
+    } ]
+  }, {
+    "tStartMs": 453786,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "we're going to a café now."
+    } ]
+  }, {
+    "tStartMs": 455288,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Will you drink coffee?"
+    } ]
+  }, {
+    "tStartMs": 456756,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "Coffee or tea?"
+    } ]
+  }, {
+    "tStartMs": 458157,
+    "dDurationMs": 3704,
+    "segs": [ {
+      "utf8": "I'll decide after looking at the menu."
+    } ]
+  }, {
+    "tStartMs": 461861,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "Good, since it's the end of the year,"
+    } ]
+  }, {
+    "tStartMs": 463996,
+    "dDurationMs": 3237,
+    "segs": [ {
+      "utf8": "I found a café with a bit of a year-end atmosphere."
+    } ]
+  }, {
+    "tStartMs": 467233,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "So let's go to a café with a year-end atmosphere."
+    } ]
+  }, {
+    "tStartMs": 471938,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "We've arrived at the café."
+    } ]
+  }, {
+    "tStartMs": 473139,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "It's a \"daehyeong café,\""
+    } ]
+  }, {
+    "tStartMs": 474540,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "which means a big café."
+    } ]
+  }, {
+    "tStartMs": 478110,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "Because it's the end of the year, we've come"
+    } ]
+  }, {
+    "tStartMs": 480046,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "to a pretty café with a year-end atmosphere."
+    } ]
+  }, {
+    "tStartMs": 482381,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "Shall we go in?"
+    } ]
+  }, {
+    "tStartMs": 486052,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "I'll open the door and go in."
+    } ]
+  }, {
+    "tStartMs": 488654,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "Pull."
+    } ]
+  }, {
+    "tStartMs": 492758,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "Pull the door."
+    } ]
+  }, {
+    "tStartMs": 494360,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "Let's press the button and go in."
+    } ]
+  }, {
+    "tStartMs": 507440,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "What shall we eat?"
+    } ]
+  }, {
+    "tStartMs": 509175,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "Shall we have a dessert?"
+    } ]
+  }, {
+    "tStartMs": 511344,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "There are lots of cakes here,"
+    } ]
+  }, {
+    "tStartMs": 513813,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "there's this kind of cake too."
+    } ]
+  }, {
+    "tStartMs": 515248,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "They look delicious."
+    } ]
+  }, {
+    "tStartMs": 516749,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "Isn't winter all about strawberries?"
+    } ]
+  }, {
+    "tStartMs": 518584,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Strawberries or tangerines, something like that."
+    } ]
+  }, {
+    "tStartMs": 521120,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Let's look at the bread too."
+    } ]
+  }, {
+    "tStartMs": 523389,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "Wow, the croissant is really big."
+    } ]
+  }, {
+    "tStartMs": 525725,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "Shall we have cake?"
+    } ]
+  }, {
+    "tStartMs": 529595,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Or shall we have bread?"
+    } ]
+  }, {
+    "tStartMs": 531330,
+    "dDurationMs": 2169,
+    "segs": [ {
+      "utf8": "There's this too."
+    } ]
+  }, {
+    "tStartMs": 533499,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "Honestly, I"
+    } ]
+  }, {
+    "tStartMs": 535234,
+    "dDurationMs": 1669,
+    "segs": [ {
+      "utf8": "rather than these, I'll try the one over there,"
+    } ]
+  }, {
+    "tStartMs": 536903,
+    "dDurationMs": 2636,
+    "segs": [ {
+      "utf8": "shall we try a cupcake? A cupcake?"
+    } ]
+  }, {
+    "tStartMs": 539539,
+    "dDurationMs": 2268,
+    "segs": [ {
+      "utf8": "Oh, PD, do you like strawberries"
+    } ]
+  }, {
+    "tStartMs": 541807,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "or do you like tangerines?"
+    } ]
+  }, {
+    "tStartMs": 544076,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "On the tray,"
+    } ]
+  }, {
+    "tStartMs": 546612,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "the cake,"
+    } ]
+  }, {
+    "tStartMs": 547647,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "I'll put the cake on and carry it."
+    } ]
+  }, {
+    "tStartMs": 552418,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "Hello, just a moment."
+    } ]
+  }, {
+    "tStartMs": 554320,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "What will you drink?"
+    } ]
+  }, {
+    "tStartMs": 555555,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "Iced Americano?"
+    } ]
+  }, {
+    "tStartMs": 556756,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "Then I'll have a latte."
+    } ]
+  }, {
+    "tStartMs": 558391,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "One iced Americano"
+    } ]
+  }, {
+    "tStartMs": 560793,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "and one iced latte, please."
+    } ]
+  }, {
+    "tStartMs": 562562,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "This too, together."
+    } ]
+  }, {
+    "tStartMs": 563496,
+    "dDurationMs": 2335,
+    "segs": [ {
+      "utf8": "That's 2 drinks, and is it for here?"
+    } ]
+  }, {
+    "tStartMs": 565831,
+    "dDurationMs": 735,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 566566,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "The drinks will be ready shortly,"
+    } ]
+  }, {
+    "tStartMs": 567867,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "so you can take the cake first."
+    } ]
+  }, {
+    "tStartMs": 569368,
+    "dDurationMs": 534,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 569902,
+    "dDurationMs": 1335,
+    "segs": [ {
+      "utf8": "We'll let you know with the buzzer."
+    } ]
+  }, {
+    "tStartMs": 571237,
+    "dDurationMs": 767,
+    "segs": [ {
+      "utf8": "What about forks?"
+    } ]
+  }, {
+    "tStartMs": 572004,
+    "dDurationMs": 1902,
+    "segs": [ {
+      "utf8": "Utensils are over there at the self-service station."
+    } ]
+  }, {
+    "tStartMs": 573906,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "Oh, okay, thank you."
+    } ]
+  }, {
+    "tStartMs": 576642,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "Then let's get our forks first."
+    } ]
+  }, {
+    "tStartMs": 579111,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "Shall I give you a spoon?"
+    } ]
+  }, {
+    "tStartMs": 580613,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Or shall I give you a fork?"
+    } ]
+  }, {
+    "tStartMs": 582081,
+    "dDurationMs": 1468,
+    "segs": [ {
+      "utf8": "Shall I give you a spoon?"
+    } ]
+  }, {
+    "tStartMs": 583549,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "Yes, a spoon."
+    } ]
+  }, {
+    "tStartMs": 584483,
+    "dDurationMs": 1035,
+    "segs": [ {
+      "utf8": "A spoon and"
+    } ]
+  }, {
+    "tStartMs": 585518,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "I'll eat with a fork."
+    } ]
+  }, {
+    "tStartMs": 587486,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "Fork."
+    } ]
+  }, {
+    "tStartMs": 588387,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "And napkins."
+    } ]
+  }, {
+    "tStartMs": 589555,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "Taking napkins too, like this."
+    } ]
+  }, {
+    "tStartMs": 592758,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "The coffee will be ready soon,"
+    } ]
+  }, {
+    "tStartMs": 595027,
+    "dDurationMs": 1235,
+    "segs": [ {
+      "utf8": "shall we wait here?"
+    } ]
+  }, {
+    "tStartMs": 596262,
+    "dDurationMs": 734,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 596996,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "Oh, it's out."
+    } ]
+  }, {
+    "tStartMs": 598230,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "I'll bring the coffee."
+    } ]
+  }, {
+    "tStartMs": 600499,
+    "dDurationMs": 1068,
+    "segs": [ {
+      "utf8": "Shall I put it here for you?"
+    } ]
+  }, {
+    "tStartMs": 601567,
+    "dDurationMs": 868,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 603169,
+    "dDurationMs": 1802,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 604971,
+    "dDurationMs": 2102,
+    "segs": [ {
+      "utf8": "I tear open the straw"
+    } ]
+  }, {
+    "tStartMs": 609775,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "and put it in the cup."
+    } ]
+  }, {
+    "tStartMs": 612745,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "I tear open the straw"
+    } ]
+  }, {
+    "tStartMs": 615581,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "and put it in"
+    } ]
+  }, {
+    "tStartMs": 617883,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "PD's coffee."
+    } ]
+  }, {
+    "tStartMs": 619485,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "Drink."
+    } ]
+  }, {
+    "tStartMs": 621454,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "I'll try the coffee, me."
+    } ]
+  }, {
+    "tStartMs": 624223,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "The latte is really delicious!"
+    } ]
+  }, {
+    "tStartMs": 625891,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "It's so nutty."
+    } ]
+  }, {
+    "tStartMs": 627493,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Want to try it?"
+    } ]
+  }, {
+    "tStartMs": 628594,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 629195,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "I'm going to eat the cake,"
+    } ]
+  }, {
+    "tStartMs": 631197,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "the spoon is PD's."
+    } ]
+  }, {
+    "tStartMs": 633566,
+    "dDurationMs": 2436,
+    "segs": [ {
+      "utf8": "I'll eat the cake with a fork."
+    } ]
+  }, {
+    "tStartMs": 636002,
+    "dDurationMs": 2268,
+    "segs": [ {
+      "utf8": "Don't people usually eat cake with a fork?"
+    } ]
+  }, {
+    "tStartMs": 638270,
+    "dDurationMs": 935,
+    "segs": [ {
+      "utf8": "With a fork."
+    } ]
+  }, {
+    "tStartMs": 639205,
+    "dDurationMs": 2836,
+    "segs": [ {
+      "utf8": "First, I'll try one strawberry first,"
+    } ]
+  }, {
+    "tStartMs": 642041,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "dipping it in the strawberry cream,"
+    } ]
+  }, {
+    "tStartMs": 644910,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "dipping it in the cream."
+    } ]
+  }, {
+    "tStartMs": 649982,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "The strawberry is really sweet."
+    } ]
+  }, {
+    "tStartMs": 653452,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "Wow."
+    } ]
+  }, {
+    "tStartMs": 654553,
+    "dDurationMs": 2736,
+    "segs": [ {
+      "utf8": "There's another strawberry inside, like this."
+    } ]
+  }, {
+    "tStartMs": 657289,
+    "dDurationMs": 2203,
+    "segs": [ {
+      "utf8": "There's another strawberry inside."
+    } ]
+  }, {
+    "tStartMs": 659492,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "Whipped cream and cake,"
+    } ]
+  }, {
+    "tStartMs": 661861,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "and let's eat the strawberry together."
+    } ]
+  }, {
+    "tStartMs": 667833,
+    "dDurationMs": 1702,
+    "segs": [ {
+      "utf8": "Such a delicious cake."
+    } ]
+  }, {
+    "tStartMs": 669535,
+    "dDurationMs": 1435,
+    "segs": [ {
+      "utf8": "And it's really sweet."
+    } ]
+  }, {
+    "tStartMs": 670970,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "There's some kind of syrup sprinkled on top,"
+    } ]
+  }, {
+    "tStartMs": 674140,
+    "dDurationMs": 1368,
+    "segs": [ {
+      "utf8": "so try it."
+    } ]
+  }, {
+    "tStartMs": 675508,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "Do you like sweet things normally?"
+    } ]
+  }, {
+    "tStartMs": 678110,
+    "dDurationMs": 3571,
+    "segs": [ {
+      "utf8": "Oh, I do tend to like sweet things,"
+    } ]
+  }, {
+    "tStartMs": 681681,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "but I can't eat a lot of them."
+    } ]
+  }, {
+    "tStartMs": 685051,
+    "dDurationMs": 1534,
+    "segs": [ {
+      "utf8": "So with chocolate too,"
+    } ]
+  }, {
+    "tStartMs": 686585,
+    "dDurationMs": 4505,
+    "segs": [ {
+      "utf8": "if I eat one or two pieces of chocolate, I get sick of it,"
+    } ]
+  }, {
+    "tStartMs": 691090,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "and with cake too,"
+    } ]
+  }, {
+    "tStartMs": 692825,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "I get sick of it after about half a slice of cake."
+    } ]
+  }, {
+    "tStartMs": 695127,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "So I tend to eat dessert only when I'm eating with someone,"
+    } ]
+  }, {
+    "tStartMs": 698397,
+    "dDurationMs": 1602,
+    "segs": [ {
+      "utf8": "and if possible, alone,"
+    } ]
+  }, {
+    "tStartMs": 699999,
+    "dDurationMs": 1735,
+    "segs": [ {
+      "utf8": "I don't really eat it alone."
+    } ]
+  }, {
+    "tStartMs": 701734,
+    "dDurationMs": 2803,
+    "segs": [ {
+      "utf8": "Wow, taking a photo with the tree will take a while."
+    } ]
+  }, {
+    "tStartMs": 704537,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "Shall I take one too? With the tree?"
+    } ]
+  }, {
+    "tStartMs": 711744,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "I'm returning the coffee."
+    } ]
+  }, {
+    "tStartMs": 718350,
+    "dDurationMs": 3137,
+    "segs": [ {
+      "utf8": "Let's return the coffee and head out now."
+    } ]
+  }, {
+    "tStartMs": 721487,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "To the exit."
+    } ]
+  }, {
+    "tStartMs": 722588,
+    "dDurationMs": 3604,
+    "segs": [ {
+      "utf8": "Go out through the exit."
+    } ]
+  }, {
+    "tStartMs": 726192,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "Push the door and go out."
+    } ]
+  }, {
+    "tStartMs": 730730,
+    "dDurationMs": 4838,
+    "segs": [ {
+      "utf8": "Wow, it's already late and has gotten dark."
+    } ]
+  }, {
+    "tStartMs": 735568,
+    "dDurationMs": 1234,
+    "segs": [ {
+      "utf8": "(Now) home."
+    } ]
+  } ]
+}
